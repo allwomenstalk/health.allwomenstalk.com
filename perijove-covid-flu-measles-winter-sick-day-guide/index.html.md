@@ -20,25 +20,21 @@ The familiar COVID symptom list still applies: fever or chills, sore throat, con
 
 ## COVID, flu, a cold or measles?
 
-Illness
-What may stand out
-What to do with that information
+### COVID-19
 
-COVID-19
-Cough, sore throat, fever or fatigue. Symptoms can overlap substantially with flu and colds.
-Test if you can. If you’re at higher risk, call promptly because COVID medicines have a short window.
+Cough, sore throat, fever or fatigue are common, and symptoms can overlap with flu and colds. Test if you can. If you’re at higher risk, call promptly because COVID medicines have a short window.
 
-Flu
-Symptoms often start abruptly, with aches, fatigue, cough and sometimes fever.
-If you’re at higher risk or very ill, call about flu treatment even if you’re awaiting a result.
+### Flu
 
-Common cold
-Runny nose, sneezing and sore throat are common.
-Mild symptoms can still overlap with COVID or flu, especially early on. Consider testing before seeing a vulnerable person.
+Symptoms often start abruptly, with aches, fatigue, cough and sometimes fever. If you’re at higher risk or very ill, call about flu treatment even if you’re awaiting a test result.
 
-Measles
-Fever, cough, runny nose or red eyes can come before the rash. The rash typically starts at the face or hairline and spreads downward.
-If you suspect measles or know you were exposed, stay away from others and call ahead for instructions.
+### A common cold
+
+Runny nose, sneezing and sore throat are common. Mild symptoms can still overlap with COVID or flu, especially early on. Consider testing before seeing a vulnerable person.
+
+### Measles
+
+Fever, cough, runny nose or red eyes can come before the rash, which typically starts at the face or hairline and spreads downward. If you suspect measles or know you were exposed, stay away from others and call ahead for instructions.
 
 The comparison draws on [CDC’s flu and COVID guide](https://www.cdc.gov/flu/signs-symptoms/flu-vs-covid19.htm), [its common-cold overview](https://www.cdc.gov/common-cold/about/index.html) and [its measles advisory](https://msdh.ms.gov/resources/media/MS-HAN-CDC-Ongoing-Measles_Transmission-4%20Dec%202026.pdf). It’s a way to choose your next step. A positive result for one respiratory virus can still leave a clinician with reasons to test for another.
 
