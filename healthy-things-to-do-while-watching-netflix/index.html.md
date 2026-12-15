@@ -1,12 +1,12 @@
 ---
-title: "7 Healthy Things to do While Binge Watching 🤤 Netflix ..."
+title: "7 Healthy Things to do While Binge Watching Netflix ..."
 description: "Have a Healthy Snack; Drink Your H2O; Apply Lotion; Exercise 🚴; Research Healthy Recipes"
 url: "https://health.allwomenstalk.com/healthy-things-to-do-while-watching-netflix/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# 7 Healthy Things to do While Binge Watching 🤤 Netflix ...
+# 7 Healthy Things to do While Binge Watching Netflix ...
 
 Isn’t Netflix such a wonderful part of our modern lives? You can catch up on must-see shows and enjoy all your old favorites, too. But it doesn’t have to just be wasted time. You can make your Netflix time a time to do healthy things for yourself.
 

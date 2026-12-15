@@ -1,5 +1,5 @@
 ---
-title: "8 Warning Signs 20-somethings Need to Watch for when It Comes to Their Health 🤒 ..."
+title: "8 Warning Signs 20-somethings Need to Watch for when It Comes to Their Health ..."
 description: "A Changing Mole; Constant Headaches; Pelvic Pain; Extreme Fatigue; Painful Urination & Itching"
 url: "https://health.allwomenstalk.com/warning-signs-20-somethings-need-to-watch-for-when-it-comes-to-their-health/"
 category: "health"

@@ -1,12 +1,12 @@
 ---
-title: "What is 🤔 Sleep ?"
+title: "What is Sleep ?"
 description: "Stage 1; Stage 2; Stages 3, 4, and REM; Stick to a Sleep Schedule Even on Weekends; Practice a Relaxing Bedtime Ritual, I.e. Listen to New Age Music"
 url: "https://health.allwomenstalk.com/what-is-sleep/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# What is 🤔 Sleep ?
+# What is Sleep ?
 
 Ever asked **what is sleep**? Did you know your brain is very active during sleep? Most people pass through 5 sleep phases including stages 1, 2, 3, 4, and REM (rapid eye movement) sleep. We spend almost half of our total sleep time in stage 2 sleep, about 20 percent in REM sleep, and the remaining 30 percent in the other stages. Read more details here regarding **what is sleep**.
 

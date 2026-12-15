@@ -1,5 +1,5 @@
 ---
-title: "Causes of Common Allergies 🤧 and First-Aid Treatment for Anaphylactic Shock ..."
+title: "Causes of Common Allergies and First-Aid Treatment for Anaphylactic Shock ..."
 description: "Skin Allergies; Respiratory Allergies; Food Allergies; Animal Allergies; ANAPHYLACTIC SHOCK and FIRST-AID TREATMENT"
 url: "https://health.allwomenstalk.com/causes-of-common-allergies/"
 category: "health"

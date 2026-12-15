@@ -1,12 +1,12 @@
 ---
-title: "12 Acts of Self Care You Can do in 5 Minutes ⏱ or Less ..."
+title: "12 Acts of Self Care You Can do in 5 Minutes or Less ..."
 description: "Breathe; Write; Meditate; Elevate Legs; Freshen up"
 url: "https://health.allwomenstalk.com/acts-of-self-care-you-can-do-in-5-minutes-or-less/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# 12 Acts of Self Care You Can do in 5 Minutes ⏱ or Less ...
+# 12 Acts of Self Care You Can do in 5 Minutes or Less ...
 
 When people talk about self-care, some of the stuff that you hear about the most is big scale actions like huge lifestyle changes, travel, lots of time off of work ... generally, things that take a little bit of fore-planning and can’t be done at the drop of a hat. The whole point of self care though, in my opinion, is doing things that can help to start making you feel better in a really short space of time, not waiting until you have enough money or enough time to ‘do it big’. Here are twelve **acts of self-care you can do in five minutes or less**.
 

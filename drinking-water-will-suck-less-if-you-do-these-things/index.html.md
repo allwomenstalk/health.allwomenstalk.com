@@ -1,12 +1,12 @@
 ---
-title: "17 Super Cool Ways to Make Drinking Water Much More Fun 🤗 ..."
+title: "17 Super Cool Ways to Make Drinking Water Much More Fun ..."
 description: "Invest in a Water Bottle You Actually like; Set Goals for Yourself; Infuse Your Water with Fruit; ...or Herbs; … or Veggies"
 url: "https://health.allwomenstalk.com/drinking-water-will-suck-less-if-you-do-these-things/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# 17 Super Cool Ways to Make Drinking Water Much More Fun 🤗 ...
+# 17 Super Cool Ways to Make Drinking Water Much More Fun ...
 
 I hate drinking water. There. I said it. There are ways that you can make drinking water suck less though. So, if you are anything like me, give some of these things a try!
 

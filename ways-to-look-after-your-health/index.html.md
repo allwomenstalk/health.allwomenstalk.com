@@ -1,12 +1,12 @@
 ---
-title: "8 Phenomenal Ways to Look after Your Health 🤧 the Rest of the Year ..."
+title: "8 Phenomenal Ways to Look after Your Health the Rest of the Year ..."
 description: "GET MORE SLEEP; GET REGULAR CHECK UPS; FLOSS EVERY DAY; EAT HEALTHILY; SPEND TIME with PEOPLE YOU like"
 url: "https://health.allwomenstalk.com/ways-to-look-after-your-health/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# 8 Phenomenal Ways to Look after Your Health 🤧 the Rest of the Year ...
+# 8 Phenomenal Ways to Look after Your Health the Rest of the Year ...
 
 There's no time like the present to take control and start looking after your health, no matter what age you are. It’s easy to say we’ll do it tomorrow, we’re too busy working or life is too hectic at the moment. Instead, use every moment to live healthily, eat healthily and think healthily. Here are a few **ways to look after your health**.
 

@@ -1,12 +1,12 @@
 ---
-title: "Ways to Avoid Freshers Flu 🤒 for Students Starting College ..."
+title: "Ways to Avoid Freshers Flu for Students Starting College ..."
 description: "Eat Some Fruit and Veg; Drink More Water; Over the Counter Medication; Exercise; Practice Good Hygiene"
 url: "https://health.allwomenstalk.com/ways-to-avoid-freshers-flu/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Ways to Avoid Freshers Flu 🤒 for Students Starting College ...
+# Ways to Avoid Freshers Flu for Students Starting College ...
 
 "Freshers flu" is a UK term referring to the cold most students catch after heading off to uni or college for the first time. So you're probably looking for **ways to avoid freshers' flu.** While catching a cold is always awful, starting college is a daunting enough experience as it is without getting sick! But sometimes getting sick is hard to avoid. You’re in a new place, meeting loads of new people from all over the world. Perhaps you can’t avoid getting ill, but here are some must know **ways to avoid freshers' flu.**
 

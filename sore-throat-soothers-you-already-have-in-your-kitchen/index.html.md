@@ -1,12 +1,12 @@
 ---
-title: "Soothe Your Sore Throat 🤒 with Ingredients You Already Have on Hand ..."
+title: "Soothe Your Sore Throat with Ingredients You Already Have on Hand ..."
 description: "Salt Water is an Age Old Remedy; There’s Nothing like a Soothing Cup of Hot Tea; A Spoonful of Honey Will Quiet a Cough; Chill It with a Popsicle"
 url: "https://health.allwomenstalk.com/sore-throat-soothers-you-already-have-in-your-kitchen/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Soothe Your Sore Throat 🤒 with Ingredients You Already Have on Hand ...
+# Soothe Your Sore Throat with Ingredients You Already Have on Hand ...
 
 It’s that time of year. Cold and flu season is setting in. Sore throats are usually the first symptom of these illnesses and can be very painful. There are lots of sore throat soothers you already have in your kitchen to help you feel better fast.
 

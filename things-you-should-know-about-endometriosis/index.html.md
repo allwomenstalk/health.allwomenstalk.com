@@ -1,12 +1,12 @@
 ---
-title: "Things You Should Know about Endometriosis 🤐: the Truth ..."
+title: "Things You Should Know about Endometriosis: the Truth ..."
 description: "You'll Hear “You Don’t Look Sick”; Not an Excuse; FOMO; Regular Hospital Visits; No Quick Fix"
 url: "https://health.allwomenstalk.com/things-you-should-know-about-endometriosis/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Things You Should Know about Endometriosis 🤐: the Truth ...
+# Things You Should Know about Endometriosis: the Truth ...
 
 If you've been diagnosed, there are some **things you should know about endometriosis** so that you can take care of yourself. Endometriosis is a health condition that causes tissue to grow outside your uterus. It can be very painful and can interfere with fertility so it is important to see your doctor and have it treated. So here are some **things you should know about endometriosis.**
 

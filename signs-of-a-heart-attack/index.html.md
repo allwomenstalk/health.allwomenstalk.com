@@ -1,12 +1,12 @@
 ---
-title: "5 Signs You Might Be 🤔 Having a Heart Attack ..."
+title: "5 Signs You Might Be Having a Heart Attack ..."
 description: "CHEST PAIN; JAW PAIN; SHORTNESS of BREATH; TOOTH PAIN; PAIN EVEN at REST"
 url: "https://health.allwomenstalk.com/signs-of-a-heart-attack/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# 5 Signs You Might Be 🤔 Having a Heart Attack ...
+# 5 Signs You Might Be Having a Heart Attack ...
 
 Every girl needs to know the **signs of a heart attack**. A heart attack is a scary, sick way to die. For most, we do not know when a heart attack is going to happen.
 

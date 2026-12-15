@@ -1,12 +1,12 @@
 ---
-title: "Signs of Nature Deficit Disorder for Girls Who Spend Too Much Time ⌛️ Indoors ..."
+title: "Signs of Nature Deficit Disorder for Girls Who Spend Too Much Time Indoors ..."
 description: "What are the signs of nature deficit disorder? Peace in the universe…until Ding! Beep! Ding! It’s 6:30am as I lay in bed. Ding. Beep. Ding. I just ignore…"
 url: "https://health.allwomenstalk.com/signs-of-nature-deficit-disorder/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Signs of Nature Deficit Disorder for Girls Who Spend Too Much Time ⌛️ Indoors ...
+# Signs of Nature Deficit Disorder for Girls Who Spend Too Much Time Indoors ...
 
 What are the **signs of** **nature deficit disorder?**
 

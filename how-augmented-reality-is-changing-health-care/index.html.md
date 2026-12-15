@@ -1,12 +1,12 @@
 ---
-title: "How Augmented Reality is Transforming Healthcare 🤒 ..."
+title: "How Augmented Reality is Transforming Healthcare ..."
 description: "Patient Education and Care Management; Medical Training; Pharmacy Benefits; Fitness Management"
 url: "https://health.allwomenstalk.com/how-augmented-reality-is-changing-health-care/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# How Augmented Reality is Transforming Healthcare 🤒 ...
+# How Augmented Reality is Transforming Healthcare ...
 
 Are you wondering **how augmented reality is changing health care**? Augmented Reality is changing the way doctors diagnose and treat patients. It is the integration of a user’s environment and digital information in real time. Software developers write AR apps in special 3D programs that allow them to tie animation or contextual digital information in a computer program to an AR marker in the real world. Google glass (smart glasses) is a good example of this new technology. AR has transformed healthcare and pharmacy benefit management. Here is more information about **how augmented reality is changing health care**.
 

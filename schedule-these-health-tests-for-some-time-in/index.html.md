@@ -1,12 +1,12 @@
 ---
-title: "Health Tests You Need to Schedule for Sometime ⏰ in 2017 ..."
+title: "Health Tests You Need to Schedule for Sometime in 2017 ..."
 description: "Get Your Cholesterol Checked; Have Your Blood Pressure Measured; Schedule a Pap Smear This Year; It Might Be Time for a Mammogram"
 url: "https://health.allwomenstalk.com/schedule-these-health-tests-for-some-time-in/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Health Tests You Need to Schedule for Sometime ⏰ in 2017 ...
+# Health Tests You Need to Schedule for Sometime in 2017 ...
 
 You might feel like you don’t need to see your doctor on a regular basis unless you are sick or you have a chronic health condition. That couldn’t be further from the truth. Part of the reason why regular doctor visits are recommended is because health experts are trained to detect problems and prevent them based on your family history and health status. Some routine tests are a prime first step in getting on top of your health and making sure you live a long life. This year is the perfect time to schedule the following tests.
 

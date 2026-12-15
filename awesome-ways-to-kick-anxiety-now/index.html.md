@@ -1,12 +1,12 @@
 ---
-title: "5 Awesome Ways to Kick Anxiety Now ⏰ ..."
+title: "5 Awesome Ways to Kick Anxiety Now ..."
 description: "B R E a T H E | D E E P B R E a T H I N G; M U S I C | W H I T E N O I S E; P H O T O S; N O T I C E | Y O U R | S U R R O U N D I N G S"
 url: "https://health.allwomenstalk.com/awesome-ways-to-kick-anxiety-now/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# 5 Awesome Ways to Kick Anxiety Now ⏰ ...
+# 5 Awesome Ways to Kick Anxiety Now ...
 
 Anxiety is something we all have. If we didn't, then we wouldn't know what was safe or not. Fight or flight mode wouldn't exist and it would be a very dangerous existence. With some of us, we have this in extreme amounts, debilitating amounts, life-altering amounts. It F*CKING sucks.
 I have a lot to say but I will share more of that later on.

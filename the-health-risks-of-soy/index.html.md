@@ -1,12 +1,12 @@
 ---
-title: "The Health Risks of Soy for People Who Don't Know 🤔 ..."
+title: "The Health Risks of Soy for People Who Don't Know ..."
 description: "Disrupts Thyroid Function; Modern Soy is Overly Processed; It’s Genetically Engineered; Disrupts Hormonal Balance"
 url: "https://health.allwomenstalk.com/the-health-risks-of-soy/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# The Health Risks of Soy for People Who Don't Know 🤔 ...
+# The Health Risks of Soy for People Who Don't Know ...
 
 There are some **health risks of soy** that everyone should be aware of. Unless you’ve been living in a cave (because you’ve taken the Paleo lifestyle literally) for the past 20 years, you’ve probably heard the latest on soy. It’s a “health” food that helps to protect a woman’s heart, bones and breasts. It also reduces night sweats and hot flashes. Don’t believe the hype. Most of the research surrounding the benefits of soy for midlife women still warrants more investigation, as this research is in question now. What we know for sure is that all of the health benefits have been greatly exaggerated by the soy industry. So if it’s not good for us, just how bad is it? Here are a few key **health risks of soy.**
 

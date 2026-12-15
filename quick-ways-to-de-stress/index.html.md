@@ -1,5 +1,5 @@
 ---
-title: "5 Quick ⏱ and Easy Ways to De-Stress ..."
+title: "5 Quick and Easy Ways to De-Stress ..."
 description: "Take a Breath; Happy Songs; Take a Walk; Take a Drive; Talk to Someone"
 url: "https://health.allwomenstalk.com/quick-ways-to-de-stress/"
 category: "health"

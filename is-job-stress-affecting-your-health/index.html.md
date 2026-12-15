@@ -1,12 +1,12 @@
 ---
-title: "Is Job Stress Affecting Your Health 🤕 ?"
+title: "Is Job Stress Affecting Your Health?"
 description: "How do You Feel?; Scary; Getting Help; Hitting Rock Bottom; Advocate for Yourself"
 url: "https://health.allwomenstalk.com/is-job-stress-affecting-your-health/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Is Job Stress Affecting Your Health 🤕 ?
+# Is Job Stress Affecting Your Health?
 
 **Is job stress affecting your health**? Yes, stress is real and it happens to us all, but is what you're experiencing serious? Stress is a killer! Why? Because it’s physically and mentally unhealthy. Our mind and body’s health is essential to happiness.
 

@@ -1,12 +1,12 @@
 ---
-title: "Perfect Ways on How to Deal 🤔 with a Depressed Friend You Just Want to Help ..."
+title: "Perfect Ways on How to Deal with a Depressed Friend You Just Want to Help ..."
 description: "Tell Them You’re There to Talk; And Sometimes, Just Listen; Give Them Space; Respect Their Privacy; Try to Get Them outside, but NOT Forcefully"
 url: "https://health.allwomenstalk.com/how-to-deal-with-a-depressed-friend/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Perfect Ways on How to Deal 🤔 with a Depressed Friend You Just Want to Help ...
+# Perfect Ways on How to Deal with a Depressed Friend You Just Want to Help ...
 
 Are you wondering **how to deal with a depressed friend**?
 About 20% of teenagers have depression. About 6.7% of the US population is affected by it as a whole, women more than men. That’s a lot larger of a percentage than you may think.

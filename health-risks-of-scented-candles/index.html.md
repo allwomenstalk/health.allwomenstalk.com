@@ -1,12 +1,12 @@
 ---
-title: "Health Risks 🤒 of Scented Candles All Girls Should Be Aware of ..."
+title: "Health Risks of Scented Candles All Girls Should Be Aware of ..."
 description: "Fall is here! And we all know what that means!! Candles, candles, and more candles! But, did you know that there are some health risks of scented candles that…"
 url: "https://health.allwomenstalk.com/health-risks-of-scented-candles/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Health Risks 🤒 of Scented Candles All Girls Should Be Aware of ...
+# Health Risks of Scented Candles All Girls Should Be Aware of ...
 
 Fall is here! And we all know what that means!! Candles, candles, and more candles! But, did you know that there are some **health risks of scented candles** that you should be aware of?
 

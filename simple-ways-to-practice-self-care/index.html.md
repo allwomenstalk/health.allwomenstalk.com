@@ -1,5 +1,5 @@
 ---
-title: "30 Simple Ways to Practice Self-Care Right Now ⏲ ..."
+title: "30 Simple Ways to Practice Self-Care Right Now ..."
 description: "Burn Your Favorite Scented Candle and Take a Long Hot Bath; Go for a Walk in Your Favorite Park; Bake and Indulge in Your Favorite Dessert"
 url: "https://health.allwomenstalk.com/simple-ways-to-practice-self-care/"
 category: "health"

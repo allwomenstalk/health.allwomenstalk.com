@@ -1,12 +1,12 @@
 ---
-title: "Skip the Doctor : This Chart Will Tell You Why You're Sick 🤒 ..."
+title: "Skip the Doctor : This Chart Will Tell You Why You're Sick ..."
 description: "You don't need to see a doctor to figure out why you've been feeling so sick lately. All you need to do is check out the chart provided by Health . It'll help…"
 url: "https://health.allwomenstalk.com/skip-the-doctor-this-chart-will-tell-you-why-youre-sick/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Skip the Doctor : This Chart Will Tell You Why You're Sick 🤒 ...
+# Skip the Doctor : This Chart Will Tell You Why You're Sick ...
 
 You don't need to see a doctor to figure out why you've been feeling so sick lately. All you need to do is check out the chart provided by _Health_.
 

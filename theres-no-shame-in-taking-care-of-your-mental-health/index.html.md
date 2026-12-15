@@ -1,12 +1,12 @@
 ---
-title: "There's No Shame in Making Mental Health 🤒 a Priority ..."
+title: "There's No Shame in Making Mental Health a Priority ..."
 description: "There's no shame in taking care of your mental health . As we grow up and experience the global world that we live in, we learn that everyone has problems…"
 url: "https://health.allwomenstalk.com/theres-no-shame-in-taking-care-of-your-mental-health/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# There's No Shame in Making Mental Health 🤒 a Priority ...
+# There's No Shame in Making Mental Health a Priority ...
 
 **There's no shame in taking care of your mental health**.
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Insightful Ways Social Media Can Track Your Mental Health 🤕 ..."
+title: "7 Insightful Ways Social Media Can Track Your Mental Health ..."
 description: "You Can Keep Track of Moments of Anger, Sadness, Happiness, and Depression; Your past Timeline Can Reveal Any Triggers"
 url: "https://health.allwomenstalk.com/ways-your-social-media-accounts-can-track-your-mental-health/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# 7 Insightful Ways Social Media Can Track Your Mental Health 🤕 ...
+# 7 Insightful Ways Social Media Can Track Your Mental Health ...
 
 People like to joke and complain about how much of the world is currently obsessed with and consumed by social media. It's not true for everyone, of course, but I bet most people you know have some kind of social media account. Almost everyone is active somewhere. The thing is, there are several positive benefits related to using social media. You really do get to stay in touch with people and make new friends, and you share more than you might be able to otherwise. Even more than that, you can use your social media counts to track your mental health, which is certainly beneficial. You have a map of your moods and the moments they hit you.
 

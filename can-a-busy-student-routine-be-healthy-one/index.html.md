@@ -1,12 +1,12 @@
 ---
-title: "Can a Busy ⏰ Student Routine Be Healthy One ?"
+title: "Can a Busy Student Routine Be Healthy One ?"
 description: "When a Student’s Life Becomes Unorganized; When a Student Forgets How to Be Efficient; When a Student Takes on Too Much"
 url: "https://health.allwomenstalk.com/can-a-busy-student-routine-be-healthy-one/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Can a Busy ⏰ Student Routine Be Healthy One ?
+# Can a Busy Student Routine Be Healthy One ?
 
 Inactivity is fat’s best friend. A heavy schedule and a busy life are great if you do not want to end up fatter and dumber. Keeping yourself active is all part of a healthy and well-lived life. It stops being such, when student takes on too much or becomes unorganized. A quality car has a lot of working parts, and when they work together, the car can get up to great speeds. When a piece becomes worn then it slows the car until the car breaks down. As a student, you have picked the wrong time to burn out. Save that sort of thing when you are in your mid-forties and can afford the therapy to fix it. Here’s **how to be busy AND healthy**.
 

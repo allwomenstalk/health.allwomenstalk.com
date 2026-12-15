@@ -1,12 +1,12 @@
 ---
-title: "The Gross Truth of What Your Earwax Says about Your Health 🤒 ..."
+title: "The Gross Truth of What Your Earwax Says about Your Health ..."
 description: "If It Has a Really Bad Odor; If It's Super Flaky and Breaks off; If It Feels like Something is Stuck in Your Ear; If It's Really Dry and Brittle"
 url: "https://health.allwomenstalk.com/the-gross-truth-of-what-your-earwax-says-about-your-health/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# The Gross Truth of What Your Earwax Says about Your Health 🤒 ...
+# The Gross Truth of What Your Earwax Says about Your Health ...
 
 Fair warning: It's about to get real in here. Believe it or not, there are a lot of things you can learn about your health simply by taking a look at what's in your ears 👂🏼. Looking at your earwax may make you squeamish but it has serious benefits. For starters, it keeps our ears clean, moisturized and protects them from dust and bacteria. The list goes on.
 

@@ -1,12 +1,12 @@
 ---
-title: "15 Things That Happen to Your Body when You Have Fizzy Drinks 🥤 ..."
+title: "15 Things That Happen to Your Body when You Have Fizzy Drinks ..."
 description: "Weight Gain; Diet Soda Too; Type 2 Diabetes; Premature Ageing; Bad Skin"
 url: "https://health.allwomenstalk.com/things-that-happen-to-your-body-when-you-have-fizzy-drinks/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# 15 Things That Happen to Your Body when You Have Fizzy Drinks 🥤 ...
+# 15 Things That Happen to Your Body when You Have Fizzy Drinks ...
 
 There’s no denying that we all love a can of soda every now and then … everything in moderation, right? The problem with fizzy drinks is that, if they become one of the staples of your diet rather than an occasional treat, the list of undesirable ingredients and contents can start to have a rather negative effect on your body and overall health. Here are fifteen **things that can happen to your body when you consume too many fizzy drinks**.
 

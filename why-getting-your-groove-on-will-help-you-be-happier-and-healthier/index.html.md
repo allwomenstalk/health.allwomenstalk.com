@@ -1,12 +1,12 @@
 ---
-title: "Why 🤔 Getting Your Groove on Will Help You Be Happier and Healthier ..."
+title: "Why Getting Your Groove on Will Help You Be Happier and Healthier ..."
 description: "Heart Health; Social Life; Mood Boosting; Young Brain"
 url: "https://health.allwomenstalk.com/why-getting-your-groove-on-will-help-you-be-happier-and-healthier/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# Why 🤔 Getting Your Groove on Will Help You Be Happier and Healthier ...
+# Why Getting Your Groove on Will Help You Be Happier and Healthier ...
 
 We all know about the various benefits that exercise can have on your body, your mental health and your quality of life in general, but when you think about that kind of lifestyle, it is usually quite intensive things like regular running, swimming, and gym visiting that first come to mind. Obviously, these kinds of activities are always going to be good for you, but one alternative that definitely shouldn’t be forgotten is dancing. Dancing is one of those fun, rare forms of exercise that doesn’t feel like a chore, so it should be utilised as much as possible! Here is **why dancing will help you be happier and healthier**.
 

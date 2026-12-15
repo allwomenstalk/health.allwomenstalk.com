@@ -1,12 +1,12 @@
 ---
-title: "The Link between Drugs and 🤔 Depression & Anxiety ..."
+title: "The Link between Drugs and Depression & Anxiety ..."
 description: "A STRONG CORRELATION EXISTS; The REVERSE CONNECTION; A RISK in ONE is a RISK in BOTH; WHAT do the STATISTICS SAY?; WHY DOES THIS HAPPEN?"
 url: "https://health.allwomenstalk.com/the-link-between-drugs-and-depression/"
 category: "health"
 last_updated: "2026-12-15"
 ---
 
-# The Link between Drugs and 🤔 Depression & Anxiety ...
+# The Link between Drugs and Depression & Anxiety ...
 
 Drug addictions and mood disorders are closely related. Learn why people with depression and anxiety are more likely to do drugs. Let's explore the **relationship between depression and drug abuse** in detail so you can gain an understanding of the issue. Few people can claim that overcoming a drug addiction was anything close to “easy”.That being said, there are some people who have an even harder time staying away from drugs: people who suffer from mental disorders like depression and severe anxiety. These are also the same people who are statistically more likely to try drugs in the first place. Let's understand more about the **link between drugs and depression**.
 
