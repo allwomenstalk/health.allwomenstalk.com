@@ -1,9 +1,9 @@
 ---
 title: "The Complete Guide to Vitamins A to K and Their Benefits ..."
-description: "Vitamin a; Vitamin B1; Vitamin B2; Vitamin B3; Vitamin B5; More ..."
+description: "Vitamin a; Vitamin B1; Vitamin B2; Vitamin B3; Vitamin B5"
 url: "https://health.allwomenstalk.com/heres-what-each-vitamin-from-a-to-k-can-do-for-you/"
 category: "health"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # The Complete Guide to Vitamins A to K and Their Benefits ...

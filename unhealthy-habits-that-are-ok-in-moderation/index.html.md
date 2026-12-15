@@ -1,9 +1,9 @@
 ---
 title: "8 Unhealthy Habits That Are OK in Moderation ..."
-description: "Drinking; Sugary Treats; Junk Food; Swearing; Sleeping Late; More ..."
+description: "Drinking; Sugary Treats; Junk Food; Swearing; Sleeping Late"
 url: "https://health.allwomenstalk.com/unhealthy-habits-that-are-ok-in-moderation/"
 category: "health"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # 8 Unhealthy Habits That Are OK in Moderation ...
@@ -44,20 +44,18 @@ A morning coffee can help wake you up, and having a coffee with friends is a ple
 
 These **unhealthy habits** can be enjoyed if you´re sensible and have the discipline to limit your indulgence in them. Moderation is the key with many unhealthy habits, as few of us want to avoid everything we enjoy. What is your worst unhealthy habit, and have you ever managed to give any up?
 
-Top Photo Credit: [weheartit.com](https://weheartit.com/entry/15850776)
-
 ## Related Posts
 
-- [9 Healthy Eating Tips for Teens ...](https://diet.allwomenstalk.com/healthy-eating-tips-for-teens/)
-- [how to feel healthy](https://health.allwomenstalk.com/tips-on-how-to-feel-more-healthy/)
-- [8 Ways You Can Prevent Diabetes ...](https://health.allwomenstalk.com/ways-you-can-prevent-diabetes/)
-- [7 People to Trust for Diet Advice ...](https://diet.allwomenstalk.com/people-to-trust-for-diet-advice/)
 - [7 Sure Ways to Improve Your Heart Health ...](https://health.allwomenstalk.com/sure-ways-to-improve-your-heart-health/)
-- [7 Basic Nutrition Rules for a Fab Body ...](https://diet.allwomenstalk.com/basic-nutrition-rules-for-a-fab-body/)
-- [8 Tips for Choosing Healthy Cereal ...](https://diet.allwomenstalk.com/tips-for-choosing-healthy-cereal/)
+- [how to feel healthy](https://health.allwomenstalk.com/tips-on-how-to-feel-more-healthy/)
+- [7 People to Trust for Diet Advice ...](https://diet.allwomenstalk.com/people-to-trust-for-diet-advice/)
 - [7 Diet Tips for Breakfast ...](https://diet.allwomenstalk.com/diet-tips-for-breakfast/)
+- [7 Basic Nutrition Rules for a Fab Body ...](https://diet.allwomenstalk.com/basic-nutrition-rules-for-a-fab-body/)
 - [8 Small Changes to Eat More Healthily ...](https://health.allwomenstalk.com/small-changes-to-eat-more-healthily/)
+- [8 Tips for Choosing Healthy Cereal ...](https://diet.allwomenstalk.com/tips-for-choosing-healthy-cereal/)
 - [diet tips for woman](https://vityle.com/diet-tips-for-women-you-should-know/)
+- [8 Ways You Can Prevent Diabetes ...](https://health.allwomenstalk.com/ways-you-can-prevent-diabetes/)
+- [9 Healthy Eating Tips for Teens ...](https://diet.allwomenstalk.com/healthy-eating-tips-for-teens/)
 - [8 Ways to Start a Healthy Lifestyle ...](https://diet.allwomenstalk.com/ways-to-start-a-healthy-lifestyle/)
 - [8 Harmful Heart Habits ...](https://health.allwomenstalk.com/8-harmful-heart-habits/)
 

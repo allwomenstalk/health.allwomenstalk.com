@@ -1,9 +1,9 @@
 ---
 title: "Menopause Treatment: Hormone Therapy and Other Options ..."
-description: "What to discuss about hormone therapy; If hormones are not right for you; Can non-drug approaches help?; What about black cohosh and other supplements?; Questions for your appointment; More ..."
+description: "What to discuss about hormone therapy; If hormones are not right for you; Can non-drug approaches help?; What about black cohosh and other supplements?"
 url: "https://health.allwomenstalk.com/menopause/"
 category: "health"
-last_updated: "2026-11-01"
+last_updated: "2026-12-15"
 ---
 
 # Menopause Treatment: Hormone Therapy and Other Options ...

@@ -1,9 +1,9 @@
 ---
 title: "7 Fruits and Vegetables That Will Worsen IBS and What You Can Eat Instead ..."
-description: "Apples; Pears; Onions; Corn; Peaches; More ..."
+description: "Apples; Pears; Onions; Corn; Peaches"
 url: "https://health.allwomenstalk.com/fruits-and-vegetables-that-will-worsen-ibs-and-what-you-can-eat-instead/"
 category: "health"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # 7 Fruits and Vegetables That Will Worsen IBS and What You Can Eat Instead ...
@@ -57,15 +57,15 @@ Do you suffer from IBS? Which fruits and vegetables do you have to avoid and whi
 ## Related Posts
 
 - [ac6 salad](https://food.allwomenstalk.com/healthy-salad-recipes-that-act-as-full-meals/)
-- [are artichokes fermented](https://food.allwomenstalk.com/foods-that-increase-your-good-gut-bacteria-to-help-you-feel-better-fast/)
-- [types of msg](https://food.allwomenstalk.com/super-sneaky-sources-of-msg-in-foods-that-you-should-avoid/)
-- [do oranges help with anxiety](https://food.allwomenstalk.com/foods-that-will-boost-your-mood-and-help-with-anxiety/)
-- [dark chocolate acid reflux](https://health.allwomenstalk.com/foods-to-avoid-if-you-have-acid-reflux/)
-- [maca post workout](https://food.allwomenstalk.com/great-post-workout-foods-that-are-also-pretty-delicious-too/)
-- [dried fig recipes healthy](https://food.allwomenstalk.com/delicious-fig-recipes-that-will-keep-you-happy-and-healthy/)
-- [orange and calcium](https://food.allwomenstalk.com/ways-for-vegans-to-up-their-calcium-intake/)
 - [healthy alternative to m&m's](https://food.allwomenstalk.com/healthy-vegan-candy-alternatives-that-wont-break-your-diet/)
+- [dark chocolate acid reflux](https://health.allwomenstalk.com/foods-to-avoid-if-you-have-acid-reflux/)
+- [are artichokes fermented](https://food.allwomenstalk.com/foods-that-increase-your-good-gut-bacteria-to-help-you-feel-better-fast/)
 - [kashi bars nutrition](https://food.allwomenstalk.com/yummy-nutritional-bars-to-keep-you-satisfied-on-the-go/)
+- [maca post workout](https://food.allwomenstalk.com/great-post-workout-foods-that-are-also-pretty-delicious-too/)
+- [do oranges help with anxiety](https://food.allwomenstalk.com/foods-that-will-boost-your-mood-and-help-with-anxiety/)
+- [types of msg](https://food.allwomenstalk.com/super-sneaky-sources-of-msg-in-foods-that-you-should-avoid/)
+- [orange and calcium](https://food.allwomenstalk.com/ways-for-vegans-to-up-their-calcium-intake/)
+- [dried fig recipes healthy](https://food.allwomenstalk.com/delicious-fig-recipes-that-will-keep-you-happy-and-healthy/)
 - [7 Most Unhealthy Foods to Avoid ...](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
 - [7 Common Foods That Cause Bloating ...](https://diet.allwomenstalk.com/common-foods-that-cause-bloating/)
 

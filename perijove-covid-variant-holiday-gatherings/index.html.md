@@ -3,7 +3,7 @@ title: "Perijove COVID symptoms and what to do before holiday gatherings"
 description: "PJ.2.1 has grown as a share of monitored coronavirus variants. Testing and a plan for anyone at higher risk can answer the questions that matter before a trip."
 url: "https://health.allwomenstalk.com/perijove-covid-variant-holiday-gatherings/"
 category: "health"
-last_updated: "2026-12-14"
+last_updated: "2026-12-15"
 ---
 
 # Perijove COVID symptoms and what to do before holiday gatherings

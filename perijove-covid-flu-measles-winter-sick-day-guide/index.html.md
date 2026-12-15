@@ -3,7 +3,7 @@ title: "Perijove Is Spreading. What Should You Do if You Get Sick This Winter?"
 description: "The new COVID variant has no known telltale symptom. Here’s how to make decisions about testing, treatment and holiday travel while flu and measles are also circulating."
 url: "https://health.allwomenstalk.com/perijove-covid-flu-measles-winter-sick-day-guide/"
 category: "health"
-last_updated: "2026-12-10"
+last_updated: "2026-12-15"
 ---
 
 # Perijove Is Spreading. What Should You Do if You Get Sick This Winter?

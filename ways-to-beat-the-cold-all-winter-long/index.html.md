@@ -1,9 +1,9 @@
 ---
 title: "7 Ways to Beat the Cold All Winter Long ..."
-description: "Working out; Join a Class; Act on Your Resolutions; Embrace the Season; Make One Night a Week about You; More ..."
+description: "Working out; Join a Class; Act on Your Resolutions; Embrace the Season; Make One Night a Week about You"
 url: "https://health.allwomenstalk.com/ways-to-beat-the-cold-all-winter-long/"
 category: "health"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # 7 Ways to Beat the Cold All Winter Long ...

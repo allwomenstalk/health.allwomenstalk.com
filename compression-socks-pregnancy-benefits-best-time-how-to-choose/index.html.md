@@ -1,9 +1,9 @@
 ---
 title: "Compression Socks for Pregnancy: Benefits, Best Time to Wear Them, and How to Choose"
-description: "What compression socks actually do during pregnancy; The timing question: when should you actually put them on?; Choosing the right pair: what to look for; Other habits that support compression; A note on when to check with a provider; More ..."
+description: "What compression socks actually do during pregnancy; The timing question: when should you actually put them on?; Choosing the right pair: what to look for"
 url: "https://health.allwomenstalk.com/compression-socks-pregnancy-benefits-best-time-how-to-choose/"
 category: "health"
-last_updated: "2026-09-02"
+last_updated: "2026-12-15"
 ---
 
 # Compression Socks for Pregnancy: Benefits, Best Time to Wear Them, and How to Choose
