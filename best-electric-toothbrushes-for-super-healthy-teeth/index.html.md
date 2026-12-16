@@ -26,6 +26,10 @@ The hard part is choosing one. Prices run from about $30 to $500, and most of th
 
 ### 1. Philips Sonicare 7100: best overall
 
+![Product photo of Philips Sonicare 7100 electric toothbrush](https://img.allw.mn/uploads/philips-sonicare-7100-electric-toothbrush-1797424107881_840x441.jpg)
+
+[View Philips Sonicare 7100 electric toothbrush](https://www.usa.philips.com/c-p/HX7420_06/series-7100-rechargeable-toothbrush)
+
 The Sonicare 7100 is the brush we would recommend to most people. It has 4 brushing modes and 3 intensity levels, so you can go gentle on sensitive days and stronger when you want a deeper clean. A light ring at the base glows when you press too hard, which is the single most useful feature for protecting your gums. It also connects to the Sonicare app if you want to track your brushing.
 
 Philips says the brush makes 62,000 bristle movements a minute and removes "up to 1000% more plaque" than a manual toothbrush in hard-to-reach areas, based on a two-week comparison. Expect to pay around $160.
@@ -34,6 +38,10 @@ Philips says the brush makes 62,000 bristle movements a minute and removes "up t
 **Keep in mind:** the app is optional, and you are paying for it.
 
 ### 2. Oral-B iO Series 3: best value smart brush
+
+![Product photo of Oral-B iO Series 3 electric toothbrush in Matte Black](https://img.allw.mn/uploads/oral-b-io-series-3-electric-toothbrush-1797424107907_386x386.jpg)
+
+[View Oral-B iO Series 3 electric toothbrush in Matte Black](https://oralb.com/en-us/products/oral-b-io-series-3-clean-protect-rechargeable-electric-toothbrush-matte-black-dd/)
 
 The iO Series 3 brings Oral-B's newest magnetic drive to a much lower price. It has a small round head that rotates and oscillates, plus gentle micro-vibrations, so it cleans tooth by tooth. A light ring shows whether your pressure is too hard, too soft or just right, and a two-minute timer paces you through each part of your mouth.
 
@@ -44,12 +52,20 @@ It has 3 modes: Daily Clean, Sensitive and Whiten. It comes with a travel case a
 
 ### 3. Oral-B Pro 1000: best budget brush
 
+![Product photo of Oral-B Pro 1000 electric toothbrush](https://img.allw.mn/uploads/oral-b-pro-1000-electric-toothbrush-1797424107883_386x386.jpg)
+
+[View Oral-B Pro 1000 electric toothbrush](https://oralb.com/en-us/products/electric-toothbrushes/pro-1000-gum-care-rechargeable-electric-toothbrush/)
+
 The Pro 1000 has been a dentist favorite for years because it covers the basics well. It has a built-in two-minute timer, and the brush stops pulsing when you press too hard. That is a simpler warning than a light ring, but it does the job. It comes with one brush head and a charger, and it sold for about $52 at Walmart when we checked.
 
 **Good for:** first-time electric brush users and anyone on a tight budget.
 **Keep in mind:** it is louder and bulkier than newer models, and the charger is not built for travel.
 
 ### 4. SURI Core 1.0: best for travel and long battery life
+
+![Product photo of SURI Core 1.0 sonic toothbrush](https://img.allw.mn/uploads/suri-core-1-0-sonic-toothbrush-1797424107889_600x757.jpg)
+
+[View SURI Core 1.0 sonic toothbrush](https://www.trysuri.com/en-us/products/suri-core-1-0-sonic-toothbrush)
 
 SURI's Core 1.0 is a slim sonic brush with a battery that lasts up to four weeks on one charge, so you can leave the charger at home for most trips. It has a two-minute timer and a haptic pressure sensor that buzzes when you press too hard. The handle is made mostly from plant-based material, and SURI runs a mail-back recycling program for its brush heads in the US and UK. It costs $75.
 
