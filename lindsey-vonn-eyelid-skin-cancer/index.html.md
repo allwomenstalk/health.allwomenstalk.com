@@ -3,7 +3,7 @@ title: "Lindsey Vonn had skin cancer cells removed from her eyelid. Here’s wha
 description: "The skier says she’s healing after surgery. A persistent bump or other change near the lashes deserves attention, and there are easy ways to add more sun protection around the eyes."
 url: "https://health.allwomenstalk.com/lindsey-vonn-eyelid-skin-cancer/"
 category: "health"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Lindsey Vonn had skin cancer cells removed from her eyelid. Here’s what to look for

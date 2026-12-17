@@ -3,7 +3,7 @@ title: "7 Reasons It is More Important to Be Healthy Not Skinny ..."
 description: "Skinny Doesn’t Mean Healthy; Skinny Doesn’t Mean Lean; Be Real; How do You Feel?; Photoshopped"
 url: "https://health.allwomenstalk.com/reasons-it-is-more-important-to-be-healthy-not-skinny/"
 category: "health"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 7 Reasons It is More Important to Be Healthy Not Skinny ...
@@ -42,15 +42,15 @@ How do you feel about being healthy over being skinny? Is being skinny worth jeo
 
 ## Related Posts
 
-- [calories in 1 tsp sugar](https://food.allwomenstalk.com/natural-sweeteners-that-make-you-gain-weight/)
-- [preparing food in advance](https://weightloss.allwomenstalk.com/reasons-why-preparing-meals-in-advance-is-effective-for-weight-loss/)
-- [i keep binging at night](https://diet.allwomenstalk.com/reasons-you-cant-stop-binging-at-night/)
 - [anorexic personality traits](https://health.allwomenstalk.com/personality-traits-of-someone-with-an-eating-disorder/)
-- [french women don't get fat](https://weightloss.allwomenstalk.com/reasons-french-women-dont-get-fat/)
+- [calories in 1 tsp sugar](https://food.allwomenstalk.com/natural-sweeteners-that-make-you-gain-weight/)
 - [what is a keto diey](https://diet.allwomenstalk.com/unrealistic-diet-claims-out-there-you-need-to-ignore/)
+- [i keep binging at night](https://diet.allwomenstalk.com/reasons-you-cant-stop-binging-at-night/)
 - [is shawarma good for protein](https://food.allwomenstalk.com/foods-to-never-eat-after-your-workout/)
-- [why dieting doesn't work](https://diet.allwomenstalk.com/reasons-dieting-doesnt-work-for-most-people/)
+- [preparing food in advance](https://weightloss.allwomenstalk.com/reasons-why-preparing-meals-in-advance-is-effective-for-weight-loss/)
+- [french women don't get fat](https://weightloss.allwomenstalk.com/reasons-french-women-dont-get-fat/)
 - [bingeing on](https://health.allwomenstalk.com/symptoms-of-binging-that-often-go-overlooked/)
+- [why dieting doesn't work](https://diet.allwomenstalk.com/reasons-dieting-doesnt-work-for-most-people/)
 - [smoothies bad for weight loss](https://food.allwomenstalk.com/things-to-never-put-in-your-green-smoothie-for-weight-loss/)
 - [7 Reasons Not to Diet ...](https://diet.allwomenstalk.com/7-reasons-not-to-diet/)
 - [8 Reasons to Start Working out ...](https://allwomenstalk.com/8-reasons-to-start-working-out/)

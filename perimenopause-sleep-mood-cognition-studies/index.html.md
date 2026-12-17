@@ -3,7 +3,7 @@ title: "Two Perimenopause Studies Put Sleep and Mood in the Spotlight"
 description: "Researchers reported links involving sleep disruption, cognitive test scores and symptom burden. Here’s what each study measured and what you can bring to an appointment."
 url: "https://health.allwomenstalk.com/perimenopause-sleep-mood-cognition-studies/"
 category: "health"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Two Perimenopause Studies Put Sleep and Mood in the Spotlight

@@ -3,7 +3,7 @@ title: "Mindy Kaling says she uses GLP-1s. Why the paid reveal struck a nerve"
 description: "The writer and actor says she started taking the medication in 2022. She discussed it publicly while launching a campaign for the telehealth company Ro."
 url: "https://health.allwomenstalk.com/mindy-kaling-glp-medication-ro/"
 category: "health"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # Mindy Kaling says she uses GLP\-1s. Why the paid reveal struck a nerve

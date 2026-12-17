@@ -3,7 +3,7 @@ title: "7 Great Books on Mental Illness ..."
 description: "Wasted: a Memoir of Anorexia and Bulimia by Marya Hornbacher; Madness: a Bipolar Life by Marya Hornbacher"
 url: "https://health.allwomenstalk.com/great-books-on-mental-illness/"
 category: "health"
-last_updated: "2026-12-15"
+last_updated: "2026-12-17"
 ---
 
 # 7 Great Books on Mental Illness ...
@@ -65,15 +65,15 @@ Top Photo Credit: [jennaelise.blogspot.com](http://jennaelise.blogspot.com/2009_
 
 ## Related Posts
 
-- [8 Love Advice Books That Work ...](https://love.allwomenstalk.com/love-advice-books-that-work/)
-- [book series for tweens](https://lifestyle.allwomenstalk.com/tween-series-i-read-as-a-kid/)
-- [loreal stylo conquest](https://lifestyle.allwomenstalk.com/great-free-amazon-books-for-kindle/)
-- [8 Great Literary Lovers ...](https://love.allwomenstalk.com/great-literary-lovers/)
-- [The New York Times Book Review, in the Indignant P...](https://allwomenstalk.com/the-new-york-times-book-review-in-the-indignant-p/)
-- [who has the best deal on downloading audiobooks](https://lifestyle.allwomenstalk.com/best-places-to-download-audio-books-online/)
 - [19th century novelists](https://lifestyle.allwomenstalk.com/great-victorian-novelists/)
+- [who has the best deal on downloading audiobooks](https://lifestyle.allwomenstalk.com/best-places-to-download-audio-books-online/)
 - [the book that changed the world](https://lifestyle.allwomenstalk.com/books-that-changed-the-world/)
+- [8 Great Literary Lovers ...](https://love.allwomenstalk.com/great-literary-lovers/)
+- [loreal stylo conquest](https://lifestyle.allwomenstalk.com/great-free-amazon-books-for-kindle/)
+- [book series for tweens](https://lifestyle.allwomenstalk.com/tween-series-i-read-as-a-kid/)
 - [7 Massive Books for Holiday Reading ...](https://lifestyle.allwomenstalk.com/massive-books-for-holiday-reading/)
+- [The New York Times Book Review, in the Indignant P...](https://allwomenstalk.com/the-new-york-times-book-review-in-the-indignant-p/)
+- [8 Love Advice Books That Work ...](https://love.allwomenstalk.com/love-advice-books-that-work/)
 - [books about dating](https://love.allwomenstalk.com/great-books-about-dating/)
 - [7 Children’s Books Every Adult Should Read …](https://parenting.allwomenstalk.com/7-childrens-books-every-adult-should-read/)
 - [7 Celebrities with Anxiety Disorders ...](https://allwomenstalk.com/7-celebrities-with-anxiety-disorders/)
