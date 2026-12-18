@@ -1,16 +1,20 @@
 ---
-title: "Lindsey Vonn had skin cancer cells removed from her eyelid. Here’s what to look for"
+title: "Lindsey Vonn’s Eyelid Cancer Is a Reminder to Take Changes Around Your Eyes Seriously"
 description: "The skier says she’s healing after surgery. A persistent bump or other change near the lashes deserves attention, and there are easy ways to add more sun protection around the eyes."
 url: "https://health.allwomenstalk.com/lindsey-vonn-eyelid-skin-cancer/"
 category: "health"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 ---
 
-# Lindsey Vonn had skin cancer cells removed from her eyelid. Here’s what to look for
+# Lindsey Vonn’s Eyelid Cancer Is a Reminder to Take Changes Around Your Eyes Seriously
+
+_The skier says she’s healing after surgery. A persistent bump or other change near the lashes deserves attention, and there are easy ways to add more sun protection around the eyes._
 
 Lindsey Vonn said Sunday, Dec. 13, that she had surgery to remove basal cell cancer cells from under her eyelid. In an Instagram update reported by NBC Sports and the Associated Press, she said a mole had been tested weeks earlier and the results showed cells that needed to be removed. She said the surgery went well and she was healing. She has shared the location and the general finding. Her public account gives no details about the surgical technique. [NBC Sports](https://www.nbcsports.com/olympics/news/lindsey-vonn-cancer-surgery-eye) · [Associated Press via Spectrum News](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/13/lindsey-vonn-announces-in-social-media-post-she-has-cancer-cells-removed-from-under-her-eyelid)
 
 Her update gives people a reason to think about an area that rarely gets much attention in front of the mirror. The skin around your eyes sees daylight whenever you do. It’s easy to miss the inner corners, the skin next to the nose or the area near the lashes when you’re applying sunscreen in a hurry. A hat and sunglasses can protect areas where applying a product is awkward. [Skin Cancer Foundation](https://www2.skincancer.org/blog/eyelid-skin-cancers/) · [_PLOS One_ coverage study](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0212548)
+
+On December 17, [The Daily Beast reported](https://www.thedailybeast.com/lindsey-vonn-42-shares-bruised-photo-update-on-eye-surgery) that Vonn had shared a new image showing bruising as she recovered. Our advice: take persistent changes near the lashes seriously, and arrange a professional assessment rather than waiting for a cosmetic product to resolve them. The [Oculofacial Society](https://www.oculofacialsociety.org/procedure/eyelid-skin-cancer/) identifies persistent lesions, bleeding, changes in the eyelid and localized lash loss as reasons to see a clinician.
 
 ## What Vonn said about the surgery
 
@@ -60,7 +64,15 @@ Vonn’s recommendation about yearly appointments reflects her own experience. T
 
 - [Sunscreen FAQs](https://www.aad.org/media/stats-sunscreen), American Academy of Dermatology.
 
-- [Skin cancer screening recommendation](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/skin-cancer-screening), U.S. Preventive Services Task Force, April 2023.
+-
+
+[Skin cancer screening recommendation](https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/skin-cancer-screening), U.S. Preventive Services Task Force, April 2023.
+
+-
+
+[Vonn’s recovery update](https://www.thedailybeast.com/lindsey-vonn-42-shares-bruised-photo-update-on-eye-surgery), The Daily Beast, December 17, 2026.
+
+- [Eyelid skin cancer and reconstruction](https://www.oculofacialsociety.org/procedure/eyelid-skin-cancer/), The Oculofacial Society.
 
 ## Site Information
 
