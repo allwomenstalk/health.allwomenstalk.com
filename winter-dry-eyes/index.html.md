@@ -3,7 +3,7 @@ title: "Winter Dry Eyes: Why They Get Worse and What Can Help"
 description: "Gritty, burning eyes on a cold winter day can be a sign that your eyes' protective tear layer is struggling to stay stable. Indoor heating, cold winds and hou"
 url: "https://health.allwomenstalk.com/winter-dry-eyes/"
 category: "health"
-last_updated: "2026-12-19"
+last_updated: "2026-12-21"
 ---
 
 # Winter Dry Eyes: Why They Get Worse and What Can Help

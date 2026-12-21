@@ -3,7 +3,7 @@ title: "Signs of Nature Deficit Disorder for Girls Who Spend Too Much Time Indoo
 description: "What are the signs of nature deficit disorder? Peace in the universe…until Ding! Beep! Ding! It’s 6:30am as I lay in bed. Ding. Beep. Ding. I just ignore…"
 url: "https://health.allwomenstalk.com/signs-of-nature-deficit-disorder/"
 category: "health"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Signs of Nature Deficit Disorder for Girls Who Spend Too Much Time Indoors ...
@@ -32,15 +32,15 @@ So if you are suffering from the distracting effects of digital brain overload, 
 ## Related Posts
 
 - [7 signs you're getting better at rapping](https://money.allwomenstalk.com/signs-you-are-a-shopaholic/)
-- [signs of a chill person](https://inspiration.allwomenstalk.com/signs-you-need-to-chill/)
-- [playa girls](https://lifestyle.allwomenstalk.com/signs-youre-a-beach-girl/)
 - [what are the 7 signs of emotional abuse](https://love.allwomenstalk.com/signs-of-emotional-abuse/)
-- [how to tell if your shoes fit](https://shoes.allwomenstalk.com/signs-your-shoes-dont-fit/)
-- [dating addiction](https://love.allwomenstalk.com/signs-youre-becoming-an-online-dating-addict/)
-- [signs of a busy mind](https://inspiration.allwomenstalk.com/signs-your-busy-mind-is-blocking-your-path-to-happiness/)
-- [is my friend toxic](https://lifestyle.allwomenstalk.com/signs-of-a-toxic-friendship/)
+- [signs of a chill person](https://inspiration.allwomenstalk.com/signs-you-need-to-chill/)
 - [br email sign off](https://lifestyle.allwomenstalk.com/what-your-email-sign-off-says-about-you/)
+- [signs of a busy mind](https://inspiration.allwomenstalk.com/signs-your-busy-mind-is-blocking-your-path-to-happiness/)
+- [playa girls](https://lifestyle.allwomenstalk.com/signs-youre-a-beach-girl/)
 - [signs of overthinker](https://inspiration.allwomenstalk.com/signs-youre-an-overthinker/)
+- [how to tell if your shoes fit](https://shoes.allwomenstalk.com/signs-your-shoes-dont-fit/)
+- [is my friend toxic](https://lifestyle.allwomenstalk.com/signs-of-a-toxic-friendship/)
+- [dating addiction](https://love.allwomenstalk.com/signs-youre-becoming-an-online-dating-addict/)
 - [8 Reasons It Sucks Being a Girl Gamer ...](https://allwomenstalk.com/8-reasons-it-sucks-being-a-girl-gamer/)
 - [7 Reasons Why Girls Become Anorexic ...](https://allwomenstalk.com/7-reasons-why-girls-become-anorexic/)
 

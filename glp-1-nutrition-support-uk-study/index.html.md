@@ -3,7 +3,7 @@ title: "A Small UK Study Finds a Nutrition Support Gap for People Taking GLP-1s"
 description: "Researchers asked 119 adults about eating and treatment. Their findings raise questions about follow-up care and leave the question of bone loss open."
 url: "https://health.allwomenstalk.com/glp-1-nutrition-support-uk-study/"
 category: "health"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # A Small UK Study Finds a Nutrition Support Gap for People Taking GLP\-1s

@@ -3,7 +3,7 @@ title: "7 Tips to Fix Tired Looking Eyes ..."
 description: "Use Neutral Eye Shadow over Dark Circles; Apply Eyeliner and Mascara to Enhance the Eyes; Rub a Dab of Preparation H over Swollen Skin under Each Eye"
 url: "https://health.allwomenstalk.com/tips-to-fix-tired-looking-eyes/"
 category: "health"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Tips to Fix Tired Looking Eyes ...
@@ -44,15 +44,15 @@ Top Photo Credit: _silver_seams (Karen in Wichita)_
 
 ## Related Posts
 
+- [NY: Your Eyebrows Should Be ...](https://allwomenstalk.com/ny-your-eyebrows-should-be/)
 - [alison raffaele cosmetics](https://allwomenstalk.com/makeup/)
-- [Blush Application: Tutorial ...](https://allwomenstalk.com/blush-application-tutorial/)
-- [SUMMER 06 MAKEUP PODCAST . Strong Brows ...](https://allwomenstalk.com/summer-06-makeup-podcast-strong-brows/)
-- [Summerproof Your Makeup Look ...](https://allwomenstalk.com/summerproof-your-makeup-look/)
+- [SUMMER 06 MAKEUP TREND . Eyeliner ...](https://allwomenstalk.com/summer-06-makeup-trend-eyeliner/)
 - [The Makeup Show ...](https://allwomenstalk.com/the-makeup-show/)
 - [model with unibrow](https://allwomenstalk.com/the-model-eyebrow-3/)
+- [SUMMER 06 MAKEUP PODCAST . Strong Brows ...](https://allwomenstalk.com/summer-06-makeup-podcast-strong-brows/)
+- [Blush Application: Tutorial ...](https://allwomenstalk.com/blush-application-tutorial/)
 - [The Makeup Show . Day 2 ...](https://allwomenstalk.com/the-makeup-show-day-2/)
-- [SUMMER 06 MAKEUP TREND . Eyeliner ...](https://allwomenstalk.com/summer-06-makeup-trend-eyeliner/)
-- [NY: Your Eyebrows Should Be ...](https://allwomenstalk.com/ny-your-eyebrows-should-be/)
+- [Summerproof Your Makeup Look ...](https://allwomenstalk.com/summerproof-your-makeup-look/)
 - [Elke's Makeup Tips](https://allwomenstalk.com/elkes-makeup-tips/)
 - [7 Great Remedies for Puffy Eyes ...](https://beauty.allwomenstalk.com/great-remedies-for-puffy-eyes/)
 - [7 Tips for Saving Your Eyesight ...](https://health.allwomenstalk.com/7-tips-for-saving-your-eyesight/)

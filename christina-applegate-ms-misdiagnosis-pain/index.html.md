@@ -3,7 +3,7 @@ title: "Christina Applegate’s Misdiagnosis Shows Why Women’s Pain Deserves t
 description: "The actor has described how severe pain continues to affect her mobility. Her experience raises an important question about what patients need when a diagnosis changes."
 url: "https://health.allwomenstalk.com/christina-applegate-ms-misdiagnosis-pain/"
 category: "health"
-last_updated: "2026-12-18"
+last_updated: "2026-12-21"
 ---
 
 # Christina Applegate’s Misdiagnosis Shows Why Women’s Pain Deserves to Be Taken Seriously

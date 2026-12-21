@@ -3,7 +3,7 @@ title: "7 Side Effects of over Sleeping ..."
 description: "Diabetes; Obesity; Headaches; Back Pain; Depression"
 url: "https://health.allwomenstalk.com/7-side-effects-of-over-sleeping/"
 category: "sleep"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Side Effects of over Sleeping ...
@@ -44,15 +44,15 @@ Top Photo Credit: [lostinacrowd](https://goo.gl/Kr0ehT)
 
 ## Related Posts
 
+- [How to Prevent a Nightmare from Happening ...](https://allwomenstalk.com/how-to-prevent-a-nightmare-from-happening-2/)
 - [Sleep Apnea ...](https://allwomenstalk.com/sleep-apnea/)
-- [ADHD and Sleep ...](https://allwomenstalk.com/3-14/)
 - [How Sleep Apnea Can Hurt a Relationship.](https://allwomenstalk.com/how-sleep-apnea-can-hurt-a-relationship/)
-- [couple goals sleep](https://allwomenstalk.com/quick-tip-allot-ample-sleep-time/)
 - [7 Tips on Dealing with Recurring Nightmares ...](https://health.allwomenstalk.com/tips-on-dealing-with-recurring-nightmares/)
 - [gf bf sleeping pic](https://allwomenstalk.com/you-may-sleep-better/)
 - [nose cones for snoring](https://love.allwomenstalk.com/ways-to-help-your-guy-stop-snoring/)
+- [ADHD and Sleep ...](https://allwomenstalk.com/3-14/)
 - [9 Tips to Avoid Fatigue in the Afternoon ...](https://health.allwomenstalk.com/tips-to-avoid-fatigue-in-the-afternoon/)
-- [How to Prevent a Nightmare from Happening ...](https://allwomenstalk.com/how-to-prevent-a-nightmare-from-happening-2/)
+- [couple goals sleep](https://allwomenstalk.com/quick-tip-allot-ample-sleep-time/)
 - [nap time for adults](https://allwomenstalk.com/why-dont-adults-have-nap-time-2/)
 - [7 Foods to Avoid for a Good Night's Sleep ...](https://allwomenstalk.com/7-foods-to-avoid-for-a-good-nights-sleep/)
 - [7 Signs You Have Sleeping Problems ...](https://allwomenstalk.com/7-signs-you-have-sleeping-problems/)

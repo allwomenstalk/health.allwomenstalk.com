@@ -3,7 +3,7 @@ title: "7 Things You Should Not Take for Granted ..."
 description: "Your Health; Your Body’s Ability; Your Memory; Your Success; Your Parents"
 url: "https://health.allwomenstalk.com/things-you-should-not-take-for-granted/"
 category: "health"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Things You Should Not Take for Granted ...
@@ -72,16 +72,16 @@ Top Photo Credit: [Elin Jonsson](https://weheartit.com/entry/12044494)
 
 ## Related Posts
 
-- [lessons that should be taught in school](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
-- [The "Wisdom" of Some People](https://allwomenstalk.com/the-wisdom-of-some-people/)
-- [10 Times You Don't Need to Apologize ...](https://lifestyle.allwomenstalk.com/times-you-dont-need-to-apologize/)
-- [how to describe eyes romantically](https://lifestyle.allwomenstalk.com/emotions-you-can-express-with-your-eyes/)
-- [life gets better with age](https://lifestyle.allwomenstalk.com/things-that-get-better-with-age/)
 - [myths love](https://love.allwomenstalk.com/popular-love-myths/)
+- [life gets better with age](https://lifestyle.allwomenstalk.com/things-that-get-better-with-age/)
+- [The "Wisdom" of Some People](https://allwomenstalk.com/the-wisdom-of-some-people/)
+- [8 Sobering but Simple Lessons in Life We Can Learn...](https://lifestyle.allwomenstalk.com/sobering-but-simple-lessons-in-life-we-can-learn-from-children/)
+- [10 Times You Don't Need to Apologize ...](https://lifestyle.allwomenstalk.com/times-you-dont-need-to-apologize/)
+- [lessons that should be taught in school](https://lifestyle.allwomenstalk.com/life-lessons-they-should-teach-in-school/)
+- [how to describe eyes romantically](https://lifestyle.allwomenstalk.com/emotions-you-can-express-with-your-eyes/)
 - [apostrophe after z for possessive](https://lifestyle.allwomenstalk.com/dos-and-donts-of-life/)
 - [How New York Has Changed Me ...](https://allwomenstalk.com/how-new-york-has-changed-me/)
 - [loreal la maximalist eyeshadow primped previous](https://lifestyle.allwomenstalk.com/8-things-to-give-up-today/)
-- [8 Sobering but Simple Lessons in Life We Can Learn...](https://lifestyle.allwomenstalk.com/sobering-but-simple-lessons-in-life-we-can-learn-from-children/)
 - [7 Things to Be Serious about ...](https://7fun.net/7-things-to-be-serious-about/)
 - [7 Things to Ponder about Life ...](https://allwomenstalk.com/things-to-ponder-about-life/)
 

@@ -3,7 +3,7 @@ title: "7 Telling Signs You’re Not Taking Care of Yourself and How to Fix It"
 description: "Always Tired; Weight Gain; Weight Loss; Miserable; Your Skin"
 url: "https://health.allwomenstalk.com/telling-signs-youre-not-taking-proper-care-of-yourself/"
 category: "health"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 7 Telling Signs You’re Not Taking Care of Yourself and How to Fix It
@@ -61,14 +61,14 @@ Complementing a good diet with [regular deep conditioning](https://beauty.allwom
 
 - [7 Signs You Need to Change Your Way of Thinking .....](https://inspiration.allwomenstalk.com/signs-you-need-to-change-your-way-of-thinking/)
 - [signs your birth control isn't working](https://health.allwomenstalk.com/signs-your-birth-control-pill-is-not-the-right-one/)
-- [11 Signs Your Self-Esteem Needs Boosting ...](https://inspiration.allwomenstalk.com/signs-your-self-esteem-needs-boosting/)
-- [7 Signs You Often Say Yes when You Really Want to ...](https://inspiration.allwomenstalk.com/signs-you-often-say-yes-when-you-really-want-to-say-no/)
 - [Don't Worry, Be Happy! Signs You Worry Way Too Muc...](https://inspiration.allwomenstalk.com/dont-worry-be-happy-signs-you-worry-way-too-much/)
-- [8 Things Your Intuition Might Be Trying to Tell Yo...](https://inspiration.allwomenstalk.com/things-your-intuition-might-be-trying-to-tell-you/)
-- [7 signs of a confident woman](https://lifestyle.allwomenstalk.com/signs-you-are-over-all-the-insecurities-you-had-in-high-school/)
-- [Stop Everything You're Doing: You Must Know These ...](https://health.allwomenstalk.com/stop-everything-youre-doing-you-must-know-these-signs-of-heat-stroke/)
-- [Watch Yourself - 7 Signs You're about to Make a Te...](https://money.allwomenstalk.com/watch-yourself-signs-youre-about-to-make-a-terrible-decision/)
 - [too long clothes](https://funny.allwomenstalk.com/nothing-to-wear-signs-you-wait-too-long-to-do-laundry/)
+- [Watch Yourself - 7 Signs You're about to Make a Te...](https://money.allwomenstalk.com/watch-yourself-signs-youre-about-to-make-a-terrible-decision/)
+- [7 signs of a confident woman](https://lifestyle.allwomenstalk.com/signs-you-are-over-all-the-insecurities-you-had-in-high-school/)
+- [7 Signs You Often Say Yes when You Really Want to ...](https://inspiration.allwomenstalk.com/signs-you-often-say-yes-when-you-really-want-to-say-no/)
+- [8 Things Your Intuition Might Be Trying to Tell Yo...](https://inspiration.allwomenstalk.com/things-your-intuition-might-be-trying-to-tell-you/)
+- [Stop Everything You're Doing: You Must Know These ...](https://health.allwomenstalk.com/stop-everything-youre-doing-you-must-know-these-signs-of-heat-stroke/)
+- [11 Signs Your Self-Esteem Needs Boosting ...](https://inspiration.allwomenstalk.com/signs-your-self-esteem-needs-boosting/)
 - [7 Warning Signs of Stress You Should Be Aware of ....](https://allwomenstalk.com/7-warning-signs-of-stress-you-should-be-aware-of/)
 - [7 Period Problems You Shouldn't Ignore ...](https://allwomenstalk.com/7-period-problems-you-shouldnt-ignore/)
 

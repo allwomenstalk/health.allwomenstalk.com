@@ -3,7 +3,7 @@ title: "How to Calculate Exactly How Much Water You Should Drink per Day ..."
 description: "Take Your Current Body Weight in Pounds and Divide That by 2.2; Now Multiply That Number Depending on Your Age, as Follows:"
 url: "https://health.allwomenstalk.com/how-to-calculate-exactly-how-much-water-you-should-drink-per-day/"
 category: "health"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # How to Calculate Exactly How Much Water You Should Drink per Day ...

@@ -3,7 +3,7 @@ title: "Lindsey Vonn’s Eyelid Cancer Is a Reminder to Take Changes Around Your
 description: "The skier says she’s healing after surgery. A persistent bump or other change near the lashes deserves attention, and there are easy ways to add more sun protection around the eyes."
 url: "https://health.allwomenstalk.com/lindsey-vonn-eyelid-skin-cancer/"
 category: "health"
-last_updated: "2026-12-18"
+last_updated: "2026-12-21"
 ---
 
 # Lindsey Vonn’s Eyelid Cancer Is a Reminder to Take Changes Around Your Eyes Seriously

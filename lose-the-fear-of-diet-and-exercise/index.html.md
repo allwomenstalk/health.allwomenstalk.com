@@ -3,7 +3,7 @@ title: "Lose the Fear of Diet and Exercise ..."
 description: "Everybody looks over at that lean, toned, beach body fit, fitness magazine cover and lets their mind wander off into their world for a bit, until something…"
 url: "https://health.allwomenstalk.com/lose-the-fear-of-diet-and-exercise/"
 category: "health"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # Lose the Fear of Diet and Exercise ...
@@ -31,15 +31,15 @@ Before you say it’s not something you do, think about it…’’Well I have b
 ## Related Posts
 
 - [Girl's Guide to Using Herbal Supplements for Weigh...](https://weightloss.allwomenstalk.com/girls-guide-to-using-herbal-supplements-for-weight-loss/)
-- [11 No Brainer Ways to Lose Weight ...](https://weightloss.allwomenstalk.com/no-brainer-ways-to-lose-weight/)
-- [How to Lose Weight when You're Lazy AF ...](https://weightloss.allwomenstalk.com/how-to-lose-weight-when-youre-lazy-af/)
-- [Essential Oils to Help You Overcome Your Sweet Too...](https://weightloss.allwomenstalk.com/essential-oils-to-help-you-overcome-your-sweet-tooth-and-lose-weight/)
-- [6 Bedtime Hacks to Lose Weight ...](https://weightloss.allwomenstalk.com/bedtime-hacks-to-lose-weight/)
-- [Key Numbers in Your Weight Loss Journey ...](https://weightloss.allwomenstalk.com/key-numbers-in-your-weight-loss-journey/)
-- [4 Main Types of Fasting to Lose Weight ...](https://weightloss.allwomenstalk.com/main-types-of-fasting-when-youre-trying-to-lose-weight/)
-- [20 Smart Ways to Speed up Your Metabolism to Lose ...](https://weightloss.allwomenstalk.com/smart-ways-to-speed-up-your-metabolism-to-lose-weight/)
 - [How 10 Spoonfuls Can Help You Lose Weight ...](https://weightloss.allwomenstalk.com/how-spoonfuls-can-help-you-lose-weight/)
+- [How to Lose Weight when You're Lazy AF ...](https://weightloss.allwomenstalk.com/how-to-lose-weight-when-youre-lazy-af/)
 - [Top 10 Motivation Tips for Losing Weight ...](https://weightloss.allwomenstalk.com/top-motivation-tips-for-losing-weight/)
+- [Key Numbers in Your Weight Loss Journey ...](https://weightloss.allwomenstalk.com/key-numbers-in-your-weight-loss-journey/)
+- [20 Smart Ways to Speed up Your Metabolism to Lose ...](https://weightloss.allwomenstalk.com/smart-ways-to-speed-up-your-metabolism-to-lose-weight/)
+- [4 Main Types of Fasting to Lose Weight ...](https://weightloss.allwomenstalk.com/main-types-of-fasting-when-youre-trying-to-lose-weight/)
+- [6 Bedtime Hacks to Lose Weight ...](https://weightloss.allwomenstalk.com/bedtime-hacks-to-lose-weight/)
+- [11 No Brainer Ways to Lose Weight ...](https://weightloss.allwomenstalk.com/no-brainer-ways-to-lose-weight/)
+- [Essential Oils to Help You Overcome Your Sweet Too...](https://weightloss.allwomenstalk.com/essential-oils-to-help-you-overcome-your-sweet-tooth-and-lose-weight/)
 - [Avoiding Weight Loss Mistakes ...](https://allwomenstalk.com/avoiding-weight-loss-mistakes/)
 - [7 Tips for Losing Weight ...](https://allwomenstalk.com/7-tips-for-losing-weight/)
 

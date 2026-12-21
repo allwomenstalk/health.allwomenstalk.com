@@ -3,7 +3,7 @@ title: "What Beau Jessup’s Family Shared, and How to Support Someone With an E
 description: "Her family described a life far larger than the circumstances of her death. If you’re worried about someone this holiday season, start with a private conversation."
 url: "https://health.allwomenstalk.com/beau-jessup-eating-disorder-support/"
 category: "health"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # What Beau Jessup’s Family Shared, and How to Support Someone With an Eating Disorder
