@@ -3,7 +3,7 @@ title: "7 Ways to Handle Holiday Stress"
 description: "Holiday stress can ruin the season, making your parties and presents difficult, rather than fun. But it doesn’t have to be that way!"
 url: "https://health.allwomenstalk.com/ways-to-handle-holiday-stress/"
 category: "health"
-last_updated: "2026-12-22"
+last_updated: "2026-12-24"
 ---
 
 # 7 Ways to Handle Holiday Stress
