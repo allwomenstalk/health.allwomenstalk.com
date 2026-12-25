@@ -1,12 +1,12 @@
 ---
-title: "7 Good Habits for New Year ..."
-description: "Patience; Moral Courage; Perseverance; Self- Encouragement; Kindness"
+title: "7 Good Habits for New Year"
+description: "Good Habits don’t always come easy, but breaking bad habits can be even harder."
 url: "https://health.allwomenstalk.com/good-habits-for/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-25"
 ---
 
-# 7 Good Habits for New Year ...
+# 7 Good Habits for New Year
 
 Good Habits don’t always come easy, but breaking bad habits can be even harder. Instead of focusing on the bad things I need to stop doing, I plan to focus on creating or boosting 7 Good Habits for new year. The hope is the new good habits I create will sub-consciously replace my bad habits with little effort. If you need to improve your habits too, here are some great suggestions!
 
@@ -40,22 +40,20 @@ It is easy to get caught up in drama, whether it’s in your own life or someone
 
 I think creating good habits will be easier than trying to break my bad habits. My first step to creating many of these good habits will be focusing on the positive and avoiding the negative. What good habits are you looking to add to your life in 2012?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/19699194)
-
 ## Related Posts
 
-- [8 Ways to Start Your Day Fresh and Focused ...](https://health.allwomenstalk.com/ways-to-start-your-day-fresh-and-focused/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/ways-to-be-more-energetic/)
-- [8 Cleverly Efficient Tips on How to Start Your Day...](https://health.allwomenstalk.com/cleverly-efficient-tips-on-how-to-start-your-day/)
-- [7 Ways to Increase Your Brain Power ...](https://health.allwomenstalk.com/ways-to-increase-your-brain-power/)
-- [8 Wicked Ways to Be More Active ...](https://health.allwomenstalk.com/wicked-ways-to-be-more-active/)
-- [7 Shortcuts to Better Health ...](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
-- [8 Tips to Change Your Life ...](https://lifestyle.allwomenstalk.com/tips-to-change-your-life/)
-- [10 Ways to save a Life ...](https://health.allwomenstalk.com/ways-to-save-a-life-2/)
-- [7 Ways to Be More Confident ...](https://health.allwomenstalk.com/ways-to-be-more-confident/)
+- [7 Shortcuts to Better Health](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
 - [taking control of your life](https://health.allwomenstalk.com/top-ways-to-take-control-of-your-life/)
-- [7 Tips to Make 2012 the Best Year Ever ...](https://lifestyle.allwomenstalk.com/tips-to-make-the-best-year-ever/)
-- [5 New Year's Resolutions to Keep ...](https://allwomenstalk.com/5-new-years-resolutions-to-keep/)
+- [8 Cleverly Efficient Tips on How to Start Your Day](https://health.allwomenstalk.com/cleverly-efficient-tips-on-how-to-start-your-day/)
+- [10 Ways to save a Life](https://health.allwomenstalk.com/ways-to-save-a-life-2/)
+- [8 Ways to Start Your Day Fresh and Focused](https://health.allwomenstalk.com/ways-to-start-your-day-fresh-and-focused/)
+- [7 Ways to Increase Your Brain Power](https://health.allwomenstalk.com/ways-to-increase-your-brain-power/)
+- [8 Wicked Ways to Be More Active](https://health.allwomenstalk.com/wicked-ways-to-be-more-active/)
+- [7 Ways to Be More Confident](https://health.allwomenstalk.com/ways-to-be-more-confident/)
+- [8 Tips to Change Your Life](https://lifestyle.allwomenstalk.com/tips-to-change-your-life/)
+- [7 Tips to Make 2012 the Best Year Ever](https://lifestyle.allwomenstalk.com/tips-to-make-the-best-year-ever/)
+- [5 New Year's Resolutions to Keep](https://allwomenstalk.com/5-new-years-resolutions-to-keep/)
 
 ## Site Information
 
