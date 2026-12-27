@@ -1,12 +1,12 @@
 ---
-title: "18 Positive Affirmations to Change Your Life ..."
-description: "Every Day in Every Way I Am Getting Better and Better and Better; I Love and Accept Myself Completely"
+title: "18 Positive Affirmations to Change Your Life"
+description: "This post was originally going to be 13 Positive Affirmations to Change Your Life, but I got so into writing it and found/came up with such power packed…"
 url: "https://health.allwomenstalk.com/positive-affirmations-to-change-your-life/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2013-02-22"
 ---
 
-# 18 Positive Affirmations to Change Your Life ...
+# 18 Positive Affirmations to Change Your Life
 
 This post was originally going to be 13 Positive Affirmations to Change Your Life, but I got so into writing it and found/came up with such power packed affirmations that I had to change it to 18 Positive Affirmations to Change Your Life. Our thoughts create the world we live in, so if there is something you wish to change about your life, then you need to change your thoughts about it. If you are a skeptic, I challenge you to pick just one of these positive affirmations to change your life, say it three times a day for 5 minutes at a time (with feeling) or whenever an opposing thought comes in, and in one month's time something in your life would have shifted in relation to your chosen affirmation… for sure. Let’s get started!
 
@@ -86,18 +86,18 @@ Positive affirmations are what you make them; this is only a short list of the m
 
 ## Related Posts
 
+- [awesome and amazing difference](https://lifestyle.allwomenstalk.com/ways-to-feel-awesome-everyday/)
+- [manifest destiny where your dreams are reality](https://health.allwomenstalk.com/ways-to-manifest-your-destiny/)
+- [how do you enjoy life](https://lifestyle.allwomenstalk.com/ways-to-enjoy-life-to-the-fullest/)
+- [how to start over in life at 20](https://lifestyle.allwomenstalk.com/ways-to-start-your-20s-off-right/)
+- [how to stick to new year resolutions](https://lifestyle.allwomenstalk.com/tips-on-how-to-stick-to-your-new-years-resolutions/)
+- [live without regret](https://lifestyle.allwomenstalk.com/ways-to-live-life-without-regrets/)
 - [things you should do everyday](https://lifestyle.allwomenstalk.com/things-you-should-do-everyday/)
 - [how to save a life meaning](https://inspiration.allwomenstalk.com/ways-to-save-a-life/)
-- [how to stick to new year resolutions](https://lifestyle.allwomenstalk.com/tips-on-how-to-stick-to-your-new-years-resolutions/)
-- [how to start over in life at 20](https://lifestyle.allwomenstalk.com/ways-to-start-your-20s-off-right/)
-- [live without regret](https://lifestyle.allwomenstalk.com/ways-to-live-life-without-regrets/)
-- [how do you enjoy life](https://lifestyle.allwomenstalk.com/ways-to-enjoy-life-to-the-fullest/)
-- [manifest destiny where your dreams are reality](https://health.allwomenstalk.com/ways-to-manifest-your-destiny/)
 - [how to spread happiness](https://inspiration.allwomenstalk.com/easy-ways-to-spread-happiness/)
-- [awesome and amazing difference](https://lifestyle.allwomenstalk.com/ways-to-feel-awesome-everyday/)
 - [lucy pinder topless](https://inspiration.allwomenstalk.com/ways-to-look-on-the-bright-side/)
-- [27 Positive Self-Affirmations for 11 Aspects of Li...](https://allwomenstalk.com/27-positive-self-affirmations-for-11-aspects-of-life/)
-- [9 Ways to Be More Positive ...](https://allwomenstalk.com/ways-to-be-more-positive/)
+- [27 Positive Self-Affirmations for 11 Aspects of Life](https://allwomenstalk.com/27-positive-self-affirmations-for-11-aspects-of-life/)
+- [9 Ways to Be More Positive](https://allwomenstalk.com/ways-to-be-more-positive/)
 
 ## Site Information
 

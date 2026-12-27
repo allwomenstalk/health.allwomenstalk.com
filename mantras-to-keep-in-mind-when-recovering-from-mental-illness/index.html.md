@@ -1,12 +1,12 @@
 ---
-title: "7 Mantras to Keep in Mind when Recovering from Mental Illness ..."
-description: "Never Give up; It Gets Better; Stop, Breathe and Be; The Same Sky; Play Your Cards"
+title: "7 Mantras to Keep in Mind when Recovering from Mental Illness"
+description: "Recovering from a mental illness is a challenge, but there are some mantras you can keep in mind for those rough days."
 url: "https://health.allwomenstalk.com/mantras-to-keep-in-mind-when-recovering-from-mental-illness/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Mantras to Keep in Mind when Recovering from Mental Illness ...
+# 7 Mantras to Keep in Mind when Recovering from Mental Illness
 
 Recovering from a mental illness is a challenge, but there are some mantras you can keep in mind for those rough days. I have battled mental health concerns for nearly nine years and know from my own struggle and recovery how important it is to keep mottoes like these close to home. I even have some of them written down in my journal to help on those days when recovery from mental illness seems impossible. Here are some mantras that I hope will help you in your recovery.
 
@@ -43,17 +43,17 @@ These are some of my personal favorite mantras to keep in mind when recovering f
 ## Related Posts
 
 - [how to heal yourself emotionally](https://inspiration.allwomenstalk.com/ways-to-emotionally-heal-yourself-and-be-set-free/)
-- [depression tips and tricks](https://health.allwomenstalk.com/mental-tricks-to-fight-depression-that-really-do-work/)
-- [grouch meaning](https://inspiration.allwomenstalk.com/helpful-hints-on-how-to-stop-being-a-grouch/)
-- [websites to calm you down](https://health.allwomenstalk.com/zen-friendly-websites-to-keep-you-calm-and-productive/)
-- [how to deal with senioritis in high school](https://teen.allwomenstalk.com/tips-on-how-to-deal-with-senioritis/)
-- [how successful people stay calm](https://inspiration.allwomenstalk.com/very-interesting-ways-successful-people-stay-calm/)
-- [mental health approaches](https://health.allwomenstalk.com/therapeutic-approaches-to-overcoming-mental-illness/)
-- [calming things to do](https://inspiration.allwomenstalk.com/calming-things-to-do-when-everything-else-seems-to-fail/)
 - [how to listen to your body](https://health.allwomenstalk.com/effective-ways-to-listen-to-your-body/)
 - [you had a long day](https://health.allwomenstalk.com/very-useful-tips-on-how-to-recover-after-a-long-day-at-work/)
-- [7 Great Books on Mental Illness ...](https://health.allwomenstalk.com/great-books-on-mental-illness/)
-- [7 Ways to Feel Better ...](https://health.allwomenstalk.com/ways-to-feel-better/)
+- [grouch meaning](https://inspiration.allwomenstalk.com/helpful-hints-on-how-to-stop-being-a-grouch/)
+- [how to deal with senioritis in high school](https://teen.allwomenstalk.com/tips-on-how-to-deal-with-senioritis/)
+- [mental health approaches](https://health.allwomenstalk.com/therapeutic-approaches-to-overcoming-mental-illness/)
+- [depression tips and tricks](https://health.allwomenstalk.com/mental-tricks-to-fight-depression-that-really-do-work/)
+- [websites to calm you down](https://health.allwomenstalk.com/zen-friendly-websites-to-keep-you-calm-and-productive/)
+- [calming things to do](https://inspiration.allwomenstalk.com/calming-things-to-do-when-everything-else-seems-to-fail/)
+- [how successful people stay calm](https://inspiration.allwomenstalk.com/very-interesting-ways-successful-people-stay-calm/)
+- [7 Great Books on Mental Illness](https://health.allwomenstalk.com/great-books-on-mental-illness/)
+- [7 Ways to Feel Better](https://health.allwomenstalk.com/ways-to-feel-better/)
 
 ## Site Information
 

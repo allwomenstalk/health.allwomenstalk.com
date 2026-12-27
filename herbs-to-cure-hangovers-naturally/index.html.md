@@ -1,12 +1,12 @@
 ---
-title: "8 Herbs to Cure Hangovers Naturally ..."
-description: "Basil; Catnip; Chamomile; Mint; Lavender"
+title: "8 Herbs to Cure Hangovers Naturally"
+description: "Hangovers are literally the worst, but the thing is, as long as you continue to drink and party, you are going to have to contend with them every weekend!"
 url: "https://health.allwomenstalk.com/herbs-to-cure-hangovers-naturally/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Herbs to Cure Hangovers Naturally ...
+# 8 Herbs to Cure Hangovers Naturally
 
 Hangovers are literally the worst, but the thing is, as long as you continue to drink and party, you are going to have to contend with them every weekend! Of course, there are plenty of medicinal aids to ease the familiar symptoms of having drunk too much the previous night, but sometimes you don’t always want to pump your body full of pills and liquids, especially if there is a more natural alternative to test out. Here are eight **herbs to cure hangovers naturally**.
 
@@ -44,18 +44,18 @@ Willow bark was historically used as a natural substitute for aspirin and can be
 
 ## Related Posts
 
-- [The Best Supplements to Help Your Body during a De...](https://health.allwomenstalk.com/the-best-supplements-to-help-your-body-during-a-detox/)
-- [Excellent Ways to Use Apple Cider Vinegar in Your ...](https://health.allwomenstalk.com/excellent-ways-to-use-apple-cider-vinegar-in-your-daily-routine/)
-- [7 of the Best Home Remedies for Dark Spots ...](https://skincare.allwomenstalk.com/of-the-best-home-remedies-for-dark-spots/)
-- [19 Natural Remedies for Anxiety ...](https://health.allwomenstalk.com/natural-remedies-for-anxiety/)
-- [5 Tips to Help Reduce Sensitivity in Teeth ...](https://health.allwomenstalk.com/tips-to-help-reduce-sensitivity-in-teeth/)
-- [12 Simple Ways to Detox Every Day ...](https://health.allwomenstalk.com/simple-ways-to-detox-every-day/)
-- [11 Easy Ways to Protect Yourself from Getting a Ur...](https://health.allwomenstalk.com/easy-ways-to-protect-yourself-from-getting-a-urinary-tract-infection/)
-- [5 Steps to Take to Minimize Allergy Symptoms ...](https://health.allwomenstalk.com/steps-to-take-to-minimize-allergy-symptoms/)
-- [How to Detox Simply and Safely ...](https://health.allwomenstalk.com/how-to-detox-simply-and-safely/)
+- [11 Easy Ways to Protect Yourself from Getting a Urinary Tract Infection](https://health.allwomenstalk.com/easy-ways-to-protect-yourself-from-getting-a-urinary-tract-infection/)
+- [12 Simple Ways to Detox Every Day](https://health.allwomenstalk.com/simple-ways-to-detox-every-day/)
+- [5 Tips to Help Reduce Sensitivity in Teeth](https://health.allwomenstalk.com/tips-to-help-reduce-sensitivity-in-teeth/)
+- [19 Natural Remedies for Anxiety](https://health.allwomenstalk.com/natural-remedies-for-anxiety/)
+- [7 of the Best Home Remedies for Dark Spots](https://skincare.allwomenstalk.com/of-the-best-home-remedies-for-dark-spots/)
+- [Excellent Ways to Use Apple Cider Vinegar in Your Daily Routine](https://health.allwomenstalk.com/excellent-ways-to-use-apple-cider-vinegar-in-your-daily-routine/)
+- [The Best Supplements to Help Your Body during a Detox](https://health.allwomenstalk.com/the-best-supplements-to-help-your-body-during-a-detox/)
+- [How to Detox Simply and Safely](https://health.allwomenstalk.com/how-to-detox-simply-and-safely/)
+- [5 Steps to Take to Minimize Allergy Symptoms](https://health.allwomenstalk.com/steps-to-take-to-minimize-allergy-symptoms/)
 - [healing plants for home](https://gardening.allwomenstalk.com/superb-healing-plants-to-keep-in-your-home/)
-- [5 Healing Herbs ...](https://gardening.allwomenstalk.com/5-healing-herbs/)
-- [Cures for a Hangover ...](https://allwomenstalk.com/cures-for-a-hangover/)
+- [5 Healing Herbs](https://gardening.allwomenstalk.com/5-healing-herbs/)
+- [Cures for a Hangover](https://allwomenstalk.com/cures-for-a-hangover/)
 
 ## Site Information
 

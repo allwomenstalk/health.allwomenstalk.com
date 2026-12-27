@@ -1,12 +1,12 @@
 ---
-title: "7 Telling Signs You're Not Getting Enough Sleep ..."
-description: "You Can't Remember Anything; You’re Feeling More Stressed; You Feel More Hungry; Slower Motor Skills; You’re Having More Medical Problems"
+title: "7 Telling Signs You're Not Getting Enough Sleep"
+description: "Between work, classes and other obligations, you might not sleep seven or eight hours every night."
 url: "https://health.allwomenstalk.com/telling-signs-youre-not-getting-enough-sleep/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Telling Signs You're Not Getting Enough Sleep ...
+# 7 Telling Signs You're Not Getting Enough Sleep
 
 Between work, classes and other obligations, you might not sleep seven or eight hours every night. Since you're young, you may think lack of sleep isn't a big deal. But the truth is, you need adequate sleep. This is how you perform at your best, so never underestimate the importance of rest. So, are you getting enough sleep? Here are seven signs that you might be sleep deprived.
 
@@ -44,18 +44,18 @@ What are other signs you're not getting enough sleep?
 
 ## Related Posts
 
-- [when to take a career break](https://money.allwomenstalk.com/these-are-the-signs-you-need-a-career-break/)
-- [are you ready to live the life you deserve](https://inspiration.allwomenstalk.com/signs-that-your-life-needs-a-major-makeover/)
-- [how much is too much clothes](https://fashion.allwomenstalk.com/signs-you-have-too-many-clothes/)
-- [7 signs of a true friend](https://lifestyle.allwomenstalk.com/signs-youre-a-friend-others-are-happy-to-have/)
 - [signs you're gonna be successful](https://inspiration.allwomenstalk.com/signs-youre-going-to-live-a-successful-life/)
 - [how often should you replace your makeup](https://makeup.allwomenstalk.com/signs-you-need-a-new-foundation/)
-- [travel addicted](https://travel.allwomenstalk.com/these-are-the-signs-you-are-addicted-to-travel/)
 - [how to know if your happy](https://inspiration.allwomenstalk.com/signs-youre-truly-happy/)
 - [7 signs of a controlling woman](https://inspiration.allwomenstalk.com/signs-youre-a-confident-women/)
+- [7 signs of a true friend](https://lifestyle.allwomenstalk.com/signs-youre-a-friend-others-are-happy-to-have/)
+- [how much is too much clothes](https://fashion.allwomenstalk.com/signs-you-have-too-many-clothes/)
+- [when to take a career break](https://money.allwomenstalk.com/these-are-the-signs-you-need-a-career-break/)
+- [are you ready to live the life you deserve](https://inspiration.allwomenstalk.com/signs-that-your-life-needs-a-major-makeover/)
+- [travel addicted](https://travel.allwomenstalk.com/these-are-the-signs-you-are-addicted-to-travel/)
 - [on vacation signs](https://travel.allwomenstalk.com/signs-you-need-a-vacation/)
-- [7 Side Effects of over Sleeping ...](https://health.allwomenstalk.com/7-side-effects-of-over-sleeping/)
-- [7 Warning Signs of Stress You Should Be Aware of ....](https://allwomenstalk.com/7-warning-signs-of-stress-you-should-be-aware-of/)
+- [7 Side Effects of over Sleeping](https://health.allwomenstalk.com/7-side-effects-of-over-sleeping/)
+- [7 Warning Signs of Stress You Should Be Aware of](https://allwomenstalk.com/7-warning-signs-of-stress-you-should-be-aware-of/)
 
 ## Site Information
 

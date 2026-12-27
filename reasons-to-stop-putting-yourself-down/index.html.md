@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Stop Putting Yourself down ..."
-description: "Thoughts to Destiny; People Who like to Hear It Are Not Worth It...; What if the Shoe Was on the Other Foot?; What Reaction Are You Expecting?"
+title: "7 Reasons to Stop Putting Yourself down"
+description: "Putting yourself down is so not on, stop putting yourself down and no longer let a single negative word about yourself pass your lips."
 url: "https://health.allwomenstalk.com/reasons-to-stop-putting-yourself-down/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2013-02-28"
 ---
 
-# 7 Reasons to Stop Putting Yourself down ...
+# 7 Reasons to Stop Putting Yourself down
 
 Putting yourself down is so not on, stop putting yourself down and no longer let a single negative word about yourself pass your lips. The ways in which putting yourself down effects your life are endless, but on the flipside all you have to do is stop putting yourself down to start putting things right. Here are only 8 of the oodles of reasons as to why if you have not got anything nice to say about yourself, then you shouldn’t say anything at all…
 
@@ -50,18 +50,18 @@ Making a conscious effort to stop putting yourself down is a step in the right d
 
 ## Related Posts
 
-- [is social media ruining society](https://lifestyle.allwomenstalk.com/reasons-why-social-media-is-ruining-our-lives/)
-- [best food competition shows](https://food.allwomenstalk.com/reasons-to-not-watch-tv-cooking-shows/)
+- [children who wait](https://parenting.allwomenstalk.com/great-reasons-to-wait-to-have-kids/)
 - [why is dating so confusing](https://love.allwomenstalk.com/reasons-why-dating-is-so-confusing/)
+- [best food competition shows](https://food.allwomenstalk.com/reasons-to-not-watch-tv-cooking-shows/)
 - [girls dating younger guys](https://love.allwomenstalk.com/reasons-why-women-can-date-younger-men/)
-- [real fur blanket](https://fashion.allwomenstalk.com/reasons-not-to-wear-real-fur/)
+- [is 22 too young to be a dad](https://parenting.allwomenstalk.com/reasons-not-to-start-a-family-too-young/)
 - [marrying at 20](https://wedding.allwomenstalk.com/reasons-not-to-get-married-too-young/)
 - [i've never been in a relationship before](https://love.allwomenstalk.com/reasons-why-its-okay-if-you-havent-been-in-a-relationship-yet/)
-- [children who wait](https://parenting.allwomenstalk.com/great-reasons-to-wait-to-have-kids/)
-- [is 22 too young to be a dad](https://parenting.allwomenstalk.com/reasons-not-to-start-a-family-too-young/)
+- [is social media ruining society](https://lifestyle.allwomenstalk.com/reasons-why-social-media-is-ruining-our-lives/)
+- [real fur blanket](https://fashion.allwomenstalk.com/reasons-not-to-wear-real-fur/)
 - [reasons to not get a puppy](https://lifestyle.allwomenstalk.com/reasons-not-to-get-a-puppy/)
-- [7 Reasons to Feel Good about Yourself ...](https://health.allwomenstalk.com/reasons-to-feel-good-about-yourself/)
-- [8 Amazing Reasons Not to Be Disappointed in Yourse...](https://lifestyle.allwomenstalk.com/amazing-reasons-not-to-be-disappointed-in-yourself/)
+- [7 Reasons to Feel Good about Yourself](https://health.allwomenstalk.com/reasons-to-feel-good-about-yourself/)
+- [8 Amazing Reasons Not to Be Disappointed in Yourself](https://lifestyle.allwomenstalk.com/amazing-reasons-not-to-be-disappointed-in-yourself/)
 
 ## Site Information
 

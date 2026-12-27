@@ -1,12 +1,12 @@
 ---
-title: "7 Food and Drug Interactions to Be Aware of ..."
-description: "Dairy and Thyroid Medication; Coffee and Antidepressants; Leafy Green Vegetables and Blood Thinners; Caffeine and Bronchodilators"
+title: "7 Food and Drug Interactions to Be Aware of"
+description: "When you are taking a medication, you probably think to ask about interactions with other medications, but it is also important to be aware of possible…"
 url: "https://health.allwomenstalk.com/food-and-drug-interactions-to-be-aware-of/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Food and Drug Interactions to Be Aware of ...
+# 7 Food and Drug Interactions to Be Aware of
 
 When you are taking a medication, you probably think to ask about interactions with other medications, but it is also important to be aware of possible food and drug interactions. Some medications are affected by the food you eat or the beverages you drink. They can make the medication more potent, or they can prevent it from working properly. Neither interaction is desirable, which is why you should be aware of any food and drug interactions that can occur with the medicine you take.
 
@@ -44,18 +44,18 @@ Cohen, Suzy. Drug Muggers. New York: Rodale, 2011. Print.
 
 ## Related Posts
 
-- [rubbing alcohol fruit flies](https://diy.allwomenstalk.com/uses-of-rubbing-alcohol-you-might-have-wondered-about/)
-- [7 Things You Need to Know about ALS ...](https://health.allwomenstalk.com/things-you-need-to-know-about-als/)
+- [Debunking Common Misconceptions about Obsessive-Compulsive Disorder](https://health.allwomenstalk.com/misconceptions-about-obsessive-compulsive-disorder/)
 - [things urine can tell about health](https://health.allwomenstalk.com/things-your-urine-can-tell-you-about-your-health/)
-- [Every Woman Should Be Aware of These Heart Attack ...](https://health.allwomenstalk.com/symptoms-of-heart-attack-every-women-should-know/)
-- [7 Things You Should Know before Going Vegan ...](https://health.allwomenstalk.com/things-you-should-know-before-going-vegan-2/)
-- [The Most Important Facts You Should Know about Ath...](https://skincare.allwomenstalk.com/important-facts-about-athletes-foot/)
-- [Debunking Common Misconceptions about Obsessive-Co...](https://health.allwomenstalk.com/misconceptions-about-obsessive-compulsive-disorder/)
-- [7 Things to Know about Instant Breast Enlargement ...](https://beauty.allwomenstalk.com/things-to-know-about-instant-breast-enlargement/)
-- [7 Things You Need to Know about Self-Breast Exams ...](https://health.allwomenstalk.com/things-you-need-to-know-about-self-breast-exams/)
+- [7 Things You Need to Know about ALS](https://health.allwomenstalk.com/things-you-need-to-know-about-als/)
+- [rubbing alcohol fruit flies](https://diy.allwomenstalk.com/uses-of-rubbing-alcohol-you-might-have-wondered-about/)
+- [7 Things You Should Know before Going Vegan](https://health.allwomenstalk.com/things-you-should-know-before-going-vegan-2/)
 - [hybiclens](https://health.allwomenstalk.com/necessary-things-to-know-about-mrsa/)
-- [5 Herbs to Take Caution with ...](https://gardening.allwomenstalk.com/5-herbs-to-take-caution-with/)
-- [7 Things to Keep in Your Medicine Cabinet ...](https://allwomenstalk.com/7-things-to-keep-in-your-medicine-cabinet/)
+- [The Most Important Facts You Should Know about Athlete's Foot](https://skincare.allwomenstalk.com/important-facts-about-athletes-foot/)
+- [7 Things You Need to Know about Self-Breast Exams](https://health.allwomenstalk.com/things-you-need-to-know-about-self-breast-exams/)
+- [Every Woman Should Be Aware of These Heart Attack Symptoms](https://health.allwomenstalk.com/symptoms-of-heart-attack-every-women-should-know/)
+- [7 Things to Know about Instant Breast Enlargement](https://beauty.allwomenstalk.com/things-to-know-about-instant-breast-enlargement/)
+- [5 Herbs to Take Caution with](https://gardening.allwomenstalk.com/5-herbs-to-take-caution-with/)
+- [7 Things to Keep in Your Medicine Cabinet](https://allwomenstalk.com/7-things-to-keep-in-your-medicine-cabinet/)
 
 ## Site Information
 

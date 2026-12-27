@@ -1,12 +1,12 @@
 ---
-title: "How Augmented Reality is Transforming Healthcare ..."
-description: "Patient Education and Care Management; Medical Training; Pharmacy Benefits; Fitness Management"
+title: "How Augmented Reality is Transforming Healthcare"
+description: "Are you wondering how augmented reality is changing health care ? Augmented Reality is changing the way doctors diagnose and treat patients."
 url: "https://health.allwomenstalk.com/how-augmented-reality-is-changing-health-care/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How Augmented Reality is Transforming Healthcare ...
+# How Augmented Reality is Transforming Healthcare
 
 Are you wondering **how augmented reality is changing health care**? Augmented Reality is changing the way doctors diagnose and treat patients. It is the integration of a user’s environment and digital information in real time. Software developers write AR apps in special 3D programs that allow them to tie animation or contextual digital information in a computer program to an AR marker in the real world. Google glass (smart glasses) is a good example of this new technology. AR has transformed healthcare and pharmacy benefit management. Here is more information about **how augmented reality is changing health care**.
 
@@ -28,18 +28,18 @@ Augmented reality mobile and glass apps can help improve wellness and fitness re
 
 ## Related Posts
 
-- [6 Things to Consider to Know if Lipo is Right for ...](https://weightloss.allwomenstalk.com/how-to-decide-if-liposuction-is-for-you/)
-- [Information Every Woman Should Know about Breast C...](https://health.allwomenstalk.com/information-every-woman-should-know-about-breast-cancer/)
-- [10 Things to Know about Collagen Supplements ...](https://skincare.allwomenstalk.com/things-to-know-about-collagen-supplements/)
-- [The Risks of Plastic Surgery ...](https://beauty.allwomenstalk.com/the-risks-of-plastic-surgery/)
-- [The Causes of Dark Circles under the Eyes ...](https://beauty.allwomenstalk.com/the-causes-of-dark-circles-under-the-eyes/)
-- [5 Doctor's Appointments You Shouldn't Skip ...](https://health.allwomenstalk.com/doctors-appointments-you-should-not-skip/)
+- [6 Things to Consider to Know if Lipo is Right for You](https://weightloss.allwomenstalk.com/how-to-decide-if-liposuction-is-for-you/)
+- [5 Doctor's Appointments You Shouldn't Skip](https://health.allwomenstalk.com/doctors-appointments-you-should-not-skip/)
+- [10 Things to Know about Collagen Supplements](https://skincare.allwomenstalk.com/things-to-know-about-collagen-supplements/)
+- [Common Disabilities We Should All Know](https://health.allwomenstalk.com/common-disabilities-everyone-should-be-aware-of/)
+- [Information Every Woman Should Know about Breast Cancer](https://health.allwomenstalk.com/information-every-woman-should-know-about-breast-cancer/)
+- [Different Types of Water Sources to Know about](https://diet.allwomenstalk.com/different-types-of-water-sources-to-know-about/)
 - [where to get botox to look younger](https://beauty.allwomenstalk.com/all-you-need-to-know-about-botox-for-women-who-want-to-look-younger-instantly/)
-- [Common Disabilities We Should All Know ...](https://health.allwomenstalk.com/common-disabilities-everyone-should-be-aware-of/)
-- [Different Types of Water Sources to Know about ...](https://diet.allwomenstalk.com/different-types-of-water-sources-to-know-about/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/womens-health-issues/)
-- [Get Fit Playing VR Video Games ...](https://allwomenstalk.com/get-fit-playing-vr-video-games/)
-- [Who Says Technology is Bad? How Your Cell Can Help...](https://health.allwomenstalk.com/who-says-technology-is-bad-how-your-cell-can-help-you-stay-healthy/)
+- [The Risks of Plastic Surgery](https://beauty.allwomenstalk.com/the-risks-of-plastic-surgery/)
+- [The Causes of Dark Circles under the Eyes](https://beauty.allwomenstalk.com/the-causes-of-dark-circles-under-the-eyes/)
+- [Get Fit Playing VR Video Games](https://allwomenstalk.com/get-fit-playing-vr-video-games/)
+- [Who Says Technology is Bad? How Your Cell Can Help You Stay Healthy](https://health.allwomenstalk.com/who-says-technology-is-bad-how-your-cell-can-help-you-stay-healthy/)
 
 ## Site Information
 

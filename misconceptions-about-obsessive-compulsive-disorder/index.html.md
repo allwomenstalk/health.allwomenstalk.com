@@ -1,12 +1,12 @@
 ---
-title: "Debunking Common Misconceptions about Obsessive-Compulsive Disorder ..."
-description: "It's Always about Germs and Neatness; It Will Be Obvious if Someone Has OCD; ”No Wonder He's so Picky, He's Got OCD!”"
+title: "Debunking Common Misconceptions about Obsessive-Compulsive Disorder"
+description: "When I sat down to write this article about misconceptions about OCD, I had no idea where to start."
 url: "https://health.allwomenstalk.com/misconceptions-about-obsessive-compulsive-disorder/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Debunking Common Misconceptions about Obsessive\-Compulsive Disorder ...
+# Debunking Common Misconceptions about Obsessive\-Compulsive Disorder
 
 When I sat down to write this article about misconceptions about OCD, I had no idea where to start. When most people hear “Obsessive-Compulsive Disorder,” they either think of Tony Shaloub's character in “Monk” or Jack Nicholson's character in “As Good As It Gets”-the quirky, lovable goof or the cantankerous neat freak. In reality, it's much more complicated than that. In a nutshell, OCD is characterized by involuntary thoughts or images that occur over and over in your mind (obsessions) and/or behaviors you feel compelled to act out (compulsions). This can take a lot of different forms, but the idea is that these things get in the way of a person's daily life. Here are some of the more common misconceptions about OCD and my attempt (note the word “attempt”) to explain them.
 
@@ -42,18 +42,18 @@ As you can see, OCD is often a lot more nuanced and confusing than the movies ma
 
 ## Related Posts
 
-- [7 Things You Need to Know about Self-Breast Exams ...](https://health.allwomenstalk.com/things-you-need-to-know-about-self-breast-exams/)
-- [rubbing alcohol fruit flies](https://diy.allwomenstalk.com/uses-of-rubbing-alcohol-you-might-have-wondered-about/)
-- [7 Things to Know about Instant Breast Enlargement ...](https://beauty.allwomenstalk.com/things-to-know-about-instant-breast-enlargement/)
-- [7 Things You Need to Know about ALS ...](https://health.allwomenstalk.com/things-you-need-to-know-about-als/)
-- [Every Woman Should Be Aware of These Heart Attack ...](https://health.allwomenstalk.com/symptoms-of-heart-attack-every-women-should-know/)
-- [The Most Important Facts You Should Know about Ath...](https://skincare.allwomenstalk.com/important-facts-about-athletes-foot/)
-- [bp fizzing jewelry](https://health.allwomenstalk.com/health-infographics-that-teach-you-loads-of-cool-stuff/)
-- [hybiclens](https://health.allwomenstalk.com/necessary-things-to-know-about-mrsa/)
-- [7 Things You Should Know before Going Vegan ...](https://health.allwomenstalk.com/things-you-should-know-before-going-vegan-2/)
 - [things urine can tell about health](https://health.allwomenstalk.com/things-your-urine-can-tell-you-about-your-health/)
-- [8 Myths about ADHD ...](https://parenting.allwomenstalk.com/8-myths-about-adhd/)
-- [9 Facts on OCD ...](https://allwomenstalk.com/9-facts-on-ocd/)
+- [7 Things You Need to Know about ALS](https://health.allwomenstalk.com/things-you-need-to-know-about-als/)
+- [rubbing alcohol fruit flies](https://diy.allwomenstalk.com/uses-of-rubbing-alcohol-you-might-have-wondered-about/)
+- [7 Things You Should Know before Going Vegan](https://health.allwomenstalk.com/things-you-should-know-before-going-vegan-2/)
+- [hybiclens](https://health.allwomenstalk.com/necessary-things-to-know-about-mrsa/)
+- [The Most Important Facts You Should Know about Athlete's Foot](https://skincare.allwomenstalk.com/important-facts-about-athletes-foot/)
+- [7 Things You Need to Know about Self-Breast Exams](https://health.allwomenstalk.com/things-you-need-to-know-about-self-breast-exams/)
+- [Every Woman Should Be Aware of These Heart Attack Symptoms](https://health.allwomenstalk.com/symptoms-of-heart-attack-every-women-should-know/)
+- [7 Things to Know about Instant Breast Enlargement](https://beauty.allwomenstalk.com/things-to-know-about-instant-breast-enlargement/)
+- [bp fizzing jewelry](https://health.allwomenstalk.com/health-infographics-that-teach-you-loads-of-cool-stuff/)
+- [8 Myths about ADHD](https://parenting.allwomenstalk.com/8-myths-about-adhd/)
+- [9 Facts on OCD](https://allwomenstalk.com/9-facts-on-ocd/)
 
 ## Site Information
 

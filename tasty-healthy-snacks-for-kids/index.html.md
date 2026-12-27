@@ -1,12 +1,12 @@
 ---
-title: "7 Tasty & Healthy Snacks for Kids ..."
-description: "Yogurt; Trail Mix; Raisins; Applesauce; Popcorn"
+title: "7 Tasty & Healthy Snacks for Kids"
+description: "What was the last thing you saw your child munching on today – chips? A sugary snack?"
 url: "https://health.allwomenstalk.com/tasty-healthy-snacks-for-kids/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Tasty & Healthy Snacks for Kids ...
+# 7 Tasty & Healthy Snacks for Kids
 
 What was the last thing you saw your child munching on today – chips? A sugary snack? Candy Bars? While I understand that it’s hard for parents to be objective about their children, in some cases, prudent judgment is called for in the interest of the overall health and well-being of the child. Continue to indulge your munchkins in this manner and very soon they will become a part of the national obesity statistics. My advice to you – no need to ban snacks for your kids and no need to compromise on taste either by forcing them to eat food made for dieters and the diabetic. Choose any of these 7 tasty and healthy snacks for kids and inculcate healthy eating habits right from today.
 
@@ -40,22 +40,20 @@ No matter how fussy an eater he may be, I have yet to see a kid refuse smoothies
 
 As you can see, making healthier choices when it comes to your kid’s snack preferences isn’t all that difficult. You do have to put some thought into what is making its way into your grocery basket and eventually into your child’s mouth, but it’s not an effort any conscientious parent would grudge their kids. At least, I wouldn’t think so…Now, I’ve made things a little easier for you and told you about 7 tasty and healthy snacks for kids that you can start off with. Are there any more of your own you’d like to add to this list?
 
-Top image source: [celebration-florida-magazine.com](https://goo.gl/BShVtw)
-
 ## Related Posts
 
-- [7 Snacks I've Vowed Never to Touch in 2011 ...](https://health.allwomenstalk.com/snacks-ive-vowed-never-to-touch-in/)
-- [10 Amazingly Healthy Foods to Eat ...](https://health.allwomenstalk.com/amazingly-healthy-foods-to-eat/)
-- [quick snacks for work](https://health.allwomenstalk.com/healthy-and-easy-to-make-snacks-to-take-to-work/)
-- [7 Most Popular "Smart" Foods ...](https://health.allwomenstalk.com/7-most-popular-smart-foods/)
 - [seaweed you can eat](https://health.allwomenstalk.com/edible-seaweeds-that-are-good-for-you/)
-- [8 Health Hazards Lurking in Your Kitchen ...](https://health.allwomenstalk.com/8-health-hazards-lurking-in-your-kitchen/)
+- [10 Amazingly Healthy Foods to Eat](https://health.allwomenstalk.com/amazingly-healthy-foods-to-eat/)
+- [quick snacks for work](https://health.allwomenstalk.com/healthy-and-easy-to-make-snacks-to-take-to-work/)
+- [8 Health Hazards Lurking in Your Kitchen](https://health.allwomenstalk.com/8-health-hazards-lurking-in-your-kitchen/)
+- [7 Most Popular "Smart" Foods](https://health.allwomenstalk.com/7-most-popular-smart-foods/)
 - [how bad are corn dogs for you](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
-- [9 Best High Protein Foods to Add to Your Diet ...](https://health.allwomenstalk.com/best-high-protein-foods-to-add-to-your-diet/)
+- [9 Highly Nutritious Things You Can Eat to Effectively Beat SAD](https://health.allwomenstalk.com/highly-nutritious-things-you-can-eat-to-effectively-beat-sad/)
+- [9 Best High Protein Foods to Add to Your Diet](https://health.allwomenstalk.com/best-high-protein-foods-to-add-to-your-diet/)
 - [does chocolate have tyramine](https://health.allwomenstalk.com/common-foods-that-can-trigger-migraines/)
-- [9 Highly Nutritious Things You Can Eat to Effectiv...](https://health.allwomenstalk.com/highly-nutritious-things-you-can-eat-to-effectively-beat-sad/)
-- [7 Kids' Lunch Ideas Your Child Will Love ...](https://parenting.allwomenstalk.com/kids-lunch-ideas-your-child-will-love/)
-- [7 Simple after School Snacks ...](https://parenting.allwomenstalk.com/simple-after-school-snacks/)
+- [7 Snacks I've Vowed Never to Touch in 2011](https://health.allwomenstalk.com/snacks-ive-vowed-never-to-touch-in/)
+- [7 Kids' Lunch Ideas Your Child Will Love](https://parenting.allwomenstalk.com/kids-lunch-ideas-your-child-will-love/)
+- [7 Simple after School Snacks](https://parenting.allwomenstalk.com/simple-after-school-snacks/)
 
 ## Site Information
 

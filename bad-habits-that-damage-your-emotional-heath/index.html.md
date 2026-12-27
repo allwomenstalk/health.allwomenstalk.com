@@ -1,12 +1,12 @@
 ---
-title: "7 Bad Habits That Damage Your Emotional Heath ..."
-description: "We Are Our Own Worst Critics; We Push People Away; We Don’t Apologize when We Should; We Sabotage Ourselves; We Often Employ a Negative Internal Dialogue"
+title: "7 Bad Habits That Damage Your Emotional Heath"
+description: "While there are a lot of habits that can affect your physical heath, there are also a few bad habits that damage your emotional health."
 url: "https://health.allwomenstalk.com/bad-habits-that-damage-your-emotional-heath/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Bad Habits That Damage Your Emotional Heath ...
+# 7 Bad Habits That Damage Your Emotional Heath
 
 While there are a lot of habits that can affect your physical heath, there are also a few bad habits that damage your emotional health. People don’t usually pay attention to these habits because they often seem harmless. In the long term, they can really interfere with your happiness and they can also affect your well-being. Unhealthy psychological habits tend to pass unnoticed and we often don’t realize how damaging they are and how much they influence our perception on life in general. Just like Steve Goodier said: “We are stronger than we think. We have emotional, spiritual and even physical resources at our disposal. We may get knocked down, but we don’t have to stay down.” . Here are a few bad habits that damage your emotional health that you should be aware of:
 
@@ -46,18 +46,18 @@ There are a lot of things that we do on a regular basis that can affect our happ
 
 ## Related Posts
 
-- [7 Bitter Life Truths You Need to Hear ...](https://inspiration.allwomenstalk.com/bitter-life-truths-you-need-to-hear/)
-- [7 Lessons the UK Could Learn from Canada ...](https://travel.allwomenstalk.com/lessons-the-uk-could-learn-from-canada/)
-- [7 Lies We All Choose to Believe to Stay Happy ...](https://funny.allwomenstalk.com/lies-we-all-choose-to-believe-to-stay-happy/)
-- [7 Things You Don't Have to Worry about when You Ar...](https://teen.allwomenstalk.com/things-you-dont-have-to-worry-about-when-you-are-with-your-best-friend/)
-- [7 Things You Should Learn from Optimists ...](https://inspiration.allwomenstalk.com/things-you-should-learn-from-optimists/)
-- [7 Lessons You Can Learn from the Movie "Now and th...](https://movies.allwomenstalk.com/lessons-you-can-learn-from-the-movie-now-and-then/)
-- [7 Things You'll Learn about Yourself when You Live...](https://lifestyle.allwomenstalk.com/things-youll-learn-about-yourself-when-you-live-by-yourself/)
-- [7 Things Only Your Best Friend Knows about You ...](https://teen.allwomenstalk.com/things-only-your-best-friend-knows-about-you/)
+- [7 Lessons You Can Learn from the Movie "Now and then"](https://movies.allwomenstalk.com/lessons-you-can-learn-from-the-movie-now-and-then/)
+- [7 Things You Should Learn from Optimists](https://inspiration.allwomenstalk.com/things-you-should-learn-from-optimists/)
+- [7 Things You Don't Have to Worry about when You Are with Your Best Friend](https://teen.allwomenstalk.com/things-you-dont-have-to-worry-about-when-you-are-with-your-best-friend/)
+- [7 Lies We All Choose to Believe to Stay Happy](https://funny.allwomenstalk.com/lies-we-all-choose-to-believe-to-stay-happy/)
+- [7 Lessons the UK Could Learn from Canada](https://travel.allwomenstalk.com/lessons-the-uk-could-learn-from-canada/)
 - [7 things to remember everyday](https://inspiration.allwomenstalk.com/beautiful-things-to-remember-about-yourself-when-youre-depressed/)
 - [demotivation](https://inspiration.allwomenstalk.com/common-types-of-demotivation-that-you-need-to-overcome/)
-- [7 Causes of Emotional Eating ...](https://allwomenstalk.com/7-causes-of-emotional-eating/)
-- [8 Things You Should Stop Doing to Yourself ...](https://lifestyle.allwomenstalk.com/things-you-should-stop-doing-to-yourself/)
+- [7 Things Only Your Best Friend Knows about You](https://teen.allwomenstalk.com/things-only-your-best-friend-knows-about-you/)
+- [7 Things You'll Learn about Yourself when You Live by Yourself](https://lifestyle.allwomenstalk.com/things-youll-learn-about-yourself-when-you-live-by-yourself/)
+- [7 Bitter Life Truths You Need to Hear](https://inspiration.allwomenstalk.com/bitter-life-truths-you-need-to-hear/)
+- [7 Causes of Emotional Eating](https://allwomenstalk.com/7-causes-of-emotional-eating/)
+- [8 Things You Should Stop Doing to Yourself](https://lifestyle.allwomenstalk.com/things-you-should-stop-doing-to-yourself/)
 
 ## Site Information
 

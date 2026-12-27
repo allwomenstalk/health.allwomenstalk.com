@@ -1,12 +1,12 @@
 ---
-title: "9 Things to Ask Your Doctor ..."
-description: "Vitamins; STDs; Screenings; Contraception; Weight Issues"
+title: "9 Things to Ask Your Doctor"
+description: "Going to the doctor can be a little scary, even when it's just a checkup."
 url: "https://health.allwomenstalk.com/9-things-to-ask-your-doctor/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 9 Things to Ask Your Doctor ...
+# 9 Things to Ask Your Doctor
 
 Going to the doctor can be a little scary, even when it's just a checkup. It can also be scary to ask your doctor all the things he or she may need to know to learn about your health. For that matter, it can be hard to know exactly what you need to ask your doctor. To that end, you can begin with these 9 things to ask your doctor the next time you go in for a checkup.
 
@@ -52,18 +52,18 @@ Top Photo Credit: _profholtz_
 
 ## Related Posts
 
-- [Common Foot Problems ...](https://allwomenstalk.com/common-foot-problems/)
 - [pros and cons of lasik eye surgery](https://health.allwomenstalk.com/8-pros-and-cons-about-laser-eye-surgery/)
-- [7 Things That May Cause Infertility in Women. ...](https://health.allwomenstalk.com/7-things-that-may-cause-infertility-in-women/)
-- [8 Horrid Health Dangers in the Home ...](https://health.allwomenstalk.com/horrid-health-dangers-in-the-home/)
-- [8 Rare Diseases You've Probably Not Heard of ...](https://health.allwomenstalk.com/8-rare-diseases-youve-probably-not-heard-of/)
-- [8 Highly Essential Health Checks You Shouldn't Neg...](https://health.allwomenstalk.com/8-highly-essential-health-checks-you-shouldnt-neglect/)
-- [11 Things You Should Know about Farmer's Markets ....](https://lifestyle.allwomenstalk.com/things-you-should-know-about-farmers-markets/)
-- [Eye Care, What You Should Know ...](https://allwomenstalk.com/eye-care-what-you-should-know-2/)
-- [5 Mysterious Medical Issues Men Face ...](https://lifestyle.allwomenstalk.com/mysterious-medical-issues-men-face/)
+- [7 Things That May Cause Infertility in Women.](https://health.allwomenstalk.com/7-things-that-may-cause-infertility-in-women/)
+- [8 Highly Essential Health Checks You Shouldn't Neglect](https://health.allwomenstalk.com/8-highly-essential-health-checks-you-shouldnt-neglect/)
+- [8 Horrid Health Dangers in the Home](https://health.allwomenstalk.com/horrid-health-dangers-in-the-home/)
+- [8 Rare Diseases You've Probably Not Heard of](https://health.allwomenstalk.com/8-rare-diseases-youve-probably-not-heard-of/)
+- [5 Mysterious Medical Issues Men Face](https://lifestyle.allwomenstalk.com/mysterious-medical-issues-men-face/)
+- [11 Things You Should Know about Farmer's Markets](https://lifestyle.allwomenstalk.com/things-you-should-know-about-farmers-markets/)
+- [Common Foot Problems](https://allwomenstalk.com/common-foot-problems/)
+- [Eye Care, What You Should Know](https://allwomenstalk.com/eye-care-what-you-should-know-2/)
 - [detox facts](https://allwomenstalk.com/15-important-facts-about-detox-you-must-know/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [8 Things Every New Mom Should Know ...](https://parenting.allwomenstalk.com/things-every-new-mom-should-know/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [8 Things Every New Mom Should Know](https://parenting.allwomenstalk.com/things-every-new-mom-should-know/)
 
 ## Site Information
 

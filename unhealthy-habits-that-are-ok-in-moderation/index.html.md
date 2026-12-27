@@ -1,12 +1,12 @@
 ---
-title: "8 Unhealthy Habits That Are OK in Moderation ..."
-description: "Drinking; Sugary Treats; Junk Food; Swearing; Sleeping Late"
+title: "8 Unhealthy Habits That Are OK in Moderation"
+description: "Unhealthy habits are something that we all have … let´s be honest."
 url: "https://health.allwomenstalk.com/unhealthy-habits-that-are-ok-in-moderation/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-10-07"
 ---
 
-# 8 Unhealthy Habits That Are OK in Moderation ...
+# 8 Unhealthy Habits That Are OK in Moderation
 
 **Unhealthy habits** are something that we all have … let´s be honest. Some of them just shouldn´t be indulged in – there is no justification for smoking, for example. Other unhealthy habits are acceptable providing you don´t overdo it (the occasional indulgent dessert isn´t going to hurt most of us). So here are some unhealthy habits that are ok … in moderation.
 
@@ -46,18 +46,18 @@ These **unhealthy habits** can be enjoyed if you´re sensible and have the disci
 
 ## Related Posts
 
-- [7 Diet Tips for Breakfast ...](https://diet.allwomenstalk.com/diet-tips-for-breakfast/)
-- [8 Small Changes to Eat More Healthily ...](https://health.allwomenstalk.com/small-changes-to-eat-more-healthily/)
-- [7 Basic Nutrition Rules for a Fab Body ...](https://diet.allwomenstalk.com/basic-nutrition-rules-for-a-fab-body/)
+- [8 Small Changes to Eat More Healthily](https://health.allwomenstalk.com/small-changes-to-eat-more-healthily/)
+- [7 Basic Nutrition Rules for a Fab Body](https://diet.allwomenstalk.com/basic-nutrition-rules-for-a-fab-body/)
 - [how to feel healthy](https://health.allwomenstalk.com/tips-on-how-to-feel-more-healthy/)
-- [9 Healthy Eating Tips for Teens ...](https://diet.allwomenstalk.com/healthy-eating-tips-for-teens/)
-- [7 People to Trust for Diet Advice ...](https://diet.allwomenstalk.com/people-to-trust-for-diet-advice/)
-- [8 Ways You Can Prevent Diabetes ...](https://health.allwomenstalk.com/ways-you-can-prevent-diabetes/)
-- [7 Sure Ways to Improve Your Heart Health ...](https://health.allwomenstalk.com/sure-ways-to-improve-your-heart-health/)
+- [7 People to Trust for Diet Advice](https://diet.allwomenstalk.com/people-to-trust-for-diet-advice/)
+- [9 Healthy Eating Tips for Teens](https://diet.allwomenstalk.com/healthy-eating-tips-for-teens/)
+- [8 Ways You Can Prevent Diabetes](https://health.allwomenstalk.com/ways-you-can-prevent-diabetes/)
 - [diet tips for woman](https://vityle.com/diet-tips-for-women-you-should-know/)
-- [8 Tips for Choosing Healthy Cereal ...](https://diet.allwomenstalk.com/tips-for-choosing-healthy-cereal/)
-- [8 Ways to Start a Healthy Lifestyle ...](https://diet.allwomenstalk.com/ways-to-start-a-healthy-lifestyle/)
-- [8 Harmful Heart Habits ...](https://health.allwomenstalk.com/8-harmful-heart-habits/)
+- [7 Sure Ways to Improve Your Heart Health](https://health.allwomenstalk.com/sure-ways-to-improve-your-heart-health/)
+- [8 Tips for Choosing Healthy Cereal](https://diet.allwomenstalk.com/tips-for-choosing-healthy-cereal/)
+- [7 Diet Tips for Breakfast](https://diet.allwomenstalk.com/diet-tips-for-breakfast/)
+- [8 Ways to Start a Healthy Lifestyle](https://diet.allwomenstalk.com/ways-to-start-a-healthy-lifestyle/)
+- [8 Harmful Heart Habits](https://health.allwomenstalk.com/8-harmful-heart-habits/)
 
 ## Site Information
 

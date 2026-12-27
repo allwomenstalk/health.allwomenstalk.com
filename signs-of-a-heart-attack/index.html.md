@@ -1,12 +1,12 @@
 ---
-title: "5 Signs You Might Be Having a Heart Attack ..."
-description: "CHEST PAIN; JAW PAIN; SHORTNESS of BREATH; TOOTH PAIN; PAIN EVEN at REST"
+title: "5 Signs You Might Be Having a Heart Attack"
+description: "Every girl needs to know the signs of a heart attack . A heart attack is a scary, sick way to die."
 url: "https://health.allwomenstalk.com/signs-of-a-heart-attack/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 5 Signs You Might Be Having a Heart Attack ...
+# 5 Signs You Might Be Having a Heart Attack
 
 Every girl needs to know the **signs of a heart attack**. A heart attack is a scary, sick way to die. For most, we do not know when a heart attack is going to happen.
 
@@ -38,18 +38,18 @@ Make sure to dial 911 immediately if you suspect that you are having a heart att
 
 ## Related Posts
 
-- [Warning Signs You're Suffering from Dating Fatigue...](https://love.allwomenstalk.com/signs-youre-suffering-from-dating-fatigue/)
-- [The 9 Tell-Tale Signs Your Health 🤒 and Fitness P...](https://fitness.allwomenstalk.com/the-tell-tale-signs-your-health-and-fitness-plan-is-working/)
-- [6 Signs You Are Toxic and Should do a Cleanse ...](https://health.allwomenstalk.com/signs-you-are-toxic-and-should-do-a-cleanse/)
-- [5 Warning Signs You're in the Wrong Career ...](https://money.allwomenstalk.com/signs-youre-in-the-wrong-career/)
-- [8 Signs You Are Turning into Your Mother ‍ ...](https://funny.allwomenstalk.com/signs-you-are-turning-into-your-mother/)
+- [Warning Signs You're Suffering from Dating Fatigue](https://love.allwomenstalk.com/signs-youre-suffering-from-dating-fatigue/)
+- [5 Warning Signs You're in the Wrong Career](https://money.allwomenstalk.com/signs-youre-in-the-wrong-career/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/signs-you-have-pmdd/)
-- [Important Signs That Mental Health Therapy is Work...](https://health.allwomenstalk.com/signs-that-mental-health-therapy-is-working-for-you/)
+- [Important Signs That Mental Health Therapy is Working](https://health.allwomenstalk.com/signs-that-mental-health-therapy-is-working-for-you/)
 - [lancome bronze show color love it cream](https://inspiration.allwomenstalk.com/signs-you-are-emotionally-attached-to-a-negative-past/)
-- [5 Signs You Are Not Healthy 🤒 Even if You Feel Gr...](https://health.allwomenstalk.com/signs-you-are-not-healthy-even-if-you-feel-great/)
-- [8 Warning Signs of Mental 🧠 Exhaustion to Be Awar...](https://health.allwomenstalk.com/warning-signs-of-mental-exhaustion-to-be-aware-of/)
-- [8 Signs You Need to See a Doctor about Your Period...](https://allwomenstalk.com/8-signs-you-need-to-see-a-doctor-about-your-period/)
-- [8 Signs You May Be a Hypochondriac ...](https://allwomenstalk.com/8-signs-you-may-be-a-hypochondriac/)
+- [5 Signs You Are Not Healthy 🤒 Even if You Feel Great](https://health.allwomenstalk.com/signs-you-are-not-healthy-even-if-you-feel-great/)
+- [8 Warning Signs of Mental 🧠 Exhaustion to Be Aware of](https://health.allwomenstalk.com/warning-signs-of-mental-exhaustion-to-be-aware-of/)
+- [6 Signs You Are Toxic and Should do a Cleanse](https://health.allwomenstalk.com/signs-you-are-toxic-and-should-do-a-cleanse/)
+- [8 Signs You Are Turning into Your Mother ‍](https://funny.allwomenstalk.com/signs-you-are-turning-into-your-mother/)
+- [The 9 Tell-Tale Signs Your Health 🤒 and Fitness Plan is Working](https://fitness.allwomenstalk.com/the-tell-tale-signs-your-health-and-fitness-plan-is-working/)
+- [8 Signs You Need to See a Doctor about Your Period](https://allwomenstalk.com/8-signs-you-need-to-see-a-doctor-about-your-period/)
+- [8 Signs You May Be a Hypochondriac](https://allwomenstalk.com/8-signs-you-may-be-a-hypochondriac/)
 
 ## Site Information
 

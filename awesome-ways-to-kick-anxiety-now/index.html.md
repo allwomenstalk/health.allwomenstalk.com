@@ -1,12 +1,12 @@
 ---
-title: "5 Awesome Ways to Kick Anxiety Now ..."
-description: "B R E a T H E | D E E P B R E a T H I N G; M U S I C | W H I T E N O I S E; P H O T O S; N O T I C E | Y O U R | S U R R O U N D I N G S"
+title: "5 Awesome Ways to Kick Anxiety Now"
+description: "Anxiety is something we all have. If we didn't, then we wouldn't know what was safe or not."
 url: "https://health.allwomenstalk.com/awesome-ways-to-kick-anxiety-now/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-10-02"
 ---
 
-# 5 Awesome Ways to Kick Anxiety Now ...
+# 5 Awesome Ways to Kick Anxiety Now
 
 Anxiety is something we all have. If we didn't, then we wouldn't know what was safe or not. Fight or flight mode wouldn't exist and it would be a very dangerous existence. With some of us, we have this in extreme amounts, debilitating amounts, life-altering amounts. It F*CKING sucks.
 I have a lot to say but I will share more of that later on.
@@ -60,18 +60,18 @@ Please share what you do when you are in this crappy mindset and need it to chan
 
 ## Related Posts
 
-- [5 Ways to Control Your Anger ...](https://inspiration.allwomenstalk.com/ways-to-control-your-anger/)
-- [Tips to Manage Workplace Stress ...](https://health.allwomenstalk.com/tips-to-manage-workplace-stress/)
-- [3 Awesome Ways to Heal Your Energy ...](https://inspiration.allwomenstalk.com/awesome-ways-to-heal-your-energy/)
-- [10 High Impact Self Care Ideas to Give Yourself a ...](https://health.allwomenstalk.com/high-impact-self-care-ideas-to-give-yourself-a-break/)
 - [goodbye mondays](https://inspiration.allwomenstalk.com/ways-to-say-goodbye-to-the-monday-morning-blues/)
-- [Stress Triggers in Your Home ...](https://health.allwomenstalk.com/stress-triggers-in-your-home/)
-- [12 Exceptional Tips for Staying Calm at Exam Time ...](https://lifestyle.allwomenstalk.com/exceptional-tips-for-staying-calm-at-exam-time/)
-- [My Sanity Practice ...](https://health.allwomenstalk.com/my-sanity-practice/)
-- [Relaxation Techniques for Busy ⏱ Women ...](https://health.allwomenstalk.com/relaxation-techniques-for-busy-women/)
-- [20 Awesome Ways to Ease Holiday Season Stress Are ...](https://health.allwomenstalk.com/awesome-ways-to-ease-holiday-season-stress-are-right-here/)
-- [10 Ways to Stop Stress ...](https://allwomenstalk.com/10-ways-to-stop-stress/)
-- [10 Easy Ways to Relieve Anxiety ...](https://allwomenstalk.com/10-easy-ways-to-relieve-anxiety/)
+- [3 Awesome Ways to Heal Your Energy](https://inspiration.allwomenstalk.com/awesome-ways-to-heal-your-energy/)
+- [5 Ways to Control Your Anger](https://inspiration.allwomenstalk.com/ways-to-control-your-anger/)
+- [12 Exceptional Tips for Staying Calm at Exam Time](https://lifestyle.allwomenstalk.com/exceptional-tips-for-staying-calm-at-exam-time/)
+- [My Sanity Practice](https://health.allwomenstalk.com/my-sanity-practice/)
+- [10 High Impact Self Care Ideas to Give Yourself a Break](https://health.allwomenstalk.com/high-impact-self-care-ideas-to-give-yourself-a-break/)
+- [Stress Triggers in Your Home](https://health.allwomenstalk.com/stress-triggers-in-your-home/)
+- [Tips to Manage Workplace Stress](https://health.allwomenstalk.com/tips-to-manage-workplace-stress/)
+- [Relaxation Techniques for Busy ⏱ Women](https://health.allwomenstalk.com/relaxation-techniques-for-busy-women/)
+- [20 Awesome Ways to Ease Holiday Season Stress Are Right Here](https://health.allwomenstalk.com/awesome-ways-to-ease-holiday-season-stress-are-right-here/)
+- [10 Ways to Stop Stress](https://allwomenstalk.com/10-ways-to-stop-stress/)
+- [10 Easy Ways to Relieve Anxiety](https://allwomenstalk.com/10-easy-ways-to-relieve-anxiety/)
 
 ## Site Information
 

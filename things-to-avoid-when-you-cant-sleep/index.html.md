@@ -1,12 +1,12 @@
 ---
-title: "9 Things to Avoid when You Can't Sleep ..."
-description: "Eat a Snack or Meal; Watching the Clock; Staying in Bed; Using Electronics; Having a Drink"
+title: "9 Things to Avoid when You Can't Sleep"
+description: "When you're sitting there staring at the clock, you're not usually thinking of things to avoid when you can't sleep."
 url: "https://health.allwomenstalk.com/things-to-avoid-when-you-cant-sleep/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-03-01"
 ---
 
-# 9 Things to Avoid when You Can't Sleep ...
+# 9 Things to Avoid when You Can't Sleep
 
 When you're sitting there staring at the clock, you're not usually thinking of things to avoid when you can't sleep. Certain things you do actually make the problem worse. While avoiding them might not make you instantly fall back into a blissful slumber, they will reduce your stress and hopefully help you get back to sleep a little faster. If you're like me, you've probably done several of these things to avoid when you can't sleep.
 
@@ -50,18 +50,18 @@ If you can't sleep, don't try to force it. Instead, avoid some of the common spe
 
 ## Related Posts
 
-- [These Weekend Activities Will Make You Feel More R...](https://lifestyle.allwomenstalk.com/these-weekend-activities-will-make-you-feel-more-rested-than-ever/)
-- [Want to Look More Awake? 7 Bad Habits Draining You...](https://health.allwomenstalk.com/want-to-look-more-awake-bad-habits-draining-your-energy/)
-- [Are You Always Tired? How to Make It through the D...](https://health.allwomenstalk.com/are-you-always-tired-how-to-make-it-through-the-day-without-caffeine/)
-- [7 Tips for Feeling More Awake if You're Not a Morn...](https://health.allwomenstalk.com/tips-for-feeling-more-awake-if-youre-not-a-morning-person/)
-- [7 New Reasons You Just Can't Sleep ...](https://health.allwomenstalk.com/new-reasons-you-just-cant-sleep/)
-- [Before You Snooze, Make Sure You do These 7 Things...](https://lifestyle.allwomenstalk.com/before-you-snooze-make-sure-you-do-these-things/)
+- [7 Tips for Feeling More Awake if You're Not a Morning Person](https://health.allwomenstalk.com/tips-for-feeling-more-awake-if-youre-not-a-morning-person/)
+- [7 New Reasons You Just Can't Sleep](https://health.allwomenstalk.com/new-reasons-you-just-cant-sleep/)
+- [7 Ways to Fight Stress Induced Insomnia in 3 Days](https://sleep.allwomenstalk.com/ways-to-fight-stress-induced-insomnia-in-3-days/)
+- [These Weekend Activities Will Make You Feel More Rested than Ever](https://lifestyle.allwomenstalk.com/these-weekend-activities-will-make-you-feel-more-rested-than-ever/)
+- [Here is What You Need to do to Have More Energy - from Morning to Night](https://health.allwomenstalk.com/here-is-what-you-need-to-do-to-have-more-energy-from-morning-to-night/)
+- [Want to Look More Awake? 7 Bad Habits Draining Your Energy](https://health.allwomenstalk.com/want-to-look-more-awake-bad-habits-draining-your-energy/)
+- [Are You Always Tired? How to Make It through the Day without Caffeine](https://health.allwomenstalk.com/are-you-always-tired-how-to-make-it-through-the-day-without-caffeine/)
+- [Before You Snooze, Make Sure You do These 7 Things](https://lifestyle.allwomenstalk.com/before-you-snooze-make-sure-you-do-these-things/)
 - [activity at night](https://health.allwomenstalk.com/avoid-these-late-night-activities-so-you-can-enjoy-the-best-sleep-ever/)
-- [7 Ways to Fight Stress Induced Insomnia in 3 Days ...](https://sleep.allwomenstalk.com/ways-to-fight-stress-induced-insomnia-in-3-days/)
-- [Here is What You Need to do to Have More Energy - ...](https://health.allwomenstalk.com/here-is-what-you-need-to-do-to-have-more-energy-from-morning-to-night/)
-- [How to Have a Spectacular Slumber Party for Free ....](https://teen.allwomenstalk.com/how-to-have-a-spectacular-slumber-party-for-free/)
-- [10 Ways to Sleep Better ...](https://health.allwomenstalk.com/ways-to-sleep-better/)
-- [11 Tips to Help You Sleep Better ...](https://allwomenstalk.com/6-natural-remedies-to-help-you-sleep-better/)
+- [How to Have a Spectacular Slumber Party for Free](https://teen.allwomenstalk.com/how-to-have-a-spectacular-slumber-party-for-free/)
+- [10 Ways to Sleep Better](https://health.allwomenstalk.com/ways-to-sleep-better/)
+- [11 Tips to Help You Sleep Better](https://allwomenstalk.com/6-natural-remedies-to-help-you-sleep-better/)
 
 ## Site Information
 

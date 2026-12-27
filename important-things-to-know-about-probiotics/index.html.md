@@ -1,12 +1,12 @@
 ---
-title: "7 Important Things to Know about Probiotics ..."
-description: "Immune System; Where to Get Probiotics?; How Much do I Need?; Sugar Downfall; They’re Alive!"
+title: "7 Important Things to Know about Probiotics"
+description: "There are several things to know about probiotics. For starters the name simply means “for life.”"
 url: "https://health.allwomenstalk.com/important-things-to-know-about-probiotics/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Important Things to Know about Probiotics ...
+# 7 Important Things to Know about Probiotics
 
 There are several things to know about probiotics. For starters the name simply means “for life.” Pro means for and the bio in biotic means life. Think about it in terms of antibiotics. We know anti is against and biotic refers to the infection or bacteria living inside of you. The goal of antibiotics to kill the bad bacteria. Probiotics work by putting live microorganisms in your gastro-intestinal tract to improve health and immunity. Now that you have a brief understanding keep reading for more things to know about probiotics.
 
@@ -42,18 +42,18 @@ Do you have experience taking probiotics? How have they helped you? Do you eat c
 
 ## Related Posts
 
-- [7 Causes of Irregular Periods That You Should Be A...](https://health.allwomenstalk.com/causes-of-irregular-periods-that-you-should-be-aware-of/)
-- [7 Things You Should Know before Taking Antidepress...](https://mindfulness.allwomenstalk.com/things-you-should-know-before-taking-antidepressants/)
-- [7 Amazing Medical Discoveries That Have Made Our L...](https://health.allwomenstalk.com/amazing-medical-discoveries-that-have-made-our-lives-easier/)
-- [9 Things to Know about Donating Blood ...](https://health.allwomenstalk.com/things-to-know-about-donating-blood/)
-- [7 Health Tips for Menopausal Women to Start follow...](https://health.allwomenstalk.com/health-tips-for-menopausal-women-to-start-following-today/)
-- [These 7 Chemicals Are Affecting Your Hormones ...](https://health.allwomenstalk.com/these-chemicals-are-affecting-your-hormones/)
+- [11 Misconceptions about Menopause That You SHOULD BE AWARE of](https://health.allwomenstalk.com/misconceptions-about-menopause-that-you-might-not-know/)
+- [7 Really Interesting and Helpful Infographics on Health Topics](https://health.allwomenstalk.com/really-interesting-and-helpful-infographics-on-health-topics/)
+- [7 Things to Look for in a Doctor That You Simply Can't Compromise on](https://health.allwomenstalk.com/things-to-look-for-in-a-doctor-that-you-simply-cant-compromise-on/)
+- [7 Health Tips for Menopausal Women to Start following Today](https://health.allwomenstalk.com/health-tips-for-menopausal-women-to-start-following-today/)
+- [9 Things to Know about Donating Blood](https://health.allwomenstalk.com/things-to-know-about-donating-blood/)
+- [7 Amazing Medical Discoveries That Have Made Our Lives Easier](https://health.allwomenstalk.com/amazing-medical-discoveries-that-have-made-our-lives-easier/)
+- [7 Causes of Irregular Periods That You Should Be Aware of](https://health.allwomenstalk.com/causes-of-irregular-periods-that-you-should-be-aware-of/)
+- [7 Things You Should Know before Taking Antidepressants](https://mindfulness.allwomenstalk.com/things-you-should-know-before-taking-antidepressants/)
+- [These 7 Chemicals Are Affecting Your Hormones](https://health.allwomenstalk.com/these-chemicals-are-affecting-your-hormones/)
 - [natural female health supplements and herbs](https://health.allwomenstalk.com/herbal-supplements-that-can-help-with-female-health-issues/)
-- [7 Things to Look for in a Doctor That You Simply C...](https://health.allwomenstalk.com/things-to-look-for-in-a-doctor-that-you-simply-cant-compromise-on/)
-- [7 Really Interesting and Helpful Infographics on H...](https://health.allwomenstalk.com/really-interesting-and-helpful-infographics-on-health-topics/)
-- [11 Misconceptions about Menopause That You SHOULD ...](https://health.allwomenstalk.com/misconceptions-about-menopause-that-you-might-not-know/)
-- [8 Things to Know about Antioxidants ...](https://health.allwomenstalk.com/8-things-to-know-about-antioxidants/)
-- [7 Tips to a Healthy Digestive System ...](https://allwomenstalk.com/7-tips-to-a-healthy-digestive-system/)
+- [8 Things to Know about Antioxidants](https://health.allwomenstalk.com/8-things-to-know-about-antioxidants/)
+- [7 Tips to a Healthy Digestive System](https://allwomenstalk.com/7-tips-to-a-healthy-digestive-system/)
 
 ## Site Information
 

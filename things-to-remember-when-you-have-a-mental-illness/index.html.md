@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Remember when You Have a Mental Illness ..."
-description: "Emotions; Talk; Disease; DBT; Journal"
+title: "7 Things to Remember when You Have a Mental Illness"
+description: "We know just how difficult it can be to live with a mental illness which is why we are grateful for guest contributor Diana's post on how to deal with one."
 url: "https://health.allwomenstalk.com/things-to-remember-when-you-have-a-mental-illness/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Remember when You Have a Mental Illness ...
+# 7 Things to Remember when You Have a Mental Illness
 
 We know just how difficult it can be to live with a mental illness which is why we are grateful for guest contributor Diana's post on how to deal with one. Thanks Diana for your insightful contribution!
 
@@ -44,18 +44,18 @@ I myself suffer with bipolar disorder and PTSD. It is very challenging at times.
 
 ## Related Posts
 
-- [7 Things You Should Forgive Yourself for No Matter...](https://lifestyle.allwomenstalk.com/things-you-should-forgive-yourself-for-no-matter-how-difficult/)
-- [9 Popular Myths about Mental Illness That Aren't T...](https://health.allwomenstalk.com/popular-myths-about-mental-illness-that-arent-true/)
 - [how to tone abs female](https://fitness.allwomenstalk.com/abs-lies-that-everyone-needs-to-know/)
-- [7 Important Lessons Schools Should Teach, but Don'...](https://lifestyle.allwomenstalk.com/important-lessons-schools-should-teach-but-dont/)
-- [7 Little, Wonderful Things to Love about Living .....](https://inspiration.allwomenstalk.com/little-wonderful-things-to-love-about-living/)
-- [7 Wonderful Things to Learn from Your Grandmother ...](https://inspiration.allwomenstalk.com/wonderful-things-to-learn-from-your-grandmother/)
-- [7 Marvelous, Meticulous Ways in Which We Can Benef...](https://lifestyle.allwomenstalk.com/marvelous-meticulous-ways-in-which-we-can-benefit-from-social-networking/)
+- [15 Common Dreams and Their Possible Meanings](https://paranormal.allwomenstalk.com/common-dreams-and-their-possible-meanings/)
+- [7 Marvelous, Meticulous Ways in Which We Can Benefit from Social Networking](https://lifestyle.allwomenstalk.com/marvelous-meticulous-ways-in-which-we-can-benefit-from-social-networking/)
 - [funny things to be thankful for](https://inspiration.allwomenstalk.com/things-to-be-thankful-for-even-when-the-going-gets-tough/)
-- [7 Good Things to Know about Making Important Life ...](https://inspiration.allwomenstalk.com/good-things-to-know-about-making-important-life-decisions/)
-- [15 Common Dreams and Their Possible Meanings ...](https://paranormal.allwomenstalk.com/common-dreams-and-their-possible-meanings/)
-- [7 Good Reasons Not to Be Ashamed of Mental Health ...](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
-- [7 Things to do when You're Suffering from a Panic ...](https://health.allwomenstalk.com/things-to-do-when-youre-suffering-from-a-panic-attack/)
+- [7 Wonderful Things to Learn from Your Grandmother](https://inspiration.allwomenstalk.com/wonderful-things-to-learn-from-your-grandmother/)
+- [7 Good Things to Know about Making Important Life Decisions](https://inspiration.allwomenstalk.com/good-things-to-know-about-making-important-life-decisions/)
+- [9 Popular Myths about Mental Illness That Aren't True](https://health.allwomenstalk.com/popular-myths-about-mental-illness-that-arent-true/)
+- [7 Little, Wonderful Things to Love about Living](https://inspiration.allwomenstalk.com/little-wonderful-things-to-love-about-living/)
+- [7 Important Lessons Schools Should Teach, but Don't](https://lifestyle.allwomenstalk.com/important-lessons-schools-should-teach-but-dont/)
+- [7 Things You Should Forgive Yourself for No Matter How Difficult](https://lifestyle.allwomenstalk.com/things-you-should-forgive-yourself-for-no-matter-how-difficult/)
+- [7 Good Reasons Not to Be Ashamed of Mental Health Problems](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
+- [7 Things to do when You're Suffering from a Panic Attack](https://health.allwomenstalk.com/things-to-do-when-youre-suffering-from-a-panic-attack/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Things You Should do before Leaving Your Bed in the Morning ..."
-description: "Stay; Breathe; Smile like Buddha; Forget It; Don’t Be Hasty"
+title: "8 Things You Should do before Leaving Your Bed in the Morning"
+description: "There are a number of things you can do before leaving your bed in the morning to help you start your day on the right foot."
 url: "https://health.allwomenstalk.com/things-you-should-do-before-leaving-your-bed-in-the-morning/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2012-12-07"
 ---
 
-# 8 Things You Should do before Leaving Your Bed in the Morning ...
+# 8 Things You Should do before Leaving Your Bed in the Morning
 
 There are a number of things you can do before leaving your bed in the morning to help you start your day on the right foot. After putting a few simple habits into place, I have noticed a remarkable difference in my state of mind. Give the following a try and make mornings something you look forward to, not hide under the covers from. Here are 8 things you should do before leaving your bed in the morning.
 
@@ -46,18 +46,18 @@ Not many of us have 30, let alone 5 minutes every morning to complete a list of 
 
 ## Related Posts
 
-- [7 Useful Apps to Help You Sleep ...](https://health.allwomenstalk.com/useful-apps-to-help-you-sleep/)
-- [8 Tips for Falling Asleep Easily ...](https://health.allwomenstalk.com/tips-for-falling-asleep-easily/)
-- [8 Nighttime Habits That Can Affect Your Sleep ...](https://health.allwomenstalk.com/nighttime-habits-that-can-affect-your-sleep/)
-- [7 Reasons to Get More Sleep ...](https://health.allwomenstalk.com/reasons-to-get-more-sleep/)
-- [8 Things to Stop Doing before Bedtime for Better S...](https://health.allwomenstalk.com/things-to-stop-doing-before-bedtime-for-better-sleep/)
-- [herbal tea for sleep disorders](https://health.allwomenstalk.com/herbal-teas-for-sleep/)
-- [bf gf sleep pic](https://health.allwomenstalk.com/eating-tips-for-better-sleep/)
-- [8 Winning Ways to Streamline Your Mornings ...](https://lifestyle.allwomenstalk.com/winning-ways-to-streamline-your-mornings/)
+- [8 Tips for Falling Asleep Easily](https://health.allwomenstalk.com/tips-for-falling-asleep-easily/)
+- [8 Winning Ways to Streamline Your Mornings](https://lifestyle.allwomenstalk.com/winning-ways-to-streamline-your-mornings/)
+- [11 Surprising Reasons Why You Wake up Tired](https://health.allwomenstalk.com/surprising-reasons-why-you-wake-up-tired/)
 - [ways to sleep longer](https://health.allwomenstalk.com/ways-to-sleep-better-every-night/)
-- [11 Surprising Reasons Why You Wake up Tired ...](https://health.allwomenstalk.com/surprising-reasons-why-you-wake-up-tired/)
-- [8 Things to do before You Head to the Labor Room ....](https://health.allwomenstalk.com/8-things-to-do-before-you-head-to-the-labor-room/)
-- [10 Ways to Sleep Better ...](https://health.allwomenstalk.com/ways-to-sleep-better/)
+- [bf gf sleep pic](https://health.allwomenstalk.com/eating-tips-for-better-sleep/)
+- [7 Useful Apps to Help You Sleep](https://health.allwomenstalk.com/useful-apps-to-help-you-sleep/)
+- [8 Things to Stop Doing before Bedtime for Better Sleep](https://health.allwomenstalk.com/things-to-stop-doing-before-bedtime-for-better-sleep/)
+- [herbal tea for sleep disorders](https://health.allwomenstalk.com/herbal-teas-for-sleep/)
+- [7 Reasons to Get More Sleep](https://health.allwomenstalk.com/reasons-to-get-more-sleep/)
+- [8 Nighttime Habits That Can Affect Your Sleep](https://health.allwomenstalk.com/nighttime-habits-that-can-affect-your-sleep/)
+- [8 Things to do before You Head to the Labor Room](https://health.allwomenstalk.com/8-things-to-do-before-you-head-to-the-labor-room/)
+- [10 Ways to Sleep Better](https://health.allwomenstalk.com/ways-to-sleep-better/)
 
 ## Site Information
 

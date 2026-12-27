@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Stop Doing Right Now ..."
-description: "Smoking; Binge Drinking; Eating out; Having Unsafe Sex; Sitting on the Couch"
+title: "7 Things to Stop Doing Right Now"
+description: "Ask anyone who's ever made a list of New Year's resolutions, and they'll tell you mostly they're Things to STOP Doing, not START."
 url: "https://health.allwomenstalk.com/things-to-stop-doing-right-now/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Things to Stop Doing Right Now ...
+# 7 Things to Stop Doing Right Now
 
 Ask anyone who's ever made a list of New Year's resolutions, and they'll tell you mostly they're Things to STOP Doing, not START. Almost all of us have at least one bad habit we'd like to kick, something we'd like to stop, so why wait? Why not start... er, STOP, now? Here are 7 things to stop doing right now!
 
@@ -56,18 +56,18 @@ There are a lot of things to stop doing, aren't there? Which of these bad habits
 
 ## Related Posts
 
-- [le stylo timeless spark](https://lifestyle.allwomenstalk.com/table-manners-you-dont-want-to-forget/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/annoying-things-about-supermarkets/)
-- [topics to talk with friends](https://lifestyle.allwomenstalk.com/conversation-topics-you-dont-want-to-bring-up-too-soon/)
-- [lgbt sterotypes](https://lifestyle.allwomenstalk.com/common-gay-stereotypes-you-should-avoid/)
-- [7 things you should always keep secret](https://lifestyle.allwomenstalk.com/things-you-should-keep-secret/)
-- [stop saying, "if you will"](https://lifestyle.allwomenstalk.com/negative-things-you-should-stop-saying/)
+- [8 Habits That Are Bad for Your Heart](https://health.allwomenstalk.com/8-habits-that-are-bad-for-your-heart/)
+- [7 Exercises to Avoid](https://fitene.com/exercises-to-avoid/)
 - [stylo primped previous](https://hair.allwomenstalk.com/things-that-wont-help-grow-your-hair-faster/)
-- [7 Exercises to Avoid ...](https://fitene.com/exercises-to-avoid/)
-- [8 Habits That Are Bad for Your Heart ...](https://health.allwomenstalk.com/8-habits-that-are-bad-for-your-heart/)
-- [8 Things to Give up Today ...](https://lifestyle.allwomenstalk.com/8-things-to-give-up-today/)
-- [12 Bad Habits You Should Break Right Now ...](https://allwomenstalk.com/12-bad-habits-you-should-break-right-now/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
+- [le stylo timeless spark](https://lifestyle.allwomenstalk.com/table-manners-you-dont-want-to-forget/)
+- [7 things you should always keep secret](https://lifestyle.allwomenstalk.com/things-you-should-keep-secret/)
+- [lgbt sterotypes](https://lifestyle.allwomenstalk.com/common-gay-stereotypes-you-should-avoid/)
+- [stop saying, "if you will"](https://lifestyle.allwomenstalk.com/negative-things-you-should-stop-saying/)
+- [topics to talk with friends](https://lifestyle.allwomenstalk.com/conversation-topics-you-dont-want-to-bring-up-too-soon/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/annoying-things-about-supermarkets/)
+- [8 Things to Give up Today](https://lifestyle.allwomenstalk.com/8-things-to-give-up-today/)
+- [12 Bad Habits You Should Break Right Now](https://allwomenstalk.com/12-bad-habits-you-should-break-right-now/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "These 21 Infographics Can Help You Live Longer ..."
-description: "22 Ways; Live Longer & Happier; The Scenic Route; These Foods; Men:Get Married!"
+title: "These 21 Infographics Can Help You Live Longer"
+description: "Who doesn't want to live a longer, healthier, happier life? I know I do (thank you, Hemsworth Brothers, Magic Mike, and Ben & Jerry's for the motivation)."
 url: "https://health.allwomenstalk.com/these-infographics-can-help-you-live-longer/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2015-07-19"
 ---
 
-# These 21 Infographics Can Help You Live Longer ...
+# These 21 Infographics Can Help You Live Longer
 
 Who doesn't want to live a longer, healthier, happier life? I know I do (thank you, Hemsworth Brothers, Magic Mike, and Ben & Jerry's for the motivation). To that end - the living longer bit - I've compiled a load of infographics with sure-fire ways to live a little longer, so we can enjoy all the wonder, joy, and new adventures - and new Magic Mike movies - life has to offer.
 
@@ -98,18 +98,18 @@ Who doesn't want to live a longer, healthier, happier life? I know I do (thank y
 
 ## Related Posts
 
-- [If These Are True for You, Your Body Needs More Wa...](https://health.allwomenstalk.com/if-these-are-true-for-you-your-body-needs-more-water/)
-- [See Your Doctor without Delay if You Have These Pe...](https://health.allwomenstalk.com/period-problems-you-should-see-a-doctor-about/)
-- [7️⃣ Essential Things Everyone Starting a Detox Sho...](https://health.allwomenstalk.com/things-you-should-know-about-doing-a-detox/)
-- [Everything You Ever Needed to Know about Protein ....](https://diet.allwomenstalk.com/everything-you-ever-needed-to-know-about-protein/)
-- [Menstrual Cups: What You Need to Know ...](https://health.allwomenstalk.com/menstrual-cups-what-you-need-to-know/)
-- [Which Type of Multivitamin Should You Be Taking .....](https://health.allwomenstalk.com/which-type-of-multivitamin-is-meant-for-you/)
+- [If These Are True for You, Your Body Needs More Water](https://health.allwomenstalk.com/if-these-are-true-for-you-your-body-needs-more-water/)
+- [See Your Doctor without Delay if You Have These Period Problems](https://health.allwomenstalk.com/period-problems-you-should-see-a-doctor-about/)
+- [Menstrual Cups: What You Need to Know](https://health.allwomenstalk.com/menstrual-cups-what-you-need-to-know/)
+- [Destructive Habits That Ruin Your Body You Need to Change Now](https://health.allwomenstalk.com/ways-youre-ruining-you-body-without-realizing-it/)
 - [age amazingly](https://skincare.allwomenstalk.com/amazingly-accurate-factors-that-affect-how-quickly-you-age/)
-- [Common Body Issues You Have No Reason to Be Embarr...](https://beauty.allwomenstalk.com/common-body-issues-you-shouldnt-be-embarrassed-about/)
-- [Myths about Breast Cancer...Debunked ...](https://health.allwomenstalk.com/myths-about-breast-cancer-debunked/)
-- [Destructive Habits That Ruin Your Body You Need to...](https://health.allwomenstalk.com/ways-youre-ruining-you-body-without-realizing-it/)
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
-- [10 Things to Know to Stay Healthy ...](https://health.allwomenstalk.com/things-to-know-to-stay-healthy/)
+- [7️⃣ Essential Things Everyone Starting a Detox Should Know 🤓](https://health.allwomenstalk.com/things-you-should-know-about-doing-a-detox/)
+- [Which Type of Multivitamin Should You Be Taking](https://health.allwomenstalk.com/which-type-of-multivitamin-is-meant-for-you/)
+- [Common Body Issues You Have No Reason to Be Embarrassed about](https://beauty.allwomenstalk.com/common-body-issues-you-shouldnt-be-embarrassed-about/)
+- [Everything You Ever Needed to Know about Protein](https://diet.allwomenstalk.com/everything-you-ever-needed-to-know-about-protein/)
+- [Myths about Breast Cancer...Debunked](https://health.allwomenstalk.com/myths-about-breast-cancer-debunked/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
+- [10 Things to Know to Stay Healthy](https://health.allwomenstalk.com/things-to-know-to-stay-healthy/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Side Effects of over Sleeping ..."
-description: "Diabetes; Obesity; Headaches; Back Pain; Depression"
+title: "7 Side Effects of over Sleeping"
+description: "Sleep is good for you, yes. But did you know that too much sleep is more hurtful than helpful?"
 url: "https://health.allwomenstalk.com/7-side-effects-of-over-sleeping/"
 category: "sleep"
-last_updated: "2026-12-21"
+last_updated: "2023-10-11"
 ---
 
-# 7 Side Effects of over Sleeping ...
+# 7 Side Effects of over Sleeping
 
 Sleep is good for you, yes. But did you know that too much sleep is more hurtful than helpful? According to recent studies, many medical conditions can be linked to too much sleep. The causes of you needing so much sleep can also be a medical issue - such as depression, stress among other things. However, for now, we're going to focus on medical conditions that can be cause by sleeping too much.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [lostinacrowd](https://goo.gl/Kr0ehT)
 
 ## Related Posts
 
-- [How to Prevent a Nightmare from Happening ...](https://allwomenstalk.com/how-to-prevent-a-nightmare-from-happening-2/)
-- [Sleep Apnea ...](https://allwomenstalk.com/sleep-apnea/)
-- [How Sleep Apnea Can Hurt a Relationship.](https://allwomenstalk.com/how-sleep-apnea-can-hurt-a-relationship/)
-- [7 Tips on Dealing with Recurring Nightmares ...](https://health.allwomenstalk.com/tips-on-dealing-with-recurring-nightmares/)
+- [7 Tips on Dealing with Recurring Nightmares](https://health.allwomenstalk.com/tips-on-dealing-with-recurring-nightmares/)
+- [9 Tips to Avoid Fatigue in the Afternoon](https://health.allwomenstalk.com/tips-to-avoid-fatigue-in-the-afternoon/)
 - [gf bf sleeping pic](https://allwomenstalk.com/you-may-sleep-better/)
 - [nose cones for snoring](https://love.allwomenstalk.com/ways-to-help-your-guy-stop-snoring/)
-- [ADHD and Sleep ...](https://allwomenstalk.com/3-14/)
-- [9 Tips to Avoid Fatigue in the Afternoon ...](https://health.allwomenstalk.com/tips-to-avoid-fatigue-in-the-afternoon/)
-- [couple goals sleep](https://allwomenstalk.com/quick-tip-allot-ample-sleep-time/)
+- [Sleep Apnea](https://allwomenstalk.com/sleep-apnea/)
+- [How to Prevent a Nightmare from Happening](https://allwomenstalk.com/how-to-prevent-a-nightmare-from-happening-2/)
 - [nap time for adults](https://allwomenstalk.com/why-dont-adults-have-nap-time-2/)
-- [7 Foods to Avoid for a Good Night's Sleep ...](https://allwomenstalk.com/7-foods-to-avoid-for-a-good-nights-sleep/)
-- [7 Signs You Have Sleeping Problems ...](https://allwomenstalk.com/7-signs-you-have-sleeping-problems/)
+- [ADHD and Sleep](https://allwomenstalk.com/3-14/)
+- [How Sleep Apnea Can Hurt a Relationship.](https://allwomenstalk.com/how-sleep-apnea-can-hurt-a-relationship/)
+- [couple goals sleep](https://allwomenstalk.com/quick-tip-allot-ample-sleep-time/)
+- [7 Foods to Avoid for a Good Night's Sleep](https://allwomenstalk.com/7-foods-to-avoid-for-a-good-nights-sleep/)
+- [7 Signs You Have Sleeping Problems](https://allwomenstalk.com/7-signs-you-have-sleeping-problems/)
 
 ## Site Information
 

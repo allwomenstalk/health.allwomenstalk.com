@@ -1,12 +1,12 @@
 ---
-title: "7 Ways Naps Prevent Obesity and Depression ..."
-description: "Less Cortisol; Eating Regulation; Less Sugar; Chronic Illness; Better Focus"
+title: "7 Ways Naps Prevent Obesity and Depression"
+description: "What if I told you that there are certain ways naps prevent obesity, and even depression?"
 url: "https://health.allwomenstalk.com/ways-naps-prevent-obesity-and-depression/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways Naps Prevent Obesity and Depression ...
+# 7 Ways Naps Prevent Obesity and Depression
 
 What if I told you that there are certain ways naps prevent obesity, and even depression? Would you be more inclined to curl up on the couch for 30 minutes in the afternoon when you’re tired? Napping is actually a healthy practice that’s enjoyed daily in other parts of the world, but for many Americans, it can make us feel guilty in our driven, go, go, go lifestyle. We live in a culture that tells us rest can make us lazy, and that if we’re not doing something, we’re not being productive. Living through this high stress mentality on a daily basis can actually contribute to less productivity and obesity. So, if you’re tired and need a nap, take one! There are actually ways naps prevent obesity and depression, which make them a gift, not gluttony, if you ask me!
 
@@ -42,18 +42,18 @@ Obesity and depression are two of the most common issues people across America d
 
 ## Related Posts
 
-- [7 Simple Tips on How to Make Your Morning Routine ...](https://lifestyle.allwomenstalk.com/simple-tips-on-how-to-make-your-morning-routine-faster-and-smoother/)
+- [8 Ways to Streamline Your Mornings](https://lifestyle.allwomenstalk.com/ways-to-streamline-your-mornings/)
+- [7 Ways to Cope with Sleep Debt That Work Wonders](https://health.allwomenstalk.com/ways-to-cope-with-sleep-debt-that-work-wonders/)
+- [7 Things That Affect Your Sleeping to Stop Doing Right Now](https://sleep.allwomenstalk.com/things-that-affect-your-sleeping-to-stop-doing-right-now/)
+- [7 Simple Tips on How to Make Your Morning Routine Faster and Smoother](https://lifestyle.allwomenstalk.com/simple-tips-on-how-to-make-your-morning-routine-faster-and-smoother/)
 - [gatorade before running](https://running.allwomenstalk.com/smart-ways-to-fuel-the-night-before-your-race/)
-- [7 Bedtime Distractions That May Cause Lack of Slee...](https://sleep.allwomenstalk.com/bedtime-distractions-that-may-cause-lack-of-sleep/)
-- [7 Ways to Cope with Sleep Debt That Work Wonders ....](https://health.allwomenstalk.com/ways-to-cope-with-sleep-debt-that-work-wonders/)
-- [9 Tips to Lighten up Your Morning Routine ...](https://diy.allwomenstalk.com/tips-to-lighten-up-your-morning-routine/)
+- [9 Tips to Lighten up Your Morning Routine](https://diy.allwomenstalk.com/tips-to-lighten-up-your-morning-routine/)
+- [7 Simple Steps to Deal with Insomnia](https://health.allwomenstalk.com/simple-steps-to-deal-with-insomnia/)
 - [what to do when baby refuses nap](https://parenting.allwomenstalk.com/things-to-try-when-your-baby-wont-nap/)
-- [7 Simple Steps to Deal with Insomnia ...](https://health.allwomenstalk.com/simple-steps-to-deal-with-insomnia/)
-- [8 Ways to Streamline Your Mornings ...](https://lifestyle.allwomenstalk.com/ways-to-streamline-your-mornings/)
-- [7 Ways to Become an Early Riser if You Are a Night...](https://health.allwomenstalk.com/ways-to-become-an-early-riser-if-you-are-a-night-owl/)
-- [7 Things That Affect Your Sleeping to Stop Doing R...](https://sleep.allwomenstalk.com/things-that-affect-your-sleeping-to-stop-doing-right-now/)
-- [7 Ways to Stop Snacking ...](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
-- [9 Tips to Avoid Fatigue in the Afternoon ...](https://health.allwomenstalk.com/tips-to-avoid-fatigue-in-the-afternoon/)
+- [7 Ways to Become an Early Riser if You Are a Night Owl](https://health.allwomenstalk.com/ways-to-become-an-early-riser-if-you-are-a-night-owl/)
+- [7 Bedtime Distractions That May Cause Lack of Sleep](https://sleep.allwomenstalk.com/bedtime-distractions-that-may-cause-lack-of-sleep/)
+- [7 Ways to Stop Snacking](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
+- [9 Tips to Avoid Fatigue in the Afternoon](https://health.allwomenstalk.com/tips-to-avoid-fatigue-in-the-afternoon/)
 
 ## Site Information
 

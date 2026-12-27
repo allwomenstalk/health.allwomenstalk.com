@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Lay off Alcohol for Good ..."
-description: "Liver Love; Weight Gain; Costs; Bad Skin; Headaches"
+title: "7 Reasons to Lay off Alcohol for Good"
+description: "You might eat right, exercise, and be a non-smoker, but if you drink at all, you need to consider some reasons to lay off alcohol for good."
 url: "https://health.allwomenstalk.com/reasons-to-lay-off-alcohol-for-good/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons to Lay off Alcohol for Good ...
+# 7 Reasons to Lay off Alcohol for Good
 
 You might eat right, exercise, and be a non-smoker, but if you drink at all, you need to consider some reasons to lay off alcohol for good. Sure, one or two won’t kill you, but there are too many consequences of drinking alcohol that can interfere with a healthy lifestyle. I know we hear that wine is often good for us. In my opinion, wouldn’t it be better to skip the alcohol part and just eat grapes and other fruits high in resveratrol instead? I’m not trying to bash anyone out there who loves wine, but you might want to consider a few reasons to lay off alcohol to really take your health to the next level. You do only live once, but I’m willing to bet life without alcohol might be better than you can imagine.
 
@@ -42,18 +42,18 @@ I understand that people from all cultures have drunk for years. Many ancient tr
 
 ## Related Posts
 
-- [why you shouldn't go through your partner's phone](https://love.allwomenstalk.com/reasons-why-you-shouldnt-snoop-on-your-partner/)
 - [reasons to borrow money from friends](https://money.allwomenstalk.com/reasons-why-you-shouldnt-loan-money-to-a-friend/)
+- [why you shouldn't go through your partner's phone](https://love.allwomenstalk.com/reasons-why-you-shouldnt-snoop-on-your-partner/)
+- [did the kosa bill pass 2023](https://parenting.allwomenstalk.com/reasons-kid-shouldnt-date-until-theyre-16/)
+- [marrying your best friend quote](https://love.allwomenstalk.com/reasons-why-the-person-you-marry-should-be-your-best-friend/)
+- [leap essay](https://inspiration.allwomenstalk.com/reasons-to-look-before-you-leap/)
 - [dreading turning 30](https://lifestyle.allwomenstalk.com/inarguable-reasons-to-stop-dreading-your-30s/)
 - [trying to keep up with the joneses](https://inspiration.allwomenstalk.com/reasons-you-should-not-try-to-keep-up-with-the-joneses/)
-- [friends to dating](https://love.allwomenstalk.com/reasons-to-be-friends-before-you-start-dating/)
-- [did the kosa bill pass 2023](https://parenting.allwomenstalk.com/reasons-kid-shouldnt-date-until-theyre-16/)
-- [what to do after college](https://teen.allwomenstalk.com/reasons-its-ok-to-not-know-what-you-want-to-do-after-college/)
 - [offer your heart](https://love.allwomenstalk.com/reasons-why-you-should-not-give-your-heart-away/)
-- [leap essay](https://inspiration.allwomenstalk.com/reasons-to-look-before-you-leap/)
-- [marrying your best friend quote](https://love.allwomenstalk.com/reasons-why-the-person-you-marry-should-be-your-best-friend/)
-- [7 Reasons Why a Glass of Wine is Good for You ...](https://health.allwomenstalk.com/7-reasons-why-a-glass-of-wine-is-good-for-you/)
-- [10 Reasons to Cut down on Alcohol Now ...](https://allwomenstalk.com/10-reasons-to-cut-down-on-alcohol-now/)
+- [what to do after college](https://teen.allwomenstalk.com/reasons-its-ok-to-not-know-what-you-want-to-do-after-college/)
+- [friends to dating](https://love.allwomenstalk.com/reasons-to-be-friends-before-you-start-dating/)
+- [7 Reasons Why a Glass of Wine is Good for You](https://health.allwomenstalk.com/7-reasons-why-a-glass-of-wine-is-good-for-you/)
+- [10 Reasons to Cut down on Alcohol Now](https://allwomenstalk.com/10-reasons-to-cut-down-on-alcohol-now/)
 
 ## Site Information
 

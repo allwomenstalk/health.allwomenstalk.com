@@ -1,12 +1,12 @@
 ---
-title: "Watch out Ladies! Diseases You Can Get Just by Kissing ..."
-description: "The Common Cold is a Possibility; Mono Can Be Passed through Kissing; You Can Get Gum Disease; The Herpes Virus is a Danger"
+title: "Watch out Ladies! Diseases You Can Get Just by Kissing"
+description: "Of course you’re being careful not to get sexually transmitted diseases, but some illnesses can be spread just by kissing."
 url: "https://health.allwomenstalk.com/watch-out-ladies-diseases-you-can-get-just-by-kissing/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-08"
 ---
 
-# Watch out Ladies! Diseases You Can Get Just by Kissing ...
+# Watch out Ladies! Diseases You Can Get Just by Kissing
 
 Of course you’re being careful not to get sexually transmitted diseases, but some illnesses can be spread just by kissing. Anytime you get close enough to someone to share bodily fluids, you should be questioning that person’s history. If someone you want to kiss is clearly sick, you need to hold off on the intimacy until that person feels better. Here are some illnesses you can come down with if you kiss someone who has it.
 
@@ -42,18 +42,18 @@ Are you surprised to see what can happen when you kiss someone who is sick?
 
 ## Related Posts
 
-- [Heat Danger and Other Horrible Mistakes We're Maki...](https://parenting.allwomenstalk.com/heat-danger-and-other-horrible-mistakes-were-making/)
-- [Unexpected Breast Cancer Symptoms to Watch out for...](https://health.allwomenstalk.com/viral-photo-reveals-a-breast-cancer-symptom-you-might-not-know/)
-- [The Wonders of Magnesium Every Woman Should Know a...](https://health.allwomenstalk.com/the-wonders-of-magnesium-every-women-should-know-about/)
-- [Common Hygiene Mistakes 🚽 🚿 You Might Not Know �...](https://health.allwomenstalk.com/common-hygiene-mistakes-you-might-not-know-youre-making/)
-- [21 Things Everyone in the 20s Should Know about Th...](https://health.allwomenstalk.com/things-everyone-in-their-20s-should-know-about-their-health/)
-- [Important Need to Know Facts for Women Starting th...](https://diet.allwomenstalk.com/important-need-to-know-facts-for-women-starting-the-alkaline-diet/)
-- [7 Reasons Your Period is Acting Crazy ...](https://health.allwomenstalk.com/reasons-your-period-is-acting-crazy/)
-- [Top Things All Women Need to Know 🤔 about Vaginal...](https://health.allwomenstalk.com/every-woman-should-know-about-this-about-her-vaginal-health/)
-- [Life-Saving UTI Treatment and Prevention That You ...](https://health.allwomenstalk.com/pesky-urinary-tract-infections-prevention-and-treatment-all-girls-should-definitely-know/)
-- [These Office Habits Are Making You Unhealthy ...](https://lifestyle.allwomenstalk.com/these-office-habits-are-making-you-unhealthy/)
-- [Relationship Roadblocks: Stumbling on an STD ...](https://allwomenstalk.com/relationship-roadblocks-stumbling-on-an-std/)
-- [11 Seemingly Innocent but Dangerous Crushes That C...](https://love.allwomenstalk.com/seemingly-innocent-but-dangerous-crushes-that-could-cause-trouble/)
+- [These Office Habits Are Making You Unhealthy](https://lifestyle.allwomenstalk.com/these-office-habits-are-making-you-unhealthy/)
+- [Top Things All Women Need to Know 🤔 about Vaginal Health 🤒](https://health.allwomenstalk.com/every-woman-should-know-about-this-about-her-vaginal-health/)
+- [7 Reasons Your Period is Acting Crazy](https://health.allwomenstalk.com/reasons-your-period-is-acting-crazy/)
+- [21 Things Everyone in the 20s Should Know about Their Health](https://health.allwomenstalk.com/things-everyone-in-their-20s-should-know-about-their-health/)
+- [Unexpected Breast Cancer Symptoms to Watch out for](https://health.allwomenstalk.com/viral-photo-reveals-a-breast-cancer-symptom-you-might-not-know/)
+- [Heat Danger and Other Horrible Mistakes We're Making🚼](https://parenting.allwomenstalk.com/heat-danger-and-other-horrible-mistakes-were-making/)
+- [Life-Saving UTI Treatment and Prevention That You Should Know about](https://health.allwomenstalk.com/pesky-urinary-tract-infections-prevention-and-treatment-all-girls-should-definitely-know/)
+- [Important Need to Know Facts for Women Starting the Alkaline Diet⏳](https://diet.allwomenstalk.com/important-need-to-know-facts-for-women-starting-the-alkaline-diet/)
+- [Common Hygiene Mistakes 🚽 🚿 You Might Not Know 🤔 You're Making](https://health.allwomenstalk.com/common-hygiene-mistakes-you-might-not-know-youre-making/)
+- [The Wonders of Magnesium Every Woman Should Know about](https://health.allwomenstalk.com/the-wonders-of-magnesium-every-women-should-know-about/)
+- [Relationship Roadblocks: Stumbling on an STD](https://allwomenstalk.com/relationship-roadblocks-stumbling-on-an-std/)
+- [11 Seemingly Innocent but Dangerous Crushes That Could Cause Trouble](https://love.allwomenstalk.com/seemingly-innocent-but-dangerous-crushes-that-could-cause-trouble/)
 
 ## Site Information
 

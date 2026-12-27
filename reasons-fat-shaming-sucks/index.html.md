@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Fat Shaming Sucks ..."
-description: "It’s Divisive; It Doesn’t Work; It’s Cruel; It’s Bullying; It Sets a Terrible Example"
+title: "7 Reasons Fat Shaming Sucks"
+description: "Someone’s finally put a word on what we, as a society, and in particular, as women, do to each other in terms of weight – when we single someone out and…"
 url: "https://health.allwomenstalk.com/reasons-fat-shaming-sucks/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2014-01-18"
 ---
 
-# 7 Reasons Fat Shaming Sucks ...
+# 7 Reasons Fat Shaming Sucks
 
 Someone’s finally put a word on what we, as a society, and in particular, as women, do to each other in terms of weight – when we single someone out and make loathsome, hateful comments on their weight, some subtle, and others terribly, heartlessly obvious – it’s called fat shaming, and it sucks. There are so, so many reasons why fat shaming needs to stop, among them that I’m tired of young women being thought of as catty. And while I’m sure you know some of the reasons, maybe a few will be new. Not that you’d ever do it, right? Of course not! Here are just seven small reasons why fat shaming sucks, and why we women need to stop it, yesterday.
 
@@ -42,18 +42,18 @@ I'm sure you already knew most of these reasons we need to stop fat shaming, but
 
 ## Related Posts
 
-- [7 Unfair Myths about Being Fit ...](https://fitness.allwomenstalk.com/unfair-myths-about-being-fit/)
-- [7 Reasons There Are No Fast Weight Loss Solutions ...](https://weightloss.allwomenstalk.com/reasons-there-are-no-fast-weight-loss-solutions/)
-- [7 Reasons Why Your Diet is Making You Tired ...](https://diet.allwomenstalk.com/reasons-why-your-diet-is-making-you-tired/)
-- [7 Reasons to Eat when Your Eating Disorder Tells Y...](https://health.allwomenstalk.com/reasons-to-eat-when-your-eating-disorder-tells-you-not-to/)
-- [7 Things You Need to Know about Juice Fasts ...](https://diet.allwomenstalk.com/things-you-need-to-know-about-juice-fasts/)
-- [9 Common Myths about Being Vegan ...](https://food.allwomenstalk.com/common-myths-about-being-vegan/)
-- [7 Causes of Poor Digestion You Shouldn't Ignore .....](https://vityle.com/causes-of-poor-digestion-you-shouldnt-ignore/)
-- [7 Reasons Why People Gain Weight in a Committed Re...](https://diet.allwomenstalk.com/reasons-why-people-gain-weight-in-a-committed-relationship-and-how-to-battle-it/)
-- [7 Reasons It's More than Calories in versus Calori...](https://weightloss.allwomenstalk.com/reasons-its-more-than-calories-in-versus-calories-out/)
-- [7 Cooking Mistakes to Avoid While Dieting ...](https://diet.allwomenstalk.com/cooking-mistakes-to-avoid-while-dieting/)
-- [7 Reasons You Might Be Struggling to Lose Weight ....](https://weightloss.allwomenstalk.com/7-reasons-you-might-be-struggling-to-lose-weight/)
-- [7 Reasons Not to Diet ...](https://diet.allwomenstalk.com/7-reasons-not-to-diet/)
+- [7 Reasons There Are No Fast Weight Loss Solutions](https://weightloss.allwomenstalk.com/reasons-there-are-no-fast-weight-loss-solutions/)
+- [7 Reasons It's More than Calories in versus Calories out](https://weightloss.allwomenstalk.com/reasons-its-more-than-calories-in-versus-calories-out/)
+- [7 Unfair Myths about Being Fit](https://fitness.allwomenstalk.com/unfair-myths-about-being-fit/)
+- [9 Common Myths about Being Vegan](https://food.allwomenstalk.com/common-myths-about-being-vegan/)
+- [7 Reasons Why People Gain Weight in a Committed Relationship and How to Battle It](https://diet.allwomenstalk.com/reasons-why-people-gain-weight-in-a-committed-relationship-and-how-to-battle-it/)
+- [7 Reasons to Eat when Your Eating Disorder Tells You Not to](https://health.allwomenstalk.com/reasons-to-eat-when-your-eating-disorder-tells-you-not-to/)
+- [7 Causes of Poor Digestion You Shouldn't Ignore](https://vityle.com/causes-of-poor-digestion-you-shouldnt-ignore/)
+- [7 Things You Need to Know about Juice Fasts](https://diet.allwomenstalk.com/things-you-need-to-know-about-juice-fasts/)
+- [7 Cooking Mistakes to Avoid While Dieting](https://diet.allwomenstalk.com/cooking-mistakes-to-avoid-while-dieting/)
+- [7 Reasons Why Your Diet is Making You Tired](https://diet.allwomenstalk.com/reasons-why-your-diet-is-making-you-tired/)
+- [7 Reasons You Might Be Struggling to Lose Weight](https://weightloss.allwomenstalk.com/7-reasons-you-might-be-struggling-to-lose-weight/)
+- [7 Reasons Not to Diet](https://diet.allwomenstalk.com/7-reasons-not-to-diet/)
 
 ## Site Information
 

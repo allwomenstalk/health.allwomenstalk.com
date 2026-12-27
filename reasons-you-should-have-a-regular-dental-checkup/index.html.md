@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You Should Have a Regular Dental Checkup ..."
-description: "Catch Problems Early; Get Advice; Improved Treatment; General Health; Cleaning"
+title: "7 Reasons You Should Have a Regular Dental Checkup"
+description: "Do you get a regular dental checkup? You only get one set of teeth, so it's important to look after them well."
 url: "https://health.allwomenstalk.com/reasons-you-should-have-a-regular-dental-checkup/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons You Should Have a Regular Dental Checkup ...
+# 7 Reasons You Should Have a Regular Dental Checkup
 
 Do you get a regular dental checkup? You only get one set of teeth, so it's important to look after them well. Dentists recommend having a checkup every 6-12 months, which is something that many of us fail to do. Here are some reasons why getting a regular dental checkup is important …
 
@@ -42,18 +42,18 @@ Dentistry has improved so much in the last couple of decades (it was not fun whe
 
 ## Related Posts
 
-- [7 Things to Remember if You're Prescribed Antibiot...](https://health.allwomenstalk.com/things-to-remember-if-youre-prescribed-antibiotics/)
-- [Common Pregnancy Skin Conditions You Might Experie...](https://skincare.allwomenstalk.com/pregnancy-skin-conditions-you-might-have-to-deal-with/)
-- [7 Things You Should Know about Body Dysmorphia ...](https://mindfulness.allwomenstalk.com/things-you-should-know-about-body-dysmorphia/)
-- [9 Things You Should Know about Colds and Flu ...](https://health.allwomenstalk.com/things-you-should-know-about-colds-and-flu/)
-- [7 Side Effects of Stress to Look out for ...](https://health.allwomenstalk.com/side-effects-of-stress-to-look-out-for/)
-- [10 Things You Should Know about Depression ...](https://mindfulness.allwomenstalk.com/things-you-should-know-about-depression/)
-- [Be Wary of These Items if You Have a Nickel Allerg...](https://health.allwomenstalk.com/items-to-be-wary-of-if-you-have-a-nickel-allergy/)
-- [10 Health Facts Discovered in 2014 ...](https://health.allwomenstalk.com/health-facts-discovered-in/)
+- [7 Things to Remember if You're Prescribed Antibiotics](https://health.allwomenstalk.com/things-to-remember-if-youre-prescribed-antibiotics/)
+- [7 Things You Should Know about Body Dysmorphia](https://mindfulness.allwomenstalk.com/things-you-should-know-about-body-dysmorphia/)
+- [Be Wary of These Items if You Have a Nickel Allergy](https://health.allwomenstalk.com/items-to-be-wary-of-if-you-have-a-nickel-allergy/)
+- [10 Things You Should Know about Depression](https://mindfulness.allwomenstalk.com/things-you-should-know-about-depression/)
+- [7 Things to Worry about More than Ebola](https://health.allwomenstalk.com/things-to-worry-about-more-than-ebola/)
+- [7 Side Effects of Stress to Look out for](https://health.allwomenstalk.com/side-effects-of-stress-to-look-out-for/)
+- [10 Health Facts Discovered in 2014](https://health.allwomenstalk.com/health-facts-discovered-in/)
+- [Common Pregnancy Skin Conditions You Might Experience](https://skincare.allwomenstalk.com/pregnancy-skin-conditions-you-might-have-to-deal-with/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/common-causes-of-stomach-pain/)
-- [7 Things to Worry about More than Ebola ...](https://health.allwomenstalk.com/things-to-worry-about-more-than-ebola/)
-- [7 Reasons Why You Must Floss ...](https://health.allwomenstalk.com/7-reasons-why-you-must-floss/)
-- [9 Reasons to Go to the Dentist ...](https://health.allwomenstalk.com/9-reasons-to-go-to-the-dentist/)
+- [9 Things You Should Know about Colds and Flu](https://health.allwomenstalk.com/things-you-should-know-about-colds-and-flu/)
+- [7 Reasons Why You Must Floss](https://health.allwomenstalk.com/7-reasons-why-you-must-floss/)
+- [9 Reasons to Go to the Dentist](https://health.allwomenstalk.com/9-reasons-to-go-to-the-dentist/)
 
 ## Site Information
 

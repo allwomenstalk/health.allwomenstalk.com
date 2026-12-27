@@ -1,12 +1,12 @@
 ---
-title: "7 Bizarre Things That Affect Life Expectancy ..."
-description: "Jetting off…; Giving up Work…; Colleague Conflict…; GSOH…; Sleeping…"
+title: "7 Bizarre Things That Affect Life Expectancy"
+description: "Okay, so we all know the main things that affect life expectancy, right?"
 url: "https://health.allwomenstalk.com/bizarre-things-that-affect-life-expectancy/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Bizarre Things That Affect Life Expectancy ...
+# 7 Bizarre Things That Affect Life Expectancy
 
 Okay, so we all know the main things that affect life expectancy, right? Habits such as smoking and being overweight are well documented in their effects on how long we live, and various conditions play their part, too – but did you know that there is a whole range of hidden things that have been proven to affect vitality? Here’s some of the most shocking thing that affect life expectancy…
 
@@ -42,18 +42,18 @@ How many of these things that affect life expectancy did you know?! It seems cra
 
 ## Related Posts
 
-- [7 Lies You Shouldn't Tell Your Doctor ...](https://health.allwomenstalk.com/lies-you-shouldnt-tell-your-doctor/)
-- [7 Things You Should Know about Bipolar Disorder .....](https://health.allwomenstalk.com/things-you-should-know-about-bipolar-disorder/)
-- [20 Things to Know about Breasts ...](https://health.allwomenstalk.com/things-to-know-about-breasts/)
-- [7 Hazards of Secondhand Smoke ...](https://health.allwomenstalk.com/hazards-of-secondhand-smoke/)
-- [7 Supplements Most Women Should Consider Taking .....](https://health.allwomenstalk.com/supplements-most-women-should-consider-taking/)
-- [7 Common Misconceptions about Female Contraception...](https://health.allwomenstalk.com/common-misconceptions-about-female-contraception/)
+- [7 Bizarre Health Fads to Ignore](https://health.allwomenstalk.com/bizarre-health-fads-to-ignore/)
+- [7 Health Facts All Women Should Know](https://health.allwomenstalk.com/health-facts-all-women-should-know/)
+- [7 Things You Should Know about Bipolar Disorder](https://health.allwomenstalk.com/things-you-should-know-about-bipolar-disorder/)
+- [20 Things to Know about Breasts](https://health.allwomenstalk.com/things-to-know-about-breasts/)
 - [doctor who peri bikini](https://health.allwomenstalk.com/important-things-your-urine-can-tell-you/)
-- [7 Health Facts All Women Should Know ...](https://health.allwomenstalk.com/health-facts-all-women-should-know/)
-- [7 Bizarre Health Fads to Ignore ...](https://health.allwomenstalk.com/bizarre-health-fads-to-ignore/)
-- [10 Facts You Should Know about Your Heart ...](https://health.allwomenstalk.com/facts-about-your-heart/)
-- [7 Horrible Diseases ...](https://health.allwomenstalk.com/7-horrible-diseases/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [7 Supplements Most Women Should Consider Taking](https://health.allwomenstalk.com/supplements-most-women-should-consider-taking/)
+- [7 Hazards of Secondhand Smoke](https://health.allwomenstalk.com/hazards-of-secondhand-smoke/)
+- [7 Lies You Shouldn't Tell Your Doctor](https://health.allwomenstalk.com/lies-you-shouldnt-tell-your-doctor/)
+- [7 Common Misconceptions about Female Contraception](https://health.allwomenstalk.com/common-misconceptions-about-female-contraception/)
+- [10 Facts You Should Know about Your Heart](https://health.allwomenstalk.com/facts-about-your-heart/)
+- [7 Horrible Diseases](https://health.allwomenstalk.com/7-horrible-diseases/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
 
 ## Site Information
 

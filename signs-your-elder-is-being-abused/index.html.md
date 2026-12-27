@@ -1,12 +1,12 @@
 ---
-title: "7 Signs Your Elder is Being Abused ..."
-description: "Injuries; Hygiene; Medical Neglect; Relationship with Caregiver; Personality Changes"
+title: "7 Signs Your Elder is Being Abused"
+description: "Why should you worry about signs your elder is being abused?"
 url: "https://health.allwomenstalk.com/signs-your-elder-is-being-abused/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Signs Your Elder is Being Abused ...
+# 7 Signs Your Elder is Being Abused
 
 Why should you worry about signs your elder is being abused? When you have to put an elderly parent/dependant into residential care, it’s traumatic enough and you hope that you have done everything you can to pick an excellent facility where they will be cared for and be happy. Sadly, some of these places are staffed by people who prey on the fragility and vulnerability of the residents in their care. Worse still, the reported number of cases of abuse of the elderly in care homes is increasing. These are signs your elder is being abused to look out for. And please remember, it isn’t just elders in residential care; it applies equally to those who receive at-home care, and not just your relatives, but neighbors too.
 
@@ -48,18 +48,18 @@ _aoa.gov_
 
 ## Related Posts
 
-- [7 Signs You Are Not Ready to Be an Entrepreneur .....](https://money.allwomenstalk.com/signs-you-are-not-ready-to-be-an-entrepreneur/)
-- [7 Signs You May Have Developed Food Fads ...](https://food.allwomenstalk.com/signs-you-may-have-developed-food-fads/)
-- [7 Signs You May Be Developing a Shopping Addiction...](https://money.allwomenstalk.com/signs-you-may-be-developing-a-shopping-addiction/)
-- [7 Surefire Signs That You're Spending Too Much ...](https://money.allwomenstalk.com/surefire-signs-that-youre-spending-too-much/)
+- [7 Signs You May Have Developed Food Fads](https://food.allwomenstalk.com/signs-you-may-have-developed-food-fads/)
+- [7 Surefire Signs That You're Spending Too Much](https://money.allwomenstalk.com/surefire-signs-that-youre-spending-too-much/)
+- [9 Signs Your Elder May Be Suffering Financial Abuse](https://money.allwomenstalk.com/signs-your-elder-may-be-suffering-financial-abuse/)
+- [7 Signs You Are Not Ready to Be an Entrepreneur](https://money.allwomenstalk.com/signs-you-are-not-ready-to-be-an-entrepreneur/)
 - [too much cologne gif](https://travel.allwomenstalk.com/signs-you-just-havent-got-travel-down-to-a-fine-art-yet/)
-- [9 Signs Your Elder May Be Suffering Financial Abus...](https://money.allwomenstalk.com/signs-your-elder-may-be-suffering-financial-abuse/)
-- [7 Signs You May Be Experiencing Imposter Syndrome ...](https://health.allwomenstalk.com/signs-you-may-be-experiencing-imposter-syndrome/)
-- [fear of abandonment signs](https://health.allwomenstalk.com/signs-that-you-fear-abandonment/)
 - [multi-skilled freelancers](https://money.allwomenstalk.com/warning-signs-freelancing-is-not-for-you/)
-- [11 Signs of Bipolar Disorder All Parents Should Kn...](https://parenting.allwomenstalk.com/signs-of-bipolar-disorder-all-parents-should-know/)
-- [7 Signs of Child Molestation ...](https://parenting.allwomenstalk.com/7-signs-of-child-molestation/)
-- [7 Red Alert Signs That Your Child is Aggressive .....](https://parenting.allwomenstalk.com/7-red-alert-signs-that-your-child-is-aggressive/)
+- [7 Signs You May Be Experiencing Imposter Syndrome](https://health.allwomenstalk.com/signs-you-may-be-experiencing-imposter-syndrome/)
+- [fear of abandonment signs](https://health.allwomenstalk.com/signs-that-you-fear-abandonment/)
+- [11 Signs of Bipolar Disorder All Parents Should Know](https://parenting.allwomenstalk.com/signs-of-bipolar-disorder-all-parents-should-know/)
+- [7 Signs You May Be Developing a Shopping Addiction](https://money.allwomenstalk.com/signs-you-may-be-developing-a-shopping-addiction/)
+- [7 Signs of Child Molestation](https://parenting.allwomenstalk.com/7-signs-of-child-molestation/)
+- [7 Red Alert Signs That Your Child is Aggressive](https://parenting.allwomenstalk.com/7-red-alert-signs-that-your-child-is-aggressive/)
 
 ## Site Information
 

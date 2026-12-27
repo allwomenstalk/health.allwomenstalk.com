@@ -1,12 +1,12 @@
 ---
-title: "Helpful Hints for Lending a Hand to a Friend in Hospital ..."
-description: "Look after Their Pets; Bring Them Food; Stagger Visits; Books; Help with Children"
+title: "Helpful Hints for Lending a Hand to a Friend in Hospital"
+description: "If you have a friend in hospital, you'll probably think about visiting them."
 url: "https://health.allwomenstalk.com/hints-for-helping-out-a-friend-in-hospital/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Helpful Hints for Lending a Hand to a Friend in Hospital ...
+# Helpful Hints for Lending a Hand to a Friend in Hospital
 
 If you have a friend in hospital, you'll probably think about visiting them. Being in hospital isn't fun, and since they'll probably get very bored, they'll undoubtedly appreciate a visit to cheer them up. But there are lots of other ways you can help out your laid-up friend. Here are some ways to help out a friend in hospital …
 
@@ -42,18 +42,18 @@ Being in hospital can be emotionally quite taxing, so anything that you can do t
 
 ## Related Posts
 
+- [7 Helpful Tips on How to Motivate a Team](https://inspiration.allwomenstalk.com/helpful-tips-on-how-to-motivate-a-team/)
+- [7 Race Tips to Get You Ready for the New York City Marathon](https://running.allwomenstalk.com/race-tips-to-get-you-ready-for-the-new-york-city-marathon/)
+- [7 Fall Running Tips to Help You do Your Best](https://running.allwomenstalk.com/fall-running-tips-to-help-you-run-your-best/)
 - [color run tips](https://running.allwomenstalk.com/useful-tips-for-color-runs/)
-- [The Simplest, Most Effective Rules of Expert Negot...](https://money.allwomenstalk.com/simple-rules-of-expert-negotiation/)
-- [7 Fall Running Tips to Help You do Your Best ...](https://running.allwomenstalk.com/fall-running-tips-to-help-you-run-your-best/)
-- [stay flexible](https://fitness.allwomenstalk.com/tips-to-help-you-stay-flexible/)
-- [7 Race Tips to Get You Ready for the New York City...](https://running.allwomenstalk.com/race-tips-to-get-you-ready-for-the-new-york-city-marathon/)
-- [7 Ways to Improve Your Speed Reading Skills ...](https://books.allwomenstalk.com/ways-to-improve-your-speed-reading-skills/)
-- [The Most Attention Grabbing Ways to Begin an Essay...](https://teen.allwomenstalk.com/attention-grabbing-ways-to-begin-an-essay/)
+- [7 Ways to Improve Your Speed Reading Skills](https://books.allwomenstalk.com/ways-to-improve-your-speed-reading-skills/)
 - [running in the rain](https://running.allwomenstalk.com/tips-for-running-in-the-rain/)
-- [7 Helpful Tips on How to Motivate a Team ...](https://inspiration.allwomenstalk.com/helpful-tips-on-how-to-motivate-a-team/)
 - [study group tips](https://teen.allwomenstalk.com/tips-for-successful-study-groups/)
-- [8 Tips for Encouraging a Friend ...](https://lifestyle.allwomenstalk.com/tips-for-encouraging-a-friend/)
-- [7 Ways to Help Someone with an Addiction ...](https://allwomenstalk.com/7-ways-to-help-someone-with-an-addiction/)
+- [The Most Attention Grabbing Ways to Begin an Essay](https://teen.allwomenstalk.com/attention-grabbing-ways-to-begin-an-essay/)
+- [The Simplest, Most Effective Rules of Expert Negotiation](https://money.allwomenstalk.com/simple-rules-of-expert-negotiation/)
+- [stay flexible](https://fitness.allwomenstalk.com/tips-to-help-you-stay-flexible/)
+- [8 Tips for Encouraging a Friend](https://lifestyle.allwomenstalk.com/tips-for-encouraging-a-friend/)
+- [7 Ways to Help Someone with an Addiction](https://allwomenstalk.com/7-ways-to-help-someone-with-an-addiction/)
 
 ## Site Information
 

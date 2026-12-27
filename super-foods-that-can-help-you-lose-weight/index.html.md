@@ -1,12 +1,12 @@
 ---
-title: "9 Super Foods That Can Help You Lose Weight ..."
-description: "Kalelettes; Black Sapote; Sweet Potato; Brussel Sprouts; Pumpkin"
+title: "9 Super Foods That Can Help You Lose Weight"
+description: "I've always heard that losing weight is 10% exercise and 90% eating right. If that's the case, these super foods are a must-have:"
 url: "https://health.allwomenstalk.com/super-foods-that-can-help-you-lose-weight/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Super Foods That Can Help You Lose Weight ...
+# 9 Super Foods That Can Help You Lose Weight
 
 I've always heard that losing weight is 10% exercise and 90% eating right. If that's the case, these [super foods](https://food.allwomenstalk.com/superfoods-you-should-be-eating-more-of/) are a must-have:
 
@@ -68,18 +68,18 @@ Are you a fan of any of these super foods?
 
 ## Related Posts
 
-- [10 Weight Loss Victories You Can Count without a S...](https://health.allwomenstalk.com/weight-loss-victories-you-can-count-without-a-scale/)
-- [Lose Fat Post-Workout with These Fab Foods ...](https://weightloss.allwomenstalk.com/post-workout-foods-for-fat-loss/)
-- [7 Ways to Deal with Weight Loss Jealousy ...](https://weightloss.allwomenstalk.com/ways-to-deal-with-weight-loss-jealousy/)
+- [Walking to Lose Weight: Everything You Need to Know](https://weightloss.allwomenstalk.com/ways-to-lose-weight-by-walking/)
+- [Lose Fat Post-Workout with These Fab Foods](https://weightloss.allwomenstalk.com/post-workout-foods-for-fat-loss/)
+- [7 Ways to Deal with Weight Loss Jealousy](https://weightloss.allwomenstalk.com/ways-to-deal-with-weight-loss-jealousy/)
+- [7 Weight Loss Tips from Dancing with the Stars Dancers](https://weightloss.allwomenstalk.com/weight-loss-tips-from-dancing-with-the-stars-dancers/)
+- [10 Weight Loss Victories You Can Count without a Scale](https://health.allwomenstalk.com/weight-loss-victories-you-can-count-without-a-scale/)
+- [Positive Thoughts to Fuel Your Weight Loss Journey](https://weightloss.allwomenstalk.com/positive-thoughts-for-your-weight-loss-journey/)
+- [7 Workouts to Target Holiday Weight Gain](https://fitness.allwomenstalk.com/workouts-to-target-holiday-weight-gain/)
+- [7 Exercises to Melt Belly Fat Fast](https://fitness.allwomenstalk.com/exercises-to-melt-belly-fat-fast/)
+- [7 Ways to Stop Obsessing over Your Weight](https://weightloss.allwomenstalk.com/ways-to-stop-obsessing-over-your-weight/)
 - [skinny waist diet](https://diet.allwomenstalk.com/food-tricks-to-get-a-skinny-waist/)
-- [7 Weight Loss Tips from Dancing with the Stars Dan...](https://weightloss.allwomenstalk.com/weight-loss-tips-from-dancing-with-the-stars-dancers/)
-- [Walking to Lose Weight: Everything You Need to Kno...](https://weightloss.allwomenstalk.com/ways-to-lose-weight-by-walking/)
-- [Positive Thoughts to Fuel Your Weight Loss Journey...](https://weightloss.allwomenstalk.com/positive-thoughts-for-your-weight-loss-journey/)
-- [7 Ways to Stop Obsessing over Your Weight ...](https://weightloss.allwomenstalk.com/ways-to-stop-obsessing-over-your-weight/)
-- [7 Workouts to Target Holiday Weight Gain ...](https://fitness.allwomenstalk.com/workouts-to-target-holiday-weight-gain/)
-- [7 Exercises to Melt Belly Fat Fast ...](https://fitness.allwomenstalk.com/exercises-to-melt-belly-fat-fast/)
-- [10 Surprising Foods That Help with Weight Loss ...](https://weightloss.allwomenstalk.com/surprising-foods-that-help-with-weight-loss/)
-- [10 Quick Healthy Ways to Lose Weight ...](https://vityle.com/quick-healthy-ways-to-lose-weight/)
+- [10 Surprising Foods That Help with Weight Loss](https://weightloss.allwomenstalk.com/surprising-foods-that-help-with-weight-loss/)
+- [10 Quick Healthy Ways to Lose Weight](https://vityle.com/quick-healthy-ways-to-lose-weight/)
 
 ## Site Information
 

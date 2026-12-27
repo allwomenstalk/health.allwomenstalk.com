@@ -1,12 +1,12 @@
 ---
-title: "7 Lies You've Been Told about Sex ..."
-description: "Sex Hurts at First; You Should Orgasm from Intercourse; You Can Avoid Pregnancy; Birth Control Makes You Gain Weight; Size Matters"
+title: "7 Lies You've Been Told about Sex"
+description: "You might think that you're well informed, but women are typically lied to about sex and what it entails."
 url: "https://health.allwomenstalk.com/lies-youve-been-told-about-sex/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2015-02-10"
 ---
 
-# 7 Lies You've Been Told about Sex ...
+# 7 Lies You've Been Told about Sex
 
 You might think that you're well informed, but women are typically lied to about sex and what it entails. For some reason, we've been taught myths that are completely false, even though they're dangerous to believe. You don't want to be misled about your body, because you deserve to know all about it. Here are a few lies you've been told about sex that you need to realize are completely false:
 
@@ -42,18 +42,18 @@ It's dangerous for women to continue to believe lies about sex. We all deserve t
 
 ## Related Posts
 
-- [Things You Should Know about Your Libido ...](https://health.allwomenstalk.com/lets-talk-about-sex-baby-things-you-should-know-about-your-libido/)
+- [7 Embarrassing Things It's Healthy for Your Boyfriend to See You do](https://love.allwomenstalk.com/embarrassing-things-its-healthy-for-your-boyfriend-to-see-you-do/)
 - [action in bed](https://love.allwomenstalk.com/no-action-in-the-bedroom-here-are-the-potential-reasons-you-are-not-having-sex/)
-- [7 Embarrassing Things It's Healthy for Your Boyfri...](https://love.allwomenstalk.com/embarrassing-things-its-healthy-for-your-boyfriend-to-see-you-do/)
-- [Don't Let Sex Get Stale - 7 Sizzling Secrets for C...](https://love.allwomenstalk.com/dont-let-sex-get-stale-sizzling-secrets-for-couples-who-have-been-together-forever/)
-- [Classic Lies You've Been Told about Losing Your Vi...](https://health.allwomenstalk.com/classic-lies-youve-been-told-about-losing-your-virginity/)
-- [Alternate Ways to Get Intimate with Your Man when ...](https://love.allwomenstalk.com/alternate-ways-to-get-intimate-with-your-man-when-youre-not-ready-for-sex/)
-- [If You Started Having a Low Libido, Read This!](https://health.allwomenstalk.com/if-you-started-having-a-low-libido-read-this/)
-- [safe sex facts](https://health.allwomenstalk.com/safe-sex-facts-about-condoms/)
-- [Are You Sexually Active? Lesser-Known Signs of Pre...](https://parenting.allwomenstalk.com/are-you-sexually-active-lesser-known-signs-of-pregnancy-you-should-know-about/)
+- [Alternate Ways to Get Intimate with Your Man when You're Not Ready for Sex](https://love.allwomenstalk.com/alternate-ways-to-get-intimate-with-your-man-when-youre-not-ready-for-sex/)
 - [libido adult store](https://health.allwomenstalk.com/low-sex-drive-this-is-what-you-have-to-do-to-kickstart-your-libido/)
-- [7 Myths about Sex Revealed ...](https://health.allwomenstalk.com/7-myths-about-sex-revealed/)
-- [9 Unexpected Things They Don't Tell You about Sex ...](https://love.allwomenstalk.com/unexpected-things-they-dont-tell-you-about-sex/)
+- [Don't Let Sex Get Stale - 7 Sizzling Secrets for Couples Who Have Been Together Forever](https://love.allwomenstalk.com/dont-let-sex-get-stale-sizzling-secrets-for-couples-who-have-been-together-forever/)
+- [Things You Should Know about Your Libido](https://health.allwomenstalk.com/lets-talk-about-sex-baby-things-you-should-know-about-your-libido/)
+- [Are You Sexually Active? Lesser-Known Signs of Pregnancy You Should Know about](https://parenting.allwomenstalk.com/are-you-sexually-active-lesser-known-signs-of-pregnancy-you-should-know-about/)
+- [If You Started Having a Low Libido, Read This!](https://health.allwomenstalk.com/if-you-started-having-a-low-libido-read-this/)
+- [Classic Lies You've Been Told about Losing Your Virginity](https://health.allwomenstalk.com/classic-lies-youve-been-told-about-losing-your-virginity/)
+- [safe sex facts](https://health.allwomenstalk.com/safe-sex-facts-about-condoms/)
+- [7 Myths about Sex Revealed](https://health.allwomenstalk.com/7-myths-about-sex-revealed/)
+- [9 Unexpected Things They Don't Tell You about Sex](https://love.allwomenstalk.com/unexpected-things-they-dont-tell-you-about-sex/)
 
 ## Site Information
 

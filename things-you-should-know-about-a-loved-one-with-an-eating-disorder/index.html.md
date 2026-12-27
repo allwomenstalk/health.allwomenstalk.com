@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should Know about a Loved One with an Eating Disorder ..."
-description: "They Want to Stop; It’s Not about Food; They Have to Be Ready; It’s Hard to Recover; It Makes You Selfish"
+title: "7 Things You Should Know about a Loved One with an Eating Disorder"
+description: "Most recently, I’ve become aware that one of the most frustrating issues with eating disorders is how the families of a loved one with an eating disorder…"
 url: "https://health.allwomenstalk.com/things-you-should-know-about-a-loved-one-with-an-eating-disorder/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Things You Should Know about a Loved One with an Eating Disorder ...
+# 7 Things You Should Know about a Loved One with an Eating Disorder
 
 Most recently, I’ve become aware that one of the most frustrating issues with eating disorders is how the families of a loved one with an eating disorder are affected. I witnessed this firsthand by watching my own family practically fall apart because of me and my 15 year battle with one. Though my family loved and supported me the entire journey, all the way through my recovery, they couldn’t seem to understand why something related to food had such a hold on me. After all, couldn’t I just eat? This mindset is one that is so hard for families of a loved one with an eating disorder to understand, and one I’d like to shed some light on through this article. The journey for both families and victims/survivors of an eating disorder is not an easy one, but it is one that we can all learn from with patience, acceptance and forgiveness of both ourselves and each other.
 
@@ -44,18 +44,18 @@ I am so blessed to have recovered, though it took three full years to do so, fro
 
 ## Related Posts
 
-- [7 Factors of Eating Disorders That Most People Don...](https://mindfulness.allwomenstalk.com/factors-of-eating-disorders-that-most-people-dont-consider-during-recovery/)
-- [7 Diet Bombs You Simply Must Resist ...](https://diet.allwomenstalk.com/diet-bombs-you-simply-must-resist/)
-- [11 Facts about Binge Eating All Women Should Know ...](https://vityle.com/facts-about-binge-eating-all-women-should-know-and-understand/)
-- [7 Worst Weight Loss Myths That You Should Lose For...](https://weightloss.allwomenstalk.com/worst-weight-loss-myths-that-you-should-lose-forever/)
-- [7 Clinical Signs and Causes of Obesity to Be Aware...](https://vityle.com/clinical-signs-and-causes-of-obesity-to-be-aware-of-and-what-to-do/)
-- [7 Weight Gain Traps to Avoid at Work ...](https://weightloss.allwomenstalk.com/weight-gain-traps-to-avoid-at-work/)
-- [7 Reasons You Could Eating Too Much Protein ...](https://food.allwomenstalk.com/reasons-you-could-eating-too-much-protein/)
-- [7 Ways Sugar Makes You Gain Weight ...](https://health.allwomenstalk.com/ways-sugar-makes-you-gain-weight/)
-- [7 Signs Your Diet is Ruining Your Thyroid ...](https://diet.allwomenstalk.com/signs-your-diet-is-ruining-your-thyroid/)
-- [9 Things You Should Know about Brain Chemistry and...](https://vityle.com/things-you-should-know-about-brain-chemistry-and-your-diet/)
-- [7 Signs That Your Child is Developing an Eating Di...](https://allwomenstalk.com/7-signs-that-your-child-is-developing-an-eating-disorder/)
-- [10 Ways to Beat Dysfunctional Eating Habits ...](https://diet.allwomenstalk.com/ways-to-beat-dysfunctional-eating-habits/)
+- [7 Weight Gain Traps to Avoid at Work](https://weightloss.allwomenstalk.com/weight-gain-traps-to-avoid-at-work/)
+- [11 Facts about Binge Eating All Women Should Know and Understand](https://vityle.com/facts-about-binge-eating-all-women-should-know-and-understand/)
+- [9 Things You Should Know about Brain Chemistry and Your Diet](https://vityle.com/things-you-should-know-about-brain-chemistry-and-your-diet/)
+- [7 Worst Weight Loss Myths That You Should Lose Forever](https://weightloss.allwomenstalk.com/worst-weight-loss-myths-that-you-should-lose-forever/)
+- [7 Signs Your Diet is Ruining Your Thyroid](https://diet.allwomenstalk.com/signs-your-diet-is-ruining-your-thyroid/)
+- [7 Clinical Signs and Causes of Obesity to Be Aware of and What to do](https://vityle.com/clinical-signs-and-causes-of-obesity-to-be-aware-of-and-what-to-do/)
+- [7 Reasons You Could Eating Too Much Protein](https://food.allwomenstalk.com/reasons-you-could-eating-too-much-protein/)
+- [7 Factors of Eating Disorders That Most People Don't Consider during Recovery](https://mindfulness.allwomenstalk.com/factors-of-eating-disorders-that-most-people-dont-consider-during-recovery/)
+- [7 Diet Bombs You Simply Must Resist](https://diet.allwomenstalk.com/diet-bombs-you-simply-must-resist/)
+- [7 Ways Sugar Makes You Gain Weight](https://health.allwomenstalk.com/ways-sugar-makes-you-gain-weight/)
+- [7 Signs That Your Child is Developing an Eating Disorder](https://allwomenstalk.com/7-signs-that-your-child-is-developing-an-eating-disorder/)
+- [10 Ways to Beat Dysfunctional Eating Habits](https://diet.allwomenstalk.com/ways-to-beat-dysfunctional-eating-habits/)
 
 ## Site Information
 

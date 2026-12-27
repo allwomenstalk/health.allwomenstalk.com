@@ -1,12 +1,12 @@
 ---
-title: "7 Indications of Low Immunity to Be Aware of ..."
-description: "You’re Always Sick; You’re Always Stressed; You’re Listless and Have Zero Energy; You’re Dehydrated; You Have Frequent Sugar Cravings"
+title: "7 Indications of Low Immunity to Be Aware of"
+description: "If you lurch from cold to flu to a new bout of the sniffles, it’s easy to put it down to the season but they might also be indications of low immunity."
 url: "https://health.allwomenstalk.com/indications-of-low-immunity-to-be-aware-of/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Indications of Low Immunity to Be Aware of ...
+# 7 Indications of Low Immunity to Be Aware of
 
 If you lurch from cold to flu to a new bout of the sniffles, it’s easy to put it down to the season but they might also be indications of low immunity. Any of us can get a cold (despite the saying that some people are too slow to catch one), but if you get more than your fair share, and more than those around you who regularly share the same air, it’s time to take note of the indications of low immunity and do something about it.
 
@@ -42,18 +42,18 @@ Even if you know you have a number of these signs of low immunity, I think you c
 
 ## Related Posts
 
-- [7 Reasons You Should Have a Regular Dental Checkup...](https://health.allwomenstalk.com/reasons-you-should-have-a-regular-dental-checkup/)
-- [7 Symptoms of Psoriasis to Get Checked out ...](https://skincare.allwomenstalk.com/symptoms-of-psoriasis-to-get-checked-out/)
-- [7 Things to Worry about More than Ebola ...](https://health.allwomenstalk.com/things-to-worry-about-more-than-ebola/)
-- [Be Wary of These Items if You Have a Nickel Allerg...](https://health.allwomenstalk.com/items-to-be-wary-of-if-you-have-a-nickel-allergy/)
-- [7 Things to Remember if You're Prescribed Antibiot...](https://health.allwomenstalk.com/things-to-remember-if-youre-prescribed-antibiotics/)
-- [10 Things You Should Know about Depression ...](https://mindfulness.allwomenstalk.com/things-you-should-know-about-depression/)
-- [7 Things You Should Know about Body Dysmorphia ...](https://mindfulness.allwomenstalk.com/things-you-should-know-about-body-dysmorphia/)
-- [7 Complications of Dry Skin You Should Know about ...](https://skincare.allwomenstalk.com/complications-of-dry-skin-you-should-know-about/)
-- [7 Things Everyone Should Know about PCOS ...](https://health.allwomenstalk.com/things-everyone-should-know-about-pcos/)
-- [Do You Have a Low Testosterone Level? ...](https://health.allwomenstalk.com/signs-you-have-a-low-testosterone-level/)
-- [7 Horrible Diseases ...](https://health.allwomenstalk.com/7-horrible-diseases/)
-- [7 Diseases to Be Aware of Â€¦ ...](https://allwomenstalk.com/7-contractive-diseases-to-be-aware-of/)
+- [Do You Have a Low Testosterone Level?](https://health.allwomenstalk.com/signs-you-have-a-low-testosterone-level/)
+- [7 Things Everyone Should Know about PCOS](https://health.allwomenstalk.com/things-everyone-should-know-about-pcos/)
+- [7 Complications of Dry Skin You Should Know about](https://skincare.allwomenstalk.com/complications-of-dry-skin-you-should-know-about/)
+- [7 Symptoms of Psoriasis to Get Checked out](https://skincare.allwomenstalk.com/symptoms-of-psoriasis-to-get-checked-out/)
+- [7 Reasons You Should Have a Regular Dental Checkup](https://health.allwomenstalk.com/reasons-you-should-have-a-regular-dental-checkup/)
+- [7 Things to Remember if You're Prescribed Antibiotics](https://health.allwomenstalk.com/things-to-remember-if-youre-prescribed-antibiotics/)
+- [7 Things You Should Know about Body Dysmorphia](https://mindfulness.allwomenstalk.com/things-you-should-know-about-body-dysmorphia/)
+- [Be Wary of These Items if You Have a Nickel Allergy](https://health.allwomenstalk.com/items-to-be-wary-of-if-you-have-a-nickel-allergy/)
+- [10 Things You Should Know about Depression](https://mindfulness.allwomenstalk.com/things-you-should-know-about-depression/)
+- [7 Things to Worry about More than Ebola](https://health.allwomenstalk.com/things-to-worry-about-more-than-ebola/)
+- [7 Horrible Diseases](https://health.allwomenstalk.com/7-horrible-diseases/)
+- [7 Diseases to Be Aware of Â€¦](https://allwomenstalk.com/7-contractive-diseases-to-be-aware-of/)
 
 ## Site Information
 

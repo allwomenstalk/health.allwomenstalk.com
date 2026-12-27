@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Medical Discoveries That Have Made Our Lives Easier ..."
-description: "Penicillin; Maggot Therapy!; The Stethoscope; McRoberts' Position; Malaria Prophylaxis"
+title: "7 Amazing Medical Discoveries That Have Made Our Lives Easier"
+description: "As I sit through various lectures week after week, I hear about medical discoveries that are odd or boring, but often they are amazing."
 url: "https://health.allwomenstalk.com/amazing-medical-discoveries-that-have-made-our-lives-easier/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Amazing Medical Discoveries That Have Made Our Lives Easier ...
+# 7 Amazing Medical Discoveries That Have Made Our Lives Easier
 
 As I sit through various lectures week after week, I hear about medical discoveries that are odd or boring, but often they are amazing. The last two centuries have seen some seriously amazing advances in medicine. Without them, most of us would be looking forward to reaching the ripe old age of 40. This is especially true for women, as maternal mortality was a terrifying killer, and often still is in the developing world. There are some medical discoveries I love more than others, and you may find yourself feeling a little surprised when you read about one or two of them!
 
@@ -42,18 +42,18 @@ The great thing about medical discoveries is they are ongoing! Not-so-surprising
 
 ## Related Posts
 
-- [7 Common Health Problems in Teens to Be Aware of ....](https://teen.allwomenstalk.com/common-health-problems-in-teens-to-be-aware-of/)
-- [7 Ways Your Lifestyle Could Be Aging You ...](https://health.allwomenstalk.com/ways-your-lifestyle-could-be-aging-you/)
-- [common cat health problems](https://lifestyle.allwomenstalk.com/common-cat-health-problems-that-you-should-be-aware-of/)
-- [7 Facts about Fibromyalgia That You Should Know .....](https://health.allwomenstalk.com/facts-about-fibromyalgia-that-you-should-know/)
-- [7 Causes of Irregular Periods That You Should Be A...](https://health.allwomenstalk.com/causes-of-irregular-periods-that-you-should-be-aware-of/)
-- [7 Things You Should Know before Taking Antidepress...](https://mindfulness.allwomenstalk.com/things-you-should-know-before-taking-antidepressants/)
-- [7 Ways Cancer Affects More than the Patient ...](https://health.allwomenstalk.com/ways-cancer-affects-more-than-the-patient/)
-- [chronic silent migraine symptoms](https://health.allwomenstalk.com/things-to-know-about-silent-migraines/)
-- [These 7 Chemicals Are Affecting Your Hormones ...](https://health.allwomenstalk.com/these-chemicals-are-affecting-your-hormones/)
+- [7 Causes of Irregular Periods That You Should Be Aware of](https://health.allwomenstalk.com/causes-of-irregular-periods-that-you-should-be-aware-of/)
+- [7 Things You Should Know before Taking Antidepressants](https://mindfulness.allwomenstalk.com/things-you-should-know-before-taking-antidepressants/)
+- [These 7 Chemicals Are Affecting Your Hormones](https://health.allwomenstalk.com/these-chemicals-are-affecting-your-hormones/)
 - [natural female health supplements and herbs](https://health.allwomenstalk.com/herbal-supplements-that-can-help-with-female-health-issues/)
-- [7 Foods That Help Ease Pain Naturally ...](https://food.allwomenstalk.com/foods-that-help-ease-pain-naturally/)
-- [7 Helpful Hints for Dealing with Medical Condition...](https://health.allwomenstalk.com/helpful-hints-for-dealing-with-medical-conditions/)
+- [7 Ways Your Lifestyle Could Be Aging You](https://health.allwomenstalk.com/ways-your-lifestyle-could-be-aging-you/)
+- [common cat health problems](https://lifestyle.allwomenstalk.com/common-cat-health-problems-that-you-should-be-aware-of/)
+- [7 Common Health Problems in Teens to Be Aware of](https://teen.allwomenstalk.com/common-health-problems-in-teens-to-be-aware-of/)
+- [7 Ways Cancer Affects More than the Patient](https://health.allwomenstalk.com/ways-cancer-affects-more-than-the-patient/)
+- [7 Facts about Fibromyalgia That You Should Know](https://health.allwomenstalk.com/facts-about-fibromyalgia-that-you-should-know/)
+- [chronic silent migraine symptoms](https://health.allwomenstalk.com/things-to-know-about-silent-migraines/)
+- [7 Foods That Help Ease Pain Naturally](https://food.allwomenstalk.com/foods-that-help-ease-pain-naturally/)
+- [7 Helpful Hints for Dealing with Medical Conditions](https://health.allwomenstalk.com/helpful-hints-for-dealing-with-medical-conditions/)
 
 ## Site Information
 

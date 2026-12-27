@@ -1,12 +1,12 @@
 ---
-title: "7 Snacks I've Vowed Never to Touch in 2011 ..."
-description: "Potato Chips; Fast Food Burgers; French Fries; Soda; Cold Coffees"
+title: "7 Snacks I've Vowed Never to Touch in 2011"
+description: "Every time a new year rolls around, millions of people decide that this is the year to lose weight."
 url: "https://health.allwomenstalk.com/snacks-ive-vowed-never-to-touch-in/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Snacks I've Vowed Never to Touch in 2011 ...
+# 7 Snacks I've Vowed Never to Touch in 2011
 
 Every time a new year rolls around, millions of people decide that this is the year to lose weight. Statistics show that it is the most popular new-year resolution however only 12% are kept. If you want to be in this 12% bracket than you need to give up the following snacks in order to lose weight.
 
@@ -46,18 +46,18 @@ Keeping up the weight loss New Year resolution requires determination and commit
 
 ## Related Posts
 
-- [what are the top 20 protein foods?](https://allwomenstalk.com/top-20-high-protein-foods/)
-- [Health: Hero Nutritionals Yummi Bears Multivitamin...](https://allwomenstalk.com/health-hero-nutritionals-yummi-bears-multivitamins-are-they-safe/)
+- [8 Amazing Aphrodisiac Foods](https://love.allwomenstalk.com/amazing-aphrodisiac-foods/)
+- [Importance of High Fiber and Low Fat Foods](https://allwomenstalk.com/importance-of-high-fiber-and-low-fat-foods/)
+- [What the Gals Eat](https://allwomenstalk.com/what-the-gals-eat/)
+- [Health: Hero Nutritionals Yummi Bears Multivitamins- Are They Safe?](https://allwomenstalk.com/health-hero-nutritionals-yummi-bears-multivitamins-are-they-safe/)
+- [hips food](https://allwomenstalk.com/10-worst-foods-for-your-hips/)
 - [healthy morning recipe.com](https://allwomenstalk.com/15-healthy-breakfast-ideas/)
 - [low calorie snacks](https://allwomenstalk.com/top-10-low-calorie-snacks/)
-- [Importance of High Fiber and Low Fat Foods ...](https://allwomenstalk.com/importance-of-high-fiber-and-low-fat-foods/)
-- [8 Amazing Aphrodisiac Foods ...](https://love.allwomenstalk.com/amazing-aphrodisiac-foods/)
-- [What the Gals Eat](https://allwomenstalk.com/what-the-gals-eat/)
-- [hips food](https://allwomenstalk.com/10-worst-foods-for-your-hips/)
-- [weight gain variety of foods](https://allwomenstalk.com/10-best-weight-gaining-foods/)
+- [what are the top 20 protein foods?](https://allwomenstalk.com/top-20-high-protein-foods/)
 - [what is in chocolate that makes you feel good](https://allwomenstalk.com/make-you-feel-good-about-eating-chocolate/)
-- [7 Weight Watchers Approved Snacks ...](https://weightloss.allwomenstalk.com/weight-watchers-approved-snacks/)
-- [7 Healthy Snacks That Are Not so Healthy ...](https://diet.allwomenstalk.com/7-healthy-snacks-that-are-not-so-healthy/)
+- [weight gain variety of foods](https://allwomenstalk.com/10-best-weight-gaining-foods/)
+- [7 Weight Watchers Approved Snacks](https://weightloss.allwomenstalk.com/weight-watchers-approved-snacks/)
+- [7 Healthy Snacks That Are Not so Healthy](https://diet.allwomenstalk.com/7-healthy-snacks-that-are-not-so-healthy/)
 
 ## Site Information
 

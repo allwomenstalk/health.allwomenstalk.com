@@ -1,12 +1,12 @@
 ---
-title: "How to Get Relief from Plantar Fasciitis ..."
-description: "The Barefoot Grip; Lose Weight; Strengthen Your Ankles; Toe Articulation; Walk on a Golf Ball"
+title: "How to Get Relief from Plantar Fasciitis"
+description: "Do you suffer from arch or heel pain and need to know some effective remedies for plantar fasciitis?"
 url: "https://health.allwomenstalk.com/effective-remedies-for-plantar-fasciitis/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# How to Get Relief from Plantar Fasciitis ...
+# How to Get Relief from Plantar Fasciitis
 
 Do you suffer from arch or heel pain and need to know some effective remedies for plantar fasciitis? Your feet are literally your support and when they are in pain, it affects your whole body. Plantar fasciitis is simply inflammation of the plantar facia that runs along the bottom of your feet. It's generally a stabbing pain caused by a number of things, such as inadequate arch strength, obesity, strenuous exercise, improper foot wear, and faulty foot mechanics which can include the way you walk. Keep reading for some great remedies for plantar fasciitis that will bring relief!
 
@@ -44,17 +44,17 @@ Many conventional remedies for plantar fasciitis are only temporary and don't ad
 
 ## Related Posts
 
-- [7 Natural Remedies for Your College Medicine Cabin...](https://health.allwomenstalk.com/natural-remedies-for-your-college-medicine-cabinet/)
-- [Make Sure You Never Get a Hangover Again ...](https://health.allwomenstalk.com/ways-to-prevent-a-hangover/)
-- [5 Natural Foods to Stock up on for Pain Relief ...](https://health.allwomenstalk.com/natural-foods-to-stock-up-on-for-pain-relief/)
-- [7 Medicinal Herbs That Will Calm Your Anxiety ...](https://health.allwomenstalk.com/medicinal-herbs-that-will-calm-your-anxiety/)
-- [7 Ways to Combat Swelling in Pregnancy ...](https://parenting.allwomenstalk.com/ways-to-combat-swelling-in-pregnancy/)
-- [7 Foods That Are Natural Painkillers ...](https://health.allwomenstalk.com/foods-that-are-natural-painkillers/)
-- [7 Ways to Relieve Bunions ...](https://shoes.allwomenstalk.com/ways-to-relieve-bunions/)
-- [7 Ways to Cleanse Your System ...](https://health.allwomenstalk.com/ways-to-cleanse-your-system/)
-- [7 Unexpected Health Tricks That Work ...](https://weightloss.allwomenstalk.com/unexpected-health-tricks-that-work/)
-- [Bath Remedies That You Should Indulge in Today ...](https://health.allwomenstalk.com/amazing-bath-remedies-to-indulge-in/)
-- [7 Exercises to Tone Your Calf Muscles ...](https://health.allwomenstalk.com/7-exercises-to-tone-your-calf-muscles/)
+- [Bath Remedies That You Should Indulge in Today](https://health.allwomenstalk.com/amazing-bath-remedies-to-indulge-in/)
+- [7 Ways to Cleanse Your System](https://health.allwomenstalk.com/ways-to-cleanse-your-system/)
+- [7 Ways to Relieve Bunions](https://shoes.allwomenstalk.com/ways-to-relieve-bunions/)
+- [7 Ways to Combat Swelling in Pregnancy](https://parenting.allwomenstalk.com/ways-to-combat-swelling-in-pregnancy/)
+- [5 Natural Foods to Stock up on for Pain Relief](https://health.allwomenstalk.com/natural-foods-to-stock-up-on-for-pain-relief/)
+- [Make Sure You Never Get a Hangover Again](https://health.allwomenstalk.com/ways-to-prevent-a-hangover/)
+- [7 Natural Remedies for Your College Medicine Cabinet](https://health.allwomenstalk.com/natural-remedies-for-your-college-medicine-cabinet/)
+- [7 Medicinal Herbs That Will Calm Your Anxiety](https://health.allwomenstalk.com/medicinal-herbs-that-will-calm-your-anxiety/)
+- [7 Unexpected Health Tricks That Work](https://weightloss.allwomenstalk.com/unexpected-health-tricks-that-work/)
+- [7 Foods That Are Natural Painkillers](https://health.allwomenstalk.com/foods-that-are-natural-painkillers/)
+- [7 Exercises to Tone Your Calf Muscles](https://health.allwomenstalk.com/7-exercises-to-tone-your-calf-muscles/)
 - [Foot Care:  Relieving Tired and Swollen Feet](https://allwomenstalk.com/foot-care-relieving-tired-and-swollen-feet/)
 
 ## Site Information

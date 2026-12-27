@@ -1,12 +1,12 @@
 ---
-title: "7 Ways Exercise Prevents and Treats Depression and Obesity Risks ..."
-description: "It Helps You Think; Helps Insomnia; Reduces Weight Gain; Fights High Blood Pressure; Improves Insulin Function"
+title: "7 Ways Exercise Prevents and Treats Depression and Obesity Risks"
+description: "I keep it no secret that I suffered for 3 years with severe depression, and until I found out about certain ways exercise prevents and treats depression…"
 url: "https://health.allwomenstalk.com/ways-exercise-prevents-and-treats-depression-and-obesity-risks/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways Exercise Prevents and Treats Depression and Obesity Risks ...
+# 7 Ways Exercise Prevents and Treats Depression and Obesity Risks
 
 I keep it no secret that I suffered for 3 years with severe depression, and until I found out about certain ways exercise prevents and treats depression, I was a wreck. I often tell people that exercise saved me, just starting with walking. Movement induces endorphins in the body, which are our natural God-given chemicals needed to create a sense of happiness and stress reduction. The “runner’s high” is no myth, it’s an endorphin rush. Endorphins numb your body from physical and emotional pain and stress. This is only one reason it helps with depression. Other ways exercise prevents and treats depression are listed below, and I hope if nothing else, they get you off the couch, eating junk to fight your sadness, and out moving to fight that depression. Trust me, the couch and bags of cookies don’t work and I know because I’ve tried it!
 
@@ -42,18 +42,18 @@ My favorite ways to combat depression are to eat a healthy diet, move my body, g
 
 ## Related Posts
 
-- [7 Effective Yoga Poses to Add to Your Routine Toda...](https://fitness.allwomenstalk.com/effective-yoga-poses-to-add-to-your-routine-today/)
-- [7 Brilliant Tips to Tone Your Tush ...](https://weightloss.allwomenstalk.com/brilliant-tips-to-tone-your-tush/)
-- [7 Ways to Strengthen Your Joints and Improve Movem...](https://health.allwomenstalk.com/ways-to-strengthen-your-joints-and-improve-movement/)
-- [7 Effective Exercises That Change the Way Your Bod...](https://fitene.com/effective-exercises-that-change-the-way-your-body-burns-fat/)
-- [11 Best Workout Tanks ...](https://fashion.allwomenstalk.com/best-workout-tanks/)
-- [half mile intervals](https://running.allwomenstalk.com/running-speed-workouts-to-keep-you-in-shape-this-fall/)
+- [7 Effective Yoga Poses to Add to Your Routine Today](https://fitness.allwomenstalk.com/effective-yoga-poses-to-add-to-your-routine-today/)
+- [7 Effective Exercises That Change the Way Your Body Burns Fat](https://fitene.com/effective-exercises-that-change-the-way-your-body-burns-fat/)
 - [best places to work out](https://travel.allwomenstalk.com/places-you-should-work-out-at/)
-- [7 Best Weightlifting Exercises That Make a Differe...](https://weightloss.allwomenstalk.com/best-weightlifting-exercises-that-make-a-difference/)
-- [9 Amazing Workout Words to Know and Love ...](https://fitene.com/amazing-workout-words-to-know-and-love/)
+- [7 Best Weightlifting Exercises That Make a Difference](https://weightloss.allwomenstalk.com/best-weightlifting-exercises-that-make-a-difference/)
 - [can be enjoyable exercise](https://fitness.allwomenstalk.com/ways-to-make-exercising-more-enjoyable/)
-- [7 Tips to Make More Time for Exercise ...](https://health.allwomenstalk.com/tips-to-make-more-time-for-exercise/)
-- [7 Time-saving Exercise Tips ...](https://allwomenstalk.com/7-time-saving-exercise-tips/)
+- [half mile intervals](https://running.allwomenstalk.com/running-speed-workouts-to-keep-you-in-shape-this-fall/)
+- [7 Ways to Strengthen Your Joints and Improve Movement](https://health.allwomenstalk.com/ways-to-strengthen-your-joints-and-improve-movement/)
+- [11 Best Workout Tanks](https://fashion.allwomenstalk.com/best-workout-tanks/)
+- [9 Amazing Workout Words to Know and Love](https://fitene.com/amazing-workout-words-to-know-and-love/)
+- [7 Brilliant Tips to Tone Your Tush](https://weightloss.allwomenstalk.com/brilliant-tips-to-tone-your-tush/)
+- [7 Tips to Make More Time for Exercise](https://health.allwomenstalk.com/tips-to-make-more-time-for-exercise/)
+- [7 Time-saving Exercise Tips](https://allwomenstalk.com/7-time-saving-exercise-tips/)
 
 ## Site Information
 

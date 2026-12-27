@@ -1,12 +1,12 @@
 ---
-title: "You Need to Know Why Skipping Meals is Bad for Your Health ..."
-description: "It Disturbs Weight Management; Spikes in Blood Sugar; Headaches, Nausea, Dizziness; Bad Breath; Depression & Fatigue"
+title: "You Need to Know Why Skipping Meals is Bad for Your Health"
+description: "Whatever else you may read on this subject, let’s start off with one immutable fact – three meals a day are OPTIMAL for controlling appetite and managing…"
 url: "https://health.allwomenstalk.com/you-need-to-know-why-skipping-meals-is-bad-for-your-health/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2015-04-04"
 ---
 
-# You Need to Know Why Skipping Meals is Bad for Your Health ...
+# You Need to Know Why Skipping Meals is Bad for Your Health
 
 Whatever else you may read on this subject, let’s start off with one immutable fact – three meals a day are OPTIMAL for controlling appetite and managing food intake. This has been the stance of the scientific, medical and nutrition community for decades and sister, it ain’t gonna change no time soon. Essentially, this means your calorie intake is spread throughout the day and you shouldn’t get hungry between meals. If however, you have a tendency to graze or skip meals, your calorie intake can be all over the place and it puts your metabolism on a rollercoaster. Skipping meals can have all sorts of impacts on your digestion, metabolism, nutrition and calorie count and …
 
@@ -42,18 +42,18 @@ Heartburn is most often caused by indulging in overly fatty or greasy foods too 
 
 ## Related Posts
 
-- [paula deen spanish rice](https://food.allwomenstalk.com/heres-why-you-should-never-run-out-of-rice/)
-- [what fruits to avoid to lose weight](https://food.allwomenstalk.com/avoid-these-high-calorie-fruits-to-lose-weight/)
-- [orthorexics](https://health.allwomenstalk.com/eating-disorder-alert-see-if-you-could-be-orthorexic/)
-- [low calorie salad toppers](https://food.allwomenstalk.com/salad-toppings-to-stay-away-from-if-trying-to-lose-weight/)
-- [taking the stairs instead of the elevator](https://health.allwomenstalk.com/why-you-should-ignore-the-lift-and-take-the-stairs/)
 - [156 calories](https://food.allwomenstalk.com/youll-learn-so-much-from-these-calorie-infographics/)
-- [weight loss tips for college students](https://weightloss.allwomenstalk.com/why-losing-weight-is-such-a-struggle-for-college-students/)
+- [orthorexics](https://health.allwomenstalk.com/eating-disorder-alert-see-if-you-could-be-orthorexic/)
+- [paula deen spanish rice](https://food.allwomenstalk.com/heres-why-you-should-never-run-out-of-rice/)
 - [does the color of food affect your appetite](https://food.allwomenstalk.com/did-you-know-that-these-colors-affect-your-appetite/)
-- [eat too much fast food](https://diet.allwomenstalk.com/things-that-will-happen-if-you-eat-too-much-fast-food/)
+- [low calorie salad toppers](https://food.allwomenstalk.com/salad-toppings-to-stay-away-from-if-trying-to-lose-weight/)
+- [what fruits to avoid to lose weight](https://food.allwomenstalk.com/avoid-these-high-calorie-fruits-to-lose-weight/)
+- [weight loss tips for college students](https://weightloss.allwomenstalk.com/why-losing-weight-is-such-a-struggle-for-college-students/)
 - [quotes for healthy diet](https://diet.allwomenstalk.com/celebrity-quotes-on-dieting/)
-- [7 Reasons Why a Crash Diet is a Bad Idea ...](https://allwomenstalk.com/7-reasons-why-a-crash-diet-is-a-bad-idea/)
-- [7 Reasons You Must Eat Breakfast for Your Health ....](https://health.allwomenstalk.com/reasons-you-must-eat-breakfast-for-your-health/)
+- [taking the stairs instead of the elevator](https://health.allwomenstalk.com/why-you-should-ignore-the-lift-and-take-the-stairs/)
+- [eat too much fast food](https://diet.allwomenstalk.com/things-that-will-happen-if-you-eat-too-much-fast-food/)
+- [7 Reasons Why a Crash Diet is a Bad Idea](https://allwomenstalk.com/7-reasons-why-a-crash-diet-is-a-bad-idea/)
+- [7 Reasons You Must Eat Breakfast for Your Health](https://health.allwomenstalk.com/reasons-you-must-eat-breakfast-for-your-health/)
 
 ## Site Information
 

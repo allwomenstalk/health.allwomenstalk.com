@@ -1,12 +1,12 @@
 ---
-title: "9 Signs You May Be Gluten Intolerant ..."
-description: "Post-meal Fatigue; Chicken Skin; Migraines; Fibromyalgia or Chronic Fatigue; Neurological Problems"
+title: "9 Signs You May Be Gluten Intolerant"
+description: "If I were to tell you that it is estimated that 99 per cent of us who are gluten intolerant are never diagnosed, would you want to know the signs of…"
 url: "https://health.allwomenstalk.com/signs-you-may-be-gluten-intolerant/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 9 Signs You May Be Gluten Intolerant ...
+# 9 Signs You May Be Gluten Intolerant
 
 If I were to tell you that it is estimated that 99 per cent of us who are gluten intolerant are never diagnosed, would you want to know the signs of gluten intolerance? If you had celiac disease, would you know? You might very well be one of the 15% of the population of the USA that is estimated to be gluten intolerant. With more than 50 diseases linked to gluten, I think it’s a good thing to be aware of the signs of gluten intolerance and here they are:
 
@@ -50,18 +50,18 @@ As the only way to treat a gluten intolerance is a change of diet, you need to e
 
 ## Related Posts
 
-- [7 Key Signs That You Are Headed for Burn out ...](https://lifestyle.allwomenstalk.com/key-signs-that-you-are-headed-for-burn-out/)
-- [7 Signs It's Time to Visit the Dentist ...](https://health.allwomenstalk.com/signs-its-time-to-visit-the-dentist/)
-- [7 Sure Signs Your Job is Stressing You out ...](https://lifestyle.allwomenstalk.com/sure-signs-your-job-is-stressing-you-out/)
-- [11 Signs That You May Have an Internet Addiction ....](https://health.allwomenstalk.com/signs-that-you-may-have-an-internet-addiction/)
+- [7 Key Signs That You Are Headed for Burn out](https://lifestyle.allwomenstalk.com/key-signs-that-you-are-headed-for-burn-out/)
+- [7 Signs That Tell You That You May Have to See a Podiatrist](https://health.allwomenstalk.com/signs-that-tell-you-that-you-may-have-to-see-a-podiatrist/)
+- [7 Sure Signs Your Job is Stressing You out](https://lifestyle.allwomenstalk.com/sure-signs-your-job-is-stressing-you-out/)
+- [11 Signs That You May Have an Internet Addiction](https://health.allwomenstalk.com/signs-that-you-may-have-an-internet-addiction/)
+- [7 Tell-Tale Signs You May Be Working Too Hard](https://health.allwomenstalk.com/tell-tale-signs-you-may-be-working-too-hard/)
+- [7 Dangerous Signs That Someone You Know Has an Eating Disorder](https://health.allwomenstalk.com/dangerous-signs-that-someone-you-know-has-an-eating-disorder/)
 - [when to get a new couch](https://lifestyle.allwomenstalk.com/signs-its-time-for-a-new-couch-and-a-few-lovely-affordable-options/)
-- [9 Signs That It's Time to Detox Your Wardrobe ...](https://fashion.allwomenstalk.com/signs-that-its-time-to-detox-your-wardrobe/)
-- [7 Tell-Tale Signs You May Be Working Too Hard ...](https://health.allwomenstalk.com/tell-tale-signs-you-may-be-working-too-hard/)
-- [7 Body Signals That Give You Away ...](https://lifestyle.allwomenstalk.com/body-signals-that-give-you-away/)
-- [7 Dangerous Signs That Someone You Know Has an Eat...](https://health.allwomenstalk.com/dangerous-signs-that-someone-you-know-has-an-eating-disorder/)
-- [7 Signs That Tell You That You May Have to See a P...](https://health.allwomenstalk.com/signs-that-tell-you-that-you-may-have-to-see-a-podiatrist/)
-- [8 Tasty and Healthy Ways to Follow a Gluten-Free D...](https://food.allwomenstalk.com/tasty-and-healthy-ways-to-follow-a-gluten-free-diet/)
-- [8 Amazing Gluten-Free Blogs ...](https://allwomenstalk.com/amazing-gluten-free-blogs/)
+- [7 Signs It's Time to Visit the Dentist](https://health.allwomenstalk.com/signs-its-time-to-visit-the-dentist/)
+- [7 Body Signals That Give You Away](https://lifestyle.allwomenstalk.com/body-signals-that-give-you-away/)
+- [9 Signs That It's Time to Detox Your Wardrobe](https://fashion.allwomenstalk.com/signs-that-its-time-to-detox-your-wardrobe/)
+- [8 Tasty and Healthy Ways to Follow a Gluten-Free Diet](https://food.allwomenstalk.com/tasty-and-healthy-ways-to-follow-a-gluten-free-diet/)
+- [8 Amazing Gluten-Free Blogs](https://allwomenstalk.com/amazing-gluten-free-blogs/)
 
 ## Site Information
 

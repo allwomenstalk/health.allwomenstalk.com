@@ -1,12 +1,12 @@
 ---
-title: "7 Things Your Eyes Say about Your Health ..."
-description: "Grey Rings; Dry and Light Sensitive Eyes; Bloodshot Eyes; Different Sized Pupils; Itchy Eyes"
+title: "7 Things Your Eyes Say about Your Health"
+description: "Believe it or not, there are many things your eyes say about your health."
 url: "https://health.allwomenstalk.com/things-your-eyes-say-about-your-health/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Things Your Eyes Say about Your Health ...
+# 7 Things Your Eyes Say about Your Health
 
 Believe it or not, there are many things your eyes say about your health. The color of your eyes, the size of your pupils, and even eye sensitivity can provide insight into your total well-being, which is why a visit to the ophthalmologist could get you more than a pair of glasses. It could also provide you with insight into a seemingly unrelated health problem. Seeing the ophthalmologist is relatively pain free, and, since there are many things your eyes say about your health, it is a good idea to have your eyes checked regularly. That being said, sometimes your eyes speak volumes, and you don’t even need to see an ophthalmologist to know you need to get a checkup from your family doctor. At times, you can see the problem with your own two eyes.
 
@@ -44,18 +44,18 @@ Eyes are absolutely amazing. They let you see, they can give insight into your e
 
 ## Related Posts
 
-- [7 Things You Need to Know before Going Paleo ...](https://diet.allwomenstalk.com/things-you-need-to-know-before-going-paleo/)
-- [7 Things to Consider before Getting Botox ...](https://skincare.allwomenstalk.com/things-to-consider-before-getting-botox/)
-- [7 Health Check-Ups to Help Keep You in Tip Top Con...](https://health.allwomenstalk.com/health-check-ups-to-help-keep-you-in-tip-top-condition/)
-- [9 Things You Must Know before You Quit Smoking ...](https://health.allwomenstalk.com/things-you-must-know-before-you-quit-smoking/)
-- [7 Running Aches You May Have and the Possible Reas...](https://running.allwomenstalk.com/running-aches-you-may-have-and-the-possible-reasons/)
-- [7 Important Tips for Taking Medication Properly .....](https://health.allwomenstalk.com/important-tips-for-taking-medication-properly/)
-- [7 Essential Facts That You Need to Know about B12 ...](https://health.allwomenstalk.com/essential-facts-that-you-need-to-know-about-b12/)
-- [9 Helpful Internet Resources for Bipolar Disorder ...](https://health.allwomenstalk.com/helpful-internet-resources-for-bipolar-disorder/)
-- [7 Things You Should Know about Ayurveda ...](https://health.allwomenstalk.com/things-you-should-know-about-ayurveda/)
-- [9 Ways You're Damaging Your Health and Don't Reali...](https://health.allwomenstalk.com/ways-youre-damaging-your-health-and-dont-realize-it/)
-- [7 Signs You're in Good Health ...](https://health.allwomenstalk.com/7-signs-youre-in-good-health/)
-- [8 Things Your Headaches Might Be Trying to Tell Yo...](https://allwomenstalk.com/things-your-headache-telling-you/)
+- [7 Things You Need to Know before Going Paleo](https://diet.allwomenstalk.com/things-you-need-to-know-before-going-paleo/)
+- [7 Things to Consider before Getting Botox](https://skincare.allwomenstalk.com/things-to-consider-before-getting-botox/)
+- [7 Running Aches You May Have and the Possible Reasons](https://running.allwomenstalk.com/running-aches-you-may-have-and-the-possible-reasons/)
+- [7 Things You Should Know about Ayurveda](https://health.allwomenstalk.com/things-you-should-know-about-ayurveda/)
+- [7 Essential Facts That You Need to Know about B12](https://health.allwomenstalk.com/essential-facts-that-you-need-to-know-about-b12/)
+- [7 Important Tips for Taking Medication Properly](https://health.allwomenstalk.com/important-tips-for-taking-medication-properly/)
+- [7 Health Check-Ups to Help Keep You in Tip Top Condition](https://health.allwomenstalk.com/health-check-ups-to-help-keep-you-in-tip-top-condition/)
+- [9 Things You Must Know before You Quit Smoking](https://health.allwomenstalk.com/things-you-must-know-before-you-quit-smoking/)
+- [9 Ways You're Damaging Your Health and Don't Realize It](https://health.allwomenstalk.com/ways-youre-damaging-your-health-and-dont-realize-it/)
+- [9 Helpful Internet Resources for Bipolar Disorder](https://health.allwomenstalk.com/helpful-internet-resources-for-bipolar-disorder/)
+- [7 Signs You're in Good Health](https://health.allwomenstalk.com/7-signs-youre-in-good-health/)
+- [8 Things Your Headaches Might Be Trying to Tell You](https://allwomenstalk.com/things-your-headache-telling-you/)
 
 ## Site Information
 

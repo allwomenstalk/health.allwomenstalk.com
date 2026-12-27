@@ -1,12 +1,12 @@
 ---
-title: "7 Clues You Might Be a Hypochondriac ..."
-description: "Anxious of Getting Sick; Over Think Symptoms; Frequent Doctor Visit; Strained Relationships; Obsess over Health Research"
+title: "7 Clues You Might Be a Hypochondriac"
+description: "There are many signs you might be a hypochondriac. Not sure what a hypochondriac is?"
 url: "https://health.allwomenstalk.com/clues-you-might-be-a-hypochondriac/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Clues You Might Be a Hypochondriac ...
+# 7 Clues You Might Be a Hypochondriac
 
 There are many signs you might be a hypochondriac. Not sure what a hypochondriac is? A hypochondriac is a person who thinks they are having symptoms of an illness when they really aren’t. They read something or hear about a disease from a friend and become fearful that they too may have the illness. They then begin to question their own body and health. If you are constantly plagued with feeling ill only to find out later nothing is wrong, you may be a hypochondriac. If this sounds like you, check out these 7 clues you might be a hypochondriac.
 
@@ -40,22 +40,20 @@ All this worry for your health is likely to cause some serious emotional distres
 
 If any of these signs of hypochondria sound like you, it is time to seek help. Your doctor can offer you good advice or point you in the right direction. If you aren’t sure if you are a hypochondriac, ask your friends and family for their honest opinions.
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/8541644/via/dahliaflower)
-
 ## Related Posts
 
-- [signs your body is in starvation mode](https://diet.allwomenstalk.com/signs-that-your-diet-has-gone-too-far/)
 - [signs of clingy boyfriend](https://love.allwomenstalk.com/signs-you-might-be-too-clingy/)
-- [10 Critical Warning Signs of an Eating Disorder .....](https://health.allwomenstalk.com/critical-warning-signs-of-an-eating-disorder/)
 - [lip balm addiction](https://skincare.allwomenstalk.com/signs-youre-addicted-to-lip-balm/)
-- [15 Signs You Might Have Diabetes ...](https://health.allwomenstalk.com/signs-you-might-have-diabetes/)
-- [7 Sure Signs You're Addicted to Technology ...](https://lifestyle.allwomenstalk.com/sure-signs-youre-addicted-to-technology/)
-- [7 Signs of Prescription Drug Abuse ...](https://health.allwomenstalk.com/signs-of-prescription-drug-abuse/)
-- [7 Telling Signs You Are Exercising Too Much ...](https://health.allwomenstalk.com/telling-signs-you-are-exercising-too-much/)
+- [7 Sure Signs You're Addicted to Technology](https://lifestyle.allwomenstalk.com/sure-signs-youre-addicted-to-technology/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/telling-signs-of-anxiety/)
-- [7 Signs You're Obsessed with Dieting ...](https://diet.allwomenstalk.com/signs-youre-obsessed-with-dieting/)
-- [7 Signs You May Have a Thyroid Problem ...](https://health.allwomenstalk.com/signs-you-may-have-a-thyroid-problem/)
-- [7 Warning Signs of Stress You Should Be Aware of ....](https://allwomenstalk.com/7-warning-signs-of-stress-you-should-be-aware-of/)
+- [7 Signs You're Obsessed with Dieting](https://diet.allwomenstalk.com/signs-youre-obsessed-with-dieting/)
+- [7 Signs of Prescription Drug Abuse](https://health.allwomenstalk.com/signs-of-prescription-drug-abuse/)
+- [15 Signs You Might Have Diabetes](https://health.allwomenstalk.com/signs-you-might-have-diabetes/)
+- [signs your body is in starvation mode](https://diet.allwomenstalk.com/signs-that-your-diet-has-gone-too-far/)
+- [10 Critical Warning Signs of an Eating Disorder](https://health.allwomenstalk.com/critical-warning-signs-of-an-eating-disorder/)
+- [7 Telling Signs You Are Exercising Too Much](https://health.allwomenstalk.com/telling-signs-you-are-exercising-too-much/)
+- [7 Signs You May Have a Thyroid Problem](https://health.allwomenstalk.com/signs-you-may-have-a-thyroid-problem/)
+- [7 Warning Signs of Stress You Should Be Aware of](https://allwomenstalk.com/7-warning-signs-of-stress-you-should-be-aware-of/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Pointers for Dealing with a Grandparent with Dementia after They Move in ..."
-description: "Patience; Respect; Empathy; Tolerance; The Less Change, the Better"
+title: "7 Pointers for Dealing with a Grandparent with Dementia after They Move in"
+description: "I interviewed my dear, sweet niece about this topic since she has been dealing with a grandparent with dementia moving in with her family, and I knew…"
 url: "https://health.allwomenstalk.com/pointers-for-dealing-with-a-grandparent-with-dementia-after-they-move-in/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2013-08-10"
 ---
 
-# 7 Pointers for Dealing with a Grandparent with Dementia after They Move in ...
+# 7 Pointers for Dealing with a Grandparent with Dementia after They Move in
 
 I interviewed my dear, sweet niece about this topic since she has been dealing with a grandparent with dementia moving in with her family, and I knew that as a 21-year-old she could provide some pointers for those of you dealing with the same issue. Kelly’s grandfather moved in with them almost 3 years ago. What’s sad is that he is still very physically active at age 87! He gets bored very easily, as he was used to doing things in his yard and going wherever he wanted or needed to go, and this brings frustration that he can’t drive any longer or be on his own. I asked Kelly what she would tell other young women her age who were adjusting to dealing with a grandparent with dementia, and these are the pointers she shared with me.
 
@@ -42,18 +42,18 @@ I think about my niece and her family all the time. I know the difficulty they a
 
 ## Related Posts
 
-- [7 Essential Points to Remember if You're Thinking ...](https://money.allwomenstalk.com/essential-points-to-remember-if-youre-thinking-of-becoming-a-landlord/)
-- [how to get your home ready for a puppy](https://lifestyle.allwomenstalk.com/ways-to-get-your-house-ready-for-a-dog/)
-- [7 Ways to Prevent Injuries at Home and Stay Safe ....](https://health.allwomenstalk.com/ways-to-prevent-injuries-at-home-and-stay-safe/)
-- [19 Ways to Add Value to Your Home ...](https://money.allwomenstalk.com/ways-to-add-value-to-your-home/)
-- [7 Important Things to Remember when Buying a Home ...](https://lifestyle.allwomenstalk.com/important-things-to-remember-when-buying-a-home/)
-- [9 Clever Pointers on Being a Better Roommate ...](https://lifestyle.allwomenstalk.com/clever-pointers-on-being-a-better-roommate/)
-- [7 Smart Ways to Avoid Losing Your Security Deposit...](https://money.allwomenstalk.com/smart-ways-to-avoid-losing-your-security-deposit/)
+- [7 Important Things to Remember when Buying a Home](https://lifestyle.allwomenstalk.com/important-things-to-remember-when-buying-a-home/)
+- [9 Clever Pointers on Being a Better Roommate](https://lifestyle.allwomenstalk.com/clever-pointers-on-being-a-better-roommate/)
+- [7 Splendid Tips for Living Abroad](https://travel.allwomenstalk.com/splendid-tips-for-living-abroad/)
 - [when to move in with significant other](https://love.allwomenstalk.com/ways-to-know-if-its-time-to-move-in-with-your-significant-other/)
-- [7 Splendid Tips for Living Abroad ...](https://travel.allwomenstalk.com/splendid-tips-for-living-abroad/)
-- [7 Ways to Reduce the Worry of Elderly Parents ...](https://parenting.allwomenstalk.com/7-ways-to-reduce-the-worry-of-elderly-parents/)
-- [7 Tips for Moving with Kids ...](https://parenting.allwomenstalk.com/tips-for-moving-with-kids/)
-- [7 Tips on Coping with a Loved Ones Death ...](https://allwomenstalk.com/7-tips-on-coping-with-a-loved-ones-death/)
+- [7 Essential Points to Remember if You're Thinking of Becoming a Landlord](https://money.allwomenstalk.com/essential-points-to-remember-if-youre-thinking-of-becoming-a-landlord/)
+- [7 Smart Ways to Avoid Losing Your Security Deposit](https://money.allwomenstalk.com/smart-ways-to-avoid-losing-your-security-deposit/)
+- [how to get your home ready for a puppy](https://lifestyle.allwomenstalk.com/ways-to-get-your-house-ready-for-a-dog/)
+- [7 Ways to Prevent Injuries at Home and Stay Safe](https://health.allwomenstalk.com/ways-to-prevent-injuries-at-home-and-stay-safe/)
+- [19 Ways to Add Value to Your Home](https://money.allwomenstalk.com/ways-to-add-value-to-your-home/)
+- [7 Ways to Reduce the Worry of Elderly Parents](https://parenting.allwomenstalk.com/7-ways-to-reduce-the-worry-of-elderly-parents/)
+- [7 Tips for Moving with Kids](https://parenting.allwomenstalk.com/tips-for-moving-with-kids/)
+- [7 Tips on Coping with a Loved Ones Death](https://allwomenstalk.com/7-tips-on-coping-with-a-loved-ones-death/)
 
 ## Site Information
 

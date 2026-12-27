@@ -1,12 +1,12 @@
 ---
-title: "7 Fool-proof Ways to Avoid a Cold This Winter ..."
-description: "Eat Your Greens; Gallic Flavorings; Keep Your Feet Warm; Relax and Unwind; Get Your Eight Hours"
+title: "7 Fool-proof Ways to Avoid a Cold This Winter"
+description: "As I'm writing this I actually have a nasty cold, and I'm wishing I had followed my own advice and tried some of these ways to avoid a cold this winter!"
 url: "https://health.allwomenstalk.com/fool-proof-ways-to-avoid-a-cold-this-winter/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Fool\-proof Ways to Avoid a Cold This Winter ...
+# 7 Fool\-proof Ways to Avoid a Cold This Winter
 
 As I'm writing this I actually have a nasty cold, and I'm wishing I had followed my own advice and tried some of these ways to avoid a cold this winter! Whilst these may not be completely fool-proof, they will help keep colds at bay and get rid of them quickly if you do get struck down by a nasty bug, so here are 7 ways to avoid a cold this winter.
 
@@ -42,18 +42,18 @@ By following these tips, you can reduce your chances of nasty colds and flu this
 
 ## Related Posts
 
-- [7 Tips for Kicking Fall Colds ...](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
-- [8 Healthy and Medically Sound Ways to Avoid a Cold...](https://health.allwomenstalk.com/healthy-and-medically-sound-ways-to-avoid-a-cold/)
-- [4 Ways to Prevent Getting a Cold ...](https://allwomenstalk.com/4-ways-to-prevent-getting-a-cold/)
-- [7 Ways to Prevent the Flu ...](https://allwomenstalk.com/7-ways-to-prevent-the-flu/)
-- [7 Tips on Preventing the Common Cold ...](https://allwomenstalk.com/7-tips-on-preventing-the-common-cold/)
-- [8 Tips for Preventing Colds ...](https://allwomenstalk.com/8-tips-for-preventing-colds/)
-- [7 Simple Ways to Prevent a Cold ...](https://health.allwomenstalk.com/simple-ways-to-prevent-a-cold/)
-- [10 New Tips for Preventing Cold and Flu ...](https://health.allwomenstalk.com/new-tips-for-preventing-cold-and-flu/)
-- [9 Simple Tips to Avoid Getting Sick ...](https://health.allwomenstalk.com/simple-tips-to-avoid-getting-sick/)
-- [7 Ways to Get through Cold and Flu Season without ...](https://health.allwomenstalk.com/ways-to-get-through-cold-and-flu-season-without-getting-sick/)
-- [7 Simple Ways to Avoid a Cold This Winter ...](https://health.allwomenstalk.com/simple-ways-to-avoid-a-cold-this-winter/)
-- [7 Natural Ways to Ward off Seasonal Illnesses ...](https://health.allwomenstalk.com/natural-ways-to-ward-off-seasonal-illnesses/)
+- [7 Tips for Kicking Fall Colds](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
+- [8 Healthy and Medically Sound Ways to Avoid a Cold](https://health.allwomenstalk.com/healthy-and-medically-sound-ways-to-avoid-a-cold/)
+- [4 Ways to Prevent Getting a Cold](https://allwomenstalk.com/4-ways-to-prevent-getting-a-cold/)
+- [7 Ways to Prevent the Flu](https://allwomenstalk.com/7-ways-to-prevent-the-flu/)
+- [7 Tips on Preventing the Common Cold](https://allwomenstalk.com/7-tips-on-preventing-the-common-cold/)
+- [8 Tips for Preventing Colds](https://allwomenstalk.com/8-tips-for-preventing-colds/)
+- [7 Simple Ways to Prevent a Cold](https://health.allwomenstalk.com/simple-ways-to-prevent-a-cold/)
+- [10 New Tips for Preventing Cold and Flu](https://health.allwomenstalk.com/new-tips-for-preventing-cold-and-flu/)
+- [9 Simple Tips to Avoid Getting Sick](https://health.allwomenstalk.com/simple-tips-to-avoid-getting-sick/)
+- [7 Ways to Get through Cold and Flu Season without Getting Sick](https://health.allwomenstalk.com/ways-to-get-through-cold-and-flu-season-without-getting-sick/)
+- [7 Simple Ways to Avoid a Cold This Winter](https://health.allwomenstalk.com/simple-ways-to-avoid-a-cold-this-winter/)
+- [7 Natural Ways to Ward off Seasonal Illnesses](https://health.allwomenstalk.com/natural-ways-to-ward-off-seasonal-illnesses/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Families of Someone with Obsessive Compulsive Personality Disorder ..."
-description: "It’s Not about Perfection; Hygiene Habits; Assigning Tasks; Hoarding; CBT"
+title: "7 Tips for Families of Someone with Obsessive Compulsive Personality Disorder"
+description: "Obsessive Compulsive Personality Disorder is quite different than the more commonly known Obsessive Compulsive Disorder, yet they’re often confused with…"
 url: "https://health.allwomenstalk.com/tips-for-family-of-someone-with-obsessive-compulsive-personality-disorder/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 7 Tips for Families of Someone with Obsessive Compulsive Personality Disorder ...
+# 7 Tips for Families of Someone with Obsessive Compulsive Personality Disorder
 
 Obsessive Compulsive Personality Disorder is quite different than the more commonly known Obsessive Compulsive Disorder, yet they’re often confused with good reason. About 1 in 100 people suffer from Obsessive Compulsive Personality Disorder, also known as OCPD. It is described as a need for structure, system, rules and routines, and a constant affinity to cleanliness and orderly structure. It’s very similar to Obsessive Compulsive Disorder, but the difference is people with OCPD aren’t quite as obsessed with perfection as people with OCD are. They’re just more concerned with things being neat, orderly, and they often have a hard time trusting others to accomplish tasks for them. If you suffer from OCPD, there are some tips that make it easier to manage, though it isn’t preventable, like a sickness. The hardest part of treating this condition is finding out which treatment of the few actually work, and this can be tough for family members. Having a loved one suffer from this disorder is also hard on family in general. If you’re the family member of someone suffering from OCPD, check out these 7 tips that might help you understand the condition and find treatment for them.
 
@@ -45,17 +45,17 @@ If you know someone that has OCPD or have a family member, you don’t have to l
 ## Related Posts
 
 - [help kids have more friends](https://parenting.allwomenstalk.com/fun-ways-to-help-your-child-make-more-friends/)
-- [7 Tips on How to Be a Great Babysitter ...](https://teen.allwomenstalk.com/tips-on-how-to-be-a-great-babysitter/)
-- [20 Tips for Discussing Race with Kids ...](https://parenting.allwomenstalk.com/tips-for-discussing-race-with-kids/)
-- [7 Simple Ways to Encourage Your Child's Love of Le...](https://parenting.allwomenstalk.com/simple-ways-to-encourage-your-childs-love-of-learning/)
-- [7 Vitally Important Steps to Keep Your Kids Safe i...](https://parenting.allwomenstalk.com/vitally-important-steps-to-keep-your-kids-safe-in-the-car/)
-- [7 Life Lessons You Learn when You're a Parent ...](https://parenting.allwomenstalk.com/life-lessons-you-learn-when-youre-a-parent/)
+- [20 Tips for Discussing Race with Kids](https://parenting.allwomenstalk.com/tips-for-discussing-race-with-kids/)
+- [7 Vitally Important Steps to Keep Your Kids Safe in the Car](https://parenting.allwomenstalk.com/vitally-important-steps-to-keep-your-kids-safe-in-the-car/)
+- [7 Ways to Help Your Little One Get Ready for the First Day of Preschool](https://parenting.allwomenstalk.com/ways-to-help-your-little-one-get-ready-for-the-first-day-of-preschool/)
 - [tween activities](https://parenting.allwomenstalk.com/fun-things-to-do-with-your-tween-daughter-to-bond-with-them/)
-- [top foster care new years resolutions](https://parenting.allwomenstalk.com/amazing-new-years-resolutions-for-families/)
-- [7 Ways to Help Your Little One Get Ready for the F...](https://parenting.allwomenstalk.com/ways-to-help-your-little-one-get-ready-for-the-first-day-of-preschool/)
+- [7 Tips on How to Be a Great Babysitter](https://teen.allwomenstalk.com/tips-on-how-to-be-a-great-babysitter/)
 - [how to flirt with your child's teacher](https://parenting.allwomenstalk.com/tips-on-how-to-talk-to-your-childs-teacher/)
-- [7 Tips for Parents of Kids with Special Needs ...](https://parenting.allwomenstalk.com/7-tips-for-parents-of-kids-with-special-needs/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [top foster care new years resolutions](https://parenting.allwomenstalk.com/amazing-new-years-resolutions-for-families/)
+- [7 Simple Ways to Encourage Your Child's Love of Learning](https://parenting.allwomenstalk.com/simple-ways-to-encourage-your-childs-love-of-learning/)
+- [7 Life Lessons You Learn when You're a Parent](https://parenting.allwomenstalk.com/life-lessons-you-learn-when-youre-a-parent/)
+- [7 Tips for Parents of Kids with Special Needs](https://parenting.allwomenstalk.com/7-tips-for-parents-of-kids-with-special-needs/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
 
 ## Site Information
 

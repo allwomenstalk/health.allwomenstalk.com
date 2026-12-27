@@ -1,12 +1,12 @@
 ---
-title: "7 Awkward Questions to Ask Your Doctor without Hesitating ..."
-description: "Why Does It Hurt when I Have Sex?; Why Does My Lady Bits Itch?; How Close to Having Kids Should I Stop Taking the Pill?"
+title: "7 Awkward Questions to Ask Your Doctor without Hesitating"
+description: "We all know going to the doctors can be nerve wracking, but read this list of awkward questions to ask your doctor and go prepared."
 url: "https://health.allwomenstalk.com/awkward-questions-to-ask-your-doctor-without-hesitating/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Awkward Questions to Ask Your Doctor without Hesitating ...
+# 7 Awkward Questions to Ask Your Doctor without Hesitating
 
 We all know going to the doctors can be nerve wracking, but read this list of awkward questions to ask your doctor and go prepared. There are things we need to know, so why are we so shy to ask? We need to get over our fears and embarrassment and ask those awkward questions. Here are awkward questions to ask your doctor.
 
@@ -42,18 +42,18 @@ All of the above are questions that my friends have asked me or I have heard peo
 
 ## Related Posts
 
-- [7 Vaccines You Need to Research before You or Your...](https://health.allwomenstalk.com/vaccines-you-need-to-research-before-you-or-your-children-receive-them/)
-- [7 Facts about Digestive Health That Every Woman Sh...](https://health.allwomenstalk.com/facts-about-digestive-health-that-every-woman-should-know/)
-- [7 Old Wives' Tales about Your Health ...](https://health.allwomenstalk.com/old-wives-tales-about-your-health/)
-- [7 Gluten Free Problems to Be Ready for ...](https://health.allwomenstalk.com/gluten-free-problems-to-be-ready-for/)
-- [7 Things You Need to Know about Pesticides and You...](https://health.allwomenstalk.com/things-you-need-to-know-about-pesticides-and-your-health/)
-- [7 Symptoms of Adrenal Fatigue You Need to Be Aware...](https://health.allwomenstalk.com/symptoms-of-adrenal-fatigue-you-need-to-be-aware-of/)
-- [7 Medications That Interact with Supplements ...](https://health.allwomenstalk.com/medications-that-interact-with-supplements/)
-- [7 Questions Senior Ladies Should Ask Their Doctor ...](https://health.allwomenstalk.com/questions-senior-ladies-should-ask-their-doctor-at-their-annual-checkup/)
-- [7 Signs of Vitamin D Deficiency to Be Aware of ...](https://health.allwomenstalk.com/signs-of-vitamin-d-deficiency-to-be-aware-of/)
-- [7 Tips to Help You Prepare for Your Hysterectomy ....](https://health.allwomenstalk.com/tips-to-help-you-prepare-for-your-hysterectomy/)
-- [10 Things You Should Never Lie to Your Doctor abou...](https://allwomenstalk.com/10-things-you-should-never-lie-to-your-doctor-about/)
-- [8 Questions You Should Never Ask ...](https://allwomenstalk.com/8-questions-you-should-never-ask/)
+- [7 Medications That Interact with Supplements](https://health.allwomenstalk.com/medications-that-interact-with-supplements/)
+- [7 Facts about Digestive Health That Every Woman Should Know](https://health.allwomenstalk.com/facts-about-digestive-health-that-every-woman-should-know/)
+- [7 Gluten Free Problems to Be Ready for](https://health.allwomenstalk.com/gluten-free-problems-to-be-ready-for/)
+- [7 Things You Need to Know about Pesticides and Your Health](https://health.allwomenstalk.com/things-you-need-to-know-about-pesticides-and-your-health/)
+- [7 Symptoms of Adrenal Fatigue You Need to Be Aware of](https://health.allwomenstalk.com/symptoms-of-adrenal-fatigue-you-need-to-be-aware-of/)
+- [7 Signs of Vitamin D Deficiency to Be Aware of](https://health.allwomenstalk.com/signs-of-vitamin-d-deficiency-to-be-aware-of/)
+- [7 Vaccines You Need to Research before You or Your Children Receive Them](https://health.allwomenstalk.com/vaccines-you-need-to-research-before-you-or-your-children-receive-them/)
+- [7 Tips to Help You Prepare for Your Hysterectomy](https://health.allwomenstalk.com/tips-to-help-you-prepare-for-your-hysterectomy/)
+- [7 Old Wives' Tales about Your Health](https://health.allwomenstalk.com/old-wives-tales-about-your-health/)
+- [7 Questions Senior Ladies Should Ask Their Doctor at Their Annual Checkup](https://health.allwomenstalk.com/questions-senior-ladies-should-ask-their-doctor-at-their-annual-checkup/)
+- [10 Things You Should Never Lie to Your Doctor about](https://allwomenstalk.com/10-things-you-should-never-lie-to-your-doctor-about/)
+- [8 Questions You Should Never Ask](https://allwomenstalk.com/8-questions-you-should-never-ask/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Tricks to Boost Your Self Confidence ..."
-description: "Smile; Wear Your Favorite Color; Dress Comfortably; Eat Beauty Foods; Speak Your Mind"
+title: "10 Tricks to Boost Your Self Confidence"
+description: "Feeling down is natural occasionally, but if you’re constantly feeling blue about yourself, you may want to try some of these tips to boost your…"
 url: "https://health.allwomenstalk.com/tricks-to-boost-your-self-confidence/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2013-05-03"
 ---
 
-# 10 Tricks to Boost Your Self Confidence ...
+# 10 Tricks to Boost Your Self Confidence
 
 Feeling down is natural occasionally, but if you’re constantly feeling blue about yourself, you may want to try some of these tips to boost your self-confidence. Self-confidence is not only important for success, but also a very attractive quality to friends and the opposite sex. Self-confidence can help you in your professional life as well as your personal one. To be self-confident, you don’t have to be conceited. Confidence is a presence you present. It shows through you being kind, direct, calm and in control. It shows you are capable without being cocky. Women need a little extra self-confidence in today’s society, which has taught us you aren’t worth anything unless you look like a model, weigh 100 pounds and have a celebrity wardrobe. I’ve got good news: you don’t need any of those things to have a great self-image or a great life. Those things don't make you important, beautiful or better than others. They also don't automatically give you happiness. Read my tricks to boost your self-confidence the right way and you’ll not only feel happier, but look it too!
 
@@ -54,18 +54,18 @@ Self-confidence is easy to achieve when we do these 10 easy little tasks. What a
 
 ## Related Posts
 
-- [7 Lovely Ways to Stay Young and Beautiful ...](https://fitene.com/lovely-ways-to-stay-young-and-beautiful/)
-- [7 Ways to Become Fit and Fabulous ...](https://weightloss.allwomenstalk.com/ways-to-become-fit-and-fabulous/)
-- [7 Ways Celebs Can Make You Feel Beautiful ...](https://celebs.allwomenstalk.com/ways-celebs-can-make-you-feel-beautiful/)
-- [jeans thinner](https://fashion.allwomenstalk.com/ways-to-dress-yourself-thinner-that-will-transform-you/)
+- [7 Lovely Ways to Stay Young and Beautiful](https://fitene.com/lovely-ways-to-stay-young-and-beautiful/)
+- [7 Ways Celebs Can Make You Feel Beautiful](https://celebs.allwomenstalk.com/ways-celebs-can-make-you-feel-beautiful/)
+- [7 Ways to Feel Beautiful after a Bad Day](https://inspiration.allwomenstalk.com/ways-to-feel-beautiful-after-a-bad-day/)
+- [7 Tricks That Photographers Know for Looking Your Best in Every Photograph You Take](https://lifestyle.allwomenstalk.com/tricks-that-photographers-know-for-looking-your-best-in-every-photograph-you-take/)
+- [7 Ways to Bring Your Bikini Look to Perfection](https://fashion.allwomenstalk.com/ways-to-bring-your-bikini-look-to-perfection/)
 - [feel better about yourself](https://inspiration.allwomenstalk.com/ways-to-feel-better-about-yourself/)
-- [7 Ways to Bring Your Bikini Look to Perfection ...](https://fashion.allwomenstalk.com/ways-to-bring-your-bikini-look-to-perfection/)
-- [7 Clever Ways to Feel More Attractive Today ...](https://inspiration.allwomenstalk.com/clever-ways-to-feel-more-attractive-today/)
-- [7 Ways to Feel Beautiful after a Bad Day ...](https://inspiration.allwomenstalk.com/ways-to-feel-beautiful-after-a-bad-day/)
-- [7 Tricks That Photographers Know for Looking Your ...](https://lifestyle.allwomenstalk.com/tricks-that-photographers-know-for-looking-your-best-in-every-photograph-you-take/)
-- [7 Ways to Handle Hating Your Looks ...](https://beauty.allwomenstalk.com/ways-to-handle-hating-your-looks/)
-- [7 Ways to Be More Confident ...](https://health.allwomenstalk.com/ways-to-be-more-confident/)
-- [12 Best Ways to Improve Your Self Confidence ...](https://allwomenstalk.com/12-best-ways-to-improve-your-self-confidence/)
+- [7 Ways to Handle Hating Your Looks](https://beauty.allwomenstalk.com/ways-to-handle-hating-your-looks/)
+- [7 Ways to Become Fit and Fabulous](https://weightloss.allwomenstalk.com/ways-to-become-fit-and-fabulous/)
+- [jeans thinner](https://fashion.allwomenstalk.com/ways-to-dress-yourself-thinner-that-will-transform-you/)
+- [7 Clever Ways to Feel More Attractive Today](https://inspiration.allwomenstalk.com/clever-ways-to-feel-more-attractive-today/)
+- [7 Ways to Be More Confident](https://health.allwomenstalk.com/ways-to-be-more-confident/)
+- [12 Best Ways to Improve Your Self Confidence](https://allwomenstalk.com/12-best-ways-to-improve-your-self-confidence/)
 
 ## Site Information
 

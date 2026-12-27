@@ -1,12 +1,12 @@
 ---
-title: "7 Health Check-Ups to Help Keep You in Tip Top Condition ..."
-description: "Blood Pressure; Pap Test or Cervical Smear; Dentist; Eye Test; Osteoporosis"
+title: "7 Health Check-Ups to Help Keep You in Tip Top Condition"
+description: "Our bodies are a bit like cars which need regular Smog tests if you're in the US or MOTs if you're in the UK and there are some health check-ups to help…"
 url: "https://health.allwomenstalk.com/health-check-ups-to-help-keep-you-in-tip-top-condition/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-04-15"
 ---
 
-# 7 Health Check\-Ups to Help Keep You in Tip Top Condition ...
+# 7 Health Check\-Ups to Help Keep You in Tip Top Condition
 
 Our bodies are a bit like cars which need regular Smog tests if you're in the US or MOTs if you're in the UK and there are some health check-ups to help keep you in tip top condition. We often think that health checks should be reserved for the elderly and solely sought on an as-you-need-it basis. Actually, prevention is better than a cure and I'm not saying you should be paranoid and knock on your doc's door at every twinge but when it's too late, it's too late. Here are some health check-ups you should consider having.
 
@@ -47,18 +47,18 @@ _womenshealth.gov_
 
 ## Related Posts
 
-- [9 Helpful Internet Resources for Bipolar Disorder ...](https://health.allwomenstalk.com/helpful-internet-resources-for-bipolar-disorder/)
-- [9 Ways You're Damaging Your Health and Don't Reali...](https://health.allwomenstalk.com/ways-youre-damaging-your-health-and-dont-realize-it/)
-- [7 Oral Hygiene Basics to Remember Every Day ...](https://health.allwomenstalk.com/oral-hygiene-basics-to-remember-every-day/)
-- [7 Reasons to Be Cautious of Soy Products ...](https://food.allwomenstalk.com/reasons-to-be-cautious-of-soy-products/)
-- [9 Things You Must Know before You Quit Smoking ...](https://health.allwomenstalk.com/things-you-must-know-before-you-quit-smoking/)
-- [9 Common Health Problems Caused by a Systemic Yeas...](https://health.allwomenstalk.com/common-health-problems-caused-by-a-systemic-yeast-infection/)
-- [7 Skin Cancer Symptoms You Might Not Catch ...](https://skincare.allwomenstalk.com/skin-cancer-symptoms-you-might-not-catch/)
-- [7 Negative Effects of Antibiotics on Your Health ....](https://health.allwomenstalk.com/negative-effects-of-antibiotics-on-your-health/)
-- [7 Common Misconceptions about ADD/ADHD ...](https://health.allwomenstalk.com/common-misconceptions-about-addadhd/)
-- [7 Facts about Toner to Help You Decide if You Need...](https://skincare.allwomenstalk.com/facts-about-toner-to-help-you-decide-if-you-need-it-or-not/)
-- [7 Ways to Keep Your Heart Healthy ...](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
-- [7 Signs You're in Good Health ...](https://health.allwomenstalk.com/7-signs-youre-in-good-health/)
+- [9 Things You Must Know before You Quit Smoking](https://health.allwomenstalk.com/things-you-must-know-before-you-quit-smoking/)
+- [9 Ways You're Damaging Your Health and Don't Realize It](https://health.allwomenstalk.com/ways-youre-damaging-your-health-and-dont-realize-it/)
+- [9 Helpful Internet Resources for Bipolar Disorder](https://health.allwomenstalk.com/helpful-internet-resources-for-bipolar-disorder/)
+- [7 Skin Cancer Symptoms You Might Not Catch](https://skincare.allwomenstalk.com/skin-cancer-symptoms-you-might-not-catch/)
+- [7 Negative Effects of Antibiotics on Your Health](https://health.allwomenstalk.com/negative-effects-of-antibiotics-on-your-health/)
+- [7 Reasons to Be Cautious of Soy Products](https://food.allwomenstalk.com/reasons-to-be-cautious-of-soy-products/)
+- [7 Facts about Toner to Help You Decide if You Need It or Not](https://skincare.allwomenstalk.com/facts-about-toner-to-help-you-decide-if-you-need-it-or-not/)
+- [9 Common Health Problems Caused by a Systemic Yeast Infection](https://health.allwomenstalk.com/common-health-problems-caused-by-a-systemic-yeast-infection/)
+- [7 Common Misconceptions about ADD/ADHD](https://health.allwomenstalk.com/common-misconceptions-about-addadhd/)
+- [7 Oral Hygiene Basics to Remember Every Day](https://health.allwomenstalk.com/oral-hygiene-basics-to-remember-every-day/)
+- [7 Ways to Keep Your Heart Healthy](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
+- [7 Signs You're in Good Health](https://health.allwomenstalk.com/7-signs-youre-in-good-health/)
 
 ## Site Information
 

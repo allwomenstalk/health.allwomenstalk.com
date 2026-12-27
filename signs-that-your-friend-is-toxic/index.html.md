@@ -1,12 +1,12 @@
 ---
-title: "8 Signs That Your Friend is Toxic ..."
-description: "She Only Calls when She Needs Something; It’s All about Her; Being around Her Wears You out; She Mocks You; She Gossips about You"
+title: "8 Signs That Your Friend is Toxic"
+description: "Ever feel like your friend’s subtly shady actions could be signs that your friend is toxic ?"
 url: "https://health.allwomenstalk.com/signs-that-your-friend-is-toxic/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Signs That Your Friend is Toxic ...
+# 8 Signs That Your Friend is Toxic
 
 Ever feel like your friend’s subtly shady actions could be **signs that your friend is toxic**? Ever have concerns about whether she’s your true blue pal or arch nemesis? I think we’ve all felt apprehensive at one time about whether a friend truly has our back or is getting ready to stab us in the back. Check for these 8 signs that your friend is toxic to determine if it’s time to dump your friend.
 
@@ -44,22 +44,20 @@ Dangerous meaning she’s into drugs, crime, or anything that can possibly place
 
 It’s always hard to break up with a friend, but if these **signs that your friend is toxic sound familiar, you’re** better off without them. Yes, you will miss them and it won’t be easy, but your health and sanity are paramount to bad friends with toxic behavior.
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/18258353)
-
 ## Related Posts
 
-- [while analyzing sonia's features, you noticed that...](https://lifestyle.allwomenstalk.com/signs-its-a-toxic-friendship/)
-- [7 Warning Signs of a Toxic Relationship ...](https://love.allwomenstalk.com/warning-signs-of-a-toxic-relationship/)
-- [casual dater](https://love.allwomenstalk.com/signs-you-are-not-a-casual-dater/)
-- [8 Ways to Tell if a Guy is Lying ...](https://love.allwomenstalk.com/ways-to-tell-if-a-guy-is-lying/)
-- [9 Ways to Tell if You Are in an Emotionally Abusiv...](https://love.allwomenstalk.com/ways-to-tell-if-you-are-in-an-emotionally-abusive-relationship/)
-- [7 Sure Signs You're Ready for Marriage ...](https://love.allwomenstalk.com/sure-signs-youre-ready-for-marriage/)
-- [signs he is sabotaging the relationship](https://love.allwomenstalk.com/signs-you-are-sabotaging-your-relationship/)
-- [7 Ways to Tell if He is Lying ...](https://love.allwomenstalk.com/ways-to-tell-if-he-is-lying/)
 - [signs its time to move on](https://love.allwomenstalk.com/sure-signs-its-time-to-move-on/)
-- [7 Clear Signs of Emotional Abuse ...](https://health.allwomenstalk.com/clear-signs-of-emotional-aubse/)
-- [10 Signs Your Friend is in an Abusive Relationship...](https://allwomenstalk.com/10-signs-your-friend-is-in-an-abused-relationship/)
-- [8 Ways to Identify Toxic People ...](https://allwomenstalk.com/8-ways-to-identify-toxic-people/)
+- [7 Ways to Tell if He is Lying](https://love.allwomenstalk.com/ways-to-tell-if-he-is-lying/)
+- [7 Sure Signs You're Ready for Marriage](https://love.allwomenstalk.com/sure-signs-youre-ready-for-marriage/)
+- [while analyzing sonia's features, you noticed that she has a double chin. how can you use makeup to reduce the appearance of her double chin?](https://lifestyle.allwomenstalk.com/signs-its-a-toxic-friendship/)
+- [7 Clear Signs of Emotional Abuse](https://health.allwomenstalk.com/clear-signs-of-emotional-aubse/)
+- [9 Ways to Tell if You Are in an Emotionally Abusive Relationship](https://love.allwomenstalk.com/ways-to-tell-if-you-are-in-an-emotionally-abusive-relationship/)
+- [signs he is sabotaging the relationship](https://love.allwomenstalk.com/signs-you-are-sabotaging-your-relationship/)
+- [7 Warning Signs of a Toxic Relationship](https://love.allwomenstalk.com/warning-signs-of-a-toxic-relationship/)
+- [8 Ways to Tell if a Guy is Lying](https://love.allwomenstalk.com/ways-to-tell-if-a-guy-is-lying/)
+- [casual dater](https://love.allwomenstalk.com/signs-you-are-not-a-casual-dater/)
+- [10 Signs Your Friend is in an Abusive Relationship](https://allwomenstalk.com/10-signs-your-friend-is-in-an-abused-relationship/)
+- [8 Ways to Identify Toxic People](https://allwomenstalk.com/8-ways-to-identify-toxic-people/)
 
 ## Site Information
 

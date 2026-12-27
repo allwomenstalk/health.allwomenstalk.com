@@ -1,12 +1,12 @@
 ---
-title: "Hotlines for Teenagers Needing Help ..."
-description: "National Suicide Prevention Hotline; Pregnancy Help; Eating Disorders; Homeless & Runaways; GLBT National Youth Helpline"
+title: "Hotlines for Teenagers Needing Help"
+description: "There are so many places out there that help teenagers in need, no matter what the situation is."
 url: "https://health.allwomenstalk.com/places-that-help-teenagers/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# Hotlines for Teenagers Needing Help ...
+# Hotlines for Teenagers Needing Help
 
 There are so many places out there that help teenagers in need, no matter what the situation is. I know it sometimes feels like there is no one who could possibly understand your situation, and in a world of single moms and dads and two working parents, it can often feel like you’re all alone, but trust me you’re not. No matter what your problem there is always a place to go or a number to call where someone can talk you through your situation. These places are specifically trained to help teenagers with the problems they face. You should always turn to family, friends, teachers or counselors if you can, but if you feel uncomfortable telling someone you know or someone you have to see every day, contact someone at one of these places and seek the help you need.
 
@@ -58,18 +58,18 @@ If you are coping with an issue that you can’t face on your own anymore, call 
 
 ## Related Posts
 
-- [8 Tips for Shopping with Kids ...](https://parenting.allwomenstalk.com/tips-for-shopping-with-kids/)
+- [8 Tips for Shopping with Kids](https://parenting.allwomenstalk.com/tips-for-shopping-with-kids/)
 - [why do kids throw tantrums](https://parenting.allwomenstalk.com/ways-to-teach-your-children-not-to-throw-tantrums/)
-- [8 Tips to Help Your Teen Cope with Peer Pressure ....](https://parenting.allwomenstalk.com/tips-to-help-your-teen-cope-with-peer-pressure/)
-- [10 Simple Ways to Have Lots of Fun with Your Kids ...](https://parenting.allwomenstalk.com/simple-ways-to-have-lots-of-fun-with-your-kids/)
-- [7 Ways to Show Your Kids Some Love This Week ...](https://parenting.allwomenstalk.com/ways-to-show-your-kids-some-love-this-week/)
-- [7 Races for Kids ...](https://running.allwomenstalk.com/races-for-kids/)
-- [9 Ways to Have a Better Relationship with Your Tee...](https://parenting.allwomenstalk.com/ways-to-have-a-better-relationship-with-your-teenager/)
-- [7 Reasons Why It's Important for Kids to Read ...](https://lifestyle.allwomenstalk.com/reasons-why-its-important-for-kids-to-read/)
+- [9 Ways to Have a Better Relationship with Your Teenager](https://parenting.allwomenstalk.com/ways-to-have-a-better-relationship-with-your-teenager/)
 - [how to bond with your stepfamily](https://parenting.allwomenstalk.com/steps-to-building-a-bond-with-step-children/)
-- [8 Tips on How to Teach Your Kids about Money ...](https://money.allwomenstalk.com/tips-on-how-to-teach-your-kids-about-money/)
-- [8 Vital Things Every Teenager Needs to Know ...](https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/)
-- [8 Things You Need to Know about Your Teen ...](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
+- [7 Ways to Show Your Kids Some Love This Week](https://parenting.allwomenstalk.com/ways-to-show-your-kids-some-love-this-week/)
+- [10 Simple Ways to Have Lots of Fun with Your Kids](https://parenting.allwomenstalk.com/simple-ways-to-have-lots-of-fun-with-your-kids/)
+- [7 Reasons Why It's Important for Kids to Read](https://lifestyle.allwomenstalk.com/reasons-why-its-important-for-kids-to-read/)
+- [8 Tips on How to Teach Your Kids about Money](https://money.allwomenstalk.com/tips-on-how-to-teach-your-kids-about-money/)
+- [8 Tips to Help Your Teen Cope with Peer Pressure](https://parenting.allwomenstalk.com/tips-to-help-your-teen-cope-with-peer-pressure/)
+- [7 Races for Kids](https://running.allwomenstalk.com/races-for-kids/)
+- [8 Vital Things Every Teenager Needs to Know](https://parenting.allwomenstalk.com/8-vital-things-every-teenager-needs-to-know/)
+- [8 Things You Need to Know about Your Teen](https://parenting.allwomenstalk.com/things-you-need-to-know-about-your-teen/)
 
 ## Site Information
 

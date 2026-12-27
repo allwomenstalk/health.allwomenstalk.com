@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You Are Afraid of the Dark ..."
-description: "You Have Been Preconditioned to Need Semi-constant Visual Stimulation; You Are Prone to Nightmares Which Creates a Pavlovian Conditioning Effect"
+title: "7 Reasons You Are Afraid of the Dark"
+description: "Even now I am ... insert age here ha ha ..."
 url: "https://health.allwomenstalk.com/reasons-you-are-afraid-of-the-dark/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-11-21"
 ---
 
-# 7 Reasons You Are Afraid of the Dark ...
+# 7 Reasons You Are Afraid of the Dark
 
 Even now I am ... insert age here ha ha ... afraid of the dark. Although, I admit, that now as an adult, it’s in a bit of a funny way. I am ok if I am in a completely black room, but if there are chinks of light or shadows, I’d rather not be there! I’m quite happy to sleep with the light on. As it has never had a detrimental effect on my life, I’ve never really questioned it -until recently when it came up in a discussion with friends. Here are some possible reasons you are afraid of the dark.
 
@@ -59,18 +59,18 @@ I think my problem lies somewhere between 3 and 7 (I’ve had insomnia since I w
 
 ## Related Posts
 
-- [7 Reasons He Might Not Be the One for You ...](https://love.allwomenstalk.com/reasons-he-might-not-be-the-one-for-you/)
-- [7 Reasons You Might Be Finding It Hard to Conceive...](https://parenting.allwomenstalk.com/reasons-you-might-be-finding-it-hard-to-conceive-your-second-child/)
-- [7 Reasons You Shouldn't Be Afraid of Blushing ...](https://teen.allwomenstalk.com/reasons-you-shouldnt-be-afraid-of-blushing/)
-- [loreal riche stylo infinite sky](https://lifestyle.allwomenstalk.com/this-is-why-multi-tasking-isnt-all-its-cracked-up-to-be/)
-- [Do You Shower Every Day: 7 Compelling Reasons Not ...](https://skincare.allwomenstalk.com/do-you-shower-every-day-compelling-reasons-not-to/)
-- [7 Reasons Why Not Caring so Much is Life Changing ...](https://inspiration.allwomenstalk.com/reasons-why-not-caring-so-much-is-life-changing/)
 - [reasons preventing achieving goals](https://inspiration.allwomenstalk.com/reasons-why-you-cant-achieve-your-goals/)
-- [Here's Why You Shouldn't Mind Being Single ...](https://love.allwomenstalk.com/heres-why-you-shouldnt-mind-being-single/)
-- [7 Reasons Not to Sweat the Small Stuff ...](https://inspiration.allwomenstalk.com/reasons-not-to-sweat-the-small-stuff/)
-- [7 Reasons the Single Life Beats Dating ...](https://love.allwomenstalk.com/reasons-the-single-life-beats-dating/)
-- [5 Reasons to Read Twilight ...](https://twilight.allwomenstalk.com/5-reasons-to-read-twilight/)
-- [5 Reasons You'll like the Twilight Movie ...](https://twilight.allwomenstalk.com/5-reasons-youll-like-the-twilight-movie/)
+- [7 Reasons He Might Not Be the One for You](https://love.allwomenstalk.com/reasons-he-might-not-be-the-one-for-you/)
+- [7 Reasons Why Not Caring so Much is Life Changing](https://inspiration.allwomenstalk.com/reasons-why-not-caring-so-much-is-life-changing/)
+- [7 Reasons You Might Be Finding It Hard to Conceive Your Second Child](https://parenting.allwomenstalk.com/reasons-you-might-be-finding-it-hard-to-conceive-your-second-child/)
+- [Here's Why You Shouldn't Mind Being Single](https://love.allwomenstalk.com/heres-why-you-shouldnt-mind-being-single/)
+- [7 Reasons You Shouldn't Be Afraid of Blushing](https://teen.allwomenstalk.com/reasons-you-shouldnt-be-afraid-of-blushing/)
+- [7 Reasons Not to Sweat the Small Stuff](https://inspiration.allwomenstalk.com/reasons-not-to-sweat-the-small-stuff/)
+- [loreal riche stylo infinite sky](https://lifestyle.allwomenstalk.com/this-is-why-multi-tasking-isnt-all-its-cracked-up-to-be/)
+- [Do You Shower Every Day: 7 Compelling Reasons Not to](https://skincare.allwomenstalk.com/do-you-shower-every-day-compelling-reasons-not-to/)
+- [7 Reasons the Single Life Beats Dating](https://love.allwomenstalk.com/reasons-the-single-life-beats-dating/)
+- [5 Reasons to Read Twilight](https://twilight.allwomenstalk.com/5-reasons-to-read-twilight/)
+- [5 Reasons You'll like the Twilight Movie](https://twilight.allwomenstalk.com/5-reasons-youll-like-the-twilight-movie/)
 
 ## Site Information
 

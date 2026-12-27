@@ -1,12 +1,12 @@
 ---
-title: "You Might Need One of These Hangover Cures This Holiday Season ..."
-description: "Prairie Oyster, USA; Poutine, Canada; Leche De Tigre, Peru; Umeboshi, Japan; Jassa, Senegal"
+title: "You Might Need One of These Hangover Cures This Holiday Season"
+description: "Sometimes the best cure for a hangover is a pint of water and a couple of headache pills before you got to bed."
 url: "https://health.allwomenstalk.com/you-might-need-one-of-these-hangover-cures-this-holiday-season/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-08-07"
 ---
 
-# You Might Need One of These Hangover Cures This Holiday Season ...
+# You Might Need One of These Hangover Cures This Holiday Season
 
 Sometimes the best cure for a hangover is a pint of water and a couple of headache pills before you got to bed. Others swear by a Bloody Mary with a raw egg cracked into it. If you’re British, a good “fry-up” is a go-to cure. Me? I like to stay in bed feeling sorry for myself. However, that might change now I have learned of some very tasty hangover cures from around the world.
 
@@ -86,18 +86,18 @@ I’m useless with a hangover so I’d have to get someone to make these for me.
 
 ## Related Posts
 
-- [layered shots recipes](https://food.allwomenstalk.com/fill-your-cup-with-these-layered-drink-recipes/)
-- [classy cocktails to order](https://food.allwomenstalk.com/cocktails-to-order-when-you-want-to-sound-mature/)
-- [how to make drinking water fun](https://health.allwomenstalk.com/drinking-water-will-suck-less-if-you-do-these-things/)
 - [winter smoothie recipe](https://food.allwomenstalk.com/warm-smoothies-to-start-the-new-year-off-right/)
 - [perfume coffee addict](https://food.allwomenstalk.com/things-to-put-in-your-coffee-to-make-it-awesome/)
 - [dry to sweet red wine chart](https://food.allwomenstalk.com/infographics-about-alcohol-that-every-drinker-should-read/)
+- [layered shots recipes](https://food.allwomenstalk.com/fill-your-cup-with-these-layered-drink-recipes/)
+- [classy cocktails to order](https://food.allwomenstalk.com/cocktails-to-order-when-you-want-to-sound-mature/)
 - [best at home detox drink](https://food.allwomenstalk.com/detox-drinks-thatll-make-you-feel-better-than-ever/)
-- [valentine's day drinks with tequila](https://food.allwomenstalk.com/these-cocktails-will-make-valentines-day-even-sweeter/)
 - [drinks to make for party](https://food.allwomenstalk.com/get-your-party-on-with-these-colorful-cocktails/)
 - [solera marzen](https://food.allwomenstalk.com/check-out-this-practical-beer-pairing-cheat-sheet/)
-- [7 Impressively Potent Remedies for Those Painfully...](https://health.allwomenstalk.com/impressively-potent-remedies-for-those-painfully-pesky-migraines/)
-- [Cures for a Hangover ...](https://allwomenstalk.com/cures-for-a-hangover/)
+- [how to make drinking water fun](https://health.allwomenstalk.com/drinking-water-will-suck-less-if-you-do-these-things/)
+- [valentine's day drinks with tequila](https://food.allwomenstalk.com/these-cocktails-will-make-valentines-day-even-sweeter/)
+- [7 Impressively Potent Remedies for Those Painfully Pesky Migraines](https://health.allwomenstalk.com/impressively-potent-remedies-for-those-painfully-pesky-migraines/)
+- [Cures for a Hangover](https://allwomenstalk.com/cures-for-a-hangover/)
 
 ## Site Information
 

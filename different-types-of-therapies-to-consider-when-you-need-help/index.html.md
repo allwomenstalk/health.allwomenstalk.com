@@ -1,12 +1,12 @@
 ---
-title: "7 Different Types of Therapies to Consider when You Need Help ..."
-description: "Cognitive Behavioral Therapy; Hypnotherapy; Relationship Counselling; Psychoanalytic; Reiki"
+title: "7 Different Types of Therapies to Consider when You Need Help"
+description: "We all go through rough patches every now and then, and seeking the help of a professional can prove beneficial, but with all the different types of…"
 url: "https://health.allwomenstalk.com/different-types-of-therapies-to-consider-when-you-need-help/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Different Types of Therapies to Consider when You Need Help ...
+# 7 Different Types of Therapies to Consider when You Need Help
 
 We all go through rough patches every now and then, and seeking the help of a professional can prove beneficial, but with all the different types of therapies available, how do you know which one is right for you? Here’s a list of 7 different therapies to consider when you need a little help. Out of the variety of different types of therapies available, try to gauge how comfortable you feel when reading about each one as that may be an indicator as to which would be best for you.
 
@@ -44,16 +44,16 @@ If you are going through a rough time and thinking about seeking help, the great
 
 - [enjoy me time](https://lifestyle.allwomenstalk.com/ways-to-enjoy-some-quality-me-time/)
 - [meditation ideas](https://health.allwomenstalk.com/ideas-to-help-you-meditate/)
+- [unexpected change examples](https://lifestyle.allwomenstalk.com/ways-to-cope-with-unexpected-changes/)
 - [color and mood](https://lifestyle.allwomenstalk.com/colors-and-how-they-affect-your-mood/)
 - [unwind from the day](https://lifestyle.allwomenstalk.com/ways-to-unwind-at-the-end-of-the-day/)
-- [activities for toddler with broken leg](https://health.allwomenstalk.com/ways-to-keep-your-sanity-while-recovering-from-a-broken-leg/)
 - [difficult day](https://lifestyle.allwomenstalk.com/techniques-to-help-you-get-through-a-difficult-day/)
+- [activities for toddler with broken leg](https://health.allwomenstalk.com/ways-to-keep-your-sanity-while-recovering-from-a-broken-leg/)
 - [de stressing after work](https://lifestyle.allwomenstalk.com/ways-to-de-stress-after-work/)
-- [7 Ways to Wind down after Finals ...](https://lifestyle.allwomenstalk.com/ways-to-wind-down-after-finals/)
 - [at ease (uncomfortable)](https://lifestyle.allwomenstalk.com/things-you-can-do-to-ease-uncomfortable-situations/)
-- [unexpected change examples](https://lifestyle.allwomenstalk.com/ways-to-cope-with-unexpected-changes/)
-- [8 Great Alternative Therapies ...](https://allwomenstalk.com/8-great-alternative-therapies/)
-- [8 Tips for Finding an Alternative Therapist ...](https://allwomenstalk.com/8-tips-for-finding-an-alternative-therapist/)
+- [7 Ways to Wind down after Finals](https://lifestyle.allwomenstalk.com/ways-to-wind-down-after-finals/)
+- [8 Great Alternative Therapies](https://allwomenstalk.com/8-great-alternative-therapies/)
+- [8 Tips for Finding an Alternative Therapist](https://allwomenstalk.com/8-tips-for-finding-an-alternative-therapist/)
 
 ## Site Information
 

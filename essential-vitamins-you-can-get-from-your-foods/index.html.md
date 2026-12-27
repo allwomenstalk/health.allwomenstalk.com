@@ -1,12 +1,12 @@
 ---
-title: "9 Essential Vitamins You Can Get from Your Foods ..."
-description: "Vitamin a; Vitamin C; Thiamin (B1); Riboflavin (B2); B6"
+title: "9 Essential Vitamins You Can Get from Your Foods"
+description: "The body is unable to manufacture most of the vitamins we need, which is where our food comes in, and there are essential vitamins you can get from your…"
 url: "https://health.allwomenstalk.com/essential-vitamins-you-can-get-from-your-foods/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 9 Essential Vitamins You Can Get from Your Foods ...
+# 9 Essential Vitamins You Can Get from Your Foods
 
 The body is unable to manufacture most of the vitamins we need, which is where our food comes in, and there are essential vitamins you can get from your foods, rather than reaching for the vitamin supplement. The debate about the effects of vitamin supplements continues, with some of the research surrounding the efficacy of supplements stating that vitamin supplements don't make any difference to our health, as the people who are most likely to take them are healthy anyway. The opposing argument is that because of pesticides and over-production, foods have lost their vitamin and mineral potency and we therefore need a supplement to make up for the deficiency. Of course, everybody is different and some people may need to take certain supplements if their body finds it difficult to absorb certain vitamins from the foods we eat. We all have specific needs. For example, the nutrient needs of the elderly differ greatly from those of pregnant or lactating woman. The problem with supplements is that because of the fact we can get them from our foods, the danger is 'overdosing.' For example, Vitamin A is a fat-soluble vitamin, as are vitamins D, E and K. This means they're not passed out of the body through urine so excessive intake can be hazardous to health. So, whilst the research and debate continues, here are some essential vitamins and why they're so important to maintain all-round health.
 
@@ -52,18 +52,18 @@ These essential vitamins can be found in all the fabulous foods we eat. Does any
 
 ## Related Posts
 
-- [7 Most Healthy Nutrients for Your Skin to Eat More...](https://eatial.com/most-healthy-nutrients-for-your-skin-to-eat-more-of/)
-- [7 Ways to Try New Fruits and Vegetables ...](https://eatial.com/ways-to-try-new-fruits-and-vegetables/)
+- [7 Foods to Improve Your Workout Performance](https://food.allwomenstalk.com/foods-to-improve-your-workout-performance/)
+- [seven easy to find foods that may help fight cancer](https://food.allwomenstalk.com/foods-to-help-fight-off-cancer/)
+- [7 Things to Consider before Going Vegan](https://health.allwomenstalk.com/things-to-consider-before-going-vegan/)
+- [7 Ways to Try New Fruits and Vegetables](https://eatial.com/ways-to-try-new-fruits-and-vegetables/)
+- [7 Types of Food Poisoning You're Going to Want to Avoid](https://health.allwomenstalk.com/types-of-food-poisoning-youre-going-to-want-to-avoid/)
+- [7 Most Healthy Nutrients for Your Skin to Eat More of](https://eatial.com/most-healthy-nutrients-for-your-skin-to-eat-more-of/)
 - [yummy frozen foods](https://food.allwomenstalk.com/yummy-frozen-foods-that-youll-love/)
-- [7 Important Nutrients for Your Gut Health ...](https://health.allwomenstalk.com/important-nutrients-for-your-gut-health/)
-- [7 Foods to Improve Your Workout Performance ...](https://food.allwomenstalk.com/foods-to-improve-your-workout-performance/)
-- [seven easy to find foods that may help fight cance...](https://food.allwomenstalk.com/foods-to-help-fight-off-cancer/)
-- [7 Things to Consider before Going Vegan ...](https://health.allwomenstalk.com/things-to-consider-before-going-vegan/)
-- [7 Types of Food Poisoning You're Going to Want to ...](https://health.allwomenstalk.com/types-of-food-poisoning-youre-going-to-want-to-avoid/)
-- [7 Sneaky Ways the Junk Food Industry Entices You i...](https://food.allwomenstalk.com/sneaky-ways-the-junk-food-industry-entices-you-in/)
-- [7 Food Ingredients You Should Avoid ...](https://health.allwomenstalk.com/food-ingredients-you-should-avoid/)
-- [10 Amazingly Healthy Foods to Eat ...](https://health.allwomenstalk.com/amazingly-healthy-foods-to-eat/)
-- [10 Delicious Foods That Are Good for You ...](https://allwomenstalk.com/10-delicious-foods-that-are-good-for-you/)
+- [7 Important Nutrients for Your Gut Health](https://health.allwomenstalk.com/important-nutrients-for-your-gut-health/)
+- [7 Food Ingredients You Should Avoid](https://health.allwomenstalk.com/food-ingredients-you-should-avoid/)
+- [7 Sneaky Ways the Junk Food Industry Entices You in](https://food.allwomenstalk.com/sneaky-ways-the-junk-food-industry-entices-you-in/)
+- [10 Amazingly Healthy Foods to Eat](https://health.allwomenstalk.com/amazingly-healthy-foods-to-eat/)
+- [10 Delicious Foods That Are Good for You](https://allwomenstalk.com/10-delicious-foods-that-are-good-for-you/)
 
 ## Site Information
 

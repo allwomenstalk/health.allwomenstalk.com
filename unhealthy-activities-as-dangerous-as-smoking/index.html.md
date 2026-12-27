@@ -1,12 +1,12 @@
 ---
-title: "7 Unhealthy Activities as Dangerous as Smoking ..."
-description: "Skipping the Sunscreen Can Lead to Skin Cancer; Forgoing Your Workout for Lazing around on the Couch Watching Netflix"
+title: "7 Unhealthy Activities as Dangerous as Smoking"
+description: "There’s no shortage of media attention being given to the dangers of smoking cigarettes. You know you should put down those smokes once and for all, right?"
 url: "https://health.allwomenstalk.com/unhealthy-activities-as-dangerous-as-smoking/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Unhealthy Activities as Dangerous as Smoking ...
+# 7 Unhealthy Activities as Dangerous as Smoking
 
 There’s no shortage of media attention being given to the dangers of smoking cigarettes. You know you should put down those smokes once and for all, right? If you already have, then congrats. If not, keep working on it. In the meantime, don’t feel like cigarettes are the only vice that can kill you. There are lots of dangerous activities that us girls might engage in from time to time. Understanding their danger can help you make good choices so you live a full life and reach a ripe, old age. That means skipping these activities from here on out.
 
@@ -42,18 +42,18 @@ Which of these activities do you engage in? Don’t worry – you aren’t alone
 
 ## Related Posts
 
+- [The 7 Biggest Health Questions from around the World](https://health.allwomenstalk.com/the-biggest-health-questions-from-around-the-world/)
+- [The inside Scoop on the Essential Elements Your Body Needs](https://health.allwomenstalk.com/the-low-down-on-the-elements-your-body-needs/)
 - [brushing teeth wrong](https://health.allwomenstalk.com/ways-youve-been-brushing-your-teeth-wrong/)
-- [Myths about Birth Control Pills That Sexually Acti...](https://health.allwomenstalk.com/myths-about-birth-control-pills-that-sexually-active-women-should-know/)
-- [The Answers to All of Your Embarrassing Period Que...](https://health.allwomenstalk.com/the-answers-to-all-of-your-embarrassing-period-questions/)
-- [These Things Are Actually Making Your Period Worse...](https://health.allwomenstalk.com/these-things-are-actually-making-your-period-worse/)
-- [The 7 Biggest Health Questions from around the Wor...](https://health.allwomenstalk.com/the-biggest-health-questions-from-around-the-world/)
-- [These Shocking Things Are Triggering Your Anxiety ...](https://health.allwomenstalk.com/these-shocking-things-are-triggering-your-anxiety-watch-out/)
-- [The inside Scoop on the Essential Elements Your Bo...](https://health.allwomenstalk.com/the-low-down-on-the-elements-your-body-needs/)
-- [Skip the Doctor : This Chart Will Tell You Why You...](https://health.allwomenstalk.com/skip-the-doctor-this-chart-will-tell-you-why-youre-sick/)
+- [Myths about Birth Control Pills That Sexually Active Women Should Know](https://health.allwomenstalk.com/myths-about-birth-control-pills-that-sexually-active-women-should-know/)
+- [Skip the Doctor : This Chart Will Tell You Why You're Sick 🤒](https://health.allwomenstalk.com/skip-the-doctor-this-chart-will-tell-you-why-youre-sick/)
+- [These Things Are Actually Making Your Period Worse](https://health.allwomenstalk.com/these-things-are-actually-making-your-period-worse/)
+- [What to Expect during Your Very First Gynecological Visit](https://health.allwomenstalk.com/what-to-expect-during-your-very-first-gynecological-visit/)
+- [The Answers to All of Your Embarrassing Period Questions](https://health.allwomenstalk.com/the-answers-to-all-of-your-embarrassing-period-questions/)
+- [These Shocking Things Are Triggering Your Anxiety - Watch out!](https://health.allwomenstalk.com/these-shocking-things-are-triggering-your-anxiety-watch-out/)
 - [le stylo eye always pink](https://health.allwomenstalk.com/things-you-should-do-when-you-get-pink-eye/)
-- [What to Expect during Your Very First Gynecologica...](https://health.allwomenstalk.com/what-to-expect-during-your-very-first-gynecological-visit/)
-- [7 Potentially Harmful Weight Loss Methods ...](https://weightloss.allwomenstalk.com/7-potentially-harmful-weight-loss-methods/)
-- [7 Ways to Keep Your Heart Healthy ...](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
+- [7 Potentially Harmful Weight Loss Methods](https://weightloss.allwomenstalk.com/7-potentially-harmful-weight-loss-methods/)
+- [7 Ways to Keep Your Heart Healthy](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
 
 ## Site Information
 

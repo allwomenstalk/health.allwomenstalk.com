@@ -1,12 +1,12 @@
 ---
-title: "Expert Approved Tips to Boost Your Immune System Naturally for Girls Avoiding Drugs ..."
-description: "Eat Right; Work(out) Work(out) Work(out); Sleep; Wash up!; Guts, Girl!"
+title: "Expert Approved Tips to Boost Your Immune System Naturally for Girls Avoiding Drugs"
+description: "Did that guy sitting next to you on the train just sneeze? Is that girl in class coughing?"
 url: "https://health.allwomenstalk.com/expert-approved-tips-to-boost-your-immune-system-naturally-for-girls-avoiding-drugs/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Expert Approved Tips to Boost Your Immune System Naturally for Girls Avoiding Drugs ...
+# Expert Approved Tips to Boost Your Immune System Naturally for Girls Avoiding Drugs
 
 Did that guy sitting next to you on the train just sneeze? Is that girl in class coughing? It's the start of cold and flu season and you're on high alert, avoiding anyone who might be spreading germs to make you sick. But aside from hiding in your apartment for the next three months, what else can you do to boost your immune system and avoid getting sick? The experts weigh in below.
 
@@ -42,18 +42,18 @@ How do you keep colds, flus, and other nasties away? Do you have some weird fami
 
 ## Related Posts
 
-- [Natural Ways to Soothe PMS Mood Swings when Medici...](https://health.allwomenstalk.com/natural-ways-to-soothe-pms-mood-swings-when-medicine-just-isnt-your-thing/)
-- [13 Incredible Home Remedies to Reduce Excessive Sw...](https://health.allwomenstalk.com/ways-to-reduce-excessive-sweating-naturally/)
-- [Praiseworthy Ways to Prevent a UTI ...](https://health.allwomenstalk.com/ways-to-prevent-a-uti/)
-- [5 Genius Home Remedies to Help Manage Anxiety with...](https://health.allwomenstalk.com/home-remedies-for-anxiety/)
-- [8 Amazing Ways Massage Therapy Helps ...](https://health.allwomenstalk.com/benefits-of-massage-therapy/)
-- [Tips for Dealing with Sensitivity after Teeth Whit...](https://beauty.allwomenstalk.com/how-to-deal-with-sensitivity-after-teeth-whitening-treatment/)
-- [3 Amazing Ways to Beat Period Cramps for Girls Who...](https://health.allwomenstalk.com/ways-to-beat-period-cramps/)
-- [5 Natural Remedies for Menstrual Cramps for Girls ...](https://health.allwomenstalk.com/natural-remedies-for-menstrual-cramps/)
-- [9 Ways to Cure 🤕 Tension Headaches for Girls Who ...](https://health.allwomenstalk.com/ways-to-cure-tension-headaches/)
-- [5 Ways to Ease a Migraine for Girls Who Suffer ...](https://health.allwomenstalk.com/ways-to-ease-a-migraine/)
-- [How to Free Yourself from Breakouts Naturally ...](https://lifestyle.allwomenstalk.com/how-to-free-yourself-from-breakouts-naturally/)
-- [How to Cure Acne Naturally ...](https://allwomenstalk.com/how-to-cure-acne-naturally/)
+- [Natural Ways to Soothe PMS Mood Swings when Medicine Just Isn't Your Thing](https://health.allwomenstalk.com/natural-ways-to-soothe-pms-mood-swings-when-medicine-just-isnt-your-thing/)
+- [13 Incredible Home Remedies to Reduce Excessive Sweating](https://health.allwomenstalk.com/ways-to-reduce-excessive-sweating-naturally/)
+- [Praiseworthy Ways to Prevent a UTI](https://health.allwomenstalk.com/ways-to-prevent-a-uti/)
+- [Tips for Dealing with Sensitivity after Teeth Whitening Treatment](https://beauty.allwomenstalk.com/how-to-deal-with-sensitivity-after-teeth-whitening-treatment/)
+- [5 Natural Remedies for Menstrual Cramps for Girls Avoiding Meds](https://health.allwomenstalk.com/natural-remedies-for-menstrual-cramps/)
+- [9 Ways to Cure 🤕 Tension Headaches for Girls Who Feel the Pain](https://health.allwomenstalk.com/ways-to-cure-tension-headaches/)
+- [5 Ways to Ease a Migraine for Girls Who Suffer](https://health.allwomenstalk.com/ways-to-ease-a-migraine/)
+- [5 Genius Home Remedies to Help Manage Anxiety without Medication](https://health.allwomenstalk.com/home-remedies-for-anxiety/)
+- [3 Amazing Ways to Beat Period Cramps for Girls Who Suffer](https://health.allwomenstalk.com/ways-to-beat-period-cramps/)
+- [8 Amazing Ways Massage Therapy Helps](https://health.allwomenstalk.com/benefits-of-massage-therapy/)
+- [How to Free Yourself from Breakouts Naturally](https://lifestyle.allwomenstalk.com/how-to-free-yourself-from-breakouts-naturally/)
+- [How to Cure Acne Naturally](https://allwomenstalk.com/how-to-cure-acne-naturally/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "How to Help a Family Member Suffering from Depression ..."
-description: "Educate Yourself about Your Loved One’s Illness; We’re in This Together; Don’t Blame Anyone; Improve Your Communication Skills; Get Active"
+title: "How to Help a Family Member Suffering from Depression"
+description: "Living with a depressed family member is a bit challenging sometimes, since it’s hard for people struggling with depression to function normally and…"
 url: "https://health.allwomenstalk.com/tips-on-how-to-deal-with-a-depressed-family-member/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# How to Help a Family Member Suffering from Depression ...
+# How to Help a Family Member Suffering from Depression
 
 Living with a depressed family member is a bit challenging sometimes, since it’s hard for people struggling with depression to function normally and every aspect of their life can be impacted. Friends and family members can find themselves dealing with a wide range of uncomfortable emotions like frustration, anger, confusion, withdrawal, guilt and even anxiety. If someone close to you is suffering from depression, you may feel helpless and you may even wonder what’s the best thing you can do to help them feel better. Here are a few very helpful tips on how to deal with a depressed family member that will help you both cope with depression in a more effective way:
 
@@ -44,18 +44,18 @@ Dealing with a depressed family member can be difficult sometimes but you can re
 
 ## Related Posts
 
-- [How Can You Deal with a Boss Who Criticises You? ....](https://money.allwomenstalk.com/ways-to-deal-with-a-boss-who-criticises-you/)
-- [riche shadow amber rush](https://inspiration.allwomenstalk.com/communication-tips-to-win-people-over/)
-- [7 Tips for Dealing with Public Catcalls ...](https://lifestyle.allwomenstalk.com/tips-for-dealing-with-public-catcalls/)
 - [think twice before acting](https://lifestyle.allwomenstalk.com/things-you-should-think-about-before-being-rude-online/)
-- [7 Ways to Complain and Get What You Want ...](https://lifestyle.allwomenstalk.com/ways-to-complain-and-get-what-you-want/)
-- [The Simplest Ways to Make People like You ...](https://inspiration.allwomenstalk.com/simple-ways-to-make-people-like-you/)
-- [7 Ways to Deal with Selfish People ...](https://inspiration.allwomenstalk.com/ways-to-deal-with-selfish-people/)
-- [How to Handle Online Harassment Safely and Success...](https://lifestyle.allwomenstalk.com/ways-to-handle-online-harassment/)
+- [7 Ways to Deal with Selfish People](https://inspiration.allwomenstalk.com/ways-to-deal-with-selfish-people/)
 - [maintaining long distance friendships](https://lifestyle.allwomenstalk.com/ways-to-maintain-friendships-with-long-distance-friends/)
-- [7 Ways to Express Anger without Ruining Your Relat...](https://love.allwomenstalk.com/ways-to-express-anger-without-ruining-your-relationship/)
-- [12 Things You Can Say to Someone Suicidal or Depre...](https://health.allwomenstalk.com/12-things-you-can-say-to-someone-suicidal-or-depressed/)
-- [The Most Effective Ways of Fighting Depression ...](https://vityle.com/the-most-effective-ways-of-fighting-depression/)
+- [7 Ways to Complain and Get What You Want](https://lifestyle.allwomenstalk.com/ways-to-complain-and-get-what-you-want/)
+- [7 Ways to Express Anger without Ruining Your Relationship](https://love.allwomenstalk.com/ways-to-express-anger-without-ruining-your-relationship/)
+- [riche shadow amber rush](https://inspiration.allwomenstalk.com/communication-tips-to-win-people-over/)
+- [7 Tips for Dealing with Public Catcalls](https://lifestyle.allwomenstalk.com/tips-for-dealing-with-public-catcalls/)
+- [How Can You Deal with a Boss Who Criticises You?](https://money.allwomenstalk.com/ways-to-deal-with-a-boss-who-criticises-you/)
+- [The Simplest Ways to Make People like You](https://inspiration.allwomenstalk.com/simple-ways-to-make-people-like-you/)
+- [How to Handle Online Harassment Safely and Successfully](https://lifestyle.allwomenstalk.com/ways-to-handle-online-harassment/)
+- [12 Things You Can Say to Someone Suicidal or Depressed](https://health.allwomenstalk.com/12-things-you-can-say-to-someone-suicidal-or-depressed/)
+- [The Most Effective Ways of Fighting Depression](https://vityle.com/the-most-effective-ways-of-fighting-depression/)
 
 ## Site Information
 

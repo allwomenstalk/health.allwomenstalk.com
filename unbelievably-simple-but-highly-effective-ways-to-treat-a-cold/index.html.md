@@ -1,12 +1,12 @@
 ---
-title: "7 Unbelievably Simple but Highly Effective Ways to Treat a Cold ..."
-description: "Get Plenty of Rest; Stay Hydrated; Wash Your Hands; Gargle Regularly; Consume Vitamin C"
+title: "7 Unbelievably Simple but Highly Effective Ways to Treat a Cold"
+description: "The Northern Hemisphere winter is drawing in and that means heavy coats and boots and coughs, colds, sneezes and flu. How many of us suffer?"
 url: "https://health.allwomenstalk.com/unbelievably-simple-but-highly-effective-ways-to-treat-a-cold/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Unbelievably Simple but Highly Effective Ways to Treat a Cold ...
+# 7 Unbelievably Simple but Highly Effective Ways to Treat a Cold
 
 The Northern Hemisphere winter is drawing in and that means heavy coats and boots and coughs, colds, sneezes and flu. How many of us suffer? The old adage is to feed a cold and starve a fever! It’s no wonder that chicken soup is classed as Jewish medicine. Finding ways to treat a cold can be difficult; do we follow the old wives tales- some of which are pretty revolting - or rather just lie in bed and hope that it all goes away? I’ve compiled a handy list of 7 Unbelievably Simple but Highly Effective Ways to Treat a Cold that should help you in combating one of the major irritants of winter. Please, read on to find out what more you can be doing to treat the little nasty!
 
@@ -44,18 +44,18 @@ Top Photo Credit: [pinterest.com](https://www.pinterest.com/pin/2033663578689373
 
 ## Related Posts
 
-- [8 Tips for Managing Spring Allergies ...](https://health.allwomenstalk.com/8-tips-for-managing-spring-allergies/)
-- [how to stay cancer free](https://health.allwomenstalk.com/7-ways-to-stay-cancer-free/)
-- [8 Ways to Boost Your Immune System ...](https://health.allwomenstalk.com/ways-to-boost-your-immune-system/)
-- [7 Surprisingly Useful but Quite Simple Ways to Enc...](https://health.allwomenstalk.com/surprisingly-useful-but-quite-simple-ways-to-encourage-good-health-in-your-man/)
+- [8 Ways to Boost Your Immune System](https://health.allwomenstalk.com/ways-to-boost-your-immune-system/)
+- [13 Self Help Tips for Hay Fever Sufferers](https://health.allwomenstalk.com/13-self-help-tips-for-hay-fever-sufferers/)
 - [tips to make your teeth whiter](https://health.allwomenstalk.com/simple-tips-for-making-your-teeth-whiter/)
-- [13 Self Help Tips for Hay Fever Sufferers ...](https://health.allwomenstalk.com/13-self-help-tips-for-hay-fever-sufferers/)
-- [5 Tips on Getting Rid of Mosquitoes …](https://gardening.allwomenstalk.com/tips-on-getting-rid-of-mosquitoes-2/)
-- [7 Tips on Relieving Aching Joints ...](https://health.allwomenstalk.com/7-tips-on-relieving-aching-joints/)
-- [7 Remedies for an Aching Stomach ...](https://health.allwomenstalk.com/7-remedies-for-an-aching-stomach/)
-- [8 Effective Ways to Prevent Alzheimer's ...](https://health.allwomenstalk.com/effective-ways-to-prevent-alzheimers/)
-- [7 Tips for Kicking Fall Colds ...](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
-- [8 Healthy and Medically Sound Ways to Avoid a Cold...](https://health.allwomenstalk.com/healthy-and-medically-sound-ways-to-avoid-a-cold/)
+- [how to stay cancer free](https://health.allwomenstalk.com/7-ways-to-stay-cancer-free/)
+- [7 Remedies for an Aching Stomach](https://health.allwomenstalk.com/7-remedies-for-an-aching-stomach/)
+- [8 Effective Ways to Prevent Alzheimer's](https://health.allwomenstalk.com/effective-ways-to-prevent-alzheimers/)
+- [7 Tips on Relieving Aching Joints](https://health.allwomenstalk.com/7-tips-on-relieving-aching-joints/)
+- [7 Surprisingly Useful but Quite Simple Ways to Encourage Good Health in Your Man](https://health.allwomenstalk.com/surprisingly-useful-but-quite-simple-ways-to-encourage-good-health-in-your-man/)
+- [8 Tips for Managing Spring Allergies](https://health.allwomenstalk.com/8-tips-for-managing-spring-allergies/)
+- [5 Tips on Getting Rid of Mosquitoes](https://gardening.allwomenstalk.com/tips-on-getting-rid-of-mosquitoes-2/)
+- [7 Tips for Kicking Fall Colds](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
+- [8 Healthy and Medically Sound Ways to Avoid a Cold](https://health.allwomenstalk.com/healthy-and-medically-sound-ways-to-avoid-a-cold/)
 
 ## Site Information
 

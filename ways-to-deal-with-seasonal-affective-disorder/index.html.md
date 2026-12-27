@@ -3,7 +3,7 @@ title: "Winter Blues or Seasonal Affective Disorder? How to Tell and When to Get
 description: "Recognize the pattern of seasonal depression, compare treatment options and know when to get help."
 url: "https://health.allwomenstalk.com/ways-to-deal-with-seasonal-affective-disorder/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
 # Winter Blues or Seasonal Affective Disorder? How to Tell and When to Get Help
@@ -116,18 +116,18 @@ Note when symptoms started, how they affect sleep and daily life, what happened 
 
 ## Related Posts
 
-- [Winter Blues Are Real: Ways to Cope with Seasonal ...](https://health.allwomenstalk.com/ways-to-cope-with-seasonal-affective-disorder/)
-- [The Best Ways to Protect Your Skin during the Wint...](https://skincare.allwomenstalk.com/best-ways-to-protect-your-skin-in-winter/)
+- [What You Should Know about Cuffing Season](https://love.allwomenstalk.com/what-you-should-know-about-cuffing-season/)
+- [Winter Blues Are Real: Ways to Cope with Seasonal Affective Disorder](https://health.allwomenstalk.com/ways-to-cope-with-seasonal-affective-disorder/)
+- [The Best Ways to Protect Your Skin during the Winter](https://skincare.allwomenstalk.com/best-ways-to-protect-your-skin-in-winter/)
+- [Self-Care Evry Girl Must do for Herself in Winter](https://health.allwomenstalk.com/self-care-you-must-do-in-winter/)
+- [Genius Tips on How to Avoid Getting Sick This Cold and Flu Season](https://health.allwomenstalk.com/how-to-avoid-getting-sick-in-cold-and-flu-season/)
+- [8 Foods You Should Eat More of in the Winter](https://diet.allwomenstalk.com/foods-you-should-eat-more-of-in-winter/)
+- [10 Perfect Ways to Stay Motivated through the End of Winter](https://inspiration.allwomenstalk.com/ways-to-stay-motivated-in-winter/)
+- [5 Genius Ways to Fix Rough Winter Skin](https://skincare.allwomenstalk.com/ways-to-treat-rough-winter-skin/)
 - [grmmm](https://skincare.allwomenstalk.com/how-to-have-a-summer-glow-even-in-winter/)
-- [5 Genius Ways to Fix Rough Winter Skin ...](https://skincare.allwomenstalk.com/ways-to-treat-rough-winter-skin/)
-- [What You Should Know about Cuffing Season ...](https://love.allwomenstalk.com/what-you-should-know-about-cuffing-season/)
-- [Genius Tips on How to Avoid Getting Sick This Cold...](https://health.allwomenstalk.com/how-to-avoid-getting-sick-in-cold-and-flu-season/)
-- [Self-Care Evry Girl Must do for Herself in Winter ...](https://health.allwomenstalk.com/self-care-you-must-do-in-winter/)
-- [5 Remedies to Beat Colds and Flu in Cold Weather ....](https://health.allwomenstalk.com/remedies-to-beat-colds-and-flu-in-cold-weather/)
-- [10 Perfect Ways to Stay Motivated through the End ...](https://inspiration.allwomenstalk.com/ways-to-stay-motivated-in-winter/)
-- [8 Foods You Should Eat More of in the Winter ...](https://diet.allwomenstalk.com/foods-you-should-eat-more-of-in-winter/)
-- [Game-Changing Dating Tips for Girls with Depressio...](https://love.allwomenstalk.com/things-you-need-to-know-about-dating-with-depression/)
-- [Life Changing Tips to Finding Inner Peace for Girl...](https://inspiration.allwomenstalk.com/steps-to-healing-your-hidden-hurts/)
+- [5 Remedies to Beat Colds and Flu in Cold Weather](https://health.allwomenstalk.com/remedies-to-beat-colds-and-flu-in-cold-weather/)
+- [Game-Changing Dating Tips for Girls with Depression](https://love.allwomenstalk.com/things-you-need-to-know-about-dating-with-depression/)
+- [Life Changing Tips to Finding Inner Peace for Girls Who Hide Their Hurt](https://inspiration.allwomenstalk.com/steps-to-healing-your-hidden-hurts/)
 
 ## Site Information
 

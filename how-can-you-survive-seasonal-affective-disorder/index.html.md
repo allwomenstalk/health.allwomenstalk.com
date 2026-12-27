@@ -1,9 +1,9 @@
 ---
 title: "Seasonal Affective Disorder: What Helps and When to Get Care"
-description: "Why the time change can feel rough; What a clinical conversation can look like; Making a light-therapy discussion useful"
+description: "Shorter days can bring a temporary dip in energy or mood."
 url: "https://health.allwomenstalk.com/how-can-you-survive-seasonal-affective-disorder/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-11-01"
 ---
 
 # Seasonal Affective Disorder: What Helps and When to Get Care

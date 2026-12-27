@@ -1,12 +1,12 @@
 ---
-title: "7 Prescription Drugs with Strange Side Effects ..."
-description: "Ambien; Elavil; Xenical; Chantix; Lunesta"
+title: "7 Prescription Drugs with Strange Side Effects"
+description: "I always get a kick out of the commercials on television that show a happy individual doing all sorts of activities that he/she wouldn’t have been…"
 url: "https://health.allwomenstalk.com/prescription-drugs-with-strange-side-effects/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 7 Prescription Drugs with Strange Side Effects ...
+# 7 Prescription Drugs with Strange Side Effects
 
 I always get a kick out of the commercials on television that show a happy individual doing all sorts of activities that he/she wouldn’t have been capable of doing without the prescription drug being boasted about. The best part of these commercials is the very end where the announcer has to list all the side effects possible with the drug the commercial is about. Here are 7 prescription drugs with strange side effects you should know about.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [trickstertao](https://www.flickr.com/photos/trickstertao/2694
 
 ## Related Posts
 
-- [8 Things to Know about Antioxidants ...](https://health.allwomenstalk.com/8-things-to-know-about-antioxidants/)
-- [7 Tips for Coping with Long-Term Health Conditions...](https://health.allwomenstalk.com/7-tips-for-coping-with-long-term-health-conditions/)
-- [7 Pertinent Laser Eye Surgery Points to Consider ....](https://health.allwomenstalk.com/pertinent-laser-eye-surgery-points-to-consider/)
-- [10 Reasons to Get Regular Checkups ...](https://health.allwomenstalk.com/10-reasons-to-get-regular-checkups/)
-- [7 Unusual Medical Disorders ...](https://health.allwomenstalk.com/unusual-medical-disorders/)
+- [8 Things to Know about Antioxidants](https://health.allwomenstalk.com/8-things-to-know-about-antioxidants/)
+- [7 Pertinent Laser Eye Surgery Points to Consider](https://health.allwomenstalk.com/pertinent-laser-eye-surgery-points-to-consider/)
+- [10 Reasons to Get Regular Checkups](https://health.allwomenstalk.com/10-reasons-to-get-regular-checkups/)
 - [most important women's vitamins](https://health.allwomenstalk.com/highly-important-vitamins-for-women/)
-- [7 Essential Points for Contact Lens Wearers ...](https://health.allwomenstalk.com/essential-points-for-contact-lens-wearers/)
-- [6 Incredibly Important Health Issues You Must Know...](https://health.allwomenstalk.com/incredibly-important-health-issues-you-must-know-about/)
-- [7 Helpful Hints for Dealing with Medical Condition...](https://health.allwomenstalk.com/helpful-hints-for-dealing-with-medical-conditions/)
-- [8 Reasons to Beware of Online Medical Advice ...](https://health.allwomenstalk.com/reasons-to-beware-of-online-medical-advice/)
-- [5 Herbs to Take Caution with ...](https://gardening.allwomenstalk.com/5-herbs-to-take-caution-with/)
-- [7 Best Diet Pills ...](https://allwomenstalk.com/7-best-diet-pills/)
+- [7 Tips for Coping with Long-Term Health Conditions](https://health.allwomenstalk.com/7-tips-for-coping-with-long-term-health-conditions/)
+- [6 Incredibly Important Health Issues You Must Know about](https://health.allwomenstalk.com/incredibly-important-health-issues-you-must-know-about/)
+- [7 Unusual Medical Disorders](https://health.allwomenstalk.com/unusual-medical-disorders/)
+- [7 Helpful Hints for Dealing with Medical Conditions](https://health.allwomenstalk.com/helpful-hints-for-dealing-with-medical-conditions/)
+- [7 Essential Points for Contact Lens Wearers](https://health.allwomenstalk.com/essential-points-for-contact-lens-wearers/)
+- [8 Reasons to Beware of Online Medical Advice](https://health.allwomenstalk.com/reasons-to-beware-of-online-medical-advice/)
+- [5 Herbs to Take Caution with](https://gardening.allwomenstalk.com/5-herbs-to-take-caution-with/)
+- [7 Best Diet Pills](https://allwomenstalk.com/7-best-diet-pills/)
 
 ## Site Information
 

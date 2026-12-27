@@ -1,12 +1,12 @@
 ---
-title: "11 Holistic Ways to Get Rid of Halitosis and Freshen up Your Breath ..."
-description: "Pop Probiotics; Eat More Parsley; Eat Clean; Eat More Vegetables; Try Sage"
+title: "11 Holistic Ways to Get Rid of Halitosis and Freshen up Your Breath"
+description: "If you have ever had halitosis, or suffer from it chronically, try implementing some simple holistic ways to get rid of halitosis without living off of…"
 url: "https://health.allwomenstalk.com/holistic-ways-to-get-rid-of-halitosis-and-freshen-up-your-breath/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-12-12"
 ---
 
-# 11 Holistic Ways to Get Rid of Halitosis and Freshen up Your Breath ...
+# 11 Holistic Ways to Get Rid of Halitosis and Freshen up Your Breath
 
 If you have ever had halitosis, or suffer from it chronically, try implementing some simple holistic ways to get rid of halitosis without living off of mints, gums or medications. Halitosis is where you suffer bad breath almost all the time, or a good bit of the time. It can be caused by a bacterial infection, certain foods you eat or an underlying health issue. It can also be due to excess bacteria buildup on your gums or teeth. If you take good care of your teeth through brushing, flossing and rinsing properly, then consider some alternative holistic answers that may help. There are many simple ways to get rid of halitosis so you don’t waste all your money on products that don’t work. Gums, mints and even medications can even make things worse if you don’t address the problem where it begins.
 
@@ -80,18 +80,18 @@ Have you ever had halitosis? If you have, share any tips that you have!
 
 ## Related Posts
 
-- [7 Ways You Can Help in the Fight against Cancer .....](https://lifestyle.allwomenstalk.com/ways-you-can-help-in-the-fight-against-cancer/)
-- [9 Herbal Teas the Next Time You Catch a Cold or Ju...](https://health.allwomenstalk.com/herbal-teas-the-next-time-you-catch-a-cold-or-just-feel-a-little-blue/)
-- [7 Plant Remedies That Can Help Keep Your Body Heal...](https://health.allwomenstalk.com/plant-remedies-that-can-help-keep-your-body-healthy/)
-- [7 Drug-Free Ways to Control Your Blood Pressure .....](https://health.allwomenstalk.com/drug-free-ways-to-control-your-blood-pressure/)
-- [9 Ways to Embrace Nature's Healing Powers ...](https://health.allwomenstalk.com/ways-to-embrace-natures-healing-powers/)
-- [9 Natural Remedies for Common Travel Ailments ...](https://travel.allwomenstalk.com/natural-remedies-for-common-travel-ailments/)
-- [11 Ways to Reduce Toxins in All Aspects of Your Li...](https://health.allwomenstalk.com/ways-to-reduce-toxins-in-all-aspects-of-your-life/)
-- [8 Tips for Treating Yourself to a Home Spa ...](https://health.allwomenstalk.com/tips-for-treating-yourself-to-a-home-spa/)
-- [7 Incredible Uses for Witch Hazel You Haven't Trie...](https://health.allwomenstalk.com/incredible-uses-for-witch-hazel-you-havent-tried/)
-- [7 Ways to Fight Pesky Christmas Bloat ...](https://health.allwomenstalk.com/ways-to-fight-pesky-christmas-bloat/)
-- [5 Tips for Whiter Teeth ...](https://allwomenstalk.com/5-tips-for-whiter-teeth/)
-- [Top 13 Bad Breath Treatments ...](https://allwomenstalk.com/top-13-bad-breath-treatments/)
+- [9 Herbal Teas the Next Time You Catch a Cold or Just Feel a Little Blue](https://health.allwomenstalk.com/herbal-teas-the-next-time-you-catch-a-cold-or-just-feel-a-little-blue/)
+- [7 Plant Remedies That Can Help Keep Your Body Healthy](https://health.allwomenstalk.com/plant-remedies-that-can-help-keep-your-body-healthy/)
+- [9 Ways to Embrace Nature's Healing Powers](https://health.allwomenstalk.com/ways-to-embrace-natures-healing-powers/)
+- [8 Tips for Treating Yourself to a Home Spa](https://health.allwomenstalk.com/tips-for-treating-yourself-to-a-home-spa/)
+- [7 Incredible Uses for Witch Hazel You Haven't Tried](https://health.allwomenstalk.com/incredible-uses-for-witch-hazel-you-havent-tried/)
+- [7 Drug-Free Ways to Control Your Blood Pressure](https://health.allwomenstalk.com/drug-free-ways-to-control-your-blood-pressure/)
+- [7 Ways to Fight Pesky Christmas Bloat](https://health.allwomenstalk.com/ways-to-fight-pesky-christmas-bloat/)
+- [7 Ways You Can Help in the Fight against Cancer](https://lifestyle.allwomenstalk.com/ways-you-can-help-in-the-fight-against-cancer/)
+- [11 Ways to Reduce Toxins in All Aspects of Your Life](https://health.allwomenstalk.com/ways-to-reduce-toxins-in-all-aspects-of-your-life/)
+- [9 Natural Remedies for Common Travel Ailments](https://travel.allwomenstalk.com/natural-remedies-for-common-travel-ailments/)
+- [5 Tips for Whiter Teeth](https://allwomenstalk.com/5-tips-for-whiter-teeth/)
+- [Top 13 Bad Breath Treatments](https://allwomenstalk.com/top-13-bad-breath-treatments/)
 
 ## Site Information
 

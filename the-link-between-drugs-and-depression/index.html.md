@@ -1,12 +1,12 @@
 ---
-title: "The Link between Drugs and Depression & Anxiety ..."
-description: "A STRONG CORRELATION EXISTS; The REVERSE CONNECTION; A RISK in ONE is a RISK in BOTH; WHAT do the STATISTICS SAY?; WHY DOES THIS HAPPEN?"
+title: "The Link between Drugs and Depression & Anxiety"
+description: "Drug addictions and mood disorders are closely related. Learn why people with depression and anxiety are more likely to do drugs."
 url: "https://health.allwomenstalk.com/the-link-between-drugs-and-depression/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# The Link between Drugs and Depression & Anxiety ...
+# The Link between Drugs and Depression & Anxiety
 
 Drug addictions and mood disorders are closely related. Learn why people with depression and anxiety are more likely to do drugs. Let's explore the **relationship between depression and drug abuse** in detail so you can gain an understanding of the issue. Few people can claim that overcoming a drug addiction was anything close to “easy”.That being said, there are some people who have an even harder time staying away from drugs: people who suffer from mental disorders like depression and severe anxiety. These are also the same people who are statistically more likely to try drugs in the first place. Let's understand more about the **link between drugs and depression**.
 
@@ -52,18 +52,18 @@ People who suffer from mood disorders and substance abuse problems need more tha
 
 ## Related Posts
 
-- [Underlying Causes of Common Health Problems You Ma...](https://vityle.com/underlying-causes-of-common-health-problems/)
+- [Everything You Should Know about Trauma Bonding](https://health.allwomenstalk.com/what-is-trauma-bonding/)
+- [Things You Should Know about Endometriosis 🤐: the Truth](https://health.allwomenstalk.com/things-you-should-know-about-endometriosis/)
+- [The Health Risks of Soy for People Who Don't Know 🤔](https://health.allwomenstalk.com/the-health-risks-of-soy/)
 - [microstroking](https://beauty.allwomenstalk.com/all-the-things-to-know-about-microblading/)
-- [Everything You Should Know about Trauma Bonding .....](https://health.allwomenstalk.com/what-is-trauma-bonding/)
-- [The 5 Stages of Our Periods We All Go through ...](https://health.allwomenstalk.com/stages-of-periods-we-all-go-through/)
-- [5 Simple Health Checks All Women Should do Regular...](https://health.allwomenstalk.com/simple-health-checks-all-women-should-do-regularly/)
-- [Things You Should Know about Endometriosis 🤐: the...](https://health.allwomenstalk.com/things-you-should-know-about-endometriosis/)
-- [7 Warning Signs of Breast Cancer to Be Aware of .....](https://health.allwomenstalk.com/warning-signs-of-breast-cancer/)
-- [The Health Risks of Soy for People Who Don't Know ...](https://health.allwomenstalk.com/the-health-risks-of-soy/)
-- [Important Factors to Consider when Choosing a Cont...](https://health.allwomenstalk.com/factors-to-consider-when-choosing-a-contraceptive-method/)
-- [What You Should Know about Dog Food Allergies and ...](https://lifestyle.allwomenstalk.com/what-you-should-know-about-dog-food-allergies-and-intolerances/)
-- [How to Overcome the Challenges of Addiction ...](https://allwomenstalk.com/how-to-overcome-the-challenges-of-addiction/)
-- [Overcoming Panic Attacks ...](https://allwomenstalk.com/overcoming-panic-attacks/)
+- [Underlying Causes of Common Health Problems You May Not Be considering](https://vityle.com/underlying-causes-of-common-health-problems/)
+- [5 Simple Health Checks All Women Should do Regularly](https://health.allwomenstalk.com/simple-health-checks-all-women-should-do-regularly/)
+- [What You Should Know about Dog Food Allergies and Intolerances](https://lifestyle.allwomenstalk.com/what-you-should-know-about-dog-food-allergies-and-intolerances/)
+- [7 Warning Signs of Breast Cancer to Be Aware of](https://health.allwomenstalk.com/warning-signs-of-breast-cancer/)
+- [Important Factors to Consider when Choosing a Contraception Method All Girls Should Know](https://health.allwomenstalk.com/factors-to-consider-when-choosing-a-contraceptive-method/)
+- [The 5 Stages of Our Periods We All Go through](https://health.allwomenstalk.com/stages-of-periods-we-all-go-through/)
+- [How to Overcome the Challenges of Addiction](https://allwomenstalk.com/how-to-overcome-the-challenges-of-addiction/)
+- [Overcoming Panic Attacks](https://allwomenstalk.com/overcoming-panic-attacks/)
 
 ## Site Information
 

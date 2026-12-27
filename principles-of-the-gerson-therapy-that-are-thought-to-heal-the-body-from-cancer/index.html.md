@@ -1,12 +1,12 @@
 ---
-title: "9 Principles of the Gerson Therapy That Are Thought to Heal the Body from Cancer ..."
-description: "Detox; Clean Diet; Coffee Enemas; Toxicity is the Cause; Processed Food is a Major Cause"
+title: "9 Principles of the Gerson Therapy That Are Thought to Heal the Body from Cancer"
+description: "Recently, I saw a movie that introduced the Gerson Therapy to me, and exactly what principles of the Gerson Therapy program have been proven to heal the…"
 url: "https://health.allwomenstalk.com/principles-of-the-gerson-therapy-that-are-thought-to-heal-the-body-from-cancer/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 9 Principles of the Gerson Therapy That Are Thought to Heal the Body from Cancer ...
+# 9 Principles of the Gerson Therapy That Are Thought to Heal the Body from Cancer
 
 Recently, I saw a movie that introduced the Gerson Therapy to me, and exactly what principles of the Gerson Therapy program have been proven to heal the body from cancer. I’m sure many of you have heard of Dr. Max Gerson, who developed The Gerson Diet in the 1920s. It became popular in the 1930s as a regimen to be a natural therapy to help cancer patients recover. In the meantime, it also helped people overcome heart disease, diabetes, arthritis, Crohn’s Disease and more. Because of this amazing success, it baffles me that here in the United States, we aren’t practicing the principles of The Gerson Therapy more and are instead turning to chemicals to treat cancer. While I'm not suggesting anyone try it on their own by any means, I do believe it is worth being aware of. Patients who have completed the program have testified to its results, regardless that the United States won't support medical evidence to prove it. To learn exactly what The Gerson Therapy entails, check out the information I’ve provided here. I think you’ll soon see that food truly is medicine, and Dr. Max Gerson is one of the first who discovered just how true that really is.
 
@@ -68,18 +68,18 @@ If you have questions about the Gerson Therapy, I advise you to checkout the web
 
 ## Related Posts
 
-- [gram lentil soup recipe to delay periods](https://health.allwomenstalk.com/ways-to-delay-your-period-that-are-worth-trying/)
-- [grandma's home remedies](https://lifestyle.allwomenstalk.com/natural-old-fashioned-remedies-that-your-grandma-swears-by/)
-- [uncommon herbs](https://health.allwomenstalk.com/uncommon-herbs-that-are-used-by-herbalists/)
-- [7 Ways to Use Foods to Treat Parasites and Yeast i...](https://health.allwomenstalk.com/ways-to-use-foods-to-treat-parasites-and-yeast-in-the-body/)
-- [windburned skin](https://skincare.allwomenstalk.com/top-tips-to-treat-and-prevent-windburn/)
-- [herbs that help acne](https://skincare.allwomenstalk.com/wonderful-herbs-to-eat-that-combat-acne/)
-- [things to do while sick at home](https://health.allwomenstalk.com/things-to-do-when-you-are-sick/)
-- [ways to eat honey](https://diy.allwomenstalk.com/ways-to-use-honey-other-than-eating-it/)
 - [pain relieving pressure points](https://health.allwomenstalk.com/pain-relieving-pressure-points-in-your-body/)
 - [tea tree oil uses for nails](https://skincare.allwomenstalk.com/amazing-uses-for-tea-tree-oil-youve-got-to-try/)
-- [8 Great Alternative Therapies ...](https://allwomenstalk.com/8-great-alternative-therapies/)
-- [8 Benefits of Reiki ...](https://allwomenstalk.com/8-benefits-of-reiki/)
+- [grandma's home remedies](https://lifestyle.allwomenstalk.com/natural-old-fashioned-remedies-that-your-grandma-swears-by/)
+- [uncommon herbs](https://health.allwomenstalk.com/uncommon-herbs-that-are-used-by-herbalists/)
+- [windburned skin](https://skincare.allwomenstalk.com/top-tips-to-treat-and-prevent-windburn/)
+- [things to do while sick at home](https://health.allwomenstalk.com/things-to-do-when-you-are-sick/)
+- [ways to eat honey](https://diy.allwomenstalk.com/ways-to-use-honey-other-than-eating-it/)
+- [herbs that help acne](https://skincare.allwomenstalk.com/wonderful-herbs-to-eat-that-combat-acne/)
+- [gram lentil soup recipe to delay periods](https://health.allwomenstalk.com/ways-to-delay-your-period-that-are-worth-trying/)
+- [7 Ways to Use Foods to Treat Parasites and Yeast in the Body](https://health.allwomenstalk.com/ways-to-use-foods-to-treat-parasites-and-yeast-in-the-body/)
+- [8 Great Alternative Therapies](https://allwomenstalk.com/8-great-alternative-therapies/)
+- [8 Benefits of Reiki](https://allwomenstalk.com/8-benefits-of-reiki/)
 
 ## Site Information
 

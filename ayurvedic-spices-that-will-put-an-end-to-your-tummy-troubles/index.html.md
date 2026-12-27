@@ -1,12 +1,12 @@
 ---
-title: "7 Ayurvedic Spices That Will Put an End to Your Tummy Troubles ..."
-description: "Cinnamon; Cardamom; Coriander; Cumin; Ginger"
+title: "7 Ayurvedic Spices That Will Put an End to Your Tummy Troubles"
+description: "Ayurveda is an ancient healing system from India, and it often incorporates specific Ayurvedic spices to help people feel their best."
 url: "https://health.allwomenstalk.com/ayurvedic-spices-that-will-put-an-end-to-your-tummy-troubles/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Ayurvedic Spices That Will Put an End to Your Tummy Troubles ...
+# 7 Ayurvedic Spices That Will Put an End to Your Tummy Troubles
 
 Ayurveda is an ancient healing system from India, and it often incorporates specific Ayurvedic spices to help people feel their best. While Ayurvedic spices are used for many different health complaints, they are often used to help people with digestive complaints. Many of the spices are spices you probably already have in your cupboard, which is very helpful because they can put an end to digestive complaints such as bloating and nausea.
 
@@ -56,18 +56,18 @@ Having digestive problems is quite miserable. However, these spices can ease you
 
 ## Related Posts
 
-- [honey for warts](https://health.allwomenstalk.com/homemade-remedies-for-warts/)
-- [poses that help with period cramps](https://fitness.allwomenstalk.com/great-yoga-poses-to-relieve-menstrual-cramps/)
-- [home remedies with honey](https://diy.allwomenstalk.com/homemade-remedies-using-honey/)
-- [neem oil benefits](https://diy.allwomenstalk.com/great-ways-to-use-neem-oil/)
 - [fruits and vegetables highest in vitamin c](https://food.allwomenstalk.com/sources-of-vitamin-c-to-help-you-cope-with-stress/)
-- [best herbs to boost immune system](https://food.allwomenstalk.com/best-herbs-to-boost-immunity/)
-- [combating water retention](https://health.allwomenstalk.com/ways-to-fight-water-retention/)
-- [how to properly use vicks](https://diy.allwomenstalk.com/ways-to-use-vicks-vapor-rub/)
-- [ear pain in-flight remedies](https://travel.allwomenstalk.com/ways-to-cope-with-airplane-ear-pain/)
+- [poses that help with period cramps](https://fitness.allwomenstalk.com/great-yoga-poses-to-relieve-menstrual-cramps/)
+- [neem oil benefits](https://diy.allwomenstalk.com/great-ways-to-use-neem-oil/)
+- [home remedies with honey](https://diy.allwomenstalk.com/homemade-remedies-using-honey/)
 - [oils for gum health](https://health.allwomenstalk.com/essential-oils-that-you-can-use-for-healthy-teeth-and-gums/)
-- [7 Herbs and Spices for Healthy Cooking ...](https://food.allwomenstalk.com/herbs-and-spices-for-healthy-cooking/)
-- [7 Health Benefits of Turmeric ...](https://health.allwomenstalk.com/health-benefits-of-turmeric/)
+- [best herbs to boost immune system](https://food.allwomenstalk.com/best-herbs-to-boost-immunity/)
+- [ear pain in-flight remedies](https://travel.allwomenstalk.com/ways-to-cope-with-airplane-ear-pain/)
+- [honey for warts](https://health.allwomenstalk.com/homemade-remedies-for-warts/)
+- [how to properly use vicks](https://diy.allwomenstalk.com/ways-to-use-vicks-vapor-rub/)
+- [combating water retention](https://health.allwomenstalk.com/ways-to-fight-water-retention/)
+- [7 Herbs and Spices for Healthy Cooking](https://food.allwomenstalk.com/herbs-and-spices-for-healthy-cooking/)
+- [7 Health Benefits of Turmeric](https://health.allwomenstalk.com/health-benefits-of-turmeric/)
 
 ## Site Information
 

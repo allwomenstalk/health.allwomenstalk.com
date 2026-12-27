@@ -1,12 +1,12 @@
 ---
-title: "7 Simple Resolutions for College Girls Who Want to Be Healthier and Prettier ..."
-description: "Go to Bed Earlier 😴💤; Commit to a Healthy Diet 🍓🍇🍉; Fit in Exercise during Mundane Activities 🏋🏽; Go Fresh Faced to AM Classes 💋💄"
+title: "7 Simple Resolutions for College Girls Who Want to Be Healthier and Prettier"
+description: "I think most of us want to be healthy and look pretty and put together!"
 url: "https://health.allwomenstalk.com/simple-resolutions-for-college-girls-who-want-to-be-healthier-and-prettier/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-06-25"
 ---
 
-# 7 Simple Resolutions for College Girls Who Want to Be Healthier and Prettier ...
+# 7 Simple Resolutions for College Girls Who Want to Be Healthier and Prettier
 
 I think most of us want to be healthy and look pretty and put together! However, it's not something that just happens by accident- you must work towards living a healthy lifestyle and **stick to resolutions** to make your goals happen. Especially as a college student, your workload can be overwhelming at times but that just means your **goals for health** are even more important! A healthy body means a healthy brain! 👊🏼✌🏼🙇
 
@@ -42,18 +42,18 @@ These resolutions are merely suggestions but they are an important step in being
 
 ## Related Posts
 
-- [Game-Changing Tips for Girls Who Feel Awkward on D...](https://love.allwomenstalk.com/game-changing-tips-for-girls-who-feel-awkward-on-dates/)
-- [Girls Guide to Packing Her Fashion Essentials like...](https://fashion.allwomenstalk.com/girls-guide-to-packing-her-fashion-essentials-like-a-pro/)
-- [how to ace every test](https://lifestyle.allwomenstalk.com/genius-tips-for-girls-to-want-to-ace-every-test/)
-- [Destructive Habits to Kick for Girls Who Want to B...](https://inspiration.allwomenstalk.com/destructivehabits-to-kick-for-girls-who-want-to-be-happier-every-day/)
 - [whatsapp text tricks](https://apps.allwomenstalk.com/cool-tips-and-tricks-for-girls-who-use-whatsapp/)
-- [15 Empowering Ways to Rebuild Your Self Esteem for...](https://inspiration.allwomenstalk.com/empowering-ways-to-rebuild-your-self-esteem-for-girls-whove-been-feeling-low/)
-- [EmpoweringTips for GirlsWho Feel Invisible and Ove...](https://inspiration.allwomenstalk.com/empoweringtips-for-girlswho-feel-invisible-and-overlooked/)
-- [Be the Girl Everyone Loves with These Easy Fool-Pr...](https://inspiration.allwomenstalk.com/be-the-girl-everyone-loves-with-these-easy-fool-proof-tricks/)
-- [How to Achieve Career Success for Girls Looking to...](https://money.allwomenstalk.com/how-to-achieve-career-success-for-girls-looking-to-get-to-the-top/)
-- [How to Be a Healthy Perfectionist for Girls Who Ca...](https://inspiration.allwomenstalk.com/how-to-be-a-healthy-perfectionist-for-girls-who-cant-balance-it/)
-- [13 Fashion Resolutions for the New Year ...](https://fashion.allwomenstalk.com/fashion-resolutions-for-the-new-year/)
-- [7 Resolutions for a Healthier 2019 ...](https://allwomenstalk.com/resolutions-for-a-healthier/)
+- [Game-Changing Tips for Girls Who Feel Awkward on Dates](https://love.allwomenstalk.com/game-changing-tips-for-girls-who-feel-awkward-on-dates/)
+- [15 Empowering Ways to Rebuild Your Self Esteem for Girls Who've Been Feeling Low](https://inspiration.allwomenstalk.com/empowering-ways-to-rebuild-your-self-esteem-for-girls-whove-been-feeling-low/)
+- [EmpoweringTips for GirlsWho Feel Invisible and Overlooked](https://inspiration.allwomenstalk.com/empoweringtips-for-girlswho-feel-invisible-and-overlooked/)
+- [How to Be a Healthy Perfectionist for Girls Who Can't Balance It](https://inspiration.allwomenstalk.com/how-to-be-a-healthy-perfectionist-for-girls-who-cant-balance-it/)
+- [Be the Girl Everyone Loves with These Easy Fool-Proof Tricks](https://inspiration.allwomenstalk.com/be-the-girl-everyone-loves-with-these-easy-fool-proof-tricks/)
+- [Girls Guide to Packing Her Fashion Essentials like a Pro](https://fashion.allwomenstalk.com/girls-guide-to-packing-her-fashion-essentials-like-a-pro/)
+- [Destructive Habits to Kick for Girls Who Want to Be Happier Every Day](https://inspiration.allwomenstalk.com/destructivehabits-to-kick-for-girls-who-want-to-be-happier-every-day/)
+- [How to Achieve Career Success for Girls Looking to Get to the Top](https://money.allwomenstalk.com/how-to-achieve-career-success-for-girls-looking-to-get-to-the-top/)
+- [how to ace every test](https://lifestyle.allwomenstalk.com/genius-tips-for-girls-to-want-to-ace-every-test/)
+- [13 Fashion Resolutions for the New Year](https://fashion.allwomenstalk.com/fashion-resolutions-for-the-new-year/)
+- [7 Resolutions for a Healthier 2019](https://allwomenstalk.com/resolutions-for-a-healthier/)
 
 ## Site Information
 

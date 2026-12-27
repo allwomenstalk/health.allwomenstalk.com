@@ -1,12 +1,12 @@
 ---
-title: "7 Best Cold Remedies ..."
-description: "Rest; Vitamin C; Vicks Vaporub; Hot Steam; Hot Tea with Lemon and Honey"
+title: "7 Best Cold Remedies"
+description: "Those pesky germs that make us sick are never fun, but luckily I have some of the best cold remedies for you to try!"
 url: "https://health.allwomenstalk.com/best-cold-remedies/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Best Cold Remedies ...
+# 7 Best Cold Remedies
 
 Those pesky germs that make us sick are never fun, but luckily I have some of the best cold remedies for you to try! Did you know there are over 200 viruses that make up the common cold? Who would've thought it, right? Even if you do go to the doctor and ask for medication to help aid in your recovery, it's kind of hard to pinpoint exactly which of the 200 viruses got you sick! This is why I'm here to guide you back to health with the best cold remedies!
 
@@ -42,18 +42,18 @@ There are many other remedies that I'm sure I've missed. But, these are just a f
 
 ## Related Posts
 
-- [8 Uses for Witch Hazel ...](https://health.allwomenstalk.com/uses-for-witch-hazel/)
-- [8 Easy and Effective Ways to Banish Bad Breath ...](https://health.allwomenstalk.com/easy-and-effective-ways-to-banish-bad-breath/)
-- [10 Easy 2 Minute Health Boosts ...](https://health.allwomenstalk.com/easy-minute-health-boosts/)
-- [7 Healthier Alternatives to Bleach ...](https://lifestyle.allwomenstalk.com/healthier-alternatives-to-bleach/)
-- [7 Tips for Dealing with Hyperhidrosis ...](https://skincare.allwomenstalk.com/tips-for-dealing-with-hyperhidrosis/)
-- [7 Ways to Take Care of Hemorrhoids ...](https://health.allwomenstalk.com/ways-to-take-care-of-hemorrhoids/)
-- [8 Wondrous Ways to Relieve PMS Symptoms ...](https://health.allwomenstalk.com/wondrous-ways-to-relieve-pms-symptoms/)
-- [7 Cures for Heartburn ...](https://health.allwomenstalk.com/cures-for-heartburn/)
-- [7 Best Toothpastes You've Got to Start Using ...](https://health.allwomenstalk.com/best-toothpastes-youve-got-to-start-using/)
+- [8 Uses for Witch Hazel](https://health.allwomenstalk.com/uses-for-witch-hazel/)
 - [regenicare](https://diet.allwomenstalk.com/best-and-worst-ways-to-detox-your-body/)
-- [7 Unbelievably Simple but Highly Effective Ways to...](https://health.allwomenstalk.com/unbelievably-simple-but-highly-effective-ways-to-treat-a-cold/)
-- [7 Remedies to Treat a Cold ...](https://allwomenstalk.com/7-remedies-to-treat-a-cold/)
+- [8 Wondrous Ways to Relieve PMS Symptoms](https://health.allwomenstalk.com/wondrous-ways-to-relieve-pms-symptoms/)
+- [7 Healthier Alternatives to Bleach](https://lifestyle.allwomenstalk.com/healthier-alternatives-to-bleach/)
+- [7 Best Toothpastes You've Got to Start Using](https://health.allwomenstalk.com/best-toothpastes-youve-got-to-start-using/)
+- [7 Tips for Dealing with Hyperhidrosis](https://skincare.allwomenstalk.com/tips-for-dealing-with-hyperhidrosis/)
+- [7 Cures for Heartburn](https://health.allwomenstalk.com/cures-for-heartburn/)
+- [8 Easy and Effective Ways to Banish Bad Breath](https://health.allwomenstalk.com/easy-and-effective-ways-to-banish-bad-breath/)
+- [7 Ways to Take Care of Hemorrhoids](https://health.allwomenstalk.com/ways-to-take-care-of-hemorrhoids/)
+- [10 Easy 2 Minute Health Boosts](https://health.allwomenstalk.com/easy-minute-health-boosts/)
+- [7 Unbelievably Simple but Highly Effective Ways to Treat a Cold](https://health.allwomenstalk.com/unbelievably-simple-but-highly-effective-ways-to-treat-a-cold/)
+- [7 Remedies to Treat a Cold](https://allwomenstalk.com/7-remedies-to-treat-a-cold/)
 
 ## Site Information
 

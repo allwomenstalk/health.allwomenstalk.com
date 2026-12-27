@@ -1,12 +1,12 @@
 ---
-title: "8 Myths about Sexual Health Busted ..."
-description: "Douching is Great for Vaginal Health; Toilet Seats Are Carriers of STDs; Birth Control Pills Lead to Weight Gain; First Time Sex Doesn’t Lead to Pregnancy"
+title: "8 Myths about Sexual Health Busted"
+description: "The Internet has become the leading resource for anybody that is hoping to look up information related to virtually anything under the sun."
 url: "https://health.allwomenstalk.com/8-myths-about-sexual-health-busted/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Myths about Sexual Health Busted ...
+# 8 Myths about Sexual Health Busted
 
 The Internet has become the leading resource for anybody that is hoping to look up information related to virtually anything under the sun. However, the old adage ‘you can’t trust everything you read’ holds true when you are surfing the Internet for answers to your questions. Often, the information you come across is riddled with misinformation and wrong advice. Some even perpetuate ‘facts’ that are nothing more than myths and have no scientific backing whatsoever. Here are the top 8 sexual misconceptions that are doing the rounds of the Internet these days. And my job is to bust their *** and throw a spotlight on the facts.
 
@@ -44,22 +44,20 @@ If you happen to be living in one of these nine states - California, Maine, Hawa
 
 There, is your mind at rest now? Feeling slightly better? Which of these sexual misconceptions have been running your life for some time now? How do you feel now that you are finally able to sort fact from fiction?
 
-Top image source: [hpb.gov.sg](https://goo.gl/eHGbkT)
-
 ## Related Posts
 
-- [tips one night stand](https://love.allwomenstalk.com/one-night-stand-tips-you-should-know/)
-- [roleplay outfit ideas](https://love.allwomenstalk.com/sexy-role-playing-ideas-for-couples/)
-- [7 Tips for Making out the First Time ...](https://love.allwomenstalk.com/tips-for-making-out-the-first-time/)
-- [7 Passionately Romantic Ways to Improve Your Sex L...](https://love.allwomenstalk.com/passionately-romantic-ways-to-improve-your-sex-life/)
-- [9 Unexpected Things They Don't Tell You about Sex ...](https://love.allwomenstalk.com/unexpected-things-they-dont-tell-you-about-sex/)
+- [7 Myths about Sex Revealed](https://health.allwomenstalk.com/7-myths-about-sex-revealed/)
 - [new tricks in bed](https://love.allwomenstalk.com/sex-tricks-to-try-in-bed/)
-- [7 Myths about Sex Revealed ...](https://health.allwomenstalk.com/7-myths-about-sex-revealed/)
-- [7 Sure Ways to Overcome Insecurity in Bed and Beco...](https://love.allwomenstalk.com/sure-ways-to-overcome-insecurity-in-bed-and-become-the-sexiest-you/)
+- [7 Passionately Romantic Ways to Improve Your Sex Life](https://love.allwomenstalk.com/passionately-romantic-ways-to-improve-your-sex-life/)
+- [7 Sure Ways to Overcome Insecurity in Bed and Become the Sexiest You](https://love.allwomenstalk.com/sure-ways-to-overcome-insecurity-in-bed-and-become-the-sexiest-you/)
 - [female erogenous zones](https://love.allwomenstalk.com/erotically-charged-facts-the-essentials-things-you-should-know-about-erogenous-zones/)
+- [roleplay outfit ideas](https://love.allwomenstalk.com/sexy-role-playing-ideas-for-couples/)
+- [7 Tips for Making out the First Time](https://love.allwomenstalk.com/tips-for-making-out-the-first-time/)
+- [9 Unexpected Things They Don't Tell You about Sex](https://love.allwomenstalk.com/unexpected-things-they-dont-tell-you-about-sex/)
 - [types of lovemaking](https://love.allwomenstalk.com/top-7-best-types-of-sex/)
-- [10 Health Benefits of Sex ...](https://allwomenstalk.com/10-health-benefits-of-sex/)
-- [7 Facts on STDs ...](https://allwomenstalk.com/7-facts-on-stds/)
+- [tips one night stand](https://love.allwomenstalk.com/one-night-stand-tips-you-should-know/)
+- [10 Health Benefits of Sex](https://allwomenstalk.com/10-health-benefits-of-sex/)
+- [7 Facts on STDs](https://allwomenstalk.com/7-facts-on-stds/)
 
 ## Site Information
 

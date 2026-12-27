@@ -1,12 +1,12 @@
 ---
-title: "12 Signs That You Should Take a Break from Facebook ..."
-description: "Live for the Updates; Reality Check; Over-share; Work? What Work?; Secret Spy"
+title: "12 Signs That You Should Take a Break from Facebook"
+description: "Are you wondering if it's Facebook, is it taking over the world or what? More importantly, has it taken over your world?"
 url: "https://health.allwomenstalk.com/signs-that-you-should-take-a-break-from-facebook/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 12 Signs That You Should Take a Break from Facebook ...
+# 12 Signs That You Should Take a Break from Facebook
 
 Are you wondering if it's Facebook, is it taking over the world or what? More importantly, has it taken over your world? Many of us have a love-hate relationship with Facebook, but as much as we despise the new timeline, confusing security laws and our Mom’s embarrassing updates, The Book is a massive part of our lives. So how should you know when your daily dabble online has turned into an obsessive compulsion and it’s time to take a break from Facebook? Here are 12 signs that you need to log out, switch it off and leave Facebook for a while.
 
@@ -62,18 +62,18 @@ These 12 signs that you should take a break from Facebook come from personal exp
 
 ## Related Posts
 
+- [am i spending too much money](https://money.allwomenstalk.com/indications-that-you-are-spending-too-much-money/)
+- [how to compliment new haircut](https://hair.allwomenstalk.com/signs-you-need-a-new-haircut/)
 - [signs someone is living beyond their means](https://money.allwomenstalk.com/signs-that-youre-living-beyond-your-means/)
+- [signs of love addiction](https://love.allwomenstalk.com/signs-youre-a-love-addict/)
+- [7 Ways to Tell if You Are Gay](https://love.allwomenstalk.com/ways-to-tell-if-you-are-gay/)
+- [what is a diva girl](https://fashion.allwomenstalk.com/signs-youre-a-diva/)
+- [signs of overspending](https://money.allwomenstalk.com/signs-you-are-overspending/)
 - [signs you maybe pregnant](https://parenting.allwomenstalk.com/signs-you-may-be-pregnant/)
 - [hormones out of wack](https://health.allwomenstalk.com/signs-your-hormones-are-out-of-whack/)
-- [signs of overspending](https://money.allwomenstalk.com/signs-you-are-overspending/)
-- [how to compliment new haircut](https://hair.allwomenstalk.com/signs-you-need-a-new-haircut/)
-- [what is a diva girl](https://fashion.allwomenstalk.com/signs-youre-a-diva/)
-- [am i spending too much money](https://money.allwomenstalk.com/indications-that-you-are-spending-too-much-money/)
-- [7 Ways to Tell if You Are Gay ...](https://love.allwomenstalk.com/ways-to-tell-if-you-are-gay/)
 - [how to tell if someone is wearing makeup](https://makeup.allwomenstalk.com/signs-that-you-wear-too-much-makeup/)
-- [signs of love addiction](https://love.allwomenstalk.com/signs-youre-a-love-addict/)
-- [8 Signs You're Addicted to Facebook ...](https://allwomenstalk.com/8-signs-youre-addicted-to-facebook/)
-- [10 Signs That You Should Ditch Your Friend ...](https://allwomenstalk.com/10-signs-that-you-should-ditch-your-friend/)
+- [8 Signs You're Addicted to Facebook](https://allwomenstalk.com/8-signs-youre-addicted-to-facebook/)
+- [10 Signs That You Should Ditch Your Friend](https://allwomenstalk.com/10-signs-that-you-should-ditch-your-friend/)
 
 ## Site Information
 

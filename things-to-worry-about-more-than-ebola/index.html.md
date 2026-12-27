@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Worry about More than Ebola ..."
-description: "The Flu (Influenza); Meningitis; Methicillin Resistant Staphylococcus Aureus (MRSA); Human Papillomavirus (HPV); Botulism"
+title: "7 Things to Worry about More than Ebola"
+description: "It's sad to hear that another healthcare worker (returned from Africa to the UK) is deteriorating in hospital as I write this."
 url: "https://health.allwomenstalk.com/things-to-worry-about-more-than-ebola/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 7 Things to Worry about More than Ebola ...
+# 7 Things to Worry about More than Ebola
 
 It's sad to hear that another healthcare worker (returned from Africa to the UK) is deteriorating in hospital as I write this. Despite the scare, let me assure you – although that’s probably not the right word – that there are things to worry about more than Ebola. Despite the very high profile reporting of the deadly disease, at this time, it is currently confined to a few African countries, and you are more likely to be struck and killed by lightning than to contract Ebola. Unless you’re in one of those countries, here are some of the things to worry about more than Ebola.
 
@@ -51,18 +51,18 @@ _cdc.gov_
 
 ## Related Posts
 
-- [10 Health Facts Discovered in 2014 ...](https://health.allwomenstalk.com/health-facts-discovered-in/)
-- [Common Pregnancy Skin Conditions You Might Experie...](https://skincare.allwomenstalk.com/pregnancy-skin-conditions-you-might-have-to-deal-with/)
-- [9 Things You Should Know about Colds and Flu ...](https://health.allwomenstalk.com/things-you-should-know-about-colds-and-flu/)
-- [7 Positive Things about Your Period to Make You Ha...](https://health.allwomenstalk.com/positive-things-about-your-period-to-make-you-hate-it-less/)
-- [7 Ways You're Sabotaging Your Immune System ...](https://health.allwomenstalk.com/ways-youre-sabotaging-your-immune-system/)
+- [7 Side Effects of Stress to Look out for](https://health.allwomenstalk.com/side-effects-of-stress-to-look-out-for/)
+- [10 Health Facts Discovered in 2014](https://health.allwomenstalk.com/health-facts-discovered-in/)
+- [Common Pregnancy Skin Conditions You Might Experience](https://skincare.allwomenstalk.com/pregnancy-skin-conditions-you-might-have-to-deal-with/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/common-causes-of-stomach-pain/)
-- [7 Things to Know about Invisalign Braces ...](https://beauty.allwomenstalk.com/things-to-know-about-invisalign-braces/)
-- [7 Risks to Take before You Die ...](https://inspiration.allwomenstalk.com/risks-to-take-before-you-die/)
-- [7 Medical Problems You Don't Need to Go to the Eme...](https://health.allwomenstalk.com/medical-problems-you-dont-need-to-go-to-the-emergency-room-for/)
-- [7 Side Effects of Stress to Look out for ...](https://health.allwomenstalk.com/side-effects-of-stress-to-look-out-for/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
-- [10 Things That Could Spell Danger to Your Child .....](https://allwomenstalk.com/10-things-that-could-spell-danger-to-your-child/)
+- [9 Things You Should Know about Colds and Flu](https://health.allwomenstalk.com/things-you-should-know-about-colds-and-flu/)
+- [7 Risks to Take before You Die](https://inspiration.allwomenstalk.com/risks-to-take-before-you-die/)
+- [7 Ways You're Sabotaging Your Immune System](https://health.allwomenstalk.com/ways-youre-sabotaging-your-immune-system/)
+- [7 Positive Things about Your Period to Make You Hate It Less](https://health.allwomenstalk.com/positive-things-about-your-period-to-make-you-hate-it-less/)
+- [7 Things to Know about Invisalign Braces](https://beauty.allwomenstalk.com/things-to-know-about-invisalign-braces/)
+- [7 Medical Problems You Don't Need to Go to the Emergency Room for](https://health.allwomenstalk.com/medical-problems-you-dont-need-to-go-to-the-emergency-room-for/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [10 Things That Could Spell Danger to Your Child](https://allwomenstalk.com/10-things-that-could-spell-danger-to-your-child/)
 
 ## Site Information
 

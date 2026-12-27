@@ -1,12 +1,12 @@
 ---
-title: "7 Yoga Poses That'll Cure Headaches ..."
-description: "Cat Cow Pose; Corpse Pose; Downward Facing Dog; Head to Knee Pose; Upward Facing Dog"
+title: "7 Yoga Poses That'll Cure Headaches"
+description: "When your head hurts, the last thing you want to do is exercise."
 url: "https://health.allwomenstalk.com/yoga-poses-thatll-cure-headaches/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Yoga Poses That'll Cure Headaches ...
+# 7 Yoga Poses That'll Cure Headaches
 
 When your head hurts, the last thing you want to do is exercise. However, it could actually help you get rid of the pain if you know the right ways to contort your body. As long as you find the strength to push past the desire to sleep off your headache, these yoga poses should be able to cure yor issue while keeping you fit:
 
@@ -42,18 +42,18 @@ Yoga is meant to relax you, which is why it shouldn't be surprising that it can 
 
 ## Related Posts
 
-- [natural remedies for upset tummy](https://health.allwomenstalk.com/natural-remedies-for-your-upset-tummy/)
-- [7 Ways to Get Rid of That Never-Ending Mosquito It...](https://health.allwomenstalk.com/ways-to-get-rid-of-that-never-ending-mosquito-itch/)
-- [7 Simple Ways to Sweat Less ...](https://beauty.allwomenstalk.com/simple-ways-to-sweat-less/)
+- [The Top Tips for Soothing a Painful Sunburn](https://skincare.allwomenstalk.com/the-top-tips-for-soothing-a-painful-sunburn/)
+- [Natural Ways to Ease a Migraine](https://health.allwomenstalk.com/natural-ways-to-ease-a-migraine/)
+- [7 Ways to Get Rid of That Never-Ending Mosquito Itch](https://health.allwomenstalk.com/ways-to-get-rid-of-that-never-ending-mosquito-itch/)
 - [spice girls spice rack](https://health.allwomenstalk.com/raid-your-spice-rack-for-some-brilliant-home-remedies/)
-- [Natural Ways to Ease a Migraine ...](https://health.allwomenstalk.com/natural-ways-to-ease-a-migraine/)
-- [25 Ways to Beat the Bloat ...](https://diet.allwomenstalk.com/ways-to-beat-the-bloat/)
 - [crannbery](https://health.allwomenstalk.com/home-remedies-for-urinary-tract-infections/)
-- [The Top Tips for Soothing a Painful Sunburn ...](https://skincare.allwomenstalk.com/the-top-tips-for-soothing-a-painful-sunburn/)
-- [Do These Things Every Morning for a Natural Detox ...](https://health.allwomenstalk.com/do-these-things-every-morning-for-a-natural-detox/)
-- [Soothe Your Sore Throat 🤒 with Ingredients You Al...](https://health.allwomenstalk.com/sore-throat-soothers-you-already-have-in-your-kitchen/)
-- [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
-- [7 Yoga Poses to Help You Sleep ...](https://allwomenstalk.com/7-yoga-poses-to-help-you-sleep/)
+- [Soothe Your Sore Throat 🤒 with Ingredients You Already Have on Hand](https://health.allwomenstalk.com/sore-throat-soothers-you-already-have-in-your-kitchen/)
+- [Do These Things Every Morning for a Natural Detox](https://health.allwomenstalk.com/do-these-things-every-morning-for-a-natural-detox/)
+- [natural remedies for upset tummy](https://health.allwomenstalk.com/natural-remedies-for-your-upset-tummy/)
+- [25 Ways to Beat the Bloat](https://diet.allwomenstalk.com/ways-to-beat-the-bloat/)
+- [7 Simple Ways to Sweat Less](https://beauty.allwomenstalk.com/simple-ways-to-sweat-less/)
+- [7 Yoga Poses for Beginners](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
+- [7 Yoga Poses to Help You Sleep](https://allwomenstalk.com/7-yoga-poses-to-help-you-sleep/)
 
 ## Site Information
 

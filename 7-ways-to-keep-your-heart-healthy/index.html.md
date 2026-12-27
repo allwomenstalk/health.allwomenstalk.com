@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Keep Your Heart Healthy ..."
-description: "Facts and Figures; Fats Aren’t All Bad; Kick the Habit; One for the Road; Waist Away"
+title: "7 Ways to Keep Your Heart Healthy"
+description: "Did you know that heart disease is the biggest killer of women in both the US and UK?"
 url: "https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Ways to Keep Your Heart Healthy ...
+# 7 Ways to Keep Your Heart Healthy
 
 Did you know that heart disease is the biggest killer of women in both the US and UK? I was surprised because I must admit I thought it might be breast and other cancers or even obesity and smoking-related diseases. I found lots of info but the headline “Heart disease kills one woman in the U.S. every minute. More women die of heart disease than the next four causes of death combined, including all forms of cancer” really shocked me. Apparently also, if a woman has a heart attack there’s a greater chance that she will not survive the first year, than for a man. So now that I’ve got you worried here are a few tips on how to be heart smart.
 
@@ -59,18 +59,18 @@ Top Photo Credit: [peet-astn](https://www.flickr.com/photos/53366513@N00/5405285
 
 ## Related Posts
 
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
-- [10 Tips to Stay Healthy in Your Twenties ...](https://health.allwomenstalk.com/10-tips-to-stay-healthy-in-your-twenties/)
-- [7 Tips for Avoiding Diabetes ...](https://health.allwomenstalk.com/7-tips-for-avoiding-diabetes/)
-- [ways to stop snacking](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
-- [8 Ways to Increase Intake of Healthy and Natural F...](https://health.allwomenstalk.com/ways-to-increase-intake-of-healthy-and-natural-food/)
-- [Beauty Tips Articles: Healthy Snacking Habits ...](https://allwomenstalk.com/beauty-tips-articles-healthy-snacking-habits/)
-- [7 Highly Useful Tips on How to Stop Drinking Soda ...](https://health.allwomenstalk.com/tips-on-how-to-stop-drinking-soda/)
+- [8 Ways to Increase Intake of Healthy and Natural Food](https://health.allwomenstalk.com/ways-to-increase-intake-of-healthy-and-natural-food/)
+- [7 Tips for Avoiding Diabetes](https://health.allwomenstalk.com/7-tips-for-avoiding-diabetes/)
+- [10 Tips to Stay Healthy in Your Twenties](https://health.allwomenstalk.com/10-tips-to-stay-healthy-in-your-twenties/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/ways-to-be-healthier/)
+- [ways to stop snacking](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
+- [9 Sagely Effective Ways to Banish Emotional Eating](https://health.allwomenstalk.com/sagely-effective-ways-to-banish-emotional-eating/)
+- [7 Highly Useful Tips on How to Stop Drinking Soda](https://health.allwomenstalk.com/tips-on-how-to-stop-drinking-soda/)
+- [Beauty Tips Articles: Healthy Snacking Habits](https://allwomenstalk.com/beauty-tips-articles-healthy-snacking-habits/)
 - [Eating Well in the New Year.](https://allwomenstalk.com/eating-well-in-the-new-year/)
-- [9 Sagely Effective Ways to Banish Emotional Eating...](https://health.allwomenstalk.com/sagely-effective-ways-to-banish-emotional-eating/)
-- [7 Tips on Living a Healthy Lifestyle ...](https://allwomenstalk.com/7-tips-on-living-a-healthy-lifestyle/)
-- [7 Simple Steps to a Healthy Lifestyle ...](https://allwomenstalk.com/7-simple-steps-to-a-healthy-lifestyle/)
+- [7 Tips on Living a Healthy Lifestyle](https://allwomenstalk.com/7-tips-on-living-a-healthy-lifestyle/)
+- [7 Simple Steps to a Healthy Lifestyle](https://allwomenstalk.com/7-simple-steps-to-a-healthy-lifestyle/)
 
 ## Site Information
 

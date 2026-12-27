@@ -1,12 +1,12 @@
 ---
-title: "8 Major Distractions in Your Life ..."
-description: "Television; Social Media; Friends; Smart Phones; Excuses"
+title: "8 Major Distractions in Your Life"
+description: "We all have distractions in life."
 url: "https://health.allwomenstalk.com/major-distractions-in-your-life/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2013-03-07"
 ---
 
-# 8 Major Distractions in Your Life ...
+# 8 Major Distractions in Your Life
 
 We all have distractions in life. They keep us from getting our homework done, they inhibit our focus at work or in the classroom, and they take moms away from caring for their children. Sometimes these distractions in life seem so simple and innocent, but if we take a moment and truly reflect on how much time we let distractions consume our day, we may quickly see how off-track we really are.
 
@@ -47,17 +47,17 @@ Facing the many distractions in life can be hard, but once you learn how to face
 ## Related Posts
 
 - [don't judge a book by its cover netflix](https://movies.allwomenstalk.com/things-i-learned-from-mean-girls/)
-- [penguins facts about love](https://love.allwomenstalk.com/love-lessons-from-penguins/)
-- [jenna marbles bra](https://lifestyle.allwomenstalk.com/life-lessons-jenna-marbles-taught-me/)
-- [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
-- [my family has made me...](https://parenting.allwomenstalk.com/things-my-parents-did-that-made-me-who-i-am/)
-- [is practice makes perfect a truism](https://lifestyle.allwomenstalk.com/truths-to-practice-makes-perfect/)
-- [social issues teens](https://lifestyle.allwomenstalk.com/issues-teens-face-today/)
 - [which foundation shade is best for wheatish skin](https://makeup.allwomenstalk.com/most-common-foundation-mistakes/)
 - [funny simple pleasures](https://lifestyle.allwomenstalk.com/of-lifes-simple-pleasures/)
+- [lebowskis charlotte](https://movies.allwomenstalk.com/lessons-from-the-big-lebowski/)
+- [is practice makes perfect a truism](https://lifestyle.allwomenstalk.com/truths-to-practice-makes-perfect/)
+- [jenna marbles bra](https://lifestyle.allwomenstalk.com/life-lessons-jenna-marbles-taught-me/)
+- [penguins facts about love](https://love.allwomenstalk.com/love-lessons-from-penguins/)
+- [social issues teens](https://lifestyle.allwomenstalk.com/issues-teens-face-today/)
+- [my family has made me](https://parenting.allwomenstalk.com/things-my-parents-did-that-made-me-who-i-am/)
 - [famous person failed then succeeded](https://lifestyle.allwomenstalk.com/successful-people-who-failed-at-first/)
-- [8 Tips for Taking Control of Your Life ...](https://lifestyle.allwomenstalk.com/tips-for-taking-control-of-your-life/)
-- [8 Tips to Change Your Life ...](https://lifestyle.allwomenstalk.com/tips-to-change-your-life/)
+- [8 Tips for Taking Control of Your Life](https://lifestyle.allwomenstalk.com/tips-for-taking-control-of-your-life/)
+- [8 Tips to Change Your Life](https://lifestyle.allwomenstalk.com/tips-to-change-your-life/)
 
 ## Site Information
 

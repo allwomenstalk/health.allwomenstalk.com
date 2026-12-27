@@ -1,12 +1,12 @@
 ---
-title: "7 Things That Affect Your Sex Drive ..."
-description: "Alcohol; Too Much Responsibility; Body Image; New Baby; Familiarity with the Partner"
+title: "7 Things That Affect Your Sex Drive"
+description: "Most people start out with healthy sex drives but at times can experience a drop in sexual activity."
 url: "https://health.allwomenstalk.com/7-things-that-affect-your-sex-drive/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Things That Affect Your Sex Drive ...
+# 7 Things That Affect Your Sex Drive
 
 Most people start out with healthy sex drives but at times can experience a drop in sexual activity. Sex drive is considered to be full of ups and downs so if you’re going through a down, you can feel reassured knowing you are not alone. There are a number of factors that can bring this on and here are 7 of them.
 
@@ -40,22 +40,20 @@ Past infidelity to a partner can affect the sex drives of both parties substanti
 
 If you are going through a drop in sex drive then check if any of the above factors applies to you. It’s a good idea to start taking steps to rectify the problem immediately. Very often the problem won’t go away by itself.
 
-Top image source: [blissfullydomestic.com](http://blissfullydomestic.com/wp-content/uploads/mens-sex-drive.jpg)
-
 ## Related Posts
 
-- [7 Tips for Making out the First Time ...](https://love.allwomenstalk.com/tips-for-making-out-the-first-time/)
-- [8 Myths about Sexual Health Busted ...](https://health.allwomenstalk.com/8-myths-about-sexual-health-busted/)
-- [10 Shamelessly Amazing Tips to Help You Reach an O...](https://health.allwomenstalk.com/tips-to-help-you-reach-an-orgasm/)
+- [7 Best Workouts for Your Sex Life](https://health.allwomenstalk.com/7-best-workouts-for-your-sex-life/)
+- [10 Shamelessly Amazing Tips to Help You Reach an Orgasm](https://health.allwomenstalk.com/tips-to-help-you-reach-an-orgasm/)
+- [8 Myths about Sexual Health Busted](https://health.allwomenstalk.com/8-myths-about-sexual-health-busted/)
+- [7 Myths about Sex Revealed](https://health.allwomenstalk.com/7-myths-about-sex-revealed/)
+- [new tricks in bed](https://love.allwomenstalk.com/sex-tricks-to-try-in-bed/)
+- [7 Passionately Romantic Ways to Improve Your Sex Life](https://love.allwomenstalk.com/passionately-romantic-ways-to-improve-your-sex-life/)
+- [7 Sure Ways to Overcome Insecurity in Bed and Become the Sexiest You](https://love.allwomenstalk.com/sure-ways-to-overcome-insecurity-in-bed-and-become-the-sexiest-you/)
 - [female erogenous zones](https://love.allwomenstalk.com/erotically-charged-facts-the-essentials-things-you-should-know-about-erogenous-zones/)
 - [roleplay outfit ideas](https://love.allwomenstalk.com/sexy-role-playing-ideas-for-couples/)
-- [7 Myths about Sex Revealed ...](https://health.allwomenstalk.com/7-myths-about-sex-revealed/)
-- [7 Passionately Romantic Ways to Improve Your Sex L...](https://love.allwomenstalk.com/passionately-romantic-ways-to-improve-your-sex-life/)
-- [7 Best Workouts for Your Sex Life ...](https://health.allwomenstalk.com/7-best-workouts-for-your-sex-life/)
-- [7 Sure Ways to Overcome Insecurity in Bed and Beco...](https://love.allwomenstalk.com/sure-ways-to-overcome-insecurity-in-bed-and-become-the-sexiest-you/)
-- [new tricks in bed](https://love.allwomenstalk.com/sex-tricks-to-try-in-bed/)
-- [4 Ways to Give Your Sex Life a Boost after 50 ...](https://allwomenstalk.com/give-your-sex-life-boost-after-50/)
-- [10 Health Benefits of Sex ...](https://allwomenstalk.com/10-health-benefits-of-sex/)
+- [7 Tips for Making out the First Time](https://love.allwomenstalk.com/tips-for-making-out-the-first-time/)
+- [4 Ways to Give Your Sex Life a Boost after 50](https://allwomenstalk.com/give-your-sex-life-boost-after-50/)
+- [10 Health Benefits of Sex](https://allwomenstalk.com/10-health-benefits-of-sex/)
 
 ## Site Information
 

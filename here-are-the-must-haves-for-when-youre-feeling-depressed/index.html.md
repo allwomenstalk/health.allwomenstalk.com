@@ -1,12 +1,12 @@
 ---
-title: "Here Are the 7 Must Haves for when You're Feeling Depressed ..."
-description: "Chocolate; A Journal; Sunshine; A Favorite Treat; Exercise"
+title: "Here Are the 7 Must Haves for when You're Feeling Depressed"
+description: "Feeling depressed is the pits, isn’t it? Thankfully, there are things you can do to help yourself get out of a funk."
 url: "https://health.allwomenstalk.com/here-are-the-must-haves-for-when-youre-feeling-depressed/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Here Are the 7 Must Haves for when You're Feeling Depressed ...
+# Here Are the 7 Must Haves for when You're Feeling Depressed
 
 Feeling depressed is the pits, isn’t it? Thankfully, there are things you can do to help yourself get out of a funk. However, if these must haves don’t help you feel better and you’ve been depressed a couple weeks, then you should give your doctor a call. But many times, these must haves are just the thing to kick a mild depression to the curb.
 
@@ -42,18 +42,18 @@ These are 7 must haves when you’re feeling depressed. What helps you the most 
 
 ## Related Posts
 
-- [ignoring distractions](https://teen.allwomenstalk.com/raise-your-grades-with-these-dynamo-tips-for-ignoring-distractions/)
-- [7 Distractions We Consider Bad That Can Actually B...](https://lifestyle.allwomenstalk.com/distractions-we-consider-bad-that-can-actually-be-healthy/)
-- [How to Calm down and De-stress after a Horrible Da...](https://health.allwomenstalk.com/how-to-calm-down-and-de-stress-after-a-horrible-day/)
-- [What Can You do for Emotional Healing?](https://mindfulness.allwomenstalk.com/what-can-you-do-for-emotional-healing/)
-- [Forget Baths - How to Take the Most Relaxing Showe...](https://skincare.allwomenstalk.com/forget-baths-how-to-take-the-most-relaxing-shower-of-your-life/)
-- [How to Calm Your Nerves in Social Situations ...](https://lifestyle.allwomenstalk.com/how-to-calm-your-nerves-in-social-situations/)
-- [Feeling Stressed? These Exercises Will Make Your A...](https://fitness.allwomenstalk.com/feeling-stressed-these-exercises-will-make-your-anxiety-disappear/)
+- [7 Distractions We Consider Bad That Can Actually Be Healthy](https://lifestyle.allwomenstalk.com/distractions-we-consider-bad-that-can-actually-be-healthy/)
 - [How Can You Cultivate Mental Toughness?](https://inspiration.allwomenstalk.com/how-can-you-cultivate-mental-toughness/)
-- [Eliminate These Stressors Today for a Worry-Free W...](https://health.allwomenstalk.com/eliminate-these-stressors-today-for-a-worry-free-week/)
-- [Can't Concentrate? These Will Help ...](https://health.allwomenstalk.com/cant-concentrate-better-try-these-natural-ways-to-boost-your-focus/)
-- [7 Ways to Eliminate Winter Blues ...](https://allwomenstalk.com/7-ways-to-eliminate-winter-blues/)
-- [7 Ways to Get out of a Funk ...](https://allwomenstalk.com/7-ways-to-get-out-of-a-funk/)
+- [What Can You do for Emotional Healing?](https://mindfulness.allwomenstalk.com/what-can-you-do-for-emotional-healing/)
+- [Feeling Stressed? These Exercises Will Make Your Anxiety Disappear](https://fitness.allwomenstalk.com/feeling-stressed-these-exercises-will-make-your-anxiety-disappear/)
+- [Eliminate These Stressors Today for a Worry-Free Week](https://health.allwomenstalk.com/eliminate-these-stressors-today-for-a-worry-free-week/)
+- [Forget Baths - How to Take the Most Relaxing Shower of Your Life](https://skincare.allwomenstalk.com/forget-baths-how-to-take-the-most-relaxing-shower-of-your-life/)
+- [ignoring distractions](https://teen.allwomenstalk.com/raise-your-grades-with-these-dynamo-tips-for-ignoring-distractions/)
+- [Can't Concentrate? These Will Help](https://health.allwomenstalk.com/cant-concentrate-better-try-these-natural-ways-to-boost-your-focus/)
+- [How to Calm down and De-stress after a Horrible Day](https://health.allwomenstalk.com/how-to-calm-down-and-de-stress-after-a-horrible-day/)
+- [How to Calm Your Nerves in Social Situations](https://lifestyle.allwomenstalk.com/how-to-calm-your-nerves-in-social-situations/)
+- [7 Ways to Eliminate Winter Blues](https://allwomenstalk.com/7-ways-to-eliminate-winter-blues/)
+- [7 Ways to Get out of a Funk](https://allwomenstalk.com/7-ways-to-get-out-of-a-funk/)
 
 ## Site Information
 

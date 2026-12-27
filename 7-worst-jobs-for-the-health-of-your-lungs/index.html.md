@@ -1,12 +1,12 @@
 ---
-title: "7 Worst Jobs for the Health of Your Lungs ..."
-description: "Mining; Firefighting; Construction; Health Care; Textiles"
+title: "7 Worst Jobs for the Health of Your Lungs"
+description: "S. Department of Labor, in 2008 about 23,000 workers were diagnosed with lung disease that came about as a result of their jobs."
 url: "https://health.allwomenstalk.com/7-worst-jobs-for-the-health-of-your-lungs/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Worst Jobs for the Health of Your Lungs ...
+# 7 Worst Jobs for the Health of Your Lungs
 
 According to figures released by the U.S. Department of Labor, in 2008 about 23,000 workers were diagnosed with lung disease that came about as a result of their jobs. Nearly 16,000 people die of lung-related conditions every year. The good news is, in most cases, occupational lung diseases, including Chronic Obstructive Pulmonary disease (COPD) are preventable. Here are 7 jobs that spell the maximum disaster for the health of your lungs, along with advice on what you can do to keep yourself safe. Let’s take a deep breath and begin.
 
@@ -40,22 +40,20 @@ Professionals specifically dealing with auto-body repair are in constant contact
 
 So, what kind of dangers do you face at work? And, how do you plan to protect yourself when you go back there tomorrow?
 
-Top image source: [majorhealthblog.com](https://goo.gl/YKB87I)
-
 ## Related Posts
 
+- [7 Things to Avoid when You Quit Smoking](https://health.allwomenstalk.com/7-things-to-avoid-when-you-quit-smoking/)
+- [10 Things That Are Ruining Your Smile](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
+- [7 Things to Stop Doing Right Now](https://health.allwomenstalk.com/things-to-stop-doing-right-now/)
+- [8 Habits That Are Bad for Your Heart](https://health.allwomenstalk.com/8-habits-that-are-bad-for-your-heart/)
+- [7 Exercises to Avoid](https://fitene.com/exercises-to-avoid/)
 - [stylo primped previous](https://hair.allwomenstalk.com/things-that-wont-help-grow-your-hair-faster/)
-- [7 things you should always keep secret](https://lifestyle.allwomenstalk.com/things-you-should-keep-secret/)
-- [7 Exercises to Avoid ...](https://fitene.com/exercises-to-avoid/)
-- [8 Habits That Are Bad for Your Heart ...](https://health.allwomenstalk.com/8-habits-that-are-bad-for-your-heart/)
 - [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
-- [7 Things to Stop Doing Right Now ...](https://health.allwomenstalk.com/things-to-stop-doing-right-now/)
-- [lgbt sterotypes](https://lifestyle.allwomenstalk.com/common-gay-stereotypes-you-should-avoid/)
 - [le stylo timeless spark](https://lifestyle.allwomenstalk.com/table-manners-you-dont-want-to-forget/)
-- [10 Things That Are Ruining Your Smile ...](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
-- [7 Things to Avoid when You Quit Smoking ...](https://health.allwomenstalk.com/7-things-to-avoid-when-you-quit-smoking/)
-- [7 Best Careers to Choose Â€¦ ...](https://allwomenstalk.com/7-best-careers-to-choose/)
-- [7 Ways to Boost Your Career ...](https://allwomenstalk.com/7-ways-to-boost-your-career/)
+- [7 things you should always keep secret](https://lifestyle.allwomenstalk.com/things-you-should-keep-secret/)
+- [lgbt sterotypes](https://lifestyle.allwomenstalk.com/common-gay-stereotypes-you-should-avoid/)
+- [7 Best Careers to Choose Â€¦](https://allwomenstalk.com/7-best-careers-to-choose/)
+- [7 Ways to Boost Your Career](https://allwomenstalk.com/7-ways-to-boost-your-career/)
 
 ## Site Information
 

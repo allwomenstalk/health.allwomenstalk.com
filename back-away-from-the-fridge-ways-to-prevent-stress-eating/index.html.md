@@ -1,12 +1,12 @@
 ---
-title: "Back Away from the Fridge: 7 Ways to Prevent Stress Eating ..."
-description: "Gripe to Your Best Friend; Window Shop; Play Tug of War; Watch Dumb and Dumber; Fill the Tub with Lavender Scented Bubbles"
+title: "Back Away from the Fridge: 7 Ways to Prevent Stress Eating"
+description: "Who among us hasn’t raided the fridge, stuffing anything in sight down the hatch after a bad day at work, when you break up with your boyfriend or your…"
 url: "https://health.allwomenstalk.com/back-away-from-the-fridge-ways-to-prevent-stress-eating/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Back Away from the Fridge: 7 Ways to Prevent Stress Eating ...
+# Back Away from the Fridge: 7 Ways to Prevent Stress Eating
 
 Who among us hasn’t raided the fridge, stuffing anything in sight down the hatch after a bad day at work, when you break up with your boyfriend or your mom calls wondering when she’s getting grandkids? Whatever the situation, stress eating is pretty common. After all, who doesn’t feel better after a giant chocolate bar for dinner? The problem is that too much stress eating can lead to weight gain, which translates to tons of health problems, including heart disease, cancer and joint pain. Instead of pigging out, try some of these easy steps for controlling stress without hogging out.
 
@@ -42,18 +42,18 @@ Does feeling stressed drive you to the fridge? You aren’t alone! It definitely
 
 ## Related Posts
 
-- [Here's How You Can Enjoy Your Pasta without Sabota...](https://food.allwomenstalk.com/heres-how-you-can-enjoy-your-pasta-without-sabotaging-your-diet/)
-- [7 Sneaky Ways to Add More Water into Your Diet ...](https://food.allwomenstalk.com/sneaky-ways-to-add-more-water-into-your-diet/)
-- [Do You Follow These Rules of Good Nutrition?](https://food.allwomenstalk.com/do-you-follow-these-rules-of-good-nutrition/)
-- [Here's What You Should Reward Yourself with Instea...](https://weightloss.allwomenstalk.com/heres-what-you-should-reward-yourself-with-instead-of-food/)
+- [Here's How You Can Enjoy Your Pasta without Sabotaging Your Diet](https://food.allwomenstalk.com/heres-how-you-can-enjoy-your-pasta-without-sabotaging-your-diet/)
+- [7 Sneaky Ways to Add More Water into Your Diet](https://food.allwomenstalk.com/sneaky-ways-to-add-more-water-into-your-diet/)
+- [Here's What You Should Reward Yourself with Instead of Food](https://weightloss.allwomenstalk.com/heres-what-you-should-reward-yourself-with-instead-of-food/)
 - [craving bl](https://food.allwomenstalk.com/heres-how-to-handle-food-cravings-without-starving-yourself/)
-- [7 Ways to Get the Most out of Your Weekly Servings...](https://food.allwomenstalk.com/ways-to-get-the-most-out-of-your-weekly-servings-of-fish/)
-- [How do You Avoid Unhealthy Temptations at the Groc...](https://diet.allwomenstalk.com/how-do-you-avoid-unhealthy-temptations-at-the-grocery-store/)
-- [The 7 Habits of Healthy Eaters That You Need to Kn...](https://diet.allwomenstalk.com/the-habits-of-healthy-eaters-that-you-need-to-know/)
-- [How to Stay Your Healthiest when Going through the...](https://food.allwomenstalk.com/how-to-stay-your-healthiest-when-going-through-the-drive-thru/)
-- [How to Rid Yourself of Crankiness by Changing Your...](https://diet.allwomenstalk.com/how-to-rid-yourself-of-crankiness-by-changing-your-diet/)
-- [7 Ways to Control Your Cravings ...](https://cooking.allwomenstalk.com/7-ways-to-control-your-cravings/)
-- [7 Ways to Stop Snacking ...](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
+- [7 Ways to Get the Most out of Your Weekly Servings of Fish](https://food.allwomenstalk.com/ways-to-get-the-most-out-of-your-weekly-servings-of-fish/)
+- [How do You Avoid Unhealthy Temptations at the Grocery Store?](https://diet.allwomenstalk.com/how-do-you-avoid-unhealthy-temptations-at-the-grocery-store/)
+- [The 7 Habits of Healthy Eaters That You Need to Know](https://diet.allwomenstalk.com/the-habits-of-healthy-eaters-that-you-need-to-know/)
+- [How to Stay Your Healthiest when Going through the Drive-Thru](https://food.allwomenstalk.com/how-to-stay-your-healthiest-when-going-through-the-drive-thru/)
+- [How to Rid Yourself of Crankiness by Changing Your Diet](https://diet.allwomenstalk.com/how-to-rid-yourself-of-crankiness-by-changing-your-diet/)
+- [Do You Follow These Rules of Good Nutrition?](https://food.allwomenstalk.com/do-you-follow-these-rules-of-good-nutrition/)
+- [7 Ways to Control Your Cravings](https://cooking.allwomenstalk.com/7-ways-to-control-your-cravings/)
+- [7 Ways to Stop Snacking](https://health.allwomenstalk.com/7-ways-to-stop-snacking/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Tips for Overcoming Orthorexia That You Will Find Handy ..."
-description: "Be Honest; Make Small Changes; Don’t Judge Yourself; Let Go; Go to a Restaurant"
+title: "7 Tips for Overcoming Orthorexia That You Will Find Handy"
+description: "Orthorexia was something I had never heard of as a teen, and overcoming orthorexia was something I never imagined I could say that I did."
 url: "https://health.allwomenstalk.com/tips-for-overcoming-orthorexia/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-04-10"
 ---
 
-# 7 Tips for Overcoming Orthorexia That You Will Find Handy ...
+# 7 Tips for Overcoming Orthorexia That You Will Find Handy
 
 Orthorexia was something I had never heard of as a teen, and overcoming orthorexia was something I never imagined I could say that I did. Yet, at the age of 24, I realized that I did, in fact, have the eating disorder that I had never even heard of, and didn't how to overcome. Orthorexia is an eating disorder where the individual is not only obsessed with health, but lets it rule all aspects of their life. Victims fear foods that aren’t perfectly pure or they may avoid all allergens, without even having one, because they believe it will harm their body. Orthorexia can ruin your financial life, social life, career, and your family life. My mother was actually the one who confronted me, and she didn’t know all of the meanings herself, but she knew I exhibited symptoms that weren’t normal of a typical woman my age when it came to what I ate and how I ate. What she learned was that I was, in fact, a walking poster image of someone with the disorder. When she confronted me, I denied it, obviously. Yet, when I saw what the symptoms were, I couldn’t ignore that they described me perfectly. I spent two years in denial, until my state of health forced me to begin overcoming orthorexia, with no previous knowledge of how to do so. To learn more and how to overcome this disorder, read on to see just what I did to overcome a disorder that once ruled my life.
 
@@ -42,18 +42,18 @@ Orthorexia is a serious disease and if you want to learn more, I suggest you che
 
 ## Related Posts
 
-- [vegan cat food study](https://food.allwomenstalk.com/points-to-remember-when-turning-vegan/)
-- [can allergies make you gain weight](https://health.allwomenstalk.com/healthy-ways-to-gain-weight-if-you-have-food-allergies/)
-- [eating out too much](https://lifestyle.allwomenstalk.com/fail-safe-ways-to-keep-from-overeating-at-restaurants/)
-- [binge starve cycle](https://diet.allwomenstalk.com/tips-on-how-to-talk-yourself-out-of-binge-eating/)
-- [discouraged weight loss](https://diet.allwomenstalk.com/ways-to-not-get-discouraged-when-dieting/)
 - [eating healthy while traveling](https://travel.allwomenstalk.com/helpful-tips-on-eating-healthy-while-traveling/)
-- [diet on vacation](https://diet.allwomenstalk.com/tips-to-help-you-stick-to-your-diet-while-on-vacation/)
-- [a food label ingredient list reads](https://diet.allwomenstalk.com/quick-ways-to-read-a-food-label-to-tell-if-its-healthy-or-not/)
-- [how to include spinach in your diet](https://food.allwomenstalk.com/sneaky-ways-to-add-spinach-to-your-diet/)
+- [binge starve cycle](https://diet.allwomenstalk.com/tips-on-how-to-talk-yourself-out-of-binge-eating/)
+- [can allergies make you gain weight](https://health.allwomenstalk.com/healthy-ways-to-gain-weight-if-you-have-food-allergies/)
+- [discouraged weight loss](https://diet.allwomenstalk.com/ways-to-not-get-discouraged-when-dieting/)
+- [eating out too much](https://lifestyle.allwomenstalk.com/fail-safe-ways-to-keep-from-overeating-at-restaurants/)
 - [how to get back on track after binge eating](https://diet.allwomenstalk.com/ways-to-get-back-on-track-after-binge-eating-and-start-feeling-great-again/)
-- [7 Tips on Eating Well ...](https://allwomenstalk.com/7-tips-on-eating-well/)
-- [8 Excellent Tips to Help You Not Overeat ...](https://health.allwomenstalk.com/excellent-tips-to-help-you-not-overeat/)
+- [diet on vacation](https://diet.allwomenstalk.com/tips-to-help-you-stick-to-your-diet-while-on-vacation/)
+- [how to include spinach in your diet](https://food.allwomenstalk.com/sneaky-ways-to-add-spinach-to-your-diet/)
+- [vegan cat food study](https://food.allwomenstalk.com/points-to-remember-when-turning-vegan/)
+- [a food label ingredient list reads](https://diet.allwomenstalk.com/quick-ways-to-read-a-food-label-to-tell-if-its-healthy-or-not/)
+- [7 Tips on Eating Well](https://allwomenstalk.com/7-tips-on-eating-well/)
+- [8 Excellent Tips to Help You Not Overeat](https://health.allwomenstalk.com/excellent-tips-to-help-you-not-overeat/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Ways to Maintain Your Health at Work ..."
-description: "Don’t Skip Lunch; Eat Healthy Snacks; Do Not Share Utensils and Glasses; Get Your Flu Vaccine; Drink Plenty of Water"
+title: "7 Amazing Ways to Maintain Your Health at Work"
+description: "Learning different ways to maintain your health at work can result in fewer sick days."
 url: "https://health.allwomenstalk.com/amazing-ways-to-maintain-your-health-at-work/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Amazing Ways to Maintain Your Health at Work ...
+# 7 Amazing Ways to Maintain Your Health at Work
 
 Learning different ways to maintain your health at work can result in fewer sick days. Maybe you deal with different ailments and experience frequent colds each year. Some people blame the workplace on poor health, and it’s true that viruses can spread fast in offices. You can’t protect yourself from every germ, but if you know the different ways to maintain your health at work, you might experience fewer health issues.
 
@@ -42,18 +42,18 @@ The less time you take off from work, the more cash in your pocket. Plus, if you
 
 ## Related Posts
 
-- [7 Vital Considerations of Working Holidays Abroad ...](https://travel.allwomenstalk.com/vital-considerations-of-working-holidays-abroad/)
-- [7 Ways to Build Your Personal Brand ...](https://lifestyle.allwomenstalk.com/ways-to-build-your-personal-brand/)
-- [7 Excellent Hints on Keeping Your Eyes Healthy at ...](https://health.allwomenstalk.com/excellent-hints-on-keeping-your-eyes-healthy-at-work/)
-- [7 Great Ways to Be More Productive at Work ...](https://money.allwomenstalk.com/ways-to-be-more-productive-at-work-2/)
-- [7 Ways to Improve Job Security in a Tough Market ....](https://money.allwomenstalk.com/ways-to-improve-job-security-in-a-tough-market/)
-- [9 Important Things to Consider before Taking a Job...](https://lifestyle.allwomenstalk.com/things-to-consider-before-taking-a-job/)
-- [7 Ways to Address Your Work/Life Balance ...](https://inspiration.allwomenstalk.com/ways-to-address-your-worklife-balance/)
-- [9 Ways Your Job May Damage Your Health ...](https://health.allwomenstalk.com/ways-your-job-may-damage-your-health/)
-- [7 Ways to Make the Most of Your Summer Internship ...](https://money.allwomenstalk.com/ways-to-make-the-most-of-your-summer-internship/)
+- [7 Ways to Build Your Personal Brand](https://lifestyle.allwomenstalk.com/ways-to-build-your-personal-brand/)
+- [7 Ways to Make the Most of Your Summer Internship](https://money.allwomenstalk.com/ways-to-make-the-most-of-your-summer-internship/)
 - [how to cope when you hate your job](https://lifestyle.allwomenstalk.com/ways-to-cope-when-you-hate-your-job/)
-- [7 Shortcuts to Better Health ...](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
+- [7 Ways to Improve Job Security in a Tough Market](https://money.allwomenstalk.com/ways-to-improve-job-security-in-a-tough-market/)
+- [7 Vital Considerations of Working Holidays Abroad](https://travel.allwomenstalk.com/vital-considerations-of-working-holidays-abroad/)
+- [7 Great Ways to Be More Productive at Work](https://money.allwomenstalk.com/ways-to-be-more-productive-at-work-2/)
+- [7 Excellent Hints on Keeping Your Eyes Healthy at Work](https://health.allwomenstalk.com/excellent-hints-on-keeping-your-eyes-healthy-at-work/)
+- [9 Important Things to Consider before Taking a Job](https://lifestyle.allwomenstalk.com/things-to-consider-before-taking-a-job/)
+- [7 Ways to Address Your Work/Life Balance](https://inspiration.allwomenstalk.com/ways-to-address-your-worklife-balance/)
+- [9 Ways Your Job May Damage Your Health](https://health.allwomenstalk.com/ways-your-job-may-damage-your-health/)
+- [7 Shortcuts to Better Health](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Cut down on Coffee by following These 7 Tips ..."
-description: "Cut down Gradually; Don't Keep Coffee at Home; Try Decaffeinated Coffee; Have an Alternative Drink Handy - There's More to Life than Coffee!"
+title: "Cut down on Coffee by following These 7 Tips"
+description: "Are you a coffee addict? Do you spend so much at the coffee shop that you're on first name terms with all the staff there?"
 url: "https://health.allwomenstalk.com/cut-down-on-coffee-by-following-these-tips/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Cut down on Coffee by following These 7 Tips ...
+# Cut down on Coffee by following These 7 Tips
 
 Are you a coffee addict? Do you spend so much at the coffee shop that you're on first name terms with all the staff there? Coffee can be an expensive habit, as well as having health implications if you overdo it. So if you're aware that you need to cut down your coffee intake, try these tips to help you through withdrawal …
 
@@ -42,18 +42,18 @@ Coffee is not an essential part of our lives, but has become a habit for many of
 
 ## Related Posts
 
-- [scary bedtime stories](https://lifestyle.allwomenstalk.com/dont-listen-to-these-creepy-stories-before-your-bedtime/)
+- [how to get good dream](https://lifestyle.allwomenstalk.com/tricks-for-having-pleasant-dreams/)
 - [is sleeping without a shirt bad](https://lifestyle.allwomenstalk.com/this-is-why-i-sleep-naked-and-you-should-too/)
+- [farmacy firming night balm](https://beauty.allwomenstalk.com/beauty-products-thatll-help-you-get-better-beauty-sleep/)
 - [those who sleep late are smarter](https://health.allwomenstalk.com/people-who-sleep-late-are-smarter-and-more-creative/)
-- [insomniac eye](https://funny.allwomenstalk.com/the-grim-realities-of-being-an-insomniac/)
-- [beauty sleep essentials](https://lifestyle.allwomenstalk.com/things-that-are-essential-for-your-beauty-sleep/)
+- [how to wake up with your alarm](https://lifestyle.allwomenstalk.com/wake-up-hacks-to-be-more-of-a-morning-person/)
 - [moody in the morning](https://lifestyle.allwomenstalk.com/how-to-be-less-grumpy-in-the-morning/)
 - [i haven't had a dream in years](https://lifestyle.allwomenstalk.com/things-that-affect-what-you-dream-about/)
-- [how to get good dream](https://lifestyle.allwomenstalk.com/tricks-for-having-pleasant-dreams/)
-- [farmacy firming night balm](https://beauty.allwomenstalk.com/beauty-products-thatll-help-you-get-better-beauty-sleep/)
-- [how to wake up with your alarm](https://lifestyle.allwomenstalk.com/wake-up-hacks-to-be-more-of-a-morning-person/)
-- [7 Tips to Get over a Caffeine Addiction ...](https://health.allwomenstalk.com/tips-to-get-over-a-caffeine-addiction/)
-- [7 Tips to Waking up on Time ...](https://allwomenstalk.com/7-tips-to-waking-up-on-time/)
+- [beauty sleep essentials](https://lifestyle.allwomenstalk.com/things-that-are-essential-for-your-beauty-sleep/)
+- [scary bedtime stories](https://lifestyle.allwomenstalk.com/dont-listen-to-these-creepy-stories-before-your-bedtime/)
+- [insomniac eye](https://funny.allwomenstalk.com/the-grim-realities-of-being-an-insomniac/)
+- [7 Tips to Get over a Caffeine Addiction](https://health.allwomenstalk.com/tips-to-get-over-a-caffeine-addiction/)
+- [7 Tips to Waking up on Time](https://allwomenstalk.com/7-tips-to-waking-up-on-time/)
 
 ## Site Information
 

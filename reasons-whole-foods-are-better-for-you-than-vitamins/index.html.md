@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Whole Foods Are Better for You than Vitamins ..."
-description: "Complex; Fiber; Phytochemicals; Well-Studied; Delicious"
+title: "7 Reasons Whole Foods Are Better for You than Vitamins"
+description: "There are far more than 7 reasons whole foods are better for you than vitamins, however, since you’re not looking for a novel, today I’ll stick to 7!"
 url: "https://health.allwomenstalk.com/reasons-whole-foods-are-better-for-you-than-vitamins/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons Whole Foods Are Better for You than Vitamins ...
+# 7 Reasons Whole Foods Are Better for You than Vitamins
 
 There are far more than 7 reasons whole foods are better for you than vitamins, however, since you’re not looking for a novel, today I’ll stick to 7! Whether obtained through food or taken in capsule form, your body needs vitamins to carry out normal function. Vitamins allow your body to digest and absorb your food for proper recovery, growth, energy and much more. There are 14 different known vitamins, all of which are essential for your body. Although you may be able to get 100 percent of your daily requirements for vitamins through a multivitamin, choosing whole foods will provide far more benefits. Here are 7 reasons whole foods are better for you than vitamins.
 
@@ -42,18 +42,18 @@ As you can see, you should always try to get your vitamins through food first. I
 
 ## Related Posts
 
-- [7 Benefits of Ginger You Should Never Ignore ...](https://health.allwomenstalk.com/benefits-of-ginger-you-should-never-ignore/)
-- [7 Benefits of Vitamin E That You Should Know about...](https://health.allwomenstalk.com/benefits-of-vitamin-e-that-you-should-know-about/)
-- [7 Extremely Important Benefits of Lemon Water You ...](https://health.allwomenstalk.com/extremely-important-benefits-of-lemon-water-you-didnt-know-about/)
-- [7 Benefits of Chocolate for Your Immune System ...](https://health.allwomenstalk.com/benefits-of-chocolate-for-your-immune-system/)
-- [9 Health Benefits of Pumpkin Seeds ...](https://health.allwomenstalk.com/health-benefits-of-pumpkin-seeds/)
-- [7 Super Important Ways Magnesium is Beneficial to ...](https://health.allwomenstalk.com/super-important-ways-magnesium-is-beneficial-to-the-body/)
-- [7 Reasons to Use Whey Protein in Your Next Shake ....](https://weightloss.allwomenstalk.com/reasons-to-use-whey-protein-in-your-next-shake/)
-- [7 Reasons to Rotate Your Greens in Your Meals ...](https://food.allwomenstalk.com/reasons-to-rotate-your-greens-in-your-meals/)
-- [7 Convincing Benefits of Peppermint for Women with...](https://health.allwomenstalk.com/convincing-benefits-of-peppermint-for-women-with-ibs/)
-- [7 Benefits of Incorporating an Ayurvedic Diet into...](https://diet.allwomenstalk.com/benefits-of-incorporating-an-ayurvedic-diet-into-your-life/)
-- [7 Reasons Why You Should Become Vegetarian ...](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
-- [8 Reasons to Switch to Organic Foods ...](https://health.allwomenstalk.com/reasons-to-switch-to-organic-foods/)
+- [7 Convincing Benefits of Peppermint for Women with IBS](https://health.allwomenstalk.com/convincing-benefits-of-peppermint-for-women-with-ibs/)
+- [7 Super Important Ways Magnesium is Beneficial to the Body](https://health.allwomenstalk.com/super-important-ways-magnesium-is-beneficial-to-the-body/)
+- [7 Benefits of Vitamin E That You Should Know about](https://health.allwomenstalk.com/benefits-of-vitamin-e-that-you-should-know-about/)
+- [7 Benefits of Ginger You Should Never Ignore](https://health.allwomenstalk.com/benefits-of-ginger-you-should-never-ignore/)
+- [7 Reasons to Use Whey Protein in Your Next Shake](https://weightloss.allwomenstalk.com/reasons-to-use-whey-protein-in-your-next-shake/)
+- [7 Benefits of Incorporating an Ayurvedic Diet into Your Life](https://diet.allwomenstalk.com/benefits-of-incorporating-an-ayurvedic-diet-into-your-life/)
+- [9 Health Benefits of Pumpkin Seeds](https://health.allwomenstalk.com/health-benefits-of-pumpkin-seeds/)
+- [7 Extremely Important Benefits of Lemon Water You Didn't Know about](https://health.allwomenstalk.com/extremely-important-benefits-of-lemon-water-you-didnt-know-about/)
+- [7 Benefits of Chocolate for Your Immune System](https://health.allwomenstalk.com/benefits-of-chocolate-for-your-immune-system/)
+- [7 Reasons to Rotate Your Greens in Your Meals](https://food.allwomenstalk.com/reasons-to-rotate-your-greens-in-your-meals/)
+- [7 Reasons Why You Should Become Vegetarian](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
+- [8 Reasons to Switch to Organic Foods](https://health.allwomenstalk.com/reasons-to-switch-to-organic-foods/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Signs of Prescription Drug Abuse ..."
-description: "Mood Swings; Poor Decision; Rapid Eye Movement; Weight Loss; Confusion"
+title: "7 Signs of Prescription Drug Abuse"
+description: "Prescription drug abuse is a steadily increasing problem."
 url: "https://health.allwomenstalk.com/signs-of-prescription-drug-abuse/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Signs of Prescription Drug Abuse ...
+# 7 Signs of Prescription Drug Abuse
 
 Prescription drug abuse is a steadily increasing problem. Not only are people abusing their own prescribed pain killers and narcotics, young adults and teens are buying prescription medications from dealers to get high and party. Popular prescription drugs that people abuse include opioids like Oxycontin and Vicodin, anti-anxiety medications like Xanax and Valium, and stimulants like Ritalin. Each type of prescription drug abuse has its own signs and symptoms to be aware of. There are several signs that are evident in all prescription drug abuse.
 
@@ -42,18 +42,18 @@ Prescription drug abuse should not be taken lightly. It is an increasingly popul
 
 ## Related Posts
 
-- [21 Warning Signs Your Thyroid is out of Whack ...](https://health.allwomenstalk.com/warning-signs-your-thyroid-is-out-of-whack/)
-- [7 Signs You Need to Change Your Workout ...](https://fitness.allwomenstalk.com/signs-you-need-to-change-your-workout/)
-- [10 Critical Warning Signs of an Eating Disorder .....](https://health.allwomenstalk.com/critical-warning-signs-of-an-eating-disorder/)
-- [7 Signs You're Getting Burnt out from Work ...](https://health.allwomenstalk.com/signs-youre-getting-burnt-out-from-work/)
-- [7 Signs You're in a Dead End Job ...](https://money.allwomenstalk.com/signs-youre-in-a-dead-end-job/)
+- [15 Signs You Might Have Diabetes](https://health.allwomenstalk.com/signs-you-might-have-diabetes/)
 - [signs your body is in starvation mode](https://diet.allwomenstalk.com/signs-that-your-diet-has-gone-too-far/)
-- [7 Telling Signs You Are Exercising Too Much ...](https://health.allwomenstalk.com/telling-signs-you-are-exercising-too-much/)
-- [15 Signs You Might Have Diabetes ...](https://health.allwomenstalk.com/signs-you-might-have-diabetes/)
+- [10 Critical Warning Signs of an Eating Disorder](https://health.allwomenstalk.com/critical-warning-signs-of-an-eating-disorder/)
+- [7 Telling Signs You Are Exercising Too Much](https://health.allwomenstalk.com/telling-signs-you-are-exercising-too-much/)
+- [7 Signs You're in a Dead End Job](https://money.allwomenstalk.com/signs-youre-in-a-dead-end-job/)
 - [shopaholic rehab](https://money.allwomenstalk.com/ways-to-tell-if-you-are-a-shopaholic/)
-- [20 Signs You Are Addicted to Travel ...](https://travel.allwomenstalk.com/signs-you-are-addicted-to-travel/)
-- [7 Signs of ADHD ...](https://health.allwomenstalk.com/7-signs-of-adhd/)
-- [10 Signs of Diabetes ...](https://allwomenstalk.com/10-signs-of-diabetes/)
+- [20 Signs You Are Addicted to Travel](https://travel.allwomenstalk.com/signs-you-are-addicted-to-travel/)
+- [7 Signs You're Getting Burnt out from Work](https://health.allwomenstalk.com/signs-youre-getting-burnt-out-from-work/)
+- [21 Warning Signs Your Thyroid is out of Whack](https://health.allwomenstalk.com/warning-signs-your-thyroid-is-out-of-whack/)
+- [7 Signs You Need to Change Your Workout](https://fitness.allwomenstalk.com/signs-you-need-to-change-your-workout/)
+- [7 Signs of ADHD](https://health.allwomenstalk.com/7-signs-of-adhd/)
+- [10 Signs of Diabetes](https://allwomenstalk.com/10-signs-of-diabetes/)
 
 ## Site Information
 

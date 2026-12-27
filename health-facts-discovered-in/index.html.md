@@ -1,12 +1,12 @@
 ---
-title: "10 Health Facts Discovered in 2014 ..."
-description: "Bodyism; Don’t Turn down Chocolate; Colds Can Be Beat; Celery Isn’t a Negative Food; 8pm Isn’t Evil"
+title: "10 Health Facts Discovered in 2014"
+description: "There were plenty of health facts discovered in 2014."
 url: "https://health.allwomenstalk.com/health-facts-discovered-in/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 10 Health Facts Discovered in 2014 ...
+# 10 Health Facts Discovered in 2014
 
 There were plenty of health facts discovered in 2014. Yep, while we were watching Malala claim her Nobel Peace Prize, or gawping at Kim stripping off for no apparent reason, scientists were testing out some health theories, and giving us some great new knowledge. Here are the top health facts discovered in 2014, so you can make sure that you’re up to speed.
 
@@ -54,18 +54,18 @@ Of course, there were a lot of other health facts discovered in 2014 – coverin
 
 ## Related Posts
 
-- [7 Ways You're Sabotaging Your Immune System ...](https://health.allwomenstalk.com/ways-youre-sabotaging-your-immune-system/)
-- [9 Things You Should Know about Colds and Flu ...](https://health.allwomenstalk.com/things-you-should-know-about-colds-and-flu/)
+- [Common Pregnancy Skin Conditions You Might Experience](https://skincare.allwomenstalk.com/pregnancy-skin-conditions-you-might-have-to-deal-with/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/common-causes-of-stomach-pain/)
-- [7 Positive Things about Your Period to Make You Ha...](https://health.allwomenstalk.com/positive-things-about-your-period-to-make-you-hate-it-less/)
-- [7 Things You Should Know about Your Tap Water ...](https://health.allwomenstalk.com/things-you-should-know-about-your-tap-water/)
-- [Common Pregnancy Skin Conditions You Might Experie...](https://skincare.allwomenstalk.com/pregnancy-skin-conditions-you-might-have-to-deal-with/)
-- [7 Risks to Take before You Die ...](https://inspiration.allwomenstalk.com/risks-to-take-before-you-die/)
-- [7 Things to Know about Invisalign Braces ...](https://beauty.allwomenstalk.com/things-to-know-about-invisalign-braces/)
-- [7 Important Things to Know about Your Melanoma Ris...](https://skincare.allwomenstalk.com/important-things-to-know-about-your-melanoma-risk/)
-- [7 Medical Problems You Don't Need to Go to the Eme...](https://health.allwomenstalk.com/medical-problems-you-dont-need-to-go-to-the-emergency-room-for/)
-- [5 Facts on 2012 ...](https://twilight.allwomenstalk.com/facts-on/)
-- [9 Interesting Facts about Mythology ...](https://lifestyle.allwomenstalk.com/interesting-facts-about-mythology/)
+- [9 Things You Should Know about Colds and Flu](https://health.allwomenstalk.com/things-you-should-know-about-colds-and-flu/)
+- [7 Risks to Take before You Die](https://inspiration.allwomenstalk.com/risks-to-take-before-you-die/)
+- [7 Ways You're Sabotaging Your Immune System](https://health.allwomenstalk.com/ways-youre-sabotaging-your-immune-system/)
+- [7 Positive Things about Your Period to Make You Hate It Less](https://health.allwomenstalk.com/positive-things-about-your-period-to-make-you-hate-it-less/)
+- [7 Things to Know about Invisalign Braces](https://beauty.allwomenstalk.com/things-to-know-about-invisalign-braces/)
+- [7 Medical Problems You Don't Need to Go to the Emergency Room for](https://health.allwomenstalk.com/medical-problems-you-dont-need-to-go-to-the-emergency-room-for/)
+- [7 Important Things to Know about Your Melanoma Risk](https://skincare.allwomenstalk.com/important-things-to-know-about-your-melanoma-risk/)
+- [7 Things You Should Know about Your Tap Water](https://health.allwomenstalk.com/things-you-should-know-about-your-tap-water/)
+- [5 Facts on 2012](https://twilight.allwomenstalk.com/facts-on/)
+- [9 Interesting Facts about Mythology](https://lifestyle.allwomenstalk.com/interesting-facts-about-mythology/)
 
 ## Site Information
 

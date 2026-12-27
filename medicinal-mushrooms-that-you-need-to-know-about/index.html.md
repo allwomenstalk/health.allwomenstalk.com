@@ -1,12 +1,12 @@
 ---
-title: "7 Medicinal Mushrooms That You Need to Know about ..."
-description: "Reishi Mushrooms; Cordyceps; Chaga Mushrooms; Shiitake Mushrooms; Maitake Mushrooms"
+title: "7 Medicinal Mushrooms That You Need to Know about"
+description: "Traditional Chinese Medicine, TCM, has been using medicinal mushrooms to improve health for thousands of years."
 url: "https://health.allwomenstalk.com/medicinal-mushrooms-that-you-need-to-know-about/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Medicinal Mushrooms That You Need to Know about ...
+# 7 Medicinal Mushrooms That You Need to Know about
 
 Traditional Chinese Medicine, TCM, has been using medicinal mushrooms to improve health for thousands of years. According to TCM, medicinal mushrooms promote longevity, improve health, and prevent cancer. If you can believe it, there are actually more than 200 species of mushrooms that have medicinal uses! Since many of these species are more difficult to obtain, there are several species that are more commonly used in supplements. While all of the medicinal mushrooms are great for your health, each one has specific healing properties that make it more adept at healing specific diseases.
 
@@ -58,18 +58,18 @@ As you can see mushrooms have many medicinal uses, many of which are associated 
 
 ## Related Posts
 
-- [7 Medications That Interact with Supplements ...](https://health.allwomenstalk.com/medications-that-interact-with-supplements/)
-- [7 Symptoms of Adrenal Fatigue You Need to Be Aware...](https://health.allwomenstalk.com/symptoms-of-adrenal-fatigue-you-need-to-be-aware-of/)
-- [7 Steps to Take for Healthy Hormone Function ...](https://health.allwomenstalk.com/steps-to-take-for-healthy-hormone-function/)
-- [Lifesaving Ways to Reduce Your Risk of Getting Bre...](https://health.allwomenstalk.com/ways-to-reduce-your-risk-of-getting-breast-cancer/)
-- [7 Vaccines You Need to Research before You or Your...](https://health.allwomenstalk.com/vaccines-you-need-to-research-before-you-or-your-children-receive-them/)
-- [7 Facts about Digestive Health That Every Woman Sh...](https://health.allwomenstalk.com/facts-about-digestive-health-that-every-woman-should-know/)
-- [7 Signs of Vitamin D Deficiency to Be Aware of ...](https://health.allwomenstalk.com/signs-of-vitamin-d-deficiency-to-be-aware-of/)
-- [7 Things You Need to Know about Pesticides and You...](https://health.allwomenstalk.com/things-you-need-to-know-about-pesticides-and-your-health/)
-- [7 Awkward Questions to Ask Your Doctor without Hes...](https://health.allwomenstalk.com/awkward-questions-to-ask-your-doctor-without-hesitating/)
-- [7 Gluten Free Problems to Be Ready for ...](https://health.allwomenstalk.com/gluten-free-problems-to-be-ready-for/)
-- [7 Incredibly Flavorful and Healthy Mushrooms That ...](https://food.allwomenstalk.com/incredibly-flavorful-and-healthy-mushrooms-that-you-should-eat/)
-- [7 Edible Seaweeds That Are Good for You ...](https://health.allwomenstalk.com/edible-seaweeds-that-are-good-for-you/)
+- [7 Steps to Take for Healthy Hormone Function](https://health.allwomenstalk.com/steps-to-take-for-healthy-hormone-function/)
+- [Lifesaving Ways to Reduce Your Risk of Getting Breast Cancer](https://health.allwomenstalk.com/ways-to-reduce-your-risk-of-getting-breast-cancer/)
+- [7 Awkward Questions to Ask Your Doctor without Hesitating](https://health.allwomenstalk.com/awkward-questions-to-ask-your-doctor-without-hesitating/)
+- [7 Medications That Interact with Supplements](https://health.allwomenstalk.com/medications-that-interact-with-supplements/)
+- [7 Facts about Digestive Health That Every Woman Should Know](https://health.allwomenstalk.com/facts-about-digestive-health-that-every-woman-should-know/)
+- [7 Gluten Free Problems to Be Ready for](https://health.allwomenstalk.com/gluten-free-problems-to-be-ready-for/)
+- [7 Things You Need to Know about Pesticides and Your Health](https://health.allwomenstalk.com/things-you-need-to-know-about-pesticides-and-your-health/)
+- [7 Symptoms of Adrenal Fatigue You Need to Be Aware of](https://health.allwomenstalk.com/symptoms-of-adrenal-fatigue-you-need-to-be-aware-of/)
+- [7 Signs of Vitamin D Deficiency to Be Aware of](https://health.allwomenstalk.com/signs-of-vitamin-d-deficiency-to-be-aware-of/)
+- [7 Vaccines You Need to Research before You or Your Children Receive Them](https://health.allwomenstalk.com/vaccines-you-need-to-research-before-you-or-your-children-receive-them/)
+- [7 Incredibly Flavorful and Healthy Mushrooms That You Should Eat](https://food.allwomenstalk.com/incredibly-flavorful-and-healthy-mushrooms-that-you-should-eat/)
+- [7 Edible Seaweeds That Are Good for You](https://health.allwomenstalk.com/edible-seaweeds-that-are-good-for-you/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Science Confirms That Tumeric is as Effective as Drugs ..."
-description: "It's an anti-septic; Beat Breast Cancer; Tumeric + Cauliflower; Melanoma; Leukemia"
+title: "Science Confirms That Tumeric is as Effective as Drugs"
+description: "If you love a good curry - and who doesn't?"
 url: "https://health.allwomenstalk.com/science-confirms-that-tumeric-is-as-effective-as-drugs/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Science Confirms That Tumeric is as Effective as Drugs ...
+# Science Confirms That Tumeric is as Effective as Drugs
 
 If you love a good curry - and who doesn't? - chances are, you're already a big fan of tumeric, but did you know indulging in your favorite Indian food might actually make you healthier? It's true! Tumeric can replace the drugs many of us use to treat all sorts of common ailments. Want to find out more? Let's have a look.
 
@@ -50,18 +50,18 @@ These are just a few of the ways tumeric can be used to replace or supplement dr
 
 ## Related Posts
 
-- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/the-importance-of-trace-minerals/)
-- [The Jaw Dropping Benefits of Thalassotherapy ...](https://health.allwomenstalk.com/jaw-dropping-benefits-of-thalassotherapy/)
-- [12 Awesome Health Benefits of Bananas That Will Ma...](https://diet.allwomenstalk.com/health-benefits-of-bananas/)
-- [10 Health Benefits of Tea Not All Women Might Know...](https://health.allwomenstalk.com/health-benefits-of-tea-2/)
-- [site:food.allwomenstalk.com](https://food.allwomenstalk.com/health-benefits-of-tea/)
-- [The 5 Benefits We All Experience from Physical Tou...](https://health.allwomenstalk.com/benefits-of-physical-touch/)
-- [The Benefits of Nutritional Yeast for Girls Lookin...](https://diet.allwomenstalk.com/the-benefits-of-nutritional-yeast/)
+- [Look into the Future at the Wonder Spice Known as Turmeric](https://health.allwomenstalk.com/look-into-the-future-at-the-wonder-spice-known-as-turmeric/)
 - [is rice water good for weight loss](https://beauty.allwomenstalk.com/amazing-benefits-of-rice-water-all-pretty-instagrammers-are-addicted-to/)
-- [Health Benefits of Coffee for Girls Concerned Thei...](https://health.allwomenstalk.com/health-benefits-of-coffee/)
-- [Look into the Future at the Wonder Spice Known as ...](https://health.allwomenstalk.com/look-into-the-future-at-the-wonder-spice-known-as-turmeric/)
-- [Green Tea Helps in the Fight against Heart Disease...](https://allwomenstalk.com/green-tea-helps-in-the-fight-against-heart-disease/)
-- [8 Natural Pain Cures That Really Work ...](https://allwomenstalk.com/8-natural-pain-cures-that-really-work/)
+- [The 5 Benefits We All Experience from Physical Touch 🤝](https://health.allwomenstalk.com/benefits-of-physical-touch/)
+- [site:food.allwomenstalk.com](https://food.allwomenstalk.com/health-benefits-of-tea/)
+- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/the-importance-of-trace-minerals/)
+- [The Benefits of Nutritional Yeast for Girls Looking to Improve Their Diet](https://diet.allwomenstalk.com/the-benefits-of-nutritional-yeast/)
+- [The Jaw Dropping Benefits of Thalassotherapy](https://health.allwomenstalk.com/jaw-dropping-benefits-of-thalassotherapy/)
+- [10 Health Benefits of Tea Not All Women Might Know 🤔](https://health.allwomenstalk.com/health-benefits-of-tea-2/)
+- [Health Benefits of Coffee for Girls Concerned Their Love of a Cuppa' Joe is Bad](https://health.allwomenstalk.com/health-benefits-of-coffee/)
+- [12 Awesome Health Benefits of Bananas That Will Make You Eat Them More Often](https://diet.allwomenstalk.com/health-benefits-of-bananas/)
+- [Green Tea Helps in the Fight against Heart Disease](https://allwomenstalk.com/green-tea-helps-in-the-fight-against-heart-disease/)
+- [8 Natural Pain Cures That Really Work](https://allwomenstalk.com/8-natural-pain-cures-that-really-work/)
 
 ## Site Information
 

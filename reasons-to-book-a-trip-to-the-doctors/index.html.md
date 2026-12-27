@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Book a Trip to the Doctors ..."
-description: "You Are Worried; Google Isn’t Always Right; To Have Your Smear Test; Check for STIs; Persistent Pain"
+title: "7 Reasons to Book a Trip to the Doctors"
+description: "Many ladies are reluctant to book a trip to the doctors - to me this seems crazy."
 url: "https://health.allwomenstalk.com/reasons-to-book-a-trip-to-the-doctors/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-10-05"
 ---
 
-# 7 Reasons to Book a Trip to the Doctors ...
+# 7 Reasons to Book a Trip to the Doctors
 
 Many ladies are reluctant to book a trip to the doctors - to me this seems crazy. In the words of Baz Luhrmann, your body is the greatest instrument you will ever own - you really should look after it. Sometimes small bodily problems can snowball into life changing problems. Rather than avoiding any health issues you may have, walk into the doctors with your held high, being brave enough to confront your body worries. Here are 7 reasons to book a trip to the doctors.
 
@@ -42,18 +42,18 @@ Every woman is responsible for looking after her own health and seeking advice a
 
 ## Related Posts
 
-- [super warm onesie](https://funny.allwomenstalk.com/awesome-reasons-you-need-to-buy-a-onesie/)
-- [7 Most Convincing Reasons to Give up Smoking ...](https://health.allwomenstalk.com/most-convincing-reasons-to-give-up-smoking/)
-- [7 Reasons to Stay at All-Inclusive Resorts ...](https://travel.allwomenstalk.com/reasons-to-stay-at-all-inclusive-resorts/)
-- [Excellent Reasons to Pack up and Travel Europe ...](https://travel.allwomenstalk.com/excellent-reasons-to-travel-around-europe/)
+- [7 Reasons to Try Aqua Aerobics](https://fitness.allwomenstalk.com/reasons-to-try-aqua-aerobics/)
+- [Excellent Reasons to Pack up and Travel Europe](https://travel.allwomenstalk.com/excellent-reasons-to-travel-around-europe/)
 - [assertive nature](https://inspiration.allwomenstalk.com/reasons-to-be-more-assertive-in-life/)
-- [benefit of having friends](https://health.allwomenstalk.com/health-benefits-of-having-friends/)
+- [7 Critical Reasons Our Nation Needs a Health Makeover](https://vityle.com/critical-reasons-our-nation-needs-a-health-makeover/)
+- [7 Reasons to Stay at All-Inclusive Resorts](https://travel.allwomenstalk.com/reasons-to-stay-at-all-inclusive-resorts/)
+- [7 Most Convincing Reasons to Give up Smoking](https://health.allwomenstalk.com/most-convincing-reasons-to-give-up-smoking/)
+- [super warm onesie](https://funny.allwomenstalk.com/awesome-reasons-you-need-to-buy-a-onesie/)
+- [7 Reasons to Exercise in the Morning](https://fitness.allwomenstalk.com/reasons-to-exercise-in-the-morning/)
 - [does spinning tone legs](https://fitness.allwomenstalk.com/reasons-to-take-a-spinning-class/)
-- [7 Critical Reasons Our Nation Needs a Health Makeo...](https://vityle.com/critical-reasons-our-nation-needs-a-health-makeover/)
-- [7 Reasons to Exercise in the Morning ...](https://fitness.allwomenstalk.com/reasons-to-exercise-in-the-morning/)
-- [7 Reasons to Try Aqua Aerobics ...](https://fitness.allwomenstalk.com/reasons-to-try-aqua-aerobics/)
-- [9 Reasons to Go to the Dentist ...](https://health.allwomenstalk.com/9-reasons-to-go-to-the-dentist/)
-- [7 Reasons to Get an Eye Examination ...](https://health.allwomenstalk.com/reasons-to-get-an-eye-examination/)
+- [benefit of having friends](https://health.allwomenstalk.com/health-benefits-of-having-friends/)
+- [9 Reasons to Go to the Dentist](https://health.allwomenstalk.com/9-reasons-to-go-to-the-dentist/)
+- [7 Reasons to Get an Eye Examination](https://health.allwomenstalk.com/reasons-to-get-an-eye-examination/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "8 Modern Health Issues and How to Solve Them ..."
-description: "Strained Neck; Sore Thumbs; Sleep Disorders; Hearing Loss; 24/7 Lifestyles"
+title: "8 Modern Health Issues and How to Solve Them"
+description: "If you haven’t noticed, there are more and more modern health issues presenting themselves than ever before."
 url: "https://health.allwomenstalk.com/modern-health-issues-and-how-to-solve-them/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 8 Modern Health Issues and How to Solve Them ...
+# 8 Modern Health Issues and How to Solve Them
 
 If you haven’t noticed, there are more and more modern health issues presenting themselves than ever before. Years ago, you didn’t have to worry about having sore thumbs from texting or some of these other modern health issues that commonly occur today due to advances in technology and fast-paced lifestyles. Take a look at some of these modern health issues you may have experienced and find out how to solve them!
 
@@ -62,18 +62,18 @@ Did you relate to any of these modern health issues? As technology advances and 
 
 ## Related Posts
 
-- [7 Vital Things Every Woman Should Know about Breas...](https://health.allwomenstalk.com/vital-things-every-woman-should-know-about-breast-cancer/)
-- [7 Things You Need to Know about Perimenopause ...](https://health.allwomenstalk.com/things-you-need-to-know-about-perimenopause/)
-- [13 Things You Need to Know about the FODMAP Diet f...](https://health.allwomenstalk.com/things-you-need-to-know-about-the-fodmap-diet-for-ibs/)
-- [7 Crucial Things Every Woman Should Know about Men...](https://health.allwomenstalk.com/crucial-things-every-woman-should-know-about-menopause/)
-- [7 Things You Absolutely Need to Know about GMOs .....](https://food.allwomenstalk.com/things-you-need-to-know-about-gmos/)
-- [9 Complementary Therapies Introduced and Explained...](https://health.allwomenstalk.com/complementary-therapies-introduced-and-explained/)
-- [8 Extremely Useful Tips for Living with PCOS ...](https://health.allwomenstalk.com/tips-for-living-with-pcos/)
-- [10 Things You Should Know about Your Muscles ...](https://fitene.com/things-you-should-know-about-your-muscles/)
-- [7 Things You Should Know about Being an Organ Dono...](https://health.allwomenstalk.com/things-you-should-know-about-being-an-organ-donor/)
-- [7 Common Myths about Older Adults You Should Know ...](https://lifestyle.allwomenstalk.com/common-myths-about-older-adults-you-should-know/)
-- [7 Tips for Coping with Long-Term Health Conditions...](https://health.allwomenstalk.com/7-tips-for-coping-with-long-term-health-conditions/)
-- [7 Shortcuts to Better Health ...](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
+- [10 Things You Should Know about Your Muscles](https://fitene.com/things-you-should-know-about-your-muscles/)
+- [7 Things You Absolutely Need to Know about GMOs](https://food.allwomenstalk.com/things-you-need-to-know-about-gmos/)
+- [8 Extremely Useful Tips for Living with PCOS](https://health.allwomenstalk.com/tips-for-living-with-pcos/)
+- [7 Things You Need to Know about Perimenopause](https://health.allwomenstalk.com/things-you-need-to-know-about-perimenopause/)
+- [7 Common Myths about Older Adults You Should Know](https://lifestyle.allwomenstalk.com/common-myths-about-older-adults-you-should-know/)
+- [9 Complementary Therapies Introduced and Explained](https://health.allwomenstalk.com/complementary-therapies-introduced-and-explained/)
+- [7 Crucial Things Every Woman Should Know about Menopause](https://health.allwomenstalk.com/crucial-things-every-woman-should-know-about-menopause/)
+- [13 Things You Need to Know about the FODMAP Diet for IBS](https://health.allwomenstalk.com/things-you-need-to-know-about-the-fodmap-diet-for-ibs/)
+- [7 Things You Should Know about Being an Organ Donor](https://health.allwomenstalk.com/things-you-should-know-about-being-an-organ-donor/)
+- [7 Vital Things Every Woman Should Know about Breast Cancer](https://health.allwomenstalk.com/vital-things-every-woman-should-know-about-breast-cancer/)
+- [7 Tips for Coping with Long-Term Health Conditions](https://health.allwomenstalk.com/7-tips-for-coping-with-long-term-health-conditions/)
+- [7 Shortcuts to Better Health](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
 
 ## Site Information
 

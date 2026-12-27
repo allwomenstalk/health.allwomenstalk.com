@@ -1,12 +1,12 @@
 ---
-title: "7 Workouts for Both of You ..."
-description: "Jogging; Dance, Dance; Double the Personal Trainer; Tag, You're It; Boot Camp"
+title: "7 Workouts for Both of You"
+description: "Working out is tough, but so many people are trying to get fit and healthy – with good reason, at that."
 url: "https://health.allwomenstalk.com/7-workouts-for-both-of-you/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Workouts for Both of You ...
+# 7 Workouts for Both of You
 
 Working out is tough, but so many people are trying to get fit and healthy – with good reason, at that. Sometimes, working out with someone else can make the whole process easier. It's especially great when a couple works out together. You can motivate each other and spend time together. Maybe one or more of the following workouts for both of you will appeal to you and your partner!
 
@@ -44,18 +44,18 @@ Top Photo Credit: [shutterhawg](https://www.flickr.com/photos/shutterhawg/385181
 
 ## Related Posts
 
-- [7 Best Exercises for Lower Abs ...](https://health.allwomenstalk.com/best-exercises-for-lower-abs/)
-- [7 Ways to Spice up Your Workout ...](https://health.allwomenstalk.com/7-ways-to-spice-up-your-workout/)
-- [7 Ways for Flatter Abs ...](https://health.allwomenstalk.com/7-ways-for-flatter-abs/)
-- [7 Unexpected Places to Sneak in a Workout ...](https://health.allwomenstalk.com/unexpected-places-to-sneak-in-a-workout/)
-- [7 Ways to Exercise during a Busy Day ...](https://health.allwomenstalk.com/ways-to-exercise-during-a-busy-day/)
-- [7 Ways to Avoid Illness in the Gym ...](https://health.allwomenstalk.com/7-ways-to-avoid-illness-in-the-gym/)
-- [7 Fun Exercise Routines to Adopt in 2012 ...](https://health.allwomenstalk.com/fun-exercise-routines-to-adopt-in/)
-- [10 Cheap Ways to Stay Fit ...](https://health.allwomenstalk.com/10-cheap-ways-to-stay-fit/)
-- [9 Ways to Avoid Muscle Soreness after Exercise ...](https://health.allwomenstalk.com/ways-to-avoid-muscle-soreness-after-exercise/)
-- [7 Core Strengthening Exercises ...](https://health.allwomenstalk.com/core-strengthening-exercises/)
-- [7 Best Workouts for Your Sex Life ...](https://health.allwomenstalk.com/7-best-workouts-for-your-sex-life/)
-- [7 Fun Exercises for the Perfect Body ...](https://allwomenstalk.com/7-fun-exercises-for-the-perfect-body/)
+- [7 Best Exercises for Lower Abs](https://health.allwomenstalk.com/best-exercises-for-lower-abs/)
+- [7 Core Strengthening Exercises](https://health.allwomenstalk.com/core-strengthening-exercises/)
+- [7 Ways to Avoid Illness in the Gym](https://health.allwomenstalk.com/7-ways-to-avoid-illness-in-the-gym/)
+- [7 Ways to Spice up Your Workout](https://health.allwomenstalk.com/7-ways-to-spice-up-your-workout/)
+- [7 Ways for Flatter Abs](https://health.allwomenstalk.com/7-ways-for-flatter-abs/)
+- [7 Fun Exercise Routines to Adopt in 2012](https://health.allwomenstalk.com/fun-exercise-routines-to-adopt-in/)
+- [7 Ways to Exercise during a Busy Day](https://health.allwomenstalk.com/ways-to-exercise-during-a-busy-day/)
+- [9 Ways to Avoid Muscle Soreness after Exercise](https://health.allwomenstalk.com/ways-to-avoid-muscle-soreness-after-exercise/)
+- [10 Cheap Ways to Stay Fit](https://health.allwomenstalk.com/10-cheap-ways-to-stay-fit/)
+- [7 Unexpected Places to Sneak in a Workout](https://health.allwomenstalk.com/unexpected-places-to-sneak-in-a-workout/)
+- [7 Best Workouts for Your Sex Life](https://health.allwomenstalk.com/7-best-workouts-for-your-sex-life/)
+- [7 Fun Exercises for the Perfect Body](https://allwomenstalk.com/7-fun-exercises-for-the-perfect-body/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Steps to a Healthy and Happy Christmas ..."
-description: "Preparation; Online; Help; Exercise; Eat Right"
+title: "7 Steps to a Healthy and Happy Christmas"
+description: "If you're looking for ways to spend a healthy and happy Christmas this year then this list should help."
 url: "https://health.allwomenstalk.com/steps-to-a-healthy-and-happy-christmas/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-05"
 ---
 
-# 7 Steps to a Healthy and Happy Christmas ...
+# 7 Steps to a Healthy and Happy Christmas
 
 If you're looking for ways to spend a healthy and happy Christmas this year then this list should help. Christmas has become synonymous with excess and although we all need to enjoy ourselves at this time of the year, it needn't take its toll on our mind, body or wallet. So, in the interests of a sound body and mind this festive season, here are my top tips for a healthy and happy Christmas.
 
@@ -43,17 +43,17 @@ These are some of my top tips for a healthy and happy Christmas. Do you have any
 ## Related Posts
 
 - [how to reinvent yourself at 45](https://inspiration.allwomenstalk.com/ways-to-reinvent-yourself-after-failure/)
-- [9 Health Resolutions You Might Want to Make for 20...](https://health.allwomenstalk.com/health-resolutions-you-might-want-to-make-for/)
-- [craziest new year's resolutions](https://inspiration.allwomenstalk.com/new-years-resolutions-to-consider/)
-- [7 Healthy Things to do Every Day ...](https://health.allwomenstalk.com/healthy-things-to-do-every-day/)
-- [January Jumpstart: Start the New Year off Right wi...](https://inspiration.allwomenstalk.com/things-to-do-in-january-for-a-great-start-to-the-new-year/)
-- [Small but Vital Changes to Improve Your Life in th...](https://inspiration.allwomenstalk.com/small-changes-to-improve-your-life-in-the-new-year/)
+- [9 Health Resolutions You Might Want to Make for 2015](https://health.allwomenstalk.com/health-resolutions-you-might-want-to-make-for/)
 - [how to be more resilient](https://lifestyle.allwomenstalk.com/ways-to-be-more-resilient/)
+- [7 Healthy Things to do Every Day](https://health.allwomenstalk.com/healthy-things-to-do-every-day/)
+- [The Secret to Success, Even if You're Young](https://inspiration.allwomenstalk.com/ways-to-be-successful-while-youre-still-young/)
+- [craziest new year's resolutions](https://inspiration.allwomenstalk.com/new-years-resolutions-to-consider/)
+- [Small but Vital Changes to Improve Your Life in the New Year](https://inspiration.allwomenstalk.com/small-changes-to-improve-your-life-in-the-new-year/)
+- [January Jumpstart: Start the New Year off Right with These Tips](https://inspiration.allwomenstalk.com/things-to-do-in-january-for-a-great-start-to-the-new-year/)
+- [7 Mentalities That Keep You from Getting Healthy and How to Fix Them](https://health.allwomenstalk.com/mentalities-that-keep-you-from-getting-healthy-and-how-to-fix-them/)
 - [how can i help make the world a better place](https://inspiration.allwomenstalk.com/ways-you-can-help-make-the-world-a-better-place/)
-- [The Secret to Success, Even if You're Young ...](https://inspiration.allwomenstalk.com/ways-to-be-successful-while-youre-still-young/)
-- [7 Mentalities That Keep You from Getting Healthy a...](https://health.allwomenstalk.com/mentalities-that-keep-you-from-getting-healthy-and-how-to-fix-them/)
-- [7 Tips to Encourage Healthy Living in Your Kids .....](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
-- [7 Secret Tips on How to Live a Happy, Long Life .....](https://lifestyle.allwomenstalk.com/secret-tips-on-how-to-live-a-happy-long-life/)
+- [7 Tips to Encourage Healthy Living in Your Kids](https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/)
+- [7 Secret Tips on How to Live a Happy, Long Life](https://lifestyle.allwomenstalk.com/secret-tips-on-how-to-live-a-happy-long-life/)
 
 ## Site Information
 

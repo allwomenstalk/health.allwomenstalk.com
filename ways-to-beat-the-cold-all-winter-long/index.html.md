@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Beat the Cold All Winter Long ..."
-description: "Working out; Join a Class; Act on Your Resolutions; Embrace the Season; Make One Night a Week about You"
+title: "7 Ways to Beat the Cold All Winter Long"
+description: "Those long winter days call for some creative ways to beat the cold."
 url: "https://health.allwomenstalk.com/ways-to-beat-the-cold-all-winter-long/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Beat the Cold All Winter Long ...
+# 7 Ways to Beat the Cold All Winter Long
 
 Those long winter days call for some creative ways to beat the cold. Sitting inside and watching TV gets old fast and there are only so many books to keep you entertained. Why not get a little creative and maybe go outside of your comfort box? Here are some great ways to beat the cold and keep you busy!
 
@@ -42,18 +42,18 @@ There are so many ways to beat the cold that don’t have to cost too much money
 
 ## Related Posts
 
-- [7 Tips for Kicking Fall Colds ...](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
-- [7 Tips on Preventing the Common Cold ...](https://allwomenstalk.com/7-tips-on-preventing-the-common-cold/)
-- [7 Ways to Eliminate Winter Blues ...](https://allwomenstalk.com/7-ways-to-eliminate-winter-blues/)
-- [8 Tips for Preventing Colds ...](https://allwomenstalk.com/8-tips-for-preventing-colds/)
-- [8 Tips to Fight a Cold ...](https://allwomenstalk.com/8-tips-to-fight-a-cold/)
-- [7 Ways to Beat the Winter Blahs ...](https://allwomenstalk.com/7-ways-to-beat-the-winter-blahs/)
-- [7 Simple Ways to Prevent a Cold ...](https://health.allwomenstalk.com/simple-ways-to-prevent-a-cold/)
-- [7 Ways to Get through Cold and Flu Season without ...](https://health.allwomenstalk.com/ways-to-get-through-cold-and-flu-season-without-getting-sick/)
-- [7 Simple Ways to Avoid a Cold This Winter ...](https://health.allwomenstalk.com/simple-ways-to-avoid-a-cold-this-winter/)
-- [7 Ways to Prepare Yourself for Cold Weather ...](https://lifestyle.allwomenstalk.com/ways-to-prepare-yourself-for-cold-weather/)
-- [7 Natural Ways to Ward off Seasonal Illnesses ...](https://health.allwomenstalk.com/natural-ways-to-ward-off-seasonal-illnesses/)
-- [7 Ways to Strengthen Your Immune System This Winte...](https://health.allwomenstalk.com/ways-to-strengthen-your-immune-system-this-winter/)
+- [7 Tips for Kicking Fall Colds](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
+- [7 Tips on Preventing the Common Cold](https://allwomenstalk.com/7-tips-on-preventing-the-common-cold/)
+- [7 Ways to Eliminate Winter Blues](https://allwomenstalk.com/7-ways-to-eliminate-winter-blues/)
+- [8 Tips for Preventing Colds](https://allwomenstalk.com/8-tips-for-preventing-colds/)
+- [8 Tips to Fight a Cold](https://allwomenstalk.com/8-tips-to-fight-a-cold/)
+- [7 Ways to Beat the Winter Blahs](https://allwomenstalk.com/7-ways-to-beat-the-winter-blahs/)
+- [7 Simple Ways to Prevent a Cold](https://health.allwomenstalk.com/simple-ways-to-prevent-a-cold/)
+- [7 Ways to Get through Cold and Flu Season without Getting Sick](https://health.allwomenstalk.com/ways-to-get-through-cold-and-flu-season-without-getting-sick/)
+- [7 Simple Ways to Avoid a Cold This Winter](https://health.allwomenstalk.com/simple-ways-to-avoid-a-cold-this-winter/)
+- [7 Ways to Prepare Yourself for Cold Weather](https://lifestyle.allwomenstalk.com/ways-to-prepare-yourself-for-cold-weather/)
+- [7 Natural Ways to Ward off Seasonal Illnesses](https://health.allwomenstalk.com/natural-ways-to-ward-off-seasonal-illnesses/)
+- [7 Ways to Strengthen Your Immune System This Winter](https://health.allwomenstalk.com/ways-to-strengthen-your-immune-system-this-winter/)
 
 ## Site Information
 

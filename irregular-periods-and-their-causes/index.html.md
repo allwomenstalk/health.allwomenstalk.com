@@ -1,12 +1,12 @@
 ---
-title: "Irregular Periods and Their Causes ..."
-description: "What is Normal VS Irregular?; What Are the Most Frequent Types of Irregular Periods?; Excessive Weight Loss or Gain; Stress; Exercise Regimes"
+title: "Irregular Periods and Their Causes"
+description: "While a normal period happens for three to seven days each month (most typically every 28 days, but equally normally every 21 days to every 35 days)…"
 url: "https://health.allwomenstalk.com/irregular-periods-and-their-causes/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2015-07-19"
 ---
 
-# Irregular Periods and Their Causes ...
+# Irregular Periods and Their Causes
 
 While a normal period happens for three to seven days each month (most typically every 28 days, but equally normally every 21 days to every 35 days), irregular periods can occur at completely different intervals and for varying lengths. A regular period can be light or heavy, producing anything from four teaspoons of fluid to 12, but irregular periods can produce a lot of blood or merely spotting and anything in between.
 
@@ -68,18 +68,18 @@ Do you suffer from irregular periods? Did you seek advice to sort it out? Please
 
 ## Related Posts
 
-- [The Lowdown on Toxic Shock Syndrome ...](https://health.allwomenstalk.com/the-lowdown-on-toxic-shock-syndrome/)
-- [Don't Forget to Tell Your Gyno These 7 Things ...](https://health.allwomenstalk.com/dont-forget-to-tell-your-gyno-these-things/)
-- [Destructive Habits That Ruin Your Body You Need to...](https://health.allwomenstalk.com/ways-youre-ruining-you-body-without-realizing-it/)
-- [See Your Doctor without Delay if You Have These Pe...](https://health.allwomenstalk.com/period-problems-you-should-see-a-doctor-about/)
-- [Listen to the Vital Health Messages Your Body is S...](https://health.allwomenstalk.com/ways-your-body-says-youre-not-as-healthy-as-you-think/)
-- [Menstrual Cups: What You Need to Know ...](https://health.allwomenstalk.com/menstrual-cups-what-you-need-to-know/)
+- [The Lowdown on Toxic Shock Syndrome](https://health.allwomenstalk.com/the-lowdown-on-toxic-shock-syndrome/)
+- [Don't Forget to Tell Your Gyno These 7 Things](https://health.allwomenstalk.com/dont-forget-to-tell-your-gyno-these-things/)
+- [Listen to the Vital Health Messages Your Body is Sending You](https://health.allwomenstalk.com/ways-your-body-says-youre-not-as-healthy-as-you-think/)
+- [These 21 Infographics Can Help You Live Longer](https://health.allwomenstalk.com/these-infographics-can-help-you-live-longer/)
+- [If These Are True for You, Your Body Needs More Water](https://health.allwomenstalk.com/if-these-are-true-for-you-your-body-needs-more-water/)
+- [See Your Doctor without Delay if You Have These Period Problems](https://health.allwomenstalk.com/period-problems-you-should-see-a-doctor-about/)
+- [Menstrual Cups: What You Need to Know](https://health.allwomenstalk.com/menstrual-cups-what-you-need-to-know/)
+- [Destructive Habits That Ruin Your Body You Need to Change Now](https://health.allwomenstalk.com/ways-youre-ruining-you-body-without-realizing-it/)
 - [age amazingly](https://skincare.allwomenstalk.com/amazingly-accurate-factors-that-affect-how-quickly-you-age/)
-- [7️⃣ Essential Things Everyone Starting a Detox Sho...](https://health.allwomenstalk.com/things-you-should-know-about-doing-a-detox/)
-- [These 21 Infographics Can Help You Live Longer ...](https://health.allwomenstalk.com/these-infographics-can-help-you-live-longer/)
-- [If These Are True for You, Your Body Needs More Wa...](https://health.allwomenstalk.com/if-these-are-true-for-you-your-body-needs-more-water/)
-- [7 Ingenious Exercises That Could Help Those Horrib...](https://health.allwomenstalk.com/ingenious-exercises-that-could-help-those-horribly-painful-period-cramps/)
-- [Pregnancy and Lower Back Pain: the Hidden Cause .....](https://allwomenstalk.com/3-12/)
+- [7️⃣ Essential Things Everyone Starting a Detox Should Know 🤓](https://health.allwomenstalk.com/things-you-should-know-about-doing-a-detox/)
+- [7 Ingenious Exercises That Could Help Those Horribly Painful Period Cramps](https://health.allwomenstalk.com/ingenious-exercises-that-could-help-those-horribly-painful-period-cramps/)
+- [Pregnancy and Lower Back Pain: the Hidden Cause](https://allwomenstalk.com/3-12/)
 
 ## Site Information
 

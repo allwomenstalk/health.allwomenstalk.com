@@ -1,12 +1,12 @@
 ---
-title: "Do You Have Migraines? This Will Help ..."
-description: "Pop a Couple of Excedrin Migraine Pills; Talk to Your Doctor about Taking Triptans; Try an IUD for Your Birth Control; Consider Having a Bit of Botox Done"
+title: "Do You Have Migraines? This Will Help"
+description: "Migraines aren’t like your average tension headache. The pain is severe and often localized on one side of your head."
 url: "https://health.allwomenstalk.com/do-you-have-migraines-this-will-help/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Do You Have Migraines? This Will Help ...
+# Do You Have Migraines? This Will Help
 
 Migraines aren’t like your average tension headache. The pain is severe and often localized on one side of your head. The pain throbs and often results in nausea, vomiting, sensitivity to light, blurred vision or the presence of an aura. Traditional over the counter meds for pain are often ineffective for migraines and you’ll probably need something stronger. If you suffer from migraines, talk to your doctor about the following treatments.
 
@@ -42,15 +42,15 @@ Do you get migraines? A headache journal is a great way to figure out what might
 
 ## Related Posts
 
-- [7 Ways to Get Rid of That Never-Ending Mosquito It...](https://health.allwomenstalk.com/ways-to-get-rid-of-that-never-ending-mosquito-itch/)
-- [Natural Ways to Ease a Migraine ...](https://health.allwomenstalk.com/natural-ways-to-ease-a-migraine/)
-- [spice girls spice rack](https://health.allwomenstalk.com/raid-your-spice-rack-for-some-brilliant-home-remedies/)
 - [eclipse candy cane gum](https://beauty.allwomenstalk.com/want-kissable-breath-always-keep-these-handy-items-in-your-purse/)
-- [The Top Tips for Soothing a Painful Sunburn ...](https://skincare.allwomenstalk.com/the-top-tips-for-soothing-a-painful-sunburn/)
-- [Cleanse Your Body with the 7 Best Detox Waters in ...](https://health.allwomenstalk.com/cleanse-your-body-with-the-best-detox-waters-in-the-world/)
-- [7 Natural Ways to Get Energized without Caffeine ....](https://health.allwomenstalk.com/natural-ways-to-get-energized-without-caffeine/)
-- [7 Simple Solutions for Ladies with Low Iron Levels...](https://health.allwomenstalk.com/simple-solutions-for-ladies-with-low-iron-levels/)
-- [7 Yoga Poses That'll Cure Headaches ...](https://health.allwomenstalk.com/yoga-poses-thatll-cure-headaches/)
+- [Cleanse Your Body with the 7 Best Detox Waters in the World](https://health.allwomenstalk.com/cleanse-your-body-with-the-best-detox-waters-in-the-world/)
+- [7 Natural Ways to Get Energized without Caffeine](https://health.allwomenstalk.com/natural-ways-to-get-energized-without-caffeine/)
+- [7 Simple Solutions for Ladies with Low Iron Levels](https://health.allwomenstalk.com/simple-solutions-for-ladies-with-low-iron-levels/)
+- [7 Yoga Poses That'll Cure Headaches](https://health.allwomenstalk.com/yoga-poses-thatll-cure-headaches/)
+- [The Top Tips for Soothing a Painful Sunburn](https://skincare.allwomenstalk.com/the-top-tips-for-soothing-a-painful-sunburn/)
+- [Natural Ways to Ease a Migraine](https://health.allwomenstalk.com/natural-ways-to-ease-a-migraine/)
+- [7 Ways to Get Rid of That Never-Ending Mosquito Itch](https://health.allwomenstalk.com/ways-to-get-rid-of-that-never-ending-mosquito-itch/)
+- [spice girls spice rack](https://health.allwomenstalk.com/raid-your-spice-rack-for-some-brilliant-home-remedies/)
 - [crannbery](https://health.allwomenstalk.com/home-remedies-for-urinary-tract-infections/)
 - [Beauty, Migraines, Allergies and Work](https://allwomenstalk.com/beauty-migraines-allergies-and-work/)
 - [Do Home Remedies Work?](https://allwomenstalk.com/do-home-remedies-work/)

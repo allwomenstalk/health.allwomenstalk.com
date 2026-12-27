@@ -1,12 +1,12 @@
 ---
-title: "11 Signs That You May Have an Internet Addiction ..."
-description: "Neglecting Family and Friends; Withdrawing from Other Activities; Heightened Euphoria Online; Changes in Sleep Pattern; Weight Changes"
+title: "11 Signs That You May Have an Internet Addiction"
+description: "With so many people spending so much time online, it’s hardly surprising that internet addiction is on the rise."
 url: "https://health.allwomenstalk.com/signs-that-you-may-have-an-internet-addiction/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 11 Signs That You May Have an Internet Addiction ...
+# 11 Signs That You May Have an Internet Addiction
 
 With so many people spending so much time online, it’s hardly surprising that internet addiction is on the rise. But luckily, awareness is rising too, and people are getting help to successfully beat their addictions. If you recognize these symptoms in yourself or another person, it’s definitely time to seek help for an internet addiction.
 
@@ -58,18 +58,18 @@ People most at risk of internet addictions are those who already suffer from dep
 
 ## Related Posts
 
-- [7 Tell-Tale Signs You May Be Working Too Hard ...](https://health.allwomenstalk.com/tell-tale-signs-you-may-be-working-too-hard/)
-- [9 Signs That It's Time to Detox Your Wardrobe ...](https://fashion.allwomenstalk.com/signs-that-its-time-to-detox-your-wardrobe/)
-- [7 Dangerous Signs That Someone You Know Has an Eat...](https://health.allwomenstalk.com/dangerous-signs-that-someone-you-know-has-an-eating-disorder/)
-- [7 Signs It's Time to Visit the Dentist ...](https://health.allwomenstalk.com/signs-its-time-to-visit-the-dentist/)
-- [7 Body Signals That Give You Away ...](https://lifestyle.allwomenstalk.com/body-signals-that-give-you-away/)
-- [signs of a nervous breakdown](https://health.allwomenstalk.com/signs-of-a-nervous-breakdown/)
+- [7 Tell-Tale Signs You May Be Working Too Hard](https://health.allwomenstalk.com/tell-tale-signs-you-may-be-working-too-hard/)
+- [7 Dangerous Signs That Someone You Know Has an Eating Disorder](https://health.allwomenstalk.com/dangerous-signs-that-someone-you-know-has-an-eating-disorder/)
 - [when to get a new couch](https://lifestyle.allwomenstalk.com/signs-its-time-for-a-new-couch-and-a-few-lovely-affordable-options/)
-- [7 Signs You Need a Mental Health Day ...](https://health.allwomenstalk.com/signs-you-need-a-mental-health-day/)
-- [7 Signs of Orthorexia That Are Different than Just...](https://health.allwomenstalk.com/signs-of-orthorexia-that-are-different-than-just-eating-healthy/)
-- [9 Pretty Convincing Signs You're Doing Better than...](https://inspiration.allwomenstalk.com/pretty-convincing-signs-youre-doing-better-than-you-think/)
-- [8 Signs You're Addicted to Facebook ...](https://allwomenstalk.com/8-signs-youre-addicted-to-facebook/)
-- [8 Signs You Are Addicted to Twilight ...](https://allwomenstalk.com/8-signs-you-are-addicted-to-twilight/)
+- [7 Signs It's Time to Visit the Dentist](https://health.allwomenstalk.com/signs-its-time-to-visit-the-dentist/)
+- [7 Body Signals That Give You Away](https://lifestyle.allwomenstalk.com/body-signals-that-give-you-away/)
+- [9 Signs That It's Time to Detox Your Wardrobe](https://fashion.allwomenstalk.com/signs-that-its-time-to-detox-your-wardrobe/)
+- [7 Signs You Need a Mental Health Day](https://health.allwomenstalk.com/signs-you-need-a-mental-health-day/)
+- [signs of a nervous breakdown](https://health.allwomenstalk.com/signs-of-a-nervous-breakdown/)
+- [9 Pretty Convincing Signs You're Doing Better than You Think](https://inspiration.allwomenstalk.com/pretty-convincing-signs-youre-doing-better-than-you-think/)
+- [7 Signs of Orthorexia That Are Different than Just Eating Healthy](https://health.allwomenstalk.com/signs-of-orthorexia-that-are-different-than-just-eating-healthy/)
+- [8 Signs You're Addicted to Facebook](https://allwomenstalk.com/8-signs-youre-addicted-to-facebook/)
+- [8 Signs You Are Addicted to Twilight](https://allwomenstalk.com/8-signs-you-are-addicted-to-twilight/)
 
 ## Site Information
 

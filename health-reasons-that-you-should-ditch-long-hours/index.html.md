@@ -1,12 +1,12 @@
 ---
-title: "7 Health Reasons That You Should Ditch Long Hours ..."
-description: "Heart Disease; Weight Gain; Infertility; Stupidity; Sleeplessness"
+title: "7 Health Reasons That You Should Ditch Long Hours"
+description: "Most people know that working long hours isn’t the secret to happiness – infact, overworked people often rank among the unhappiest."
 url: "https://health.allwomenstalk.com/health-reasons-that-you-should-ditch-long-hours/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Health Reasons That You Should Ditch Long Hours ...
+# 7 Health Reasons That You Should Ditch Long Hours
 
 Most people know that working long hours isn’t the secret to happiness – infact, overworked people often rank among the unhappiest. But did you know that those long days could be contributing to ill health, too? Recent studies have found a multitude of ways that long hours can affect your general health, including finding that people who work more than 48 hours a week are much more prone to alcohol abuse. Scary stuff. Here’s some other reasons you should ditch the long hours:
 
@@ -42,18 +42,18 @@ Of course, you might not have a choice but to work long hours. If that is the ca
 
 ## Related Posts
 
-- [7 Reasons Why Embracing Change Will Make You a Hap...](https://inspiration.allwomenstalk.com/reasons-why-embracing-change-will-make-you-a-happier-woman/)
-- [7 Reasons to Let Go and Start Living ...](https://inspiration.allwomenstalk.com/reasons-to-let-go-and-start-living/)
-- [reasons to apply for a job](https://teen.allwomenstalk.com/reasons-to-apply-for-a-job-over-spring-break/)
-- [7 Reasons to Dance like No One's Watching ...](https://inspiration.allwomenstalk.com/reasons-to-dance-like-no-ones-watching/)
-- [Why Traveling the World Just Might Make You More S...](https://travel.allwomenstalk.com/why-traveling-the-world-just-might-make-you-more-successful/)
-- [7 Reasons to Start Your Own Blog ...](https://inspiration.allwomenstalk.com/reasons-to-start-your-own-blog/)
-- [Throw Some Peas in Your Cart: Here Are 28 Reasons ...](https://food.allwomenstalk.com/throw-some-peas-in-your-cart-here-are-reasons-why/)
-- [7 Reasons to do Random Acts of Kindness ...](https://inspiration.allwomenstalk.com/reasons-to-do-random-acts-of-kindness/)
-- [The Benefits of Taking a Gap Year ...](https://lifestyle.allwomenstalk.com/the-benefits-of-taking-a-gap-year/)
+- [7 Reasons to do Random Acts of Kindness](https://inspiration.allwomenstalk.com/reasons-to-do-random-acts-of-kindness/)
+- [7 Reasons to Start Your Own Blog](https://inspiration.allwomenstalk.com/reasons-to-start-your-own-blog/)
+- [7 Reasons to Dance like No One's Watching](https://inspiration.allwomenstalk.com/reasons-to-dance-like-no-ones-watching/)
+- [7 Reasons to Let Go and Start Living](https://inspiration.allwomenstalk.com/reasons-to-let-go-and-start-living/)
 - [duma jane cardigan](https://fashion.allwomenstalk.com/heres-why-you-should-wear-a-cape/)
-- [7 Reasons Why Sleeping Early is Important ...](https://sleep.allwomenstalk.com/reasons-sleeping-early-is-important/)
-- [7 Benefits of Siesta Time ...](https://allwomenstalk.com/7-benefits-of-siesta-time/)
+- [Why Traveling the World Just Might Make You More Successful](https://travel.allwomenstalk.com/why-traveling-the-world-just-might-make-you-more-successful/)
+- [7 Reasons Why Embracing Change Will Make You a Happier Woman](https://inspiration.allwomenstalk.com/reasons-why-embracing-change-will-make-you-a-happier-woman/)
+- [Throw Some Peas in Your Cart: Here Are 28 Reasons Why](https://food.allwomenstalk.com/throw-some-peas-in-your-cart-here-are-reasons-why/)
+- [reasons to apply for a job](https://teen.allwomenstalk.com/reasons-to-apply-for-a-job-over-spring-break/)
+- [The Benefits of Taking a Gap Year](https://lifestyle.allwomenstalk.com/the-benefits-of-taking-a-gap-year/)
+- [7 Reasons Why Sleeping Early is Important](https://sleep.allwomenstalk.com/reasons-sleeping-early-is-important/)
+- [7 Benefits of Siesta Time](https://allwomenstalk.com/7-benefits-of-siesta-time/)
 
 ## Site Information
 

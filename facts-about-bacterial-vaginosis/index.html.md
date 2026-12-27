@@ -1,12 +1,12 @@
 ---
-title: "Basic Facts about Bacterial Vaginosis Every Woman Should Know ..."
-description: "What is It?; Why do You Get It?; What Are the Symptoms?; How do You Tell That You Have It?; How is It Treated?"
+title: "Basic Facts about Bacterial Vaginosis Every Woman Should Know"
+description: "If you're here it's because you're looking for facts about bacterial vaginosis ."
 url: "https://health.allwomenstalk.com/facts-about-bacterial-vaginosis/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2017-11-15"
 ---
 
-# Basic Facts about Bacterial Vaginosis Every Woman Should Know ...
+# Basic Facts about Bacterial Vaginosis Every Woman Should Know
 
 If you're here it's because you're looking for **facts about bacterial vaginosis**. It’s something that friends don’t talk too much about together, but something that is actually much more common than you might think. The truth is that BV affects one in three girls during their lifetime, so this an issue that one-third of woman will deal with at some point.
 
@@ -40,18 +40,18 @@ If in doubt, get it checked out.
 
 ## Related Posts
 
-- [Essential Info on 6 Vitamins You Need in Your Diet...](https://diet.allwomenstalk.com/the-101-on-the-major-vitamins-you-need-in-your-diet/)
-- [Important Facts about Condoms Every Girl Should Kn...](https://love.allwomenstalk.com/facts-about-condoms/)
-- [Types of Epileptic Seizures Everyone Should Be Awa...](https://vityle.com/types-of-epileptic-seizure/)
-- [5 Doctor's Appointments You Shouldn't Skip ...](https://health.allwomenstalk.com/doctors-appointments-you-should-not-skip/)
-- [Basic Rules for Prime Oral Health ...](https://health.allwomenstalk.com/the-rules-of-basic-oral-health/)
-- [How to save a Life: Signs of a Heart Attack in Wom...](https://health.allwomenstalk.com/signs-of-a-heart-attack-in-women/)
-- [The 5 Secrets to Lifelong ⏳ Health 🤒 Everyone Nee...](https://health.allwomenstalk.com/secrets-to-lifelong-health/)
-- [How Augmented Reality is Transforming Healthcare �...](https://health.allwomenstalk.com/how-augmented-reality-is-changing-health-care/)
-- [Important Things to Know about Ocular Migraines .....](https://health.allwomenstalk.com/things-you-should-know-about-ocular-migraines/)
-- [6 Things to Consider to Know if Lipo is Right for ...](https://weightloss.allwomenstalk.com/how-to-decide-if-liposuction-is-for-you/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [8 Things Every New Mom Should Know ...](https://parenting.allwomenstalk.com/things-every-new-mom-should-know/)
+- [Types of Epileptic Seizures Everyone Should Be Aware of](https://vityle.com/types-of-epileptic-seizure/)
+- [Essential Info on 6 Vitamins You Need in Your Diet](https://diet.allwomenstalk.com/the-101-on-the-major-vitamins-you-need-in-your-diet/)
+- [How to save a Life: Signs of a Heart Attack in Women](https://health.allwomenstalk.com/signs-of-a-heart-attack-in-women/)
+- [Important Facts about Condoms Every Girl Should Know](https://love.allwomenstalk.com/facts-about-condoms/)
+- [The 5 Secrets to Lifelong ⏳ Health 🤒 Everyone Needs to Know](https://health.allwomenstalk.com/secrets-to-lifelong-health/)
+- [Important Things to Know about Ocular Migraines](https://health.allwomenstalk.com/things-you-should-know-about-ocular-migraines/)
+- [Basic Rules for Prime Oral Health](https://health.allwomenstalk.com/the-rules-of-basic-oral-health/)
+- [How Augmented Reality is Transforming Healthcare 🤒](https://health.allwomenstalk.com/how-augmented-reality-is-changing-health-care/)
+- [6 Things to Consider to Know if Lipo is Right for You](https://weightloss.allwomenstalk.com/how-to-decide-if-liposuction-is-for-you/)
+- [5 Doctor's Appointments You Shouldn't Skip](https://health.allwomenstalk.com/doctors-appointments-you-should-not-skip/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [8 Things Every New Mom Should Know](https://parenting.allwomenstalk.com/things-every-new-mom-should-know/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Remember to Look after Your Health after a Breakup ..."
-description: "Sadness = Motivation; Meditate; Cut Back on the Bad Stuff; New Hobbies; Hit the Boxing Gym"
+title: "Remember to Look after Your Health after a Breakup"
+description: "After a breakup your attention is focused on having enough tissues to cry into, staring at your phone waiting for a text that never comes, making sure…"
 url: "https://health.allwomenstalk.com/remember-to-look-after-your-health-after-a-breakup/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-02-29"
 ---
 
-# Remember to Look after Your Health after a Breakup ...
+# Remember to Look after Your Health after a Breakup
 
 After a breakup your attention is focused on having enough tissues to cry into, staring at your phone waiting for a text that never comes, making sure you have enough ice cream and chocolate, playing so many what if scenarios and bemoaning your woes to anyone who’ll listen. Your health is second fiddle to your emotions, but it shouldn’t be. It’s just as important to look after your health after a breakup, if not more important as you’re at a low ebb and vulnerable.
 
@@ -42,18 +42,18 @@ Focusing on your health and well being will help you get over your breakup quick
 
 ## Related Posts
 
-- [Things You Miss about Your Relationship after You ...](https://love.allwomenstalk.com/things-you-miss-about-your-relationship-after-you-break-up-besides-him/)
-- [17 Things to do if You Want to Get over Your Ex .....](https://love.allwomenstalk.com/do-these-things-to-get-over-your-ex/)
-- [Unexpectedly Awesome Things about Awful Breakups ....](https://love.allwomenstalk.com/unexpectedly-awesome-things-about-awful-breakups/)
-- [Absolutely Awful Ways to Tell Him It's over ...](https://love.allwomenstalk.com/seriously-girl-this-is-not-the-way-to-tell-him-its-over/)
-- [Here's How to do Heartbreak and Revenge According ...](https://movies.allwomenstalk.com/heres-how-to-do-heartbreak-and-revenge-according-to-movies/)
-- [7 Things to do if You Feel Hurt in a Relationship ...](https://love.allwomenstalk.com/things-to-do-if-you-feel-hurt-in-a-relationship/)
-- [How to Legitimately Stay Friends with an Ex Foreve...](https://love.allwomenstalk.com/how-to-legitimately-stay-friends-with-an-ex-forever/)
+- [Things You Miss about Your Relationship after You Break up besides Him](https://love.allwomenstalk.com/things-you-miss-about-your-relationship-after-you-break-up-besides-him/)
+- [17 Things to do if You Want to Get over Your Ex](https://love.allwomenstalk.com/do-these-things-to-get-over-your-ex/)
+- [Unexpectedly Awesome Things about Awful Breakups](https://love.allwomenstalk.com/unexpectedly-awesome-things-about-awful-breakups/)
+- [Absolutely Awful Ways to Tell Him It's over](https://love.allwomenstalk.com/seriously-girl-this-is-not-the-way-to-tell-him-its-over/)
+- [Here's How to do Heartbreak and Revenge According to Movies](https://movies.allwomenstalk.com/heres-how-to-do-heartbreak-and-revenge-according-to-movies/)
+- [7 Things to do if You Feel Hurt in a Relationship](https://love.allwomenstalk.com/things-to-do-if-you-feel-hurt-in-a-relationship/)
+- [How to Legitimately Stay Friends with an Ex Forever](https://love.allwomenstalk.com/how-to-legitimately-stay-friends-with-an-ex-forever/)
 - [never gonna end](https://love.allwomenstalk.com/ways-to-mend-a-broken-heart-for-girls-who-feel-like-its-never-gonna-end/)
 - [questions to ask yourself before breaking up](https://love.allwomenstalk.com/questions-to-ask-yourself-before-breaking-up-with-him/)
-- [The Best List of People to Text when You're Thinki...](https://love.allwomenstalk.com/if-youre-thinking-of-texting-your-ex-text-these-people-instead/)
-- [7 Tips on How to Get through a Break up ...](https://love.allwomenstalk.com/tips-on-how-to-get-through-a-break-up/)
-- [9 Ways to Bounce Back from a Break up ...](https://allwomenstalk.com/9-ways-to-bounce-back-from-a-break-up/)
+- [The Best List of People to Text when You're Thinking of Texting Your Ex](https://love.allwomenstalk.com/if-youre-thinking-of-texting-your-ex-text-these-people-instead/)
+- [7 Tips on How to Get through a Break up](https://love.allwomenstalk.com/tips-on-how-to-get-through-a-break-up/)
+- [9 Ways to Bounce Back from a Break up](https://allwomenstalk.com/9-ways-to-bounce-back-from-a-break-up/)
 
 ## Site Information
 

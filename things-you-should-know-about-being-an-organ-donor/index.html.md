@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should Know about Being an Organ Donor ..."
-description: "Who Are Donors?; Minorities; How Are Matches Made?; Understand the Need; Register"
+title: "7 Things You Should Know about Being an Organ Donor"
+description: "There are a few things you should know about being an organ donor. Organs are removed from the body while a person is still alive or shortly after death."
 url: "https://health.allwomenstalk.com/things-you-should-know-about-being-an-organ-donor/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Things You Should Know about Being an Organ Donor ...
+# 7 Things You Should Know about Being an Organ Donor
 
 There are a few things you should know about being an organ donor. Organs are removed from the body while a person is still alive or shortly after death. They are then placed in the body of someone who needs the organ to live. While being an organ donor can help save a life and make you a hero, there are still some very important things you should know about being an organ donor. Read on for some interesting facts about organ donation.
 
@@ -44,18 +44,18 @@ Organ donation is a personal choice that only you can make for yourself. I hope 
 
 ## Related Posts
 
-- [7 Crucial Things to Know about Adrenal Fatigue ...](https://health.allwomenstalk.com/crucial-things-to-know-about-adrenal-fatigue/)
-- [9 Incredible Facts about the Health Hazards of Smo...](https://health.allwomenstalk.com/incredible-facts-about-the-health-hazards-of-smoking-cigarettes/)
-- [7 Types of Anxiety Disorders That You Should Know ...](https://health.allwomenstalk.com/types-of-anxiety-disorders-that-you-should-know-about/)
-- [cold pack in first aid kit](https://lifestyle.allwomenstalk.com/important-things-you-should-have-in-your-home-first-aid-kit/)
+- [7 Vital Things Every Woman Should Know about Breast Cancer](https://health.allwomenstalk.com/vital-things-every-woman-should-know-about-breast-cancer/)
 - [coffee estrogen levels](https://health.allwomenstalk.com/tips-on-how-to-tell-if-your-estrogen-levels-are-imbalanced/)
-- [7 Current Health Studies You Should Know about ...](https://health.allwomenstalk.com/current-health-studies-you-should-know-about/)
-- [7 Things You Should Know about over the Counter Pa...](https://health.allwomenstalk.com/things-you-should-know-about-over-the-counter-painkillers/)
-- [7 Things You Should Know about Color Therapy ...](https://health.allwomenstalk.com/things-you-should-know-about-color-therapy/)
-- [9 Tips to Consider if Your Hormones Are Driving Yo...](https://vityle.com/tips-to-consider-if-your-hormones-are-driving-you-crazy/)
-- [7 Vital Things Every Woman Should Know about Breas...](https://health.allwomenstalk.com/vital-things-every-woman-should-know-about-breast-cancer/)
-- [7 Things Parents Should Know ...](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
-- [7 Things That No-One Told You about Getting Older ...](https://allwomenstalk.com/7-things-that-no-one-told-you-about-getting-older/)
+- [7 Crucial Things to Know about Adrenal Fatigue](https://health.allwomenstalk.com/crucial-things-to-know-about-adrenal-fatigue/)
+- [cold pack in first aid kit](https://lifestyle.allwomenstalk.com/important-things-you-should-have-in-your-home-first-aid-kit/)
+- [9 Incredible Facts about the Health Hazards of Smoking Cigarettes](https://health.allwomenstalk.com/incredible-facts-about-the-health-hazards-of-smoking-cigarettes/)
+- [7 Types of Anxiety Disorders That You Should Know about](https://health.allwomenstalk.com/types-of-anxiety-disorders-that-you-should-know-about/)
+- [7 Things You Should Know about Color Therapy](https://health.allwomenstalk.com/things-you-should-know-about-color-therapy/)
+- [7 Current Health Studies You Should Know about](https://health.allwomenstalk.com/current-health-studies-you-should-know-about/)
+- [9 Tips to Consider if Your Hormones Are Driving You Crazy](https://vityle.com/tips-to-consider-if-your-hormones-are-driving-you-crazy/)
+- [7 Things You Should Know about over the Counter Painkillers](https://health.allwomenstalk.com/things-you-should-know-about-over-the-counter-painkillers/)
+- [7 Things Parents Should Know](https://parenting.allwomenstalk.com/7-things-parents-should-know/)
+- [7 Things That No-One Told You about Getting Older](https://allwomenstalk.com/7-things-that-no-one-told-you-about-getting-older/)
 
 ## Site Information
 

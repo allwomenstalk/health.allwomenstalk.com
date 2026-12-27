@@ -1,12 +1,12 @@
 ---
-title: "17 Things You Should Never do While Drunk ..."
-description: "Drive; Text Your Ex; Text Your Parents; Do Your Homework; Send Important Emails"
+title: "17 Things You Should Never do While Drunk"
+description: "As long as you drink responsibly, there's nothing wrong with sipping on a few margaritas."
 url: "https://health.allwomenstalk.com/things-you-should-never-do-while-drunk/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# 17 Things You Should Never do While Drunk ...
+# 17 Things You Should Never do While Drunk
 
 As long as you drink responsibly, there's nothing wrong with sipping on a few margaritas. Of course, while you're under the influence, there are a few things you should refrain from doing. Otherwise, you could end up injured or embarrassed. To save yourself from a lifetime of regrets, here are a few things you should never do while you're drunk:
 
@@ -108,18 +108,18 @@ Drinking responsibly means that you won't do anything foolish while under the in
 
 ## Related Posts
 
-- [shouldbesociallyacceptable](https://lifestyle.allwomenstalk.com/things-that-should-be-socially-acceptable/)
-- [can i lie in my resume](https://money.allwomenstalk.com/things-you-should-never-lie-about-on-a-resume/)
-- [what makes someone nosey](https://apps.allwomenstalk.com/types-of-people-you-should-un-friend-on-facebook/)
 - [cool girl definition](https://love.allwomenstalk.com/cool-girl-traits-you-dont-want-to-have/)
-- [don't let him in](https://love.allwomenstalk.com/dont-let-him-in-your-pants-if-he-does-these-things/)
 - [sexual couple questions](https://love.allwomenstalk.com/never-ask-a-same-sex-couple-these-ridiculous-questions/)
-- [riche stylo amour](https://love.allwomenstalk.com/dont-mistake-these-things-for-love/)
 - [how to complain to your boyfriend](https://love.allwomenstalk.com/complaints-you-shouldnt-have-about-your-boyfriend/)
-- [awkward first date](https://love.allwomenstalk.com/awkward-first-date-moments-you-hope-to-avoid/)
+- [can i lie in my resume](https://money.allwomenstalk.com/things-you-should-never-lie-about-on-a-resume/)
 - [what not to talk about on a first date](https://love.allwomenstalk.com/never-talk-about-these-things-during-a-first-date/)
-- [10 Things to Not do in Bed ...](https://allwomenstalk.com/10-things-to-not-do-in-bed/)
-- [10 Reasons to Avoid Going to Bars ...](https://allwomenstalk.com/10-reasons-to-avoid-going-to-bars/)
+- [what makes someone nosey](https://apps.allwomenstalk.com/types-of-people-you-should-un-friend-on-facebook/)
+- [don't let him in](https://love.allwomenstalk.com/dont-let-him-in-your-pants-if-he-does-these-things/)
+- [awkward first date](https://love.allwomenstalk.com/awkward-first-date-moments-you-hope-to-avoid/)
+- [riche stylo amour](https://love.allwomenstalk.com/dont-mistake-these-things-for-love/)
+- [shouldbesociallyacceptable](https://lifestyle.allwomenstalk.com/things-that-should-be-socially-acceptable/)
+- [10 Things to Not do in Bed](https://allwomenstalk.com/10-things-to-not-do-in-bed/)
+- [10 Reasons to Avoid Going to Bars](https://allwomenstalk.com/10-reasons-to-avoid-going-to-bars/)
 
 ## Site Information
 

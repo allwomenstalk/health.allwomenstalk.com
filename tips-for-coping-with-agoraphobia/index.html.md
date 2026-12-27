@@ -1,12 +1,12 @@
 ---
-title: "Tips for Coping with Agoraphobia ..."
-description: "It Exists Just as Any Physical Illness Does; Seek Help; Don't Avoid Places, but Gradually Push Your Limits; Look for Support Online"
+title: "Tips for Coping with Agoraphobia"
+description: "Agoraphobia is a much misunderstood condition, and sufferers are often mocked or told they should 'get over it'."
 url: "https://health.allwomenstalk.com/tips-for-coping-with-agoraphobia/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2015-06-02"
 ---
 
-# Tips for Coping with Agoraphobia ...
+# Tips for Coping with Agoraphobia
 
 Agoraphobia is a much misunderstood condition, and sufferers are often mocked or told they should 'get over it'. It's not, as is often thought, a fear of open spaces, but rather a fear of being in public places and away from the safety of the home. I used to suffer from agoraphobia, and it's horrible. So if you're agoraphobic, here are some tips that may help …
 
@@ -42,18 +42,18 @@ Please don't feel alone if you're agoraphobic; look for help and work on getting
 
 ## Related Posts
 
-- [What to do when You're Sad, but Don't Know Why ...](https://inspiration.allwomenstalk.com/what-to-do-when-youre-sad-but-dont-know-why/)
-- [7 Ways Stress Actually HELPS You, for the Girl Str...](https://health.allwomenstalk.com/why-stress-can-be-good-for-you/)
-- [Calming Techniques for Girls Dating Someone Who St...](https://love.allwomenstalk.com/calming-tactics-to-use-when-dating-someone-with-depression/)
-- [Challenge Yourself to Avoid These Negative Thought...](https://inspiration.allwomenstalk.com/challenge-yourself-to-avoid-these-negative-thoughts-for-hours/)
-- [How to Calm and Declutter Your Mind in under 30 Mi...](https://inspiration.allwomenstalk.com/how-to-calm-and-declutter-your-mind-in-under-minutes/)
-- [The Best Strategies for Developing Mental Toughnes...](https://inspiration.allwomenstalk.com/the-best-strategies-for-developing-mental-toughness/)
-- [Here Are 7 Cheap Ways to Beat Stress ...](https://health.allwomenstalk.com/here-are-cheap-ways-to-beat-stress/)
-- [Cheer Yourself up with These 7 Rut Ruiners ...](https://inspiration.allwomenstalk.com/cheer-yourself-up-with-these-rut-ruiners/)
-- [7 Stretches That'll Slaughter Your Anxiety ...](https://health.allwomenstalk.com/stretches-thatll-slaughter-your-anxiety/)
-- [Destructive Habits That Can Cause You to Feel Exha...](https://health.allwomenstalk.com/feeling-exhausted-all-the-time-heres-why/)
-- [5 Secrets to Overcome Fear ...](https://twilight.allwomenstalk.com/5-secrets-to-overcome-fear/)
-- [10 Easy Ways to Relieve Anxiety ...](https://allwomenstalk.com/10-easy-ways-to-relieve-anxiety/)
+- [Challenge Yourself to Avoid These Negative Thoughts for 24 Hours](https://inspiration.allwomenstalk.com/challenge-yourself-to-avoid-these-negative-thoughts-for-hours/)
+- [Cheer Yourself up with These 7 Rut Ruiners](https://inspiration.allwomenstalk.com/cheer-yourself-up-with-these-rut-ruiners/)
+- [What to do when You're Sad, but Don't Know Why](https://inspiration.allwomenstalk.com/what-to-do-when-youre-sad-but-dont-know-why/)
+- [7 Stretches That'll Slaughter Your Anxiety](https://health.allwomenstalk.com/stretches-thatll-slaughter-your-anxiety/)
+- [Here Are 7 Cheap Ways to Beat Stress](https://health.allwomenstalk.com/here-are-cheap-ways-to-beat-stress/)
+- [The Best Strategies for Developing Mental Toughness](https://inspiration.allwomenstalk.com/the-best-strategies-for-developing-mental-toughness/)
+- [How to Calm and Declutter Your Mind in under 30 Minutes](https://inspiration.allwomenstalk.com/how-to-calm-and-declutter-your-mind-in-under-minutes/)
+- [7 Ways Stress Actually HELPS You, for the Girl Stressed to the Max !](https://health.allwomenstalk.com/why-stress-can-be-good-for-you/)
+- [Destructive Habits That Can Cause You to Feel Exhausted All the Time⏰](https://health.allwomenstalk.com/feeling-exhausted-all-the-time-heres-why/)
+- [Calming Techniques for Girls Dating Someone Who Struggles with Depression](https://love.allwomenstalk.com/calming-tactics-to-use-when-dating-someone-with-depression/)
+- [5 Secrets to Overcome Fear](https://twilight.allwomenstalk.com/5-secrets-to-overcome-fear/)
+- [10 Easy Ways to Relieve Anxiety](https://allwomenstalk.com/10-easy-ways-to-relieve-anxiety/)
 
 ## Site Information
 

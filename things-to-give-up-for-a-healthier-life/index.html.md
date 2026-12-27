@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Give up for a Healthier Life ..."
-description: "Excessive Mirror Time; Non-moderate Eating; Overexercising; Too Much TV; Texting and Driving"
+title: "7 Things to Give up for a Healthier Life"
+description: "For many Christians, right now is Lent, the season of fasting from unhealthy foods, habits, and activities."
 url: "https://health.allwomenstalk.com/things-to-give-up-for-a-healthier-life/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Give up for a Healthier Life ...
+# 7 Things to Give up for a Healthier Life
 
 For many Christians, right now is Lent, the season of fasting from unhealthy foods, habits, and activities. But you don’t have to be Catholic to give up a few things for a healthier life! Doing good things for your body and life is always a good decision; check out this list of the bad habits a lot of us deal with that we should try to give up.
 
@@ -42,18 +42,18 @@ I know there are plenty more bad habits people struggle to quit-smoking, drinkin
 
 ## Related Posts
 
-- [7 Ways to Avoid Gaining Weight from Eating out of ...](https://weightloss.allwomenstalk.com/ways-to-avoid-gaining-weight-from-eating-out-of-boredom/)
-- [Stop Snacking by Using These Proven Ways to Curb H...](https://diet.allwomenstalk.com/stop-snacking-by-using-these-proven-ways-to-curb-hunger/)
-- [How to Stop the Snack Attack in Its Tracks: You Ne...](https://food.allwomenstalk.com/how-to-stop-the-snack-attack-in-its-tracks-you-need-to-do-any-of-these-things-instead/)
+- [7 Ways to Avoid Gaining Weight from Eating out of Boredom](https://weightloss.allwomenstalk.com/ways-to-avoid-gaining-weight-from-eating-out-of-boredom/)
 - [what is fresh food](https://food.allwomenstalk.com/watch-what-you-eat-how-to-make-sure-your-food-is-fresh/)
-- [7 Tips for Starting a Clean Eating Lifestyle ...](https://diet.allwomenstalk.com/tips-for-starting-a-clean-eating-lifestyle/)
+- [9 Foodie Places You Need to Visit before You Go on a Diet](https://eatial.com/foodie-places-you-need-to-visit-before-you-go-on-a-diet/)
+- [7 Tips for Starting a Clean Eating Lifestyle](https://diet.allwomenstalk.com/tips-for-starting-a-clean-eating-lifestyle/)
+- [7 Things to Know before Doing a Soup Cleanse](https://health.allwomenstalk.com/things-to-know-before-doing-a-soup-cleanse/)
 - [What Kind of Diet Will Give You a Longer Life?](https://food.allwomenstalk.com/what-kind-of-diet-will-give-you-a-longer-life/)
-- [7 Tips for Easy Meal Planning ...](https://money.allwomenstalk.com/tips-for-easy-meal-planning/)
-- [7 Things to Know before Doing a Soup Cleanse ...](https://health.allwomenstalk.com/things-to-know-before-doing-a-soup-cleanse/)
-- [Cut out Coke - 7 Helpful Hints to Remove Soda from...](https://diet.allwomenstalk.com/cut-out-coke-helpful-hints-to-remove-soda-from-your-diet/)
-- [9 Foodie Places You Need to Visit before You Go on...](https://eatial.com/foodie-places-you-need-to-visit-before-you-go-on-a-diet/)
-- [8 Ways to Start a Healthy Lifestyle ...](https://diet.allwomenstalk.com/ways-to-start-a-healthy-lifestyle/)
-- [10 Ways to Eat More Healthy ...](https://allwomenstalk.com/10-ways-to-eat-more-healthy/)
+- [How to Stop the Snack Attack in Its Tracks: You Need to do Any of These Things Instead](https://food.allwomenstalk.com/how-to-stop-the-snack-attack-in-its-tracks-you-need-to-do-any-of-these-things-instead/)
+- [7 Tips for Easy Meal Planning](https://money.allwomenstalk.com/tips-for-easy-meal-planning/)
+- [Cut out Coke - 7 Helpful Hints to Remove Soda from Your Diet](https://diet.allwomenstalk.com/cut-out-coke-helpful-hints-to-remove-soda-from-your-diet/)
+- [Stop Snacking by Using These Proven Ways to Curb Hunger](https://diet.allwomenstalk.com/stop-snacking-by-using-these-proven-ways-to-curb-hunger/)
+- [8 Ways to Start a Healthy Lifestyle](https://diet.allwomenstalk.com/ways-to-start-a-healthy-lifestyle/)
+- [10 Ways to Eat More Healthy](https://allwomenstalk.com/10-ways-to-eat-more-healthy/)
 
 ## Site Information
 

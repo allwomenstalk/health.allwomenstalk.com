@@ -1,12 +1,12 @@
 ---
-title: "9 Ways to Pick Yourself up after a Bout of Depression ..."
-description: "Get Moving; Express Yourself; Sleep; Family Relationships; Look towards the Future"
+title: "9 Ways to Pick Yourself up after a Bout of Depression"
+description: "Depression is one of the most difficult things to overcome, but out of experience with this issue, I’d like to share with you some ways to pick yourself…"
 url: "https://health.allwomenstalk.com/ways-to-pick-yourself-up-after-a-bout-of-depression/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2013-11-30"
 ---
 
-# 9 Ways to Pick Yourself up after a Bout of Depression ...
+# 9 Ways to Pick Yourself up after a Bout of Depression
 
 Depression is one of the most difficult things to overcome, but out of experience with this issue, I’d like to share with you some ways to pick yourself up after a bout of depression that truly do work. Depression affects a large number of Americans today, and is affecting children at younger ages each year. It can occur from grief, loss, loneliness, isolation, a major life change or crisis, suffering rejection in some form, financial reasons, relationship reasons, or simply because a person is genetically prone to depression. Depression runs largely in my family, and both my brother and myself struggle with this issue. Luckily, I’ve overcome two major depressions at two critical points in my life, and I’d like to share with you some ways to pick yourself up that worked for me.
 
@@ -50,18 +50,18 @@ If you’re struggling with depression, I would advise you to never give up, no 
 
 ## Related Posts
 
-- [7 Ways to Deal with Stress from School ...](https://lifestyle.allwomenstalk.com/ways-to-deal-with-stress-from-school/)
-- [7 Ways to Make the Holidays Less Stressful ...](https://lifestyle.allwomenstalk.com/ways-to-make-the-holidays-less-stressful/)
+- [7 Ways to Make the Holidays Less Stressful](https://lifestyle.allwomenstalk.com/ways-to-make-the-holidays-less-stressful/)
+- [7 Ways to Be Happy Being Alone](https://love.allwomenstalk.com/ways-to-be-happy-being-alone/)
+- [7 Alternatives to Bad Behavior when You're Depressed](https://lifestyle.allwomenstalk.com/alternatives-to-bad-behavior-when-youre-depressed/)
+- [7 Helpful Tips to Get You Meditating Regularly](https://health.allwomenstalk.com/helpful-tips-to-get-you-meditating-regularly/)
+- [7 Tips on How to Get over Test Anxiety](https://health.allwomenstalk.com/tips-on-how-to-get-over-test-anxiety/)
+- [7 Wonderful and Effective Tips on How to Overcome Negative Thoughts](https://inspiration.allwomenstalk.com/wonderful-and-effective-tips-on-how-to-overcome-negative-thoughts/)
 - [stop feeling lonely](https://lifestyle.allwomenstalk.com/ways-to-stop-feeling-so-lonely/)
+- [7 Ways to Deal with Stress from School](https://lifestyle.allwomenstalk.com/ways-to-deal-with-stress-from-school/)
+- [7 Ways to Be Happy Being Alone](https://love.allwomenstalk.com/ways-to-be-happy-being-alone-2/)
 - [life changing stressors](https://inspiration.allwomenstalk.com/life-changing-ways-to-deal-with-stress/)
-- [7 Ways to Be Happy Being Alone ...](https://love.allwomenstalk.com/ways-to-be-happy-being-alone/)
-- [7 Ways to Be Happy Being Alone ...](https://love.allwomenstalk.com/ways-to-be-happy-being-alone-2/)
-- [7 Alternatives to Bad Behavior when You're Depress...](https://lifestyle.allwomenstalk.com/alternatives-to-bad-behavior-when-youre-depressed/)
-- [7 Tips on How to Get over Test Anxiety ...](https://health.allwomenstalk.com/tips-on-how-to-get-over-test-anxiety/)
-- [7 Helpful Tips to Get You Meditating Regularly ...](https://health.allwomenstalk.com/helpful-tips-to-get-you-meditating-regularly/)
-- [7 Wonderful and Effective Tips on How to Overcome ...](https://inspiration.allwomenstalk.com/wonderful-and-effective-tips-on-how-to-overcome-negative-thoughts/)
-- [9 Ways to Beat the Winter Blues ...](https://lifestyle.allwomenstalk.com/ways-to-beat-the-winter-blues/)
-- [10 Ways to Fight Postpartum Depression ...](https://allwomenstalk.com/10-ways-to-fight-postpartum-depression/)
+- [9 Ways to Beat the Winter Blues](https://lifestyle.allwomenstalk.com/ways-to-beat-the-winter-blues/)
+- [10 Ways to Fight Postpartum Depression](https://allwomenstalk.com/10-ways-to-fight-postpartum-depression/)
 
 ## Site Information
 

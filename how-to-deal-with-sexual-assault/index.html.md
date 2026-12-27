@@ -1,12 +1,12 @@
 ---
-title: "How to Deal with Sexual Assault or Abuse ..."
-description: "Understand What It is; Get Medical Treatment; It’s Not Your Fault; Tell Someone; Report It"
+title: "How to Deal with Sexual Assault or Abuse"
+description: "Are you wondering how to deal with sexual assault ?"
 url: "https://health.allwomenstalk.com/how-to-deal-with-sexual-assault/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Deal with Sexual Assault or Abuse ...
+# How to Deal with Sexual Assault or Abuse
 
 Are you wondering **how to deal with sexual assault**? It is a terrifying fact to consider, but did you know that one in every three women will suffer rape in their lifetime? The statistics are even larger when it comes to other forms of sexual assault and abuse, with the majority of females being victimised to some degree before they turn eighteen years of age. We are all working toward a better world, a world in which these figures are drastically decreased, but right now, you need to arm yourself in all of the ways that you can do so. Here are some suggestions for **how to deal with sexual assault** or abuse, should you ever be unfortunate enough to have to go through it.
 
@@ -36,18 +36,18 @@ If you feel like you need help to cope with what happened to you, then don’t t
 
 ## Related Posts
 
-- [Respectful Ways to Get out of a Date Gracefully .....](https://love.allwomenstalk.com/ways-to-get-out-of-a-date-gracefully/)
-- [7 Best Ways to Gracefully Handle Your First Argume...](https://love.allwomenstalk.com/best-ways-to-gracefully-handle-your-first-argument/)
+- [8 Perfect Ways to Deal with Rejection](https://inspiration.allwomenstalk.com/ways-to-deal-with-rejection-2/)
+- [Exceptional Steps to Take to Earn Respect](https://inspiration.allwomenstalk.com/steps-to-earn-respect/)
 - [how to say no without hurting someone feelings](https://inspiration.allwomenstalk.com/ways-to-say-no-without-hurting-anyones-feelings/)
-- [8 Perfect Ways to Deal with Rejection ...](https://inspiration.allwomenstalk.com/ways-to-deal-with-rejection-2/)
+- [Respectful Ways to Get out of a Date Gracefully](https://love.allwomenstalk.com/ways-to-get-out-of-a-date-gracefully/)
+- [Top 5 🤚 Ways to Help Someone Who Has Suffered a Loss](https://lifestyle.allwomenstalk.com/ways-to-help-someone-who-has-suffered-a-loss/)
+- [How to Recognize the Negative People in Your Life](https://inspiration.allwomenstalk.com/how-to-recognize-the-negative-people-in-your-life/)
 - [girl being left out](https://inspiration.allwomenstalk.com/video-guide-on-how-to-respond-to-being-left-out/)
-- [how much is my friend worth](https://inspiration.allwomenstalk.com/inspiring-ways-to-be-a-friend-worth-having/)
-- [Top 5 🤚 Ways to Help Someone Who Has Suffered a L...](https://lifestyle.allwomenstalk.com/ways-to-help-someone-who-has-suffered-a-loss/)
-- [Exceptional Steps to Take to Earn Respect ...](https://inspiration.allwomenstalk.com/steps-to-earn-respect/)
-- [How to Recognize the Negative People in Your Life ...](https://inspiration.allwomenstalk.com/how-to-recognize-the-negative-people-in-your-life/)
 - [cartia mallan boyfriend](https://love.allwomenstalk.com/when-you-have-to-break-up-with-a-nice-person/)
-- [7 Ways to Deal with a Man-Snatcher ...](https://love.allwomenstalk.com/ways-to-deal-with-a-man-snatcher/)
-- [Tips on Preventing a Sexually Transmitted Disease ...](https://allwomenstalk.com/tips-on-preventing-a-sexually-transmitted-disease/)
+- [how much is my friend worth](https://inspiration.allwomenstalk.com/inspiring-ways-to-be-a-friend-worth-having/)
+- [7 Best Ways to Gracefully Handle Your First Argument](https://love.allwomenstalk.com/best-ways-to-gracefully-handle-your-first-argument/)
+- [7 Ways to Deal with a Man-Snatcher](https://love.allwomenstalk.com/ways-to-deal-with-a-man-snatcher/)
+- [Tips on Preventing a Sexually Transmitted Disease](https://allwomenstalk.com/tips-on-preventing-a-sexually-transmitted-disease/)
 
 ## Site Information
 

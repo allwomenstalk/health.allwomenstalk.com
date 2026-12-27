@@ -1,12 +1,12 @@
 ---
-title: "9 Simple Tips to Avoid Getting Sick ..."
-description: "Kiss; Sanitize; Drink in Moderation; No Sugar Added; Walk"
+title: "9 Simple Tips to Avoid Getting Sick"
+description: "If you’re like most of us, you’re probably looking for simple ways to avoid getting sick this winter."
 url: "https://health.allwomenstalk.com/simple-tips-to-avoid-getting-sick/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Simple Tips to Avoid Getting Sick ...
+# 9 Simple Tips to Avoid Getting Sick
 
 If you’re like most of us, you’re probably looking for simple ways to avoid getting sick this winter. Even if you’ve already had a cold or the flu, there are still many things you can do in order to stay healthy and avoid getting sick again! Check out some of these simple yet effective ways to avoid getting sick and save those sick days to play hooky with your friends!
 
@@ -50,18 +50,18 @@ There are many ways we can help ourselves stay healthy this season. Of course, t
 
 ## Related Posts
 
-- [7 Simple Ways to Detox Everyday ...](https://health.allwomenstalk.com/simple-ways-to-detox-everyday/)
-- [8 Natural Allergy Remedies That Really Work ...](https://health.allwomenstalk.com/natural-allergy-remedies-that-really-work/)
-- [7 Best Cold Remedies ...](https://health.allwomenstalk.com/best-cold-remedies/)
-- [7 Ways to Relieve Muscle Stiffness ...](https://weightloss.allwomenstalk.com/ways-to-relieve-muscle-stiffness/)
+- [8 Best Herbs to Grow for Homemade Remedies](https://gardening.allwomenstalk.com/best-herbs-to-grow-for-homemade-remedies/)
+- [8 Ways to Alkalize Your Body](https://health.allwomenstalk.com/ways-to-alkalize-your-body/)
+- [7 Ways to Relieve Muscle Stiffness](https://weightloss.allwomenstalk.com/ways-to-relieve-muscle-stiffness/)
+- [7 Simple Ways to Detox Everyday](https://health.allwomenstalk.com/simple-ways-to-detox-everyday/)
+- [10 Essential Oils to Stay Healthy](https://health.allwomenstalk.com/essential-oils-to-stay-healthy/)
+- [8 Natural Allergy Remedies That Really Work](https://health.allwomenstalk.com/natural-allergy-remedies-that-really-work/)
+- [7 Best Ways to Care for Your Breasts](https://health.allwomenstalk.com/best-ways-to-care-for-your-breasts/)
+- [7 Best Cold Remedies](https://health.allwomenstalk.com/best-cold-remedies/)
+- [8 Uses for Witch Hazel](https://health.allwomenstalk.com/uses-for-witch-hazel/)
 - [regenicare](https://diet.allwomenstalk.com/best-and-worst-ways-to-detox-your-body/)
-- [8 Best Herbs to Grow for Homemade Remedies ...](https://gardening.allwomenstalk.com/best-herbs-to-grow-for-homemade-remedies/)
-- [7 Best Ways to Care for Your Breasts ...](https://health.allwomenstalk.com/best-ways-to-care-for-your-breasts/)
-- [8 Ways to Alkalize Your Body ...](https://health.allwomenstalk.com/ways-to-alkalize-your-body/)
-- [8 Uses for Witch Hazel ...](https://health.allwomenstalk.com/uses-for-witch-hazel/)
-- [10 Essential Oils to Stay Healthy ...](https://health.allwomenstalk.com/essential-oils-to-stay-healthy/)
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
-- [8 Healthy and Medically Sound Ways to Avoid a Cold...](https://health.allwomenstalk.com/healthy-and-medically-sound-ways-to-avoid-a-cold/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
+- [8 Healthy and Medically Sound Ways to Avoid a Cold](https://health.allwomenstalk.com/healthy-and-medically-sound-ways-to-avoid-a-cold/)
 
 ## Site Information
 

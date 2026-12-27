@@ -1,12 +1,12 @@
 ---
-title: "7 Foods to Eat if You Have Irritable Bowel Syndrome ..."
-description: "Fennel Can Really Help; Bananas Are Mild and Nutritious; Chicken and Fish Are Good Protein Sources; Plain Baked Potatoes Are Perfect"
+title: "7 Foods to Eat if You Have Irritable Bowel Syndrome"
+description: "Irritable bowel syndrome, also called IBS, is a digestive condition that can cause pretty unpleasant symptoms, including pain, cramping, bloating, gas…"
 url: "https://health.allwomenstalk.com/foods-to-eat-if-you-have-irritable-bowel-syndrome/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Foods to Eat if You Have Irritable Bowel Syndrome ...
+# 7 Foods to Eat if You Have Irritable Bowel Syndrome
 
 Irritable bowel syndrome, also called IBS, is a digestive condition that can cause pretty unpleasant symptoms, including pain, cramping, bloating, gas, diarrhea and constipation. The illness is chronic and often involves making lifestyle and dietary changes that help keep the symptoms at bay. If you suffer from IBS, it’s a good idea to talk with your doctor about what foods you can and can’t eat. However, the foods on this list are generally safe for most people.
 
@@ -56,18 +56,18 @@ Do you have IBS? What foods are safe for you to eat?
 
 ## Related Posts
 
-- [10 Healthy Foods 🥑 You Can Regrow at Home ...](https://food.allwomenstalk.com/healthy-foods-you-can-regrow-at-home/)
-- [Homemade Juicing Recipes 🥕 to Make to Stay Health...](https://health.allwomenstalk.com/these-homemade-juice-recipes-will-keep-you-healthy/)
-- [Healthy Food Trends You Need in 2017 ...](https://food.allwomenstalk.com/follow-these-healthy-food-trends-in/)
-- [How to Tell if You've Chosen a Healthy Cereal ...](https://health.allwomenstalk.com/how-to-tell-if-youve-chosen-a-healthy-cereal/)
-- [10 Foods to Give You the Flat Belly You've Always ...](https://weightloss.allwomenstalk.com/these-foods-can-help-you-flatten-your-belly/)
-- [Never Let Your Baby Eat These 7 Foods ...](https://parenting.allwomenstalk.com/never-let-your-baby-eat-these-foods/)
-- [Awesome Reasons All Women Should Adopt Meatless Mo...](https://diet.allwomenstalk.com/why-every-woman-should-adopt-meatless-monday/)
-- [Healthy Foods to Eat when Stressed Instead of Junk...](https://food.allwomenstalk.com/foods-to-eat-when-youre-stressed-instead-of-a-sugary-snack/)
-- [Spices for Your Food That Are Delicious and Benefi...](https://diet.allwomenstalk.com/stay-healthy-by-using-these-spices-on-your-food/)
-- [The Best Fruits and Veggies 🥒 for Your Body ...](https://diet.allwomenstalk.com/these-fruits-and-veggies-are-the-best-for-your-body/)
-- [7 Remedies for an Aching Stomach ...](https://health.allwomenstalk.com/7-remedies-for-an-aching-stomach/)
-- [7 Foods You Should Eat Every Day ...](https://allwomenstalk.com/7-foods-you-should-eat-every-day/)
+- [Healthy Food Trends You Need in 2017](https://food.allwomenstalk.com/follow-these-healthy-food-trends-in/)
+- [Homemade Juicing Recipes 🥕 to Make to Stay Healthy 🤒](https://health.allwomenstalk.com/these-homemade-juice-recipes-will-keep-you-healthy/)
+- [10 Healthy Foods 🥑 You Can Regrow at Home](https://food.allwomenstalk.com/healthy-foods-you-can-regrow-at-home/)
+- [Never Let Your Baby Eat These 7 Foods](https://parenting.allwomenstalk.com/never-let-your-baby-eat-these-foods/)
+- [Spices for Your Food That Are Delicious and Benefit Your Health 🤒](https://diet.allwomenstalk.com/stay-healthy-by-using-these-spices-on-your-food/)
+- [10 Foods to Give You the Flat Belly You've Always Dreamed of Having](https://weightloss.allwomenstalk.com/these-foods-can-help-you-flatten-your-belly/)
+- [The Best Fruits and Veggies 🥒 for Your Body](https://diet.allwomenstalk.com/these-fruits-and-veggies-are-the-best-for-your-body/)
+- [How to Tell if You've Chosen a Healthy Cereal](https://health.allwomenstalk.com/how-to-tell-if-youve-chosen-a-healthy-cereal/)
+- [Healthy Foods to Eat when Stressed Instead of Junk Food](https://food.allwomenstalk.com/foods-to-eat-when-youre-stressed-instead-of-a-sugary-snack/)
+- [Awesome Reasons All Women Should Adopt Meatless Mondays 🥗](https://diet.allwomenstalk.com/why-every-woman-should-adopt-meatless-monday/)
+- [7 Remedies for an Aching Stomach](https://health.allwomenstalk.com/7-remedies-for-an-aching-stomach/)
+- [7 Foods You Should Eat Every Day](https://allwomenstalk.com/7-foods-you-should-eat-every-day/)
 
 ## Site Information
 

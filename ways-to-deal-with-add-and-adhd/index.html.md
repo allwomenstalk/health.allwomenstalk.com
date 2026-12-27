@@ -1,12 +1,12 @@
 ---
-title: "Helpful Ways to Deal with ADD and ADHD ..."
-description: "Get a Diagnosis; Educate Yourself; Find What Works; Medications?; Therapy?"
+title: "Helpful Ways to Deal with ADD and ADHD"
+description: "Do you need some ways to deal with ADD and ADHD ? Have problems focusing?"
 url: "https://health.allwomenstalk.com/ways-to-deal-with-add-and-adhd/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-04-15"
 ---
 
-# Helpful Ways to Deal with ADD and ADHD ...
+# Helpful Ways to Deal with ADD and ADHD
 
 Do you need some **ways to deal with ADD and ADHD**? Have problems focusing? Do you float from task to task with out finishing one? Here are few tips to help anyone that has any concentration and focusing issues, though if you want a diagnosis, it's important to talk to your doctor. He can also help you learn more about these **ways to deal with ADD and ADHD**.
 
@@ -44,18 +44,18 @@ Don’t give up! It can get highly frustrating and sometimes you'll feel like yo
 
 ## Related Posts
 
-- [5 Ways to Deal with a Tantrum without Losing Your ...](https://parenting.allwomenstalk.com/ways-to-deal-with-a-tantrum/)
-- [10 Lifesaving Tips for Managing Depression ...](https://mindfulness.allwomenstalk.com/lifesaving-tips-for-managing-depression/)
-- [5 Awesome Ways to Deal with Stressful Issues ...](https://health.allwomenstalk.com/awesome-ways-to-deal-with-stressful-issues/)
-- [Awesome Ways to Deal with Graduation Anxiety ...](https://health.allwomenstalk.com/ways-to-deal-with-graduation-anxiety/)
-- [Inspirational Ways on How to Cope with Anger over ...](https://lifestyle.allwomenstalk.com/how-to-cope-with-anger/)
-- [How to Cope when You Just Feel like Giving up ...](https://inspiration.allwomenstalk.com/hope-to-cope-when-you-just-feel-like-giving-up/)
+- [5 Ways to Deal with a Tantrum without Losing Your Mind 🤯](https://parenting.allwomenstalk.com/ways-to-deal-with-a-tantrum/)
+- [10 Lifesaving Tips for Managing Depression](https://mindfulness.allwomenstalk.com/lifesaving-tips-for-managing-depression/)
+- [Awesome Ways to Deal with Graduation Anxiety](https://health.allwomenstalk.com/ways-to-deal-with-graduation-anxiety/)
+- [How to Cope when You Just Feel like Giving up](https://inspiration.allwomenstalk.com/hope-to-cope-when-you-just-feel-like-giving-up/)
 - [emitaz age](https://health.allwomenstalk.com/ways-to-keep-your-mental-health-in-check/)
-- [10 Stellar Ways to Relieve Stress ...](https://fitene.com/ways-to-relieve-stress-2/)
-- [Video Inspo ⭐️ on How to Immediately ⏱ Stop Stress...](https://health.allwomenstalk.com/video-inspo-on-how-to-immediately-stop-stressing-out/)
-- [Easy Ways to Bring Positive Energy to Your Home to...](https://diy.allwomenstalk.com/ways-to-bring-positive-energy-to-your-home/)
-- [How to Reduce Stress ...](https://allwomenstalk.com/how-to-reduce-stress/)
-- [ADHD and Sleep ...](https://allwomenstalk.com/3-14/)
+- [10 Stellar Ways to Relieve Stress](https://fitene.com/ways-to-relieve-stress-2/)
+- [Easy Ways to Bring Positive Energy to Your Home to Make It More Relaxing](https://diy.allwomenstalk.com/ways-to-bring-positive-energy-to-your-home/)
+- [Video Inspo ⭐️ on How to Immediately ⏱ Stop Stressing out](https://health.allwomenstalk.com/video-inspo-on-how-to-immediately-stop-stressing-out/)
+- [Inspirational Ways on How to Cope with Anger over Political Issues](https://lifestyle.allwomenstalk.com/how-to-cope-with-anger/)
+- [5 Awesome Ways to Deal with Stressful Issues](https://health.allwomenstalk.com/awesome-ways-to-deal-with-stressful-issues/)
+- [How to Reduce Stress](https://allwomenstalk.com/how-to-reduce-stress/)
+- [ADHD and Sleep](https://allwomenstalk.com/3-14/)
 
 ## Site Information
 

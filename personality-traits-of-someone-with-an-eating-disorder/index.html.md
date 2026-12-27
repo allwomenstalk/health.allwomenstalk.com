@@ -1,12 +1,12 @@
 ---
-title: "7 Personality Traits of Someone with an Eating Disorder ..."
-description: "Perfectionism; OCD; All or Nothing; The Constant Need for More; Low Self Esteem"
+title: "7 Personality Traits of Someone with an Eating Disorder"
+description: "Having an eating disorder for a large portion of my life, I have become aware that certain personality traits of someone with an eating disorder are easy…"
 url: "https://health.allwomenstalk.com/personality-traits-of-someone-with-an-eating-disorder/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 7 Personality Traits of Someone with an Eating Disorder ...
+# 7 Personality Traits of Someone with an Eating Disorder
 
 Having an eating disorder for a large portion of my life, I have become aware that certain personality traits of someone with an eating disorder are easy to spot. Believe it or not, these very traits are what can even cause eating disorders to develop more easily in some women or men than others. It’s no surprise really. Our brains are wired to function certain ways, and from the time we are born, we display unique things about our personality that influence what we enjoy doing, how we socialize, how we feel about social conflict, how easily we get upset, how creative we are, and even how we feel about intimacy. Many, many things affect our personality, and even genetics have a large part to do with this. One reason that the personality traits of someone with an eating disorder are hard to spot, is that these traits exist naturally in so many people. Yet, for someone with an eating disorder, these traits become more evident because they usually exist together and more pronounced in disordered eaters. These traits don’t make disordered eaters weird, nor make everyone that has these traits likely to get an eating disorder automatically. They’re simply signs that seem to reappear in most every person that has an eating disorder.
 
@@ -44,18 +44,18 @@ Remember, no matter how much eating disorders don’t make sense, they’re alwa
 
 ## Related Posts
 
-- [bingeing on](https://health.allwomenstalk.com/symptoms-of-binging-that-often-go-overlooked/)
-- [i keep binging at night](https://diet.allwomenstalk.com/reasons-you-cant-stop-binging-at-night/)
-- [french women don't get fat](https://weightloss.allwomenstalk.com/reasons-french-women-dont-get-fat/)
-- [why dieting doesn't work](https://diet.allwomenstalk.com/reasons-dieting-doesnt-work-for-most-people/)
 - [what is a keto diey](https://diet.allwomenstalk.com/unrealistic-diet-claims-out-there-you-need-to-ignore/)
+- [i keep binging at night](https://diet.allwomenstalk.com/reasons-you-cant-stop-binging-at-night/)
 - [is shawarma good for protein](https://food.allwomenstalk.com/foods-to-never-eat-after-your-workout/)
-- [smoothies bad for weight loss](https://food.allwomenstalk.com/things-to-never-put-in-your-green-smoothie-for-weight-loss/)
-- [calories in 1 tsp sugar](https://food.allwomenstalk.com/natural-sweeteners-that-make-you-gain-weight/)
+- [french women don't get fat](https://weightloss.allwomenstalk.com/reasons-french-women-dont-get-fat/)
 - [preparing food in advance](https://weightloss.allwomenstalk.com/reasons-why-preparing-meals-in-advance-is-effective-for-weight-loss/)
+- [bingeing on](https://health.allwomenstalk.com/symptoms-of-binging-that-often-go-overlooked/)
+- [calories in 1 tsp sugar](https://food.allwomenstalk.com/natural-sweeteners-that-make-you-gain-weight/)
+- [smoothies bad for weight loss](https://food.allwomenstalk.com/things-to-never-put-in-your-green-smoothie-for-weight-loss/)
+- [why dieting doesn't work](https://diet.allwomenstalk.com/reasons-dieting-doesnt-work-for-most-people/)
 - [worst coffee](https://diet.allwomenstalk.com/worst-things-to-order-at-coffee-shops-for-your-weight/)
-- [7 Signs That Your Child is Developing an Eating Di...](https://allwomenstalk.com/7-signs-that-your-child-is-developing-an-eating-disorder/)
-- [7 Signs You're a Compulsive Eater ...](https://allwomenstalk.com/7-signs-youre-a-compulsive-eater/)
+- [7 Signs That Your Child is Developing an Eating Disorder](https://allwomenstalk.com/7-signs-that-your-child-is-developing-an-eating-disorder/)
+- [7 Signs You're a Compulsive Eater](https://allwomenstalk.com/7-signs-youre-a-compulsive-eater/)
 
 ## Site Information
 

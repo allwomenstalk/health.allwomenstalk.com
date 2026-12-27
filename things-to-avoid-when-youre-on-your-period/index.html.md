@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Avoid when You're on Your Period ..."
-description: "Exercise Unfit for the Occasion; Saturated Fats; Being a Martyr to Chocolate Cravings; Getting Dehydrated; Overlooking the Importance of Fiber in Your Diet"
+title: "7 Things to Avoid when You're on Your Period"
+description: "There are obviously going to always be - let’s call them restrictions - on what you can do when you’re on your period."
 url: "https://health.allwomenstalk.com/things-to-avoid-when-youre-on-your-period/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2015-09-07"
 ---
 
-# 7 Things to Avoid when You're on Your Period ...
+# 7 Things to Avoid when You're on Your Period
 
 There are obviously going to always be - let’s call them restrictions - on what you can do when you’re on your period. There are also our own personal inhibitions of not doing what just doesn’t feel right. But as well as restrictions and inhibitions, there are also things to avoid, simply to help you have a happier, healthier and even a less painful period.
 
@@ -42,18 +42,18 @@ All of these are based on good health principles that you can adopt as a lifesty
 
 ## Related Posts
 
-- [Never Write These Things in a Professional Email ....](https://lifestyle.allwomenstalk.com/never-write-these-things-in-a-professional-email/)
-- [These 7 Things Will Make Your PMS Even Worse ...](https://health.allwomenstalk.com/these-things-will-make-your-pms-even-worse/)
-- [7 Hurtful Things That Can Lead to Cheating ...](https://love.allwomenstalk.com/hurtful-things-that-can-lead-to-cheating/)
-- [7 Expectations You Shouldn't Set for Your BF ...](https://love.allwomenstalk.com/expectations-you-shouldnt-set-for-your-bf/)
+- [Stop Doing These Things That Make You Look Less Classy](https://fashion.allwomenstalk.com/stop-doing-these-things-that-make-you-look-less-classy/)
+- [7 Expectations You Shouldn't Set for Your BF](https://love.allwomenstalk.com/expectations-you-shouldnt-set-for-your-bf/)
+- [These 7 Things Will Make Your PMS Even Worse](https://health.allwomenstalk.com/these-things-will-make-your-pms-even-worse/)
 - [should love be earned](https://love.allwomenstalk.com/things-you-shouldnt-have-to-do-to-earn-his-love/)
-- [17 Unhealthy Things That Won't Help Raise Your Sel...](https://beauty.allwomenstalk.com/unhealthy-things-that-wont-help-raise-your-self-esteem/)
-- [Stop Doing These Things That Make You Look Less Cl...](https://fashion.allwomenstalk.com/stop-doing-these-things-that-make-you-look-less-classy/)
-- [17 Secrets You Should Never Keep from Your Boyfrie...](https://love.allwomenstalk.com/secrets-you-should-never-keep-from-your-boyfriend/)
-- [7 Things Single Ladies Hate Hearing ...](https://love.allwomenstalk.com/things-single-ladies-hate-hearing/)
+- [Never Write These Things in a Professional Email](https://lifestyle.allwomenstalk.com/never-write-these-things-in-a-professional-email/)
+- [7 Hurtful Things That Can Lead to Cheating](https://love.allwomenstalk.com/hurtful-things-that-can-lead-to-cheating/)
+- [7 Things Single Ladies Hate Hearing](https://love.allwomenstalk.com/things-single-ladies-hate-hearing/)
 - [how to break up with hairdresser who is a friend](https://hair.allwomenstalk.com/never-do-these-things-at-a-hair-salon/)
-- [10 Pros and Cons of Using Pads for Your Period ...](https://allwomenstalk.com/10-pros-and-cons-of-using-pads-for-your-period/)
-- [10 Things about Your Period You Should Know ...](https://allwomenstalk.com/10-things-about-your-period-you-should-know/)
+- [17 Secrets You Should Never Keep from Your Boyfriend](https://love.allwomenstalk.com/secrets-you-should-never-keep-from-your-boyfriend/)
+- [17 Unhealthy Things That Won't Help Raise Your Self Esteem](https://beauty.allwomenstalk.com/unhealthy-things-that-wont-help-raise-your-self-esteem/)
+- [10 Pros and Cons of Using Pads for Your Period](https://allwomenstalk.com/10-pros-and-cons-of-using-pads-for-your-period/)
+- [10 Things about Your Period You Should Know](https://allwomenstalk.com/10-things-about-your-period-you-should-know/)
 
 ## Site Information
 

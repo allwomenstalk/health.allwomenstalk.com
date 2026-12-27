@@ -1,12 +1,12 @@
 ---
-title: "7 Fruits and Vegetables That Will Worsen IBS and What You Can Eat Instead ..."
-description: "Apples; Pears; Onions; Corn; Peaches"
+title: "7 Fruits and Vegetables That Will Worsen IBS and What You Can Eat Instead"
+description: "Having IBS, or Irritable Bowel Syndrome, and being a veggie lover is really tough with all the fruits and vegetables that will worsen IBS symptoms out…"
 url: "https://health.allwomenstalk.com/fruits-and-vegetables-that-will-worsen-ibs-and-what-you-can-eat-instead/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Fruits and Vegetables That Will Worsen IBS and What You Can Eat Instead ...
+# 7 Fruits and Vegetables That Will Worsen IBS and What You Can Eat Instead
 
 Having IBS, or Irritable Bowel Syndrome, and being a veggie lover is really tough with all the [fruits and vegetables](https://food.allwomenstalk.com/orange-fruits-and-vegetables-you-should-eat-everyday/) that will worsen IBS symptoms out there. I adore fresh produce, and if it was up to me, my fridge would be filled with all of it! I sometimes wish my stomach was separate from my cravings, because there are many perfectly healthy foods out there that just do not work well for people with IBS, like myself. Just because a food is healthy does not mean it will digest well. I used to make the mistake of thinking my body would adjust to it, like we hear our bodies will with beans. Well, I’m here to tell you, the pain in the meantime isn’t worth it, not to mention the embarrassing social situations. Why would you force yourself to eat foods that hurt your stomach when there are plenty of other healthy fruits and vegetables to enjoy? Check out these top sources of fruits and vegetables that will worsen IBS and then try to eat substitutions listed below instead. I promise this will make a huge difference to your IBS, and you’ll still be eating healthily!
 
@@ -56,18 +56,18 @@ Do you suffer from IBS? Which fruits and vegetables do you have to avoid and whi
 
 ## Related Posts
 
-- [ac6 salad](https://food.allwomenstalk.com/healthy-salad-recipes-that-act-as-full-meals/)
-- [maca post workout](https://food.allwomenstalk.com/great-post-workout-foods-that-are-also-pretty-delicious-too/)
-- [do oranges help with anxiety](https://food.allwomenstalk.com/foods-that-will-boost-your-mood-and-help-with-anxiety/)
-- [are artichokes fermented](https://food.allwomenstalk.com/foods-that-increase-your-good-gut-bacteria-to-help-you-feel-better-fast/)
-- [dried fig recipes healthy](https://food.allwomenstalk.com/delicious-fig-recipes-that-will-keep-you-happy-and-healthy/)
-- [healthy alternative to m&m's](https://food.allwomenstalk.com/healthy-vegan-candy-alternatives-that-wont-break-your-diet/)
-- [orange and calcium](https://food.allwomenstalk.com/ways-for-vegans-to-up-their-calcium-intake/)
-- [kashi bars nutrition](https://food.allwomenstalk.com/yummy-nutritional-bars-to-keep-you-satisfied-on-the-go/)
-- [dark chocolate acid reflux](https://health.allwomenstalk.com/foods-to-avoid-if-you-have-acid-reflux/)
 - [types of msg](https://food.allwomenstalk.com/super-sneaky-sources-of-msg-in-foods-that-you-should-avoid/)
-- [7 Most Unhealthy Foods to Avoid ...](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
-- [7 Common Foods That Cause Bloating ...](https://diet.allwomenstalk.com/common-foods-that-cause-bloating/)
+- [dark chocolate acid reflux](https://health.allwomenstalk.com/foods-to-avoid-if-you-have-acid-reflux/)
+- [maca post workout](https://food.allwomenstalk.com/great-post-workout-foods-that-are-also-pretty-delicious-too/)
+- [ac6 salad](https://food.allwomenstalk.com/healthy-salad-recipes-that-act-as-full-meals/)
+- [orange and calcium](https://food.allwomenstalk.com/ways-for-vegans-to-up-their-calcium-intake/)
+- [healthy alternative to m&m's](https://food.allwomenstalk.com/healthy-vegan-candy-alternatives-that-wont-break-your-diet/)
+- [kashi bars nutrition](https://food.allwomenstalk.com/yummy-nutritional-bars-to-keep-you-satisfied-on-the-go/)
+- [are artichokes fermented](https://food.allwomenstalk.com/foods-that-increase-your-good-gut-bacteria-to-help-you-feel-better-fast/)
+- [do oranges help with anxiety](https://food.allwomenstalk.com/foods-that-will-boost-your-mood-and-help-with-anxiety/)
+- [dried fig recipes healthy](https://food.allwomenstalk.com/delicious-fig-recipes-that-will-keep-you-happy-and-healthy/)
+- [7 Most Unhealthy Foods to Avoid](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
+- [7 Common Foods That Cause Bloating](https://diet.allwomenstalk.com/common-foods-that-cause-bloating/)
 
 ## Site Information
 

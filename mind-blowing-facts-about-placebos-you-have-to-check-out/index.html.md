@@ -1,12 +1,12 @@
 ---
-title: "9 Mind-Blowing Facts about Placebos You Have to Check out ..."
-description: "Much Older than You Might Expect; Fighting Depression; Placebo Effectiveness; You Can Get “Placebo Drunk”; Placebo as an Asthma Treatment"
+title: "9 Mind-Blowing Facts about Placebos You Have to Check out"
+description: "With a long history in medicine, there are quite a few interesting facts about placebos that many people don’t know about."
 url: "https://health.allwomenstalk.com/mind-blowing-facts-about-placebos-you-have-to-check-out/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 9 Mind\-Blowing Facts about Placebos You Have to Check out ...
+# 9 Mind\-Blowing Facts about Placebos You Have to Check out
 
 With a long history in medicine, there are quite a few interesting facts about placebos that many people don’t know about. The placebo effect of various devices and pills has been thoroughly used throughout the past decades in experiments and as treatments. And the fact that a "sham" drug can treat a real disease is absolutely amazing in itself, but there are many other surprising facts about placebos that you might want to check out.
 
@@ -59,18 +59,18 @@ Thinking about these awesome facts about placebos can reveal quite a lot about t
 
 ## Related Posts
 
-- [7 Amazing Facts about Human DNA ...](https://health.allwomenstalk.com/amazing-facts-about-human-dna/)
-- [9 Facts about Teeth That Might Surprise You ...](https://health.allwomenstalk.com/facts-about-teeth-that-might-surprise-you/)
-- [7 Free Trivia Games That'll Expand Your Knowledge ...](https://apps.allwomenstalk.com/free-trivia-games-thatll-expand-your-knowledge-of-the-world/)
 - [10 important facts about the menstrual cycle](https://health.allwomenstalk.com/interesting-facts-about-menstruation-you-probably-didnt-know/)
-- [7 Bizarre Things That People Have Craved That You ...](https://mindfulness.allwomenstalk.com/bizarre-things-that-people-have-craved-that-you-wont-believe/)
-- [9 Crazy Things Found in Human Stomachs ...](https://funny.allwomenstalk.com/crazy-things-found-in-human-stomachs/)
+- [7 Discoveries That Have Changed the Way We Look at Sea Mammals](https://lifestyle.allwomenstalk.com/discoveries-that-have-changed-the-way-we-look-at-sea-mammals/)
+- [9 Facts about Teeth That Might Surprise You](https://health.allwomenstalk.com/facts-about-teeth-that-might-surprise-you/)
+- [7 Amazing Facts about Human DNA](https://health.allwomenstalk.com/amazing-facts-about-human-dna/)
 - [fun facts about snow](https://travel.allwomenstalk.com/facts-about-snow-you-might-not-know/)
-- [Did These Historical Events Actually Happen? the A...](https://lifestyle.allwomenstalk.com/did-these-historical-events-actually-happen-the-answer-will-shock-you/)
-- [7 Discoveries That Have Changed the Way We Look at...](https://lifestyle.allwomenstalk.com/discoveries-that-have-changed-the-way-we-look-at-sea-mammals/)
-- [7 Fascinating Facts about Iceland ...](https://travel.allwomenstalk.com/fascinating-facts-about-iceland/)
-- [7 Pregnancy Facts You Should Know ...](https://parenting.allwomenstalk.com/pregnancy-facts-you-should-know/)
-- [5 Facts on Salvia You Did Not Know ...](https://gardening.allwomenstalk.com/5-facts-on-salvia/)
+- [7 Fascinating Facts about Iceland](https://travel.allwomenstalk.com/fascinating-facts-about-iceland/)
+- [9 Crazy Things Found in Human Stomachs](https://funny.allwomenstalk.com/crazy-things-found-in-human-stomachs/)
+- [7 Free Trivia Games That'll Expand Your Knowledge of the World](https://apps.allwomenstalk.com/free-trivia-games-thatll-expand-your-knowledge-of-the-world/)
+- [Did These Historical Events Actually Happen? the Answer Will Shock You](https://lifestyle.allwomenstalk.com/did-these-historical-events-actually-happen-the-answer-will-shock-you/)
+- [7 Bizarre Things That People Have Craved That You Won't Believe](https://mindfulness.allwomenstalk.com/bizarre-things-that-people-have-craved-that-you-wont-believe/)
+- [7 Pregnancy Facts You Should Know](https://parenting.allwomenstalk.com/pregnancy-facts-you-should-know/)
+- [5 Facts on Salvia You Did Not Know](https://gardening.allwomenstalk.com/5-facts-on-salvia/)
 
 ## Site Information
 

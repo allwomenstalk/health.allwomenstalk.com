@@ -1,12 +1,12 @@
 ---
-title: "7 Scary Signs of Postpartum Depression ..."
-description: "Appetite Changes; Lack of Joy; Anxiety; Trouble Sleeping; Guilt"
+title: "7 Scary Signs of Postpartum Depression"
+description: "The signs of postpartum depression are important to understand when you’re preparing to have a baby."
 url: "https://health.allwomenstalk.com/scary-signs-of-postpartum-depression/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Scary Signs of Postpartum Depression ...
+# 7 Scary Signs of Postpartum Depression
 
 The signs of postpartum depression are important to understand when you’re preparing to have a baby. I was knocked off my feet by the condition when I had my first son. I expected to be deliriously happy when we brought him home. After all, my husband and I had planned for him and couldn’t wait for him to be born. The reality is that giving birth and being entirely responsible for a tiny human being can be overwhelming. Toss in the fluctuating hormones and the complete upheaval of your routine and you’re in for some life changes that can really affect you. Most women suffer the baby blues to some degree, but the signs of postpartum depression point to something more serious and something that should never be ignored. If you experience any of the following symptoms, talk to your doctor right away.
 
@@ -44,18 +44,18 @@ Even with all my years in college and grad school studying psychology, I wasn’
 
 ## Related Posts
 
-- [advice for moms going back to work](https://parenting.allwomenstalk.com/tips-for-when-you-miss-your-baby-after-returning-to-work/)
-- [baby apps for new parents](https://apps.allwomenstalk.com/educational-apps-for-new-parents/)
-- [how to complain to mom about company](https://parenting.allwomenstalk.com/hilariously-silly-things-all-mothers-complain-about/)
-- [babymoon quotes](https://travel.allwomenstalk.com/tips-to-enjoy-your-babymoon/)
-- [sneaky mom](https://parenting.allwomenstalk.com/ways-to-sneak-in-exercise-with-a-newborn/)
-- [dealing with pregnancy alone](https://parenting.allwomenstalk.com/ways-to-find-support-when-going-through-pregnancy-alone/)
-- [mom with a blog](https://parenting.allwomenstalk.com/great-mommy-blogs-to-help-you-with-your-journey-as-a-mom/)
-- [stressful situations at work are exhausting or exh...](https://parenting.allwomenstalk.com/stressful-situations-when-you-have-twins/)
+- [stressful situations at work are exhausting or exhilarating](https://parenting.allwomenstalk.com/stressful-situations-when-you-have-twins/)
 - [what are 20 babies born at once called](https://parenting.allwomenstalk.com/advantages-to-having-babies-in-your-20s/)
+- [dealing with pregnancy alone](https://parenting.allwomenstalk.com/ways-to-find-support-when-going-through-pregnancy-alone/)
+- [advice for moms going back to work](https://parenting.allwomenstalk.com/tips-for-when-you-miss-your-baby-after-returning-to-work/)
 - [baby crib safety](https://parenting.allwomenstalk.com/rules-of-crib-safety-you-should-follow-with-your-baby/)
-- [7 Things about Postpartum Depression You Must Know...](https://allwomenstalk.com/7-things-about-postpartum-depression-you-must-know/)
-- [7 Warning Signs of Stress You Should Be Aware of ....](https://allwomenstalk.com/7-warning-signs-of-stress-you-should-be-aware-of/)
+- [mom with a blog](https://parenting.allwomenstalk.com/great-mommy-blogs-to-help-you-with-your-journey-as-a-mom/)
+- [babymoon quotes](https://travel.allwomenstalk.com/tips-to-enjoy-your-babymoon/)
+- [how to complain to mom about company](https://parenting.allwomenstalk.com/hilariously-silly-things-all-mothers-complain-about/)
+- [baby apps for new parents](https://apps.allwomenstalk.com/educational-apps-for-new-parents/)
+- [sneaky mom](https://parenting.allwomenstalk.com/ways-to-sneak-in-exercise-with-a-newborn/)
+- [7 Things about Postpartum Depression You Must Know](https://allwomenstalk.com/7-things-about-postpartum-depression-you-must-know/)
+- [7 Warning Signs of Stress You Should Be Aware of](https://allwomenstalk.com/7-warning-signs-of-stress-you-should-be-aware-of/)
 
 ## Site Information
 

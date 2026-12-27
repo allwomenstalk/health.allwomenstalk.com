@@ -1,12 +1,12 @@
 ---
-title: "7 Cough and Cold Remedies for Quick Relief ..."
-description: "Ginger Tea; Lemon and Other Citrus Fruits; Vapor Rub; Eucalyptus Oil; Hot Showers"
+title: "7 Cough and Cold Remedies for Quick Relief"
+description: "I make sure to have simple, easy-to-reach cough and cold remedies at home, especially in winter when just about everyone you know is sick with a cold or…"
 url: "https://health.allwomenstalk.com/cough-and-cold-remedies-for-quick-relief/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2015-01-21"
 ---
 
-# 7 Cough and Cold Remedies for Quick Relief ...
+# 7 Cough and Cold Remedies for Quick Relief
 
 I make sure to have simple, easy-to-reach cough and cold remedies at home, especially in winter when just about everyone you know is sick with a cold or flu. I am not a big fan of immediately turning to cough medicines and tablets for colds. The terrible duo have been rampaging through our house and I was ready to confront them with these quick and nearly free ideas to conquer coughs and colds:
 
@@ -42,18 +42,18 @@ What’s your tried and tested way in fighting off the common cold?
 
 ## Related Posts
 
-- [7 Ways to Keep Your Eyes Healthy ...](https://health.allwomenstalk.com/ways-to-keep-your-eyes-healthy/)
-- [9 Ways to Ease Constipation and Feel Yourself Agai...](https://health.allwomenstalk.com/ways-to-ease-constipation-and-feel-yourself-again/)
-- [coping with pain of endometriosis](https://health.allwomenstalk.com/tips-for-coping-with-endometriosis/)
-- [Avoid Allergies with These Tips for Keeping Your H...](https://health.allwomenstalk.com/avoid-allergies-with-these-tips-for-keeping-your-home-pollen-free/)
-- [The Girls' Foolproof Guide on How to Cure Hangover...](https://health.allwomenstalk.com/heres-a-foolproof-guide-on-how-to-cure-hangovers/)
-- [Swollen Feet? You Need to Try These Home Remedies ...](https://health.allwomenstalk.com/swollen-feet-you-need-to-try-these-home-remedies/)
+- [7 Easy Ways to Fight Puffy Eyes](https://beauty.allwomenstalk.com/easy-ways-to-fight-puffy-eyes/)
+- [9 Ways to Ease Constipation and Feel Yourself Again](https://health.allwomenstalk.com/ways-to-ease-constipation-and-feel-yourself-again/)
+- [7 Ways to Keep Your Eyes Healthy](https://health.allwomenstalk.com/ways-to-keep-your-eyes-healthy/)
+- [10 Ways to Avoid Chapped Lips](https://beauty.allwomenstalk.com/ways-to-avoid-chapped-lips/)
 - [living with interstitial cystitis](https://health.allwomenstalk.com/tips-to-living-with-interstitial-cystitis/)
-- [10 Ways to Avoid Chapped Lips ...](https://beauty.allwomenstalk.com/ways-to-avoid-chapped-lips/)
-- [7 Easy Ways to Fight Puffy Eyes ...](https://beauty.allwomenstalk.com/easy-ways-to-fight-puffy-eyes/)
-- [7 Homemade Remedies for Cracked Heels You Need to ...](https://skincare.allwomenstalk.com/homemade-remedies-for-cracked-heels-you-need-to-know/)
-- [7 Tips for Kicking Fall Colds ...](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
-- [7 Unbelievably Simple but Highly Effective Ways to...](https://health.allwomenstalk.com/unbelievably-simple-but-highly-effective-ways-to-treat-a-cold/)
+- [7 Homemade Remedies for Cracked Heels You Need to Know](https://skincare.allwomenstalk.com/homemade-remedies-for-cracked-heels-you-need-to-know/)
+- [Swollen Feet? You Need to Try These Home Remedies](https://health.allwomenstalk.com/swollen-feet-you-need-to-try-these-home-remedies/)
+- [Avoid Allergies with These Tips for Keeping Your Home Pollen Free](https://health.allwomenstalk.com/avoid-allergies-with-these-tips-for-keeping-your-home-pollen-free/)
+- [coping with pain of endometriosis](https://health.allwomenstalk.com/tips-for-coping-with-endometriosis/)
+- [The Girls' Foolproof Guide on How to Cure Hangovers](https://health.allwomenstalk.com/heres-a-foolproof-guide-on-how-to-cure-hangovers/)
+- [7 Tips for Kicking Fall Colds](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
+- [7 Unbelievably Simple but Highly Effective Ways to Treat a Cold](https://health.allwomenstalk.com/unbelievably-simple-but-highly-effective-ways-to-treat-a-cold/)
 
 ## Site Information
 

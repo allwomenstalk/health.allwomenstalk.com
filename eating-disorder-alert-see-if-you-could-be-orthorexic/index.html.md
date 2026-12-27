@@ -1,12 +1,12 @@
 ---
-title: "Eating Disorder Alert: See if You Could Be Orthorexic ..."
-description: "What is Orthorexia Nervosa?; Eating Clean; Symptoms; Is It a True Eating Disorder?; Who is Affected?"
+title: "Eating Disorder Alert: See if You Could Be Orthorexic"
+description: "If you don’t avoid eating, you don’t purge and you don’t binge, you probably assume you don’t have an eating disorder, right?"
 url: "https://health.allwomenstalk.com/eating-disorder-alert-see-if-you-could-be-orthorexic/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Eating Disorder Alert: See if You Could Be Orthorexic ...
+# Eating Disorder Alert: See if You Could Be Orthorexic
 
 If you don’t avoid eating, you don’t purge and you don’t binge, you probably assume you don’t have an eating disorder, right? The world of eating disorders is always changing. I know this because I studied them in grad school and in the 10 years since, loads of things have changed. I try to keep up with the latest, which is how I stumbled across a brand new eating disorder that experts are increasingly being on the lookout for. It’s called orthorexia nervosa and is a sneaky disorder that you might not even know you have. Here’s everything you need to know.
 
@@ -42,18 +42,18 @@ Do you have orthorexia? Never, ever stop eating healthy for fear that you’ll d
 
 ## Related Posts
 
-- [you cant outrun a bad diet](https://weightloss.allwomenstalk.com/the-real-reasons-why-you-cant-outrun-a-bad-diet/)
-- [eat too much fast food](https://diet.allwomenstalk.com/things-that-will-happen-if-you-eat-too-much-fast-food/)
-- [low calorie salad toppers](https://food.allwomenstalk.com/salad-toppings-to-stay-away-from-if-trying-to-lose-weight/)
 - [paula deen spanish rice](https://food.allwomenstalk.com/heres-why-you-should-never-run-out-of-rice/)
-- [what fruits to avoid to lose weight](https://food.allwomenstalk.com/avoid-these-high-calorie-fruits-to-lose-weight/)
-- [taking the stairs instead of the elevator](https://health.allwomenstalk.com/why-you-should-ignore-the-lift-and-take-the-stairs/)
-- [weight loss tips for college students](https://weightloss.allwomenstalk.com/why-losing-weight-is-such-a-struggle-for-college-students/)
-- [gear hormones gain mode](https://weightloss.allwomenstalk.com/causes-of-weight-gain-that-will-shock-you/)
-- [quotes for healthy diet](https://diet.allwomenstalk.com/celebrity-quotes-on-dieting/)
 - [does the color of food affect your appetite](https://food.allwomenstalk.com/did-you-know-that-these-colors-affect-your-appetite/)
-- [8 Signs You Have an Overeating Problem ...](https://allwomenstalk.com/8-signs-you-have-an-overeating-problem/)
-- [8 Signs of Anorexia ...](https://mindfulness.allwomenstalk.com/8-signs-of-anorexia/)
+- [low calorie salad toppers](https://food.allwomenstalk.com/salad-toppings-to-stay-away-from-if-trying-to-lose-weight/)
+- [what fruits to avoid to lose weight](https://food.allwomenstalk.com/avoid-these-high-calorie-fruits-to-lose-weight/)
+- [weight loss tips for college students](https://weightloss.allwomenstalk.com/why-losing-weight-is-such-a-struggle-for-college-students/)
+- [quotes for healthy diet](https://diet.allwomenstalk.com/celebrity-quotes-on-dieting/)
+- [taking the stairs instead of the elevator](https://health.allwomenstalk.com/why-you-should-ignore-the-lift-and-take-the-stairs/)
+- [eat too much fast food](https://diet.allwomenstalk.com/things-that-will-happen-if-you-eat-too-much-fast-food/)
+- [gear hormones gain mode](https://weightloss.allwomenstalk.com/causes-of-weight-gain-that-will-shock-you/)
+- [you cant outrun a bad diet](https://weightloss.allwomenstalk.com/the-real-reasons-why-you-cant-outrun-a-bad-diet/)
+- [8 Signs You Have an Overeating Problem](https://allwomenstalk.com/8-signs-you-have-an-overeating-problem/)
+- [8 Signs of Anorexia](https://mindfulness.allwomenstalk.com/8-signs-of-anorexia/)
 
 ## Site Information
 

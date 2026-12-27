@@ -1,12 +1,12 @@
 ---
-title: "7 Healthy Things to do Every Day in College This School Year ..."
-description: "Scenic Route; Talk It out; Stop Skimping; Use Breaks to Your Benefit; Don’t Take on Too Much"
+title: "7 Healthy Things to do Every Day in College This School Year"
+description: "Once you go back to school, there are healthy things to do every day so your mental and physical states remain intact."
 url: "https://health.allwomenstalk.com/healthy-things-to-do-every-day-in-college-this-school-year/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Healthy Things to do Every Day in College This School Year ...
+# 7 Healthy Things to do Every Day in College This School Year
 
 Once you go back to school, there are healthy things to do every day so your mental and physical states remain intact. As important as grades are, your health comes first. You don’t want to be miserable for an entire semester. You might be swamped with work, but don't forget these healthy things to do every day.
 
@@ -42,18 +42,18 @@ Make sure to keep healthy this school year. Do you have any tips to keep physica
 
 ## Related Posts
 
-- [7 Things You Must do in College to Prepare for a P...](https://lifestyle.allwomenstalk.com/things-you-must-do-in-college-to-prepare-for-a-post-grad-job/)
-- [study abroad in florence italy tips](https://travel.allwomenstalk.com/useful-tips-for-studying-in-florence/)
+- [7 Helpful Hints for Combining Work and Study](https://lifestyle.allwomenstalk.com/helpful-hints-for-combing-work-and-study/)
+- [7 Best Online Resources to Solve Educational Problems](https://apps.allwomenstalk.com/best-online-resources-to-solve-educational-problems/)
 - [what can i do to stand out to colleges](https://lifestyle.allwomenstalk.com/best-things-to-do-in-order-to-stand-out-for-colleges/)
+- [7 Ways to Avoid Online Distractions While Doing Homework](https://lifestyle.allwomenstalk.com/ways-to-avoid-online-distractions-while-doing-homework/)
+- [study abroad in florence italy tips](https://travel.allwomenstalk.com/useful-tips-for-studying-in-florence/)
 - [what should colleges teach](https://lifestyle.allwomenstalk.com/absolutely-important-lessons-colleges-should-teach/)
-- [7 Helpful Hints for Combining Work and Study ...](https://lifestyle.allwomenstalk.com/helpful-hints-for-combing-work-and-study/)
-- [7 Ways You Can Stretch Your College Budget ...](https://money.allwomenstalk.com/ways-you-can-stretch-your-college-budget/)
-- [7 Ways to Avoid Online Distractions While Doing Ho...](https://lifestyle.allwomenstalk.com/ways-to-avoid-online-distractions-while-doing-homework/)
-- [7 Things to Take into Account when Applying to Col...](https://lifestyle.allwomenstalk.com/things-to-take-into-account-when-applying-to-college/)
 - [most interesting degrees](https://lifestyle.allwomenstalk.com/fascinating-degrees-to-consider-majoring-in/)
-- [7 Best Online Resources to Solve Educational Probl...](https://apps.allwomenstalk.com/best-online-resources-to-solve-educational-problems/)
-- [7 Ways to Prep for College ...](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
-- [10 Healthy Habits to Start in College ...](https://lifestyle.allwomenstalk.com/healthy-habits-to-start-in-college/)
+- [7 Things to Take into Account when Applying to College](https://lifestyle.allwomenstalk.com/things-to-take-into-account-when-applying-to-college/)
+- [7 Things You Must do in College to Prepare for a Post Grad Job](https://lifestyle.allwomenstalk.com/things-you-must-do-in-college-to-prepare-for-a-post-grad-job/)
+- [7 Ways You Can Stretch Your College Budget](https://money.allwomenstalk.com/ways-you-can-stretch-your-college-budget/)
+- [7 Ways to Prep for College](https://lifestyle.allwomenstalk.com/7-ways-to-prep-for-college/)
+- [10 Healthy Habits to Start in College](https://lifestyle.allwomenstalk.com/healthy-habits-to-start-in-college/)
 
 ## Site Information
 

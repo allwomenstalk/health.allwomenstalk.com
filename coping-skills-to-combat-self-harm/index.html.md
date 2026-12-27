@@ -1,12 +1,12 @@
 ---
-title: "7 Coping Skills to Combat Self-Harm ..."
-description: "Call Someone; Find Another Release; The Butterfly Project; Music; Think"
+title: "7 Coping Skills to Combat Self-Harm"
+description: "I know from personal experience not only how addictive behaviors like this can affect your life, but also how to combat self-harm."
 url: "https://health.allwomenstalk.com/coping-skills-to-combat-self-harm/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Coping Skills to Combat Self\-Harm ...
+# 7 Coping Skills to Combat Self\-Harm
 
 I know from personal experience not only how addictive behaviors like this can affect your life, but also how to combat self-harm. The one thing that is underlined time and time again is that you are never alone, even if you feel like you are. And though you may not feel it, there are people out there like myself, who are under the same sun and moon, diligently rooting for you to stay strong. You can combat self-harm by using coping skills to help get through the urges. I know. I’ve been there.
 
@@ -42,18 +42,18 @@ Self-harm is a scary topic for many people to talk about, but it’s important t
 
 ## Related Posts
 
-- [7 Ways to Beat the Post-Holiday Blues ...](https://lifestyle.allwomenstalk.com/ways-to-beat-the-post-holiday-blues/)
-- [7 Ways to Handle Stress as an Online Student ...](https://lifestyle.allwomenstalk.com/ways-to-handle-stress-as-an-online-student/)
-- [9 Tips for Enhancing Your Energy without Caffeine,...](https://vityle.com/tips-for-enhancing-your-energy-without-caffeine-sugar-or-stimulants/)
-- [7 Simple Yet Surprising Ways to Relieve Stress ...](https://health.allwomenstalk.com/simple-yet-surprising-ways-to-relieve-stress/)
-- [7 Reasons Exercising outside Can Help Prevent Depr...](https://fitness.allwomenstalk.com/reasons-exercising-outside-can-help-prevent-depression/)
-- [8 Ways to Beat Loneliness ...](https://lifestyle.allwomenstalk.com/ways-to-beat-loneliness/)
-- [7 Awesome Tips on Dealing with Chronic Pain ...](https://health.allwomenstalk.com/awesome-tips-on-dealing-with-chronic-pain/)
+- [7 Ways to Beat the Post-Holiday Blues](https://lifestyle.allwomenstalk.com/ways-to-beat-the-post-holiday-blues/)
+- [7 Simple Yet Surprising Ways to Relieve Stress](https://health.allwomenstalk.com/simple-yet-surprising-ways-to-relieve-stress/)
+- [7 Reasons Exercising outside Can Help Prevent Depression](https://fitness.allwomenstalk.com/reasons-exercising-outside-can-help-prevent-depression/)
+- [7 Awesome Tips on Dealing with Chronic Pain](https://health.allwomenstalk.com/awesome-tips-on-dealing-with-chronic-pain/)
+- [8 Ways to Beat Loneliness](https://lifestyle.allwomenstalk.com/ways-to-beat-loneliness/)
 - [tea that relieves stress](https://health.allwomenstalk.com/types-of-teas-for-stress-relief/)
-- [7 Effective Scheduling Tips That Will Help You Fee...](https://health.allwomenstalk.com/effective-scheduling-tips-that-will-help-you-feel-less-stressed/)
-- [7 Ways to Cope with Perfectionism ...](https://inspiration.allwomenstalk.com/ways-to-cope-with-perfectionism/)
-- [7 Ways to Deal with Anger ...](https://allwomenstalk.com/7-ways-to-deal-with-anger/)
-- [7 Ways to Deal with Insecurity ...](https://allwomenstalk.com/7-ways-to-deal-with-insecurity/)
+- [7 Ways to Handle Stress as an Online Student](https://lifestyle.allwomenstalk.com/ways-to-handle-stress-as-an-online-student/)
+- [7 Ways to Cope with Perfectionism](https://inspiration.allwomenstalk.com/ways-to-cope-with-perfectionism/)
+- [9 Tips for Enhancing Your Energy without Caffeine, Sugar or Stimulants](https://vityle.com/tips-for-enhancing-your-energy-without-caffeine-sugar-or-stimulants/)
+- [7 Effective Scheduling Tips That Will Help You Feel Less Stressed](https://health.allwomenstalk.com/effective-scheduling-tips-that-will-help-you-feel-less-stressed/)
+- [7 Ways to Deal with Anger](https://allwomenstalk.com/7-ways-to-deal-with-anger/)
+- [7 Ways to Deal with Insecurity](https://allwomenstalk.com/7-ways-to-deal-with-insecurity/)
 
 ## Site Information
 

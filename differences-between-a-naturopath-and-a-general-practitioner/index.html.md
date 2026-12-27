@@ -1,12 +1,12 @@
 ---
-title: "9 Differences between a Naturopath and a General Practitioner ..."
-description: "Both Are Educated; Both Care for and Treat Patients; Surgery; Diagnosis; Supplements"
+title: "9 Differences between a Naturopath and a General Practitioner"
+description: "There are many differences between a naturopath and a general practitioner- also known as a doctor or GP- tthat you should know, so you can be informed…"
 url: "https://health.allwomenstalk.com/differences-between-a-naturopath-and-a-general-practitioner/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-03-28"
 ---
 
-# 9 Differences between a Naturopath and a General Practitioner ...
+# 9 Differences between a Naturopath and a General Practitioner
 
 There are many differences between a naturopath and a general practitioner- also known as a doctor or GP- tthat you should know, so you can be informed when choosing which is best for you. Growing up, I was like any typical little American girl who went to the doctor with her mom, was assessed by my doctor, given a prescription, a lollipop on my way out the door, and was on my merry way. I grew up my entire life this way until I was 21 years old and began seeking other options. I knew I needed something more personable, something less to do with prescription drugs, and more to do with the body as a whole. I wanted something holistically based. I wanted a naturopath who would help me find the true cause of the problem, not just medicate it with a chemical drug. I think a general practitioner is one of the most valuable things our country has compared to other countries who can't receive even basic treatment. We are blessed in this country to have medical coverage and assistance wherever we turn, regardless of the price. I’m not against the medical field, or general practitioners at all, but there are significant differences between a naturopath and a general practitioner that you should learn about. Both are very different and each one serves different needs. Here are the main differences, and even some similarities between the two that you need to know to find out which one is best for you.
 
@@ -52,18 +52,18 @@ I appreciate that we’re allowed to have both naturopaths and general practitio
 
 ## Related Posts
 
-- [7 Important Things You Need to Know about Antibiot...](https://vityle.com/important-things-you-need-to-know-about-antibiotics/)
-- [7 Health Warnings You Can Stop Listening to and sa...](https://vityle.com/health-warnings-you-can-stop-listening-to-and-save-your-sanity/)
-- [7 Causes & Triggers of Eczema in Children to Be Aw...](https://health.allwomenstalk.com/causes-triggers-of-eczema-in-children-to-be-aware-of/)
-- [7 Ways PMS Affects Your Digestion and What to do a...](https://health.allwomenstalk.com/ways-pms-affects-your-digestion-and-what-to-do-about-it/)
-- [15 Milestones in the History of Menstruation ...](https://health.allwomenstalk.com/milestones-in-the-history-of-menstruation/)
+- [9 Symptoms and Facts about Leaky Gut to Look out for](https://health.allwomenstalk.com/symptoms-and-facts-about-leaky-gut-to-look-out-for/)
+- [9 Important Facts about Fertility That You Should Know](https://health.allwomenstalk.com/important-facts-about-fertility-that-you-should-know/)
+- [7 Causes & Triggers of Eczema in Children to Be Aware of](https://health.allwomenstalk.com/causes-triggers-of-eczema-in-children-to-be-aware-of/)
+- [7 Essential Facts You Need to Know about Estrogen Dominance](https://health.allwomenstalk.com/essential-facts-you-need-to-know-about-estrogen-dominance/)
+- [7 Health Warnings You Can Stop Listening to and save Your Sanity](https://vityle.com/health-warnings-you-can-stop-listening-to-and-save-your-sanity/)
+- [7 Ways PMS Affects Your Digestion and What to do about It](https://health.allwomenstalk.com/ways-pms-affects-your-digestion-and-what-to-do-about-it/)
+- [7 Important Things You Need to Know about Antibiotics](https://vityle.com/important-things-you-need-to-know-about-antibiotics/)
 - [face mapping for health](https://health.allwomenstalk.com/things-face-mapping-can-tell-you-about-your-health/)
-- [9 Symptoms and Facts about Leaky Gut to Look out f...](https://health.allwomenstalk.com/symptoms-and-facts-about-leaky-gut-to-look-out-for/)
-- [7 Important Things You Need to Know about Iodine ....](https://health.allwomenstalk.com/important-things-you-need-to-know-about-iodine/)
-- [7 Essential Facts You Need to Know about Estrogen ...](https://health.allwomenstalk.com/essential-facts-you-need-to-know-about-estrogen-dominance/)
-- [9 Important Facts about Fertility That You Should ...](https://health.allwomenstalk.com/important-facts-about-fertility-that-you-should-know/)
-- [7 Things to Remember when Going to Your OB Doc ...](https://parenting.allwomenstalk.com/7-things-to-remember-when-going-to-your-ob-doc/)
-- [9 Things to Ask Your Doctor ...](https://health.allwomenstalk.com/9-things-to-ask-your-doctor/)
+- [15 Milestones in the History of Menstruation](https://health.allwomenstalk.com/milestones-in-the-history-of-menstruation/)
+- [7 Important Things You Need to Know about Iodine](https://health.allwomenstalk.com/important-things-you-need-to-know-about-iodine/)
+- [7 Things to Remember when Going to Your OB Doc](https://parenting.allwomenstalk.com/7-things-to-remember-when-going-to-your-ob-doc/)
+- [9 Things to Ask Your Doctor](https://health.allwomenstalk.com/9-things-to-ask-your-doctor/)
 
 ## Site Information
 

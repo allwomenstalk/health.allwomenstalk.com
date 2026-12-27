@@ -1,12 +1,12 @@
 ---
-title: "7 Herbs That Are Used in Home Remedies ..."
-description: "Catnip; Chicory; Garlic; Rosemary; Dandelion Root"
+title: "7 Herbs That Are Used in Home Remedies"
+description: "I love trying out all sorts of herbs used in home remedies to see if they help cure what ails me."
 url: "https://health.allwomenstalk.com/herbs-that-are-used-in-home-remedies/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Herbs That Are Used in Home Remedies ...
+# 7 Herbs That Are Used in Home Remedies
 
 I love trying out all sorts of herbs used in home remedies to see if they help cure what ails me. I’m all for modern medicine, but for slight injuries and mild illness I love to try out new things. Here I will list some common herbs used in home remedies of all sorts ranging from acne to the flu!
 
@@ -56,18 +56,18 @@ Before taking or making any herbal remedies for yourself or a loved one, make su
 
 ## Related Posts
 
-- [7 Ways to Get Rid of Your Seasonal Allergies Natur...](https://health.allwomenstalk.com/ways-to-get-rid-of-your-seasonal-allergies-naturally-and-breathe-easier/)
-- [cold compress for uti](https://health.allwomenstalk.com/things-you-can-do-to-get-relief-from-a-uti-until-your-antibiotic-kicks-in/)
-- [11 Holistic Ways to Get Rid of Halitosis and Fresh...](https://health.allwomenstalk.com/holistic-ways-to-get-rid-of-halitosis-and-freshen-up-your-breath/)
-- [7 Helpful, Healthy Ways to Prevent Carpal Tunnel f...](https://health.allwomenstalk.com/helpful-healthy-ways-to-prevent-carpal-tunnel-from-ruining-your-hands/)
+- [7 Natural PMS Remedies That Will Have You Feeling Great Each Month](https://health.allwomenstalk.com/natural-pms-remedies-that-will-have-you-feeling-great-each-month/)
+- [7 Homeopathic Supplements That May Help Common Health Ailments](https://health.allwomenstalk.com/homeopathic-supplements-that-may-help-common-health-ailments/)
+- [7 Natural Ways to Relieve Your Headache and Become Pain-free](https://health.allwomenstalk.com/natural-ways-to-relieve-your-headache-and-become-pain-free/)
+- [7 Ways to Get Rid of Your Seasonal Allergies Naturally and Breathe Easier](https://health.allwomenstalk.com/ways-to-get-rid-of-your-seasonal-allergies-naturally-and-breathe-easier/)
+- [9 Home Remedies for the Common Cold That Actually Work](https://vityle.com/home-remedies-for-the-common-cold-that-actually-work/)
 - [riche le eye bottomless](https://beauty.allwomenstalk.com/ways-to-prevent-and-treat-puffy-eyes/)
-- [7 Natural Ways to Relieve Your Headache and Become...](https://health.allwomenstalk.com/natural-ways-to-relieve-your-headache-and-become-pain-free/)
-- [9 Home Remedies for the Common Cold That Actually ...](https://vityle.com/home-remedies-for-the-common-cold-that-actually-work/)
-- [7 Natural PMS Remedies That Will Have You Feeling ...](https://health.allwomenstalk.com/natural-pms-remedies-that-will-have-you-feeling-great-each-month/)
-- [7 Homeopathic Supplements That May Help Common Hea...](https://health.allwomenstalk.com/homeopathic-supplements-that-may-help-common-health-ailments/)
-- [7 Simple but Effective Ways to Protect Your Back ....](https://health.allwomenstalk.com/simple-but-effective-ways-to-protect-your-back/)
-- [5 Healing Herbs ...](https://gardening.allwomenstalk.com/5-healing-herbs/)
-- [7 Home Remedies for High Blood Pressure ...](https://allwomenstalk.com/7-home-remedies-for-high-blood-pressure/)
+- [cold compress for uti](https://health.allwomenstalk.com/things-you-can-do-to-get-relief-from-a-uti-until-your-antibiotic-kicks-in/)
+- [7 Helpful, Healthy Ways to Prevent Carpal Tunnel from Ruining Your Hands](https://health.allwomenstalk.com/helpful-healthy-ways-to-prevent-carpal-tunnel-from-ruining-your-hands/)
+- [7 Simple but Effective Ways to Protect Your Back](https://health.allwomenstalk.com/simple-but-effective-ways-to-protect-your-back/)
+- [11 Holistic Ways to Get Rid of Halitosis and Freshen up Your Breath](https://health.allwomenstalk.com/holistic-ways-to-get-rid-of-halitosis-and-freshen-up-your-breath/)
+- [5 Healing Herbs](https://gardening.allwomenstalk.com/5-healing-herbs/)
+- [7 Home Remedies for High Blood Pressure](https://allwomenstalk.com/7-home-remedies-for-high-blood-pressure/)
 
 ## Site Information
 

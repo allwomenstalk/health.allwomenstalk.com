@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Should Know before Going Vegan ..."
-description: "You May Get Criticism from the Public; You Will Need to Take a B12 Supplement; You Need to Eat Protein; Just Because It is Vegan Doesn’t Mean It is Healthy"
+title: "7 Things You Should Know before Going Vegan"
+description: "There are so many things you should know before going vegan that can help you prepare for this major lifestyle change."
 url: "https://health.allwomenstalk.com/things-you-should-know-before-going-vegan-2/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things You Should Know before Going Vegan ...
+# 7 Things You Should Know before Going Vegan
 
 There are so many things you should know before going vegan that can help you prepare for this major lifestyle change. This diet, once only reserved for hippies and animal activists alike, is now adopted by many for health reasons. And by health I am referring to the fact that vegans have a lower risk of diabetes and heart disease. Because of the increase in fiber, vitamins and nutrients, when done right you can better your health and lower your body fat as a vegan! Veganism is a different approach to life, which just may re-ignite your taste buds. But don’t throw out your eggs, cheese and meat just yet. Read about the things you should know before going vegan.
 
@@ -42,18 +42,18 @@ So with all these things you have learned about being a vegan, are you still rea
 
 ## Related Posts
 
-- [7 Facts about Self Harm: Read up! ...](https://health.allwomenstalk.com/facts-about-self-harm-read-up/)
-- [7 Things That Have More Germs than You Think ...](https://health.allwomenstalk.com/things-that-have-more-germs-than-you-think/)
-- [7 Indications of Low Immunity to Be Aware of ...](https://health.allwomenstalk.com/indications-of-low-immunity-to-be-aware-of/)
-- [bp fizzing jewelry](https://health.allwomenstalk.com/health-infographics-that-teach-you-loads-of-cool-stuff/)
-- [7 Things to Know about Instant Breast Enlargement ...](https://beauty.allwomenstalk.com/things-to-know-about-instant-breast-enlargement/)
-- [Every Woman Should Be Aware of These Heart Attack ...](https://health.allwomenstalk.com/symptoms-of-heart-attack-every-women-should-know/)
-- [7 Things You Need to Know about Self-Breast Exams ...](https://health.allwomenstalk.com/things-you-need-to-know-about-self-breast-exams/)
-- [The Most Important Facts You Should Know about Ath...](https://skincare.allwomenstalk.com/important-facts-about-athletes-foot/)
-- [Do You Have a Low Testosterone Level? ...](https://health.allwomenstalk.com/signs-you-have-a-low-testosterone-level/)
 - [hybiclens](https://health.allwomenstalk.com/necessary-things-to-know-about-mrsa/)
-- [7 Reasons Why You Should Become Vegetarian ...](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
-- [7 Reasons to Become Vegetarian ...](https://allwomenstalk.com/7-reasons-to-become-vegetarian/)
+- [The Most Important Facts You Should Know about Athlete's Foot](https://skincare.allwomenstalk.com/important-facts-about-athletes-foot/)
+- [7 Things You Need to Know about Self-Breast Exams](https://health.allwomenstalk.com/things-you-need-to-know-about-self-breast-exams/)
+- [Every Woman Should Be Aware of These Heart Attack Symptoms](https://health.allwomenstalk.com/symptoms-of-heart-attack-every-women-should-know/)
+- [7 Things to Know about Instant Breast Enlargement](https://beauty.allwomenstalk.com/things-to-know-about-instant-breast-enlargement/)
+- [bp fizzing jewelry](https://health.allwomenstalk.com/health-infographics-that-teach-you-loads-of-cool-stuff/)
+- [7 Things That Have More Germs than You Think](https://health.allwomenstalk.com/things-that-have-more-germs-than-you-think/)
+- [7 Facts about Self Harm: Read up!](https://health.allwomenstalk.com/facts-about-self-harm-read-up/)
+- [7 Indications of Low Immunity to Be Aware of](https://health.allwomenstalk.com/indications-of-low-immunity-to-be-aware-of/)
+- [Do You Have a Low Testosterone Level?](https://health.allwomenstalk.com/signs-you-have-a-low-testosterone-level/)
+- [7 Reasons Why You Should Become Vegetarian](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
+- [7 Reasons to Become Vegetarian](https://allwomenstalk.com/7-reasons-to-become-vegetarian/)
 
 ## Site Information
 

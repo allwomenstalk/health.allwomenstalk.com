@@ -1,12 +1,12 @@
 ---
-title: "7 Signs You May Have Polycystic Ovarian Syndrome ..."
-description: "Irregular Menstrual Cycle; Excessive Hair Growth (Hirsutism); Incredibly Hard to Lose Belly Fat; Skin Tags; Dark Patches of Skin"
+title: "7 Signs You May Have Polycystic Ovarian Syndrome"
+description: "There are so many signs you may have polycystic ovarian syndrome, but it tends to go undiagnosed until you encounter a larger problem like trouble…"
 url: "https://health.allwomenstalk.com/signs-you-may-have-polycystic-ovarian-syndrome/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Signs You May Have Polycystic Ovarian Syndrome ...
+# 7 Signs You May Have Polycystic Ovarian Syndrome
 
 There are so many signs you may have polycystic ovarian syndrome, but it tends to go undiagnosed until you encounter a larger problem like trouble getting pregnant or an inability to lose weight. The signs and symptoms may be diagnosed as something else, but if you have several of these symptoms make sure to ask your doctor if you could have PCOS. I have had every single one of these symptoms since my early teens and no doctor ever diagnosed me until this year. I started the medicine I was prescribed and nearly every symptom has lessened. These symptoms are very hard to cope with and many are sort of embarrassing. Just know that there are numerous women out there dealing with the same issues; you’re not alone. 5-10% of women have PCOS but only about half have actually been diagnosed. If you have any of the signs you may have polycystic ovarian syndrome, look into it further by searching Google, or better yet, talk to your doctor!
 
@@ -56,18 +56,18 @@ Even now, when I’m finally comfortable in my own skin, it’s still hard and e
 
 ## Related Posts
 
-- [7 Signs You May Have an Eating Disorder That You S...](https://health.allwomenstalk.com/signs-you-may-have-an-eating-disorder-that-you-shouldnt-ignore/)
-- [7 Unsettling Signs That Ghosts Are Very Real ...](https://paranormal.allwomenstalk.com/unsettling-signs-that-ghosts-are-very-real/)
-- [7 Key Signs That You Are Headed for Burn out ...](https://lifestyle.allwomenstalk.com/key-signs-that-you-are-headed-for-burn-out/)
-- [7 Warning Signs of Autism ...](https://parenting.allwomenstalk.com/warning-signs-of-autism/)
-- [7 Signs That Tell You That You May Have to See a P...](https://health.allwomenstalk.com/signs-that-tell-you-that-you-may-have-to-see-a-podiatrist/)
+- [7 Unsettling Signs That Ghosts Are Very Real](https://paranormal.allwomenstalk.com/unsettling-signs-that-ghosts-are-very-real/)
+- [7 Signs of a Food Intolerance You May Not Even Recognize at First](https://vityle.com/signs-of-a-food-intolerance-you-may-not-even-recognize-at-first/)
+- [7 Spooky Signs Your House Might Be Haunted](https://paranormal.allwomenstalk.com/spooky-signs-your-house-might-be-haunted/)
 - [commitment phobe signs](https://love.allwomenstalk.com/signs-that-you-are-commitment-phobic-and-how-you-can-get-over-it/)
-- [7 Signals That Your Skin is Going to Break out ...](https://skincare.allwomenstalk.com/signals-that-your-skin-is-going-to-break-out/)
-- [9 Signs You May Be Gluten Intolerant ...](https://health.allwomenstalk.com/signs-you-may-be-gluten-intolerant/)
-- [7 Signs of a Food Intolerance You May Not Even Rec...](https://vityle.com/signs-of-a-food-intolerance-you-may-not-even-recognize-at-first/)
-- [7 Spooky Signs Your House Might Be Haunted ...](https://paranormal.allwomenstalk.com/spooky-signs-your-house-might-be-haunted/)
-- [8 Signs You Are Ready for a Baby ...](https://parenting.allwomenstalk.com/signs-you-are-ready-for-a-baby/)
-- [8 Signs of Breast Cancer ...](https://health.allwomenstalk.com/8-signs-of-breast-cancer/)
+- [7 Signs You May Have an Eating Disorder That You Shouldn't Ignore](https://health.allwomenstalk.com/signs-you-may-have-an-eating-disorder-that-you-shouldnt-ignore/)
+- [7 Signals That Your Skin is Going to Break out](https://skincare.allwomenstalk.com/signals-that-your-skin-is-going-to-break-out/)
+- [7 Warning Signs of Autism](https://parenting.allwomenstalk.com/warning-signs-of-autism/)
+- [9 Signs You May Be Gluten Intolerant](https://health.allwomenstalk.com/signs-you-may-be-gluten-intolerant/)
+- [7 Key Signs That You Are Headed for Burn out](https://lifestyle.allwomenstalk.com/key-signs-that-you-are-headed-for-burn-out/)
+- [7 Signs That Tell You That You May Have to See a Podiatrist](https://health.allwomenstalk.com/signs-that-tell-you-that-you-may-have-to-see-a-podiatrist/)
+- [8 Signs You Are Ready for a Baby](https://parenting.allwomenstalk.com/signs-you-are-ready-for-a-baby/)
+- [8 Signs of Breast Cancer](https://health.allwomenstalk.com/8-signs-of-breast-cancer/)
 
 ## Site Information
 

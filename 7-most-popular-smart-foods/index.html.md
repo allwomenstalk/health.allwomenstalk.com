@@ -1,12 +1,12 @@
 ---
-title: "7 Most Popular \"Smart\" Foods ..."
-description: "Tea; Berries; Nuts; Chocolate; Seafood"
+title: "7 Most Popular \"Smart\" Foods"
+description: "Charging your body with enough of those precious nutrients will make it strong and able to survive a full day of activities that feed your soul, ego or…"
 url: "https://health.allwomenstalk.com/7-most-popular-smart-foods/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 7 Most Popular "Smart" Foods ...
+# 7 Most Popular "Smart" Foods
 
 Charging your body with enough of those precious nutrients will make it strong and able to survive a full day of activities that feed your soul, ego or even your bank account. Well, that definitely not a new piece of info. But, did you know that certain foods do your little gray cells good, too? Yup, these “smart” foods can help you improve your memory and significantly enhance both quality and quantity of your mental capacity! Interested to know more? Well keep reading because I’m about to list 7 most popular “smart” foods you will definitely want to try out…
 
@@ -44,18 +44,18 @@ Top Photo Credit: [Amarand Agasi](https://www.flickr.com/photos/theamarand/50745
 
 ## Related Posts
 
-- [9 Highly Nutritious Things You Can Eat to Effectiv...](https://health.allwomenstalk.com/highly-nutritious-things-you-can-eat-to-effectively-beat-sad/)
-- [What the Gals Eat](https://allwomenstalk.com/what-the-gals-eat/)
-- [8 Amazing Aphrodisiac Foods ...](https://love.allwomenstalk.com/amazing-aphrodisiac-foods/)
-- [Health: Hero Nutritionals Yummi Bears Multivitamin...](https://allwomenstalk.com/health-hero-nutritionals-yummi-bears-multivitamins-are-they-safe/)
-- [does chocolate have tyramine](https://health.allwomenstalk.com/common-foods-that-can-trigger-migraines/)
 - [how bad are corn dogs for you](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
+- [9 Highly Nutritious Things You Can Eat to Effectively Beat SAD](https://health.allwomenstalk.com/highly-nutritious-things-you-can-eat-to-effectively-beat-sad/)
+- [9 Best High Protein Foods to Add to Your Diet](https://health.allwomenstalk.com/best-high-protein-foods-to-add-to-your-diet/)
+- [does chocolate have tyramine](https://health.allwomenstalk.com/common-foods-that-can-trigger-migraines/)
+- [7 Snacks I've Vowed Never to Touch in 2011](https://health.allwomenstalk.com/snacks-ive-vowed-never-to-touch-in/)
+- [8 Amazing Aphrodisiac Foods](https://love.allwomenstalk.com/amazing-aphrodisiac-foods/)
+- [Importance of High Fiber and Low Fat Foods](https://allwomenstalk.com/importance-of-high-fiber-and-low-fat-foods/)
+- [What the Gals Eat](https://allwomenstalk.com/what-the-gals-eat/)
+- [Health: Hero Nutritionals Yummi Bears Multivitamins- Are They Safe?](https://allwomenstalk.com/health-hero-nutritionals-yummi-bears-multivitamins-are-they-safe/)
 - [hips food](https://allwomenstalk.com/10-worst-foods-for-your-hips/)
-- [9 Best High Protein Foods to Add to Your Diet ...](https://health.allwomenstalk.com/best-high-protein-foods-to-add-to-your-diet/)
-- [Importance of High Fiber and Low Fat Foods ...](https://allwomenstalk.com/importance-of-high-fiber-and-low-fat-foods/)
-- [7 Snacks I've Vowed Never to Touch in 2011 ...](https://health.allwomenstalk.com/snacks-ive-vowed-never-to-touch-in/)
-- [7 Healthiest Foods for Losing Weight ...](https://weightloss.allwomenstalk.com/healthiest-foods-for-losing-weight/)
-- [7 Healthy Fast Foods to Opt for ...](https://diet.allwomenstalk.com/healthy-fast-foods-to-opt-for/)
+- [7 Healthiest Foods for Losing Weight](https://weightloss.allwomenstalk.com/healthiest-foods-for-losing-weight/)
+- [7 Healthy Fast Foods to Opt for](https://diet.allwomenstalk.com/healthy-fast-foods-to-opt-for/)
 
 ## Site Information
 

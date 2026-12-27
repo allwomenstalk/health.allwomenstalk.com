@@ -1,12 +1,12 @@
 ---
-title: "7 Home Remedies for Mosquito Bites ..."
-description: "Banana Peel; Baking Soda and Water; Hot Spoon; Epsom Salts; Tea"
+title: "7 Home Remedies for Mosquito Bites"
+description: "Thank goodness there are some great home remedies for mosquito bites, because we all know just how annoying they can be, particularly if it’s night time…"
 url: "https://health.allwomenstalk.com/home-remedies-for-mosquito-bites/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Home Remedies for Mosquito Bites ...
+# 7 Home Remedies for Mosquito Bites
 
 Thank goodness there are some great home remedies for mosquito bites, because we all know just how annoying they can be, particularly if it’s night time and you’re trying to sleep! Just try out these simple tricks and your bite should itch no more! These home remedies for mosquito bites use things that you’ll probably have in your house already, so there’s no need to go out and buy ointments!
 
@@ -42,18 +42,18 @@ I can’t wait to hear how you get on with these mosquito bite home remedies! Th
 
 ## Related Posts
 
-- [7 Ways to Reduce Your Exposure to Carcinogens ...](https://health.allwomenstalk.com/ways-to-reduce-your-exposure-to-carcinogens/)
-- [7 Reasons to Make Your Own Toothpaste ...](https://health.allwomenstalk.com/reasons-to-make-your-own-toothpaste/)
-- [7 Things to Soothe a Sunburn ...](https://skincare.allwomenstalk.com/things-to-soothe-a-sunburn/)
-- [7 Ways to Detox Every Day ...](https://health.allwomenstalk.com/ways-to-detox-every-day/)
-- [7 Natural Ways to Get Relief from Migraines ...](https://health.allwomenstalk.com/natural-ways-to-get-relief-from-migraines/)
-- [7 Amazing Ways to Get Rid of Stomach Bloating ...](https://weightloss.allwomenstalk.com/amazing-ways-to-get-rid-of-stomach-bloating/)
 - [ways to use tea tree oil](https://diy.allwomenstalk.com/brilliant-ways-to-use-tea-tree-oil/)
-- [7 Natural Remedies for Anxiety That You Should Con...](https://health.allwomenstalk.com/natural-remedies-for-anxiety-that-you-should-consider/)
-- [10 Solutions for Back Pain ...](https://health.allwomenstalk.com/solutions-for-back-pain/)
-- [9 Uses of Toothpaste Other than for Scrubbing Your...](https://diy.allwomenstalk.com/uses-of-toothpaste-other-than-for-scrubbing-your-pearly-whites/)
-- [5 Tips on Getting Rid of Mosquitoes ...](https://gardening.allwomenstalk.com/5-tips-on-getting-rid-of-mosquitoes/)
-- [5 Tips on Getting Rid of Mosquitoes …](https://gardening.allwomenstalk.com/tips-on-getting-rid-of-mosquitoes-2/)
+- [7 Amazing Ways to Get Rid of Stomach Bloating](https://weightloss.allwomenstalk.com/amazing-ways-to-get-rid-of-stomach-bloating/)
+- [7 Ways to Detox Every Day](https://health.allwomenstalk.com/ways-to-detox-every-day/)
+- [7 Ways to Reduce Your Exposure to Carcinogens](https://health.allwomenstalk.com/ways-to-reduce-your-exposure-to-carcinogens/)
+- [9 Uses of Toothpaste Other than for Scrubbing Your Pearly Whites](https://diy.allwomenstalk.com/uses-of-toothpaste-other-than-for-scrubbing-your-pearly-whites/)
+- [7 Reasons to Make Your Own Toothpaste](https://health.allwomenstalk.com/reasons-to-make-your-own-toothpaste/)
+- [7 Natural Ways to Get Relief from Migraines](https://health.allwomenstalk.com/natural-ways-to-get-relief-from-migraines/)
+- [7 Natural Remedies for Anxiety That You Should Consider](https://health.allwomenstalk.com/natural-remedies-for-anxiety-that-you-should-consider/)
+- [10 Solutions for Back Pain](https://health.allwomenstalk.com/solutions-for-back-pain/)
+- [7 Things to Soothe a Sunburn](https://skincare.allwomenstalk.com/things-to-soothe-a-sunburn/)
+- [5 Tips on Getting Rid of Mosquitoes](https://gardening.allwomenstalk.com/5-tips-on-getting-rid-of-mosquitoes/)
+- [5 Tips on Getting Rid of Mosquitoes](https://gardening.allwomenstalk.com/tips-on-getting-rid-of-mosquitoes-2/)
 
 ## Site Information
 

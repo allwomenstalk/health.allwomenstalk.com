@@ -1,12 +1,12 @@
 ---
-title: "Let's Put STD Awareness Month in Perspective ..."
-description: "It is Scary to Think about; Stop Trying to Scare Us; Will There Be Scaremongering during STD Awareness Month?; Sick of Statistics"
+title: "Let's Put STD Awareness Month in Perspective"
+description: "STD Awareness Month is here and people are going to try to scare you or bore you with statistics."
 url: "https://health.allwomenstalk.com/lets-put-std-awareness-month-in-perspective/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2019-04-03"
 ---
 
-# Let's Put STD Awareness Month in Perspective ...
+# Let's Put STD Awareness Month in Perspective
 
 **STD Awareness Month** is here and people are going to try to scare you or bore you with statistics. Here are a few snippets of real world information that will help you deal with all this scaremongering and squeamish subject matter so that you can take away a more sensible message by the end of April. That message is simply to be a little more careful. Throwing caution to the wind is okay if you are entering a cake shop, but that cake is not going to affect the way you pass water in two weeks. So let’s put **STD Awareness Month** in perspective here.
 
@@ -38,18 +38,18 @@ Don’t let **STD Awareness Month** scare you away from sex, especially if you a
 
 ## Related Posts
 
-- [What to Know about HGH Therapy ...](https://health.allwomenstalk.com/what-to-know-about-hgh-therapy/)
-- [Five Things DNA Testing Can do to Help You ...](https://health.allwomenstalk.com/five-things-dna-testing-can-do-to-help-you/)
-- [What You Need to Know about Chlamydia ...](https://health.allwomenstalk.com/what-you-need-to-know-about-chlamydia/)
-- [how to spot fake supplements](https://health.allwomenstalk.com/ways-to-spot-fake-supplements/)
-- [You Need to Know This One Thing before Buying Any ...](https://health.allwomenstalk.com/you-need-to-know-this-one-thing-before-buying-any-cbd-oil-product/)
-- [6 Health Issues Women May Not Be Aware of ...](https://allwomenstalk.com/health-issues-women-may-not-be-aware-of/)
+- [What to Know about HGH Therapy](https://health.allwomenstalk.com/what-to-know-about-hgh-therapy/)
+- [Five Things DNA Testing Can do to Help You](https://health.allwomenstalk.com/five-things-dna-testing-can-do-to-help-you/)
+- [What You Need to Know about Chlamydia](https://health.allwomenstalk.com/what-you-need-to-know-about-chlamydia/)
 - [pcos best supplements](https://health.allwomenstalk.com/top-supplements-for-women-with-pcos/)
-- [The Booming Business of Home-Based Healthcare Opti...](https://health.allwomenstalk.com/the-booming-business-of-home-based-healthcare-options/)
-- [Diabetes Guide for Women: Symptoms, Risks, and Pre...](https://health.allwomenstalk.com/diabetes-guide-for-women-symptoms-risks-and-preventive-measures/)
-- [Medicaid for Women: What It Can do for You ...](https://health.allwomenstalk.com/medicaid-and-womens-health/)
-- [Taking It Personally ...](https://allwomenstalk.com/taking-it-personally/)
-- [Essential Dating Lessons from Sex and the City ...](https://allwomenstalk.com/essential-dating-lessons-from-sex-and-the-city/)
+- [The Booming Business of Home-Based Healthcare Options](https://health.allwomenstalk.com/the-booming-business-of-home-based-healthcare-options/)
+- [Diabetes Guide for Women: Symptoms, Risks, and Preventive Measures](https://health.allwomenstalk.com/diabetes-guide-for-women-symptoms-risks-and-preventive-measures/)
+- [6 Health Issues Women May Not Be Aware of](https://allwomenstalk.com/health-issues-women-may-not-be-aware-of/)
+- [You Need to Know This One Thing before Buying Any CBD Oil Product](https://health.allwomenstalk.com/you-need-to-know-this-one-thing-before-buying-any-cbd-oil-product/)
+- [how to spot fake supplements](https://health.allwomenstalk.com/ways-to-spot-fake-supplements/)
+- [Medicaid for Women: What It Can do for You](https://health.allwomenstalk.com/medicaid-and-womens-health/)
+- [Taking It Personally](https://allwomenstalk.com/taking-it-personally/)
+- [Essential Dating Lessons from Sex and the City](https://allwomenstalk.com/essential-dating-lessons-from-sex-and-the-city/)
 
 ## Site Information
 

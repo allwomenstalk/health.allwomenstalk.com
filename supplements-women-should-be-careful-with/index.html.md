@@ -1,12 +1,12 @@
 ---
-title: "7 Supplements Women Should Be Careful with ..."
-description: "Vitamin D: It Can Harm Your Kidneys if You Take Too Much; St. John’s Wort: Drug Interactions; Calcium: Excess Will Settle in Arteries"
+title: "7 Supplements Women Should Be Careful with"
+description: "Almost half of all Americans take some sort of dietary or herbal supplements each day."
 url: "https://health.allwomenstalk.com/supplements-women-should-be-careful-with/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Supplements Women Should Be Careful with ...
+# 7 Supplements Women Should Be Careful with
 
 Almost half of all Americans take some sort of dietary or herbal supplements each day. There are some supplements that can improve your health, but there are others that are ineffective or could even hurt you. The following are seven supplements that you need to take with caution.
 
@@ -52,18 +52,18 @@ Soy milk, tofu, and tempeh are great sources of fiber, minerals, and protein. Th
 
 ## Related Posts
 
-- [How Often Should You Shower ? Science Has the Answ...](https://skincare.allwomenstalk.com/how-often-should-you-shower-science-has-the-answers/)
-- [6 Health Screenings Every Woman Needs to Have ...](https://health.allwomenstalk.com/health-screenings-every-woman-should-have/)
-- [The Important Facts about Dermarolling You Need to...](https://skincare.allwomenstalk.com/the-important-facts-about-dermarolling-you-need-to-know/)
+- [Things You Should Know about Birth Control Pills](https://parenting.allwomenstalk.com/things-you-should-know-about-birth-control-pills/)
 - [medical tourism pros and cons](https://health.allwomenstalk.com/the-pros-and-cons-of-medical-tourism/)
-- [Cannabis Topicals: What You Need to Know ...](https://health.allwomenstalk.com/cannabis-topicals-what-you-need-to-know/)
-- [Everything You Need to Know about Probiotics ...](https://health.allwomenstalk.com/everything-you-need-to-know-about-probiotics/)
-- [Things You Should Know about Birth Control Pills ....](https://parenting.allwomenstalk.com/things-you-should-know-about-birth-control-pills/)
-- [9 Scary Things Heartbreak Does to Your Body ...](https://love.allwomenstalk.com/scary-things-heartbreak-does-to-your-body/)
-- [10 Things You Should Know about Waist Training ...](https://weightloss.allwomenstalk.com/things-you-should-know-about-waist-training/)
-- [9 Things You Should Know about Tattoo Removal ...](https://bodyart.allwomenstalk.com/things-you-should-know-about-tattoo-removal/)
-- [7 Vitamins You Might Be Lacking ...](https://health.allwomenstalk.com/vitamins-you-might-be-lacking/)
-- [7 Best Multivitamins for Women ...](https://health.allwomenstalk.com/best-multivitamins-for-women/)
+- [How Often Should You Shower ? Science Has the Answers](https://skincare.allwomenstalk.com/how-often-should-you-shower-science-has-the-answers/)
+- [9 Scary Things Heartbreak Does to Your Body](https://love.allwomenstalk.com/scary-things-heartbreak-does-to-your-body/)
+- [6 Health Screenings Every Woman Needs to Have](https://health.allwomenstalk.com/health-screenings-every-woman-should-have/)
+- [10 Things You Should Know about Waist Training](https://weightloss.allwomenstalk.com/things-you-should-know-about-waist-training/)
+- [Everything You Need to Know about Probiotics](https://health.allwomenstalk.com/everything-you-need-to-know-about-probiotics/)
+- [9 Things You Should Know about Tattoo Removal](https://bodyart.allwomenstalk.com/things-you-should-know-about-tattoo-removal/)
+- [Cannabis Topicals: What You Need to Know](https://health.allwomenstalk.com/cannabis-topicals-what-you-need-to-know/)
+- [The Important Facts about Dermarolling You Need to Know](https://skincare.allwomenstalk.com/the-important-facts-about-dermarolling-you-need-to-know/)
+- [7 Vitamins You Might Be Lacking](https://health.allwomenstalk.com/vitamins-you-might-be-lacking/)
+- [7 Best Multivitamins for Women](https://health.allwomenstalk.com/best-multivitamins-for-women/)
 
 ## Site Information
 

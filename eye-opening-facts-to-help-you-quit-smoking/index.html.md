@@ -1,12 +1,12 @@
 ---
-title: "8 Eye Opening Facts to Help You Quit Smoking ..."
-description: "It is Purely an Addiction to Nicotine; It Makes You Think; The ‘every Now and then Smoker’; The ‘Happy’ Smoker; Tricky Business"
+title: "8 Eye Opening Facts to Help You Quit Smoking"
+description: "If you are a ‘happy smoker’ then continue on puffing away, but if you desperately want to stop smoking then checkout some facts to help you quit smoking."
 url: "https://health.allwomenstalk.com/eye-opening-facts-to-help-you-quit-smoking/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-05-05"
 ---
 
-# 8 Eye Opening Facts to Help You Quit Smoking ...
+# 8 Eye Opening Facts to Help You Quit Smoking
 
 If you are a ‘happy smoker’ then continue on puffing away, but if you desperately want to stop smoking then checkout some facts to help you quit smoking. I regretfully started smoking when I was 17 and after 12 whole years of not being able to kick it, I am finally free. Far from highlight horrific statistics to try to scare you into quitting (which we all know don’t really work) I want to share 8 eye opening points from the book that helped me find my freedom, Allen Carr’s "Easyway To Stop Smoking." Check out why this book has been a #1 Best Seller in ten countries and has sold over 13,000,000 copies worldwide all through word of mouth… here are 8 facts to help you quit smoking.
 
@@ -46,18 +46,18 @@ Since Allen Carr released his ‘magic book’ in 1983 he has helped free thousa
 
 ## Related Posts
 
-- [aluminum foil in toilet tank myth](https://travel.allwomenstalk.com/urban-myths-about-flying-debunked-the-truth/)
-- [which of the following is not one of the "four pil...](https://travel.allwomenstalk.com/facts-about-the-moon/)
-- [9 Interesting Things to Know about Your Hands ...](https://health.allwomenstalk.com/interesting-things-to-know-about-your-hands/)
-- [7 Amazing Things You Didn't Know about Orchids ...](https://gardening.allwomenstalk.com/amazing-things-you-didnt-know-about-orchids/)
-- [7 Things You Never Knew about Where Your Groceries...](https://food.allwomenstalk.com/things-you-never-knew-about-where-your-groceries-come-from/)
 - [facts on pediatric cancer](https://parenting.allwomenstalk.com/facts-about-pediatric-cancer/)
-- [20 Bizarre and Interesting Facts ...](https://lifestyle.allwomenstalk.com/bizarre-and-interesting-facts/)
-- [7 Important Facts about Alcohol ...](https://health.allwomenstalk.com/important-facts-about-alcohol/)
-- [8 Fun Facts about Chocolate ...](https://eatial.com/fun-facts-about-chocolate/)
-- [7 Myths and Facts about HIV and AIDS ...](https://health.allwomenstalk.com/myths-and-facts-about-hiv-and-aids/)
-- [7 Tips to Help You Stop Snoring ...](https://allwomenstalk.com/7-tips-to-help-you-stop-snoring/)
-- [7 Ways to Stop Alcohol Abuse ...](https://allwomenstalk.com/7-ways-to-stop-alcohol-abuse/)
+- [which of the following is not one of the "four pillars of mexican cuisine"?](https://travel.allwomenstalk.com/facts-about-the-moon/)
+- [8 Fun Facts about Chocolate](https://eatial.com/fun-facts-about-chocolate/)
+- [20 Bizarre and Interesting Facts](https://lifestyle.allwomenstalk.com/bizarre-and-interesting-facts/)
+- [7 Important Facts about Alcohol](https://health.allwomenstalk.com/important-facts-about-alcohol/)
+- [9 Interesting Things to Know about Your Hands](https://health.allwomenstalk.com/interesting-things-to-know-about-your-hands/)
+- [7 Myths and Facts about HIV and AIDS](https://health.allwomenstalk.com/myths-and-facts-about-hiv-and-aids/)
+- [7 Amazing Things You Didn't Know about Orchids](https://gardening.allwomenstalk.com/amazing-things-you-didnt-know-about-orchids/)
+- [aluminum foil in toilet tank myth](https://travel.allwomenstalk.com/urban-myths-about-flying-debunked-the-truth/)
+- [7 Things You Never Knew about Where Your Groceries Come from](https://food.allwomenstalk.com/things-you-never-knew-about-where-your-groceries-come-from/)
+- [7 Tips to Help You Stop Snoring](https://allwomenstalk.com/7-tips-to-help-you-stop-snoring/)
+- [7 Ways to Stop Alcohol Abuse](https://allwomenstalk.com/7-ways-to-stop-alcohol-abuse/)
 
 ## Site Information
 

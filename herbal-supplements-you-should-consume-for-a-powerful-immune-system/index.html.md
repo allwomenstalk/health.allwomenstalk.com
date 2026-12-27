@@ -1,12 +1,12 @@
 ---
-title: "7 Herbal Supplements You Should Consume for a Powerful Immune System ..."
-description: "Chaga Mushroom; Gynostemma; Astragalus; Camu Camu Berry; Cold Snap"
+title: "7 Herbal Supplements You Should Consume for a Powerful Immune System"
+description: "As someone who supports natural health in all areas of her life, herbal supplements are also something I support greatly."
 url: "https://health.allwomenstalk.com/herbal-supplements-you-should-consume-for-a-powerful-immune-system/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-08-03"
 ---
 
-# 7 Herbal Supplements You Should Consume for a Powerful Immune System ...
+# 7 Herbal Supplements You Should Consume for a Powerful Immune System
 
 As someone who supports natural health in all areas of her life, herbal supplements are also something I support greatly. It infuriates me a little that we’re told to consume prescription drugs and to avoid herbal supplements for interactions with those drugs. Shouldn’t it be the other way around? Anyway! This cold and flu season, try some of my favorite natural herbal supplements that come from foods, leaves, roots and flowers. They are nature’s gift to us for healing, wellness and to prevent those nasty colds, viruses and bacterial infections that thrive in cold temperatures. These herbal supplements can be bought online, or at any health food store.
 
@@ -58,18 +58,18 @@ Do you take herbal supplements when you feel a cold coming on? What’s your fav
 
 ## Related Posts
 
-- [7 Awesome Reasons to Eat Apples Every Day ...](https://food.allwomenstalk.com/awesome-reasons-to-eat-apples-every-day/)
-- [7 Powerful Properties of Cucumbers That You Ought ...](https://health.allwomenstalk.com/powerful-properties-of-cucumbers-that-you-ought-to-know-about/)
-- [7 Amazing Benefits of Silica That You Probably Did...](https://health.allwomenstalk.com/amazing-benefits-of-silica-that-you-probably-didnt-know-of/)
-- [7 Healthy Reasons to Take a Multivitamin Starting ...](https://food.allwomenstalk.com/healthy-reasons-to-take-a-multivitamin-starting-today/)
-- [8 Amazing Herbs That Give You Energy and Keep You ...](https://health.allwomenstalk.com/amazing-herbs-that-give-you-energy-and-keep-you-going/)
-- [7 Not to Be Ignored Benefits of Cheese ...](https://health.allwomenstalk.com/not-to-be-ignored-benefits-of-cheese/)
-- [7 Magical Medicinal Herbs and Their Healing Benefi...](https://health.allwomenstalk.com/magical-medicinal-herbs-and-their-healing-benefits/)
-- [7 Healthy Reasons to Drink More Tea ...](https://food.allwomenstalk.com/healthy-reasons-to-drink-more-tea/)
+- [7 Awesome Reasons to Eat Apples Every Day](https://food.allwomenstalk.com/awesome-reasons-to-eat-apples-every-day/)
+- [7 Powerful Properties of Cucumbers That You Ought to Know about](https://health.allwomenstalk.com/powerful-properties-of-cucumbers-that-you-ought-to-know-about/)
+- [7 Magical Medicinal Herbs and Their Healing Benefits](https://health.allwomenstalk.com/magical-medicinal-herbs-and-their-healing-benefits/)
+- [7 Healthy Reasons to Take a Multivitamin Starting Today](https://food.allwomenstalk.com/healthy-reasons-to-take-a-multivitamin-starting-today/)
+- [7 Not to Be Ignored Benefits of Cheese](https://health.allwomenstalk.com/not-to-be-ignored-benefits-of-cheese/)
+- [7 Reasons to Try a Juice Cleanse](https://health.allwomenstalk.com/reasons-to-try-a-juice-cleanse/)
+- [7 Healthy Reasons to Drink More Tea](https://food.allwomenstalk.com/healthy-reasons-to-drink-more-tea/)
+- [7 Amazing Benefits of Silica That You Probably Didn't Know of](https://health.allwomenstalk.com/amazing-benefits-of-silica-that-you-probably-didnt-know-of/)
+- [8 Amazing Herbs That Give You Energy and Keep You Going](https://health.allwomenstalk.com/amazing-herbs-that-give-you-energy-and-keep-you-going/)
 - [benefits of almond milk for skin](https://food.allwomenstalk.com/surprising-benefits-of-almond-milk-you-didnt-know-about/)
-- [7 Reasons to Try a Juice Cleanse ...](https://health.allwomenstalk.com/reasons-to-try-a-juice-cleanse/)
-- [8 Ways to Boost Your Immune System ...](https://health.allwomenstalk.com/ways-to-boost-your-immune-system/)
-- [9 Ways to Boost Your Immune System ...](https://allwomenstalk.com/9-ways-to-boost-your-immune-system/)
+- [8 Ways to Boost Your Immune System](https://health.allwomenstalk.com/ways-to-boost-your-immune-system/)
+- [9 Ways to Boost Your Immune System](https://allwomenstalk.com/9-ways-to-boost-your-immune-system/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Smart Reasons Not to Get Drunk when You Go out ..."
-description: "Personal Safety; Health & Injury; Hangovers; Driving; Enjoyable?"
+title: "7 Smart Reasons Not to Get Drunk when You Go out"
+description: "There are many reasons not to get drunk, yet drunkenness is a huge problem in many towns and cities, and there are too many people who think that they…"
 url: "https://health.allwomenstalk.com/smart-reasons-not-to-get-drunk-when-you-go-out/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Smart Reasons Not to Get Drunk when You Go out ...
+# 7 Smart Reasons Not to Get Drunk when You Go out
 
 There are many reasons not to get drunk, yet drunkenness is a huge problem in many towns and cities, and there are too many people who think that they have to get drunk to have a good time. But if you're one of them, you are taking all kinds of risks. Here are some of the reasons not to get drunk …
 
@@ -43,18 +43,18 @@ Having a couple of drinks with friends is one thing; getting drunk is another. I
 
 ## Related Posts
 
-- [7 Reasons to Break up with a Toxic Friend ...](https://lifestyle.allwomenstalk.com/reasons-to-break-up-with-a-toxic-friend/)
-- [7 Reasons to do Those Things You Hate on Your to d...](https://inspiration.allwomenstalk.com/reasons-to-do-those-things-you-hate-on-your-to-do-list/)
+- [7 Possible Causes of Teenage Depression](https://teen.allwomenstalk.com/possible-causes-of-teenage-depression/)
+- [7 Reasons to do Those Things You Hate on Your to do List](https://inspiration.allwomenstalk.com/reasons-to-do-those-things-you-hate-on-your-to-do-list/)
+- [7 Reasons to Break up with a Toxic Friend](https://lifestyle.allwomenstalk.com/reasons-to-break-up-with-a-toxic-friend/)
+- [7 Reasons Not to Take a  Sickie off Work](https://money.allwomenstalk.com/reasons-not-to-take-a-sickie-off-work/)
+- [Understanding Why It's Cool to Embrace the Single Life](https://love.allwomenstalk.com/reasons-why-its-okay-to-be-single/)
+- [7 Possible Reasons You May Not Have an Early Retirement](https://money.allwomenstalk.com/possible-reasons-you-may-not-have-an-early-retirement/)
+- [11 Reasons Why the Worst Co-Workers Are the Most Successful](https://funny.allwomenstalk.com/reasons-why-the-worst-co-workers-are-the-most-successful/)
+- [Should You Ever Ditch a Friend for Good?](https://inspiration.allwomenstalk.com/reasons-to-ditch-a-friend-for-good/)
+- [7 Reasons You Won't Enjoy Sharing a House when You're over 30](https://lifestyle.allwomenstalk.com/reasons-you-wont-enjoy-sharing-a-house-when-youre-over-30/)
 - [disadvantages of popping pimples](https://skincare.allwomenstalk.com/majorly-important-reasons-not-to-pop-a-pimple/)
-- [Understanding Why It's Cool to Embrace the Single ...](https://love.allwomenstalk.com/reasons-why-its-okay-to-be-single/)
-- [Should You Ever Ditch a Friend for Good? ...](https://inspiration.allwomenstalk.com/reasons-to-ditch-a-friend-for-good/)
-- [11 Reasons Why the Worst Co-Workers Are the Most S...](https://funny.allwomenstalk.com/reasons-why-the-worst-co-workers-are-the-most-successful/)
-- [7 Possible Reasons You May Not Have an Early Retir...](https://money.allwomenstalk.com/possible-reasons-you-may-not-have-an-early-retirement/)
-- [7 Reasons Not to Take a  Sickie off Work ...](https://money.allwomenstalk.com/reasons-not-to-take-a-sickie-off-work/)
-- [7 Possible Causes of Teenage Depression ...](https://teen.allwomenstalk.com/possible-causes-of-teenage-depression/)
-- [7 Reasons You Won't Enjoy Sharing a House when You...](https://lifestyle.allwomenstalk.com/reasons-you-wont-enjoy-sharing-a-house-when-youre-over-30/)
-- [10 Incredibly Smart Reasons Not to Drink at Holida...](https://lifestyle.allwomenstalk.com/incredibly-smart-reasons-not-to-drink-at-holiday-parties/)
-- [8 Reasons to Say No to Drugs ...](https://allwomenstalk.com/8-reasons-to-say-no-to-drugs/)
+- [10 Incredibly Smart Reasons Not to Drink at Holiday Parties](https://lifestyle.allwomenstalk.com/incredibly-smart-reasons-not-to-drink-at-holiday-parties/)
+- [8 Reasons to Say No to Drugs](https://allwomenstalk.com/8-reasons-to-say-no-to-drugs/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Signs You Might Be a Chronic Perfectionist ..."
-description: "You Need to Always Be in Control; Nothing is Ever Good Enough; You’ve Always Been Eager to Please; You Procrastinate a Lot"
+title: "7 Signs You Might Be a Chronic Perfectionist"
+description: "If you think you might be a chronic perfectionist, you should really take some action and do something to change that, so it won’t affect your happiness…"
 url: "https://health.allwomenstalk.com/signs-you-might-be-a-chronic-perfectionist/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Signs You Might Be a Chronic Perfectionist ...
+# 7 Signs You Might Be a Chronic Perfectionist
 
 If you think you might be a chronic perfectionist, you should really take some action and do something to change that, so it won’t affect your happiness in the long term. Do you always feel the need to control everything around you? Have you always been a high achiever or do you feel the need to get every little thing right every single time? If your answer to all these questions is yes, you might have to reconsider your priorities and learn that the universe will not bend to your very will. Just like psychologist David Burns warned in a 1980 Psychology Today essay, "Reaching for the stars, perfectionists may end up clutching at air…[Perfectionists] are especially given to troubled relationships and mood disorders.” If things don’t work out the way they want, most perfectionists tend to sink into depression and they view themselves as failures, no matter how talented and amazing they really are. Pay attention to these next signs you might be a chronic perfectionist that could hold you back, because you shouldn’t let anything stand in the way of your happiness:
 
@@ -44,18 +44,18 @@ It’s hard being a perfectionist. You always feel like you need to be strong an
 
 ## Related Posts
 
-- [7 Signs You May Be Controlling and How to Let Go o...](https://love.allwomenstalk.com/signs-you-may-be-controlling-and-how-to-let-go-of-that/)
-- [7 Signs You're Exercising Too Hard and  You Should...](https://fitness.allwomenstalk.com/signs-youre-exercising-too-hard-and-you-should-slow-down/)
-- [7 Signs You Need to Let Go More with Your Teenager...](https://parenting.allwomenstalk.com/signs-you-need-to-let-go-more-with-your-teenager/)
-- [7 Signs You May Have a Thyroid Problem ...](https://health.allwomenstalk.com/signs-you-may-have-a-thyroid-problem-2/)
-- [9 Signs and Symptoms of Fibromyalgia ...](https://health.allwomenstalk.com/signs-and-symptoms-of-fibromyalgia/)
-- [7 Signs of Eating Disorders Teens Should Be Aware ...](https://teen.allwomenstalk.com/signs-of-eating-disorders-teens-should-be-aware-of/)
-- [7 Signs You Have a Debt Problem ...](https://money.allwomenstalk.com/signs-you-have-a-debt-problem/)
-- [7 Signs of Depression That Mean You Should Get Hel...](https://mindfulness.allwomenstalk.com/signs-of-depression-that-mean-you-should-get-help/)
-- [7 Side-Splitting Signs You're Suffering from Senio...](https://funny.allwomenstalk.com/signs-youre-suffering-from-senioritis/)
-- [7 SIgns of Dehydration That Shouldn't Be Ignored ....](https://health.allwomenstalk.com/signs-of-dehydration-that-shouldnt-be-ignored/)
-- [8 Signs That You Are a Drama Queen ...](https://allwomenstalk.com/8-signs-that-you-are-a-drama-queen/)
-- [8 Signs You May Be a Hypochondriac ...](https://allwomenstalk.com/8-signs-you-may-be-a-hypochondriac/)
+- [7 Signs You Need to Let Go More with Your Teenager](https://parenting.allwomenstalk.com/signs-you-need-to-let-go-more-with-your-teenager/)
+- [9 Signs and Symptoms of Fibromyalgia](https://health.allwomenstalk.com/signs-and-symptoms-of-fibromyalgia/)
+- [7 Side-Splitting Signs You're Suffering from Senioritis](https://funny.allwomenstalk.com/signs-youre-suffering-from-senioritis/)
+- [7 SIgns of Dehydration That Shouldn't Be Ignored](https://health.allwomenstalk.com/signs-of-dehydration-that-shouldnt-be-ignored/)
+- [7 Signs of Depression That Mean You Should Get Help](https://mindfulness.allwomenstalk.com/signs-of-depression-that-mean-you-should-get-help/)
+- [7 Signs of Eating Disorders Teens Should Be Aware of](https://teen.allwomenstalk.com/signs-of-eating-disorders-teens-should-be-aware-of/)
+- [7 Signs You're Exercising Too Hard and  You Should Slow down](https://fitness.allwomenstalk.com/signs-youre-exercising-too-hard-and-you-should-slow-down/)
+- [7 Signs You May Be Controlling and How to Let Go of That](https://love.allwomenstalk.com/signs-you-may-be-controlling-and-how-to-let-go-of-that/)
+- [7 Signs You May Have a Thyroid Problem](https://health.allwomenstalk.com/signs-you-may-have-a-thyroid-problem-2/)
+- [7 Signs You Have a Debt Problem](https://money.allwomenstalk.com/signs-you-have-a-debt-problem/)
+- [8 Signs That You Are a Drama Queen](https://allwomenstalk.com/8-signs-that-you-are-a-drama-queen/)
+- [8 Signs You May Be a Hypochondriac](https://allwomenstalk.com/8-signs-you-may-be-a-hypochondriac/)
 
 ## Site Information
 

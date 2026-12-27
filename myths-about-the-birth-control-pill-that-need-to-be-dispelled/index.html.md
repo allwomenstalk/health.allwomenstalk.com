@@ -1,12 +1,12 @@
 ---
-title: "9 Myths about the Birth Control Pill That Need to Be Dispelled ..."
-description: "“You Still Have Periods”; “It Will Regulate Your Period”; “It Will Cure Your Mood Swings”; “It Can Reduce Risk of Cancer”; “No Risk of Clotting”"
+title: "9 Myths about the Birth Control Pill That Need to Be Dispelled"
+description: "Here’s the thing."
 url: "https://health.allwomenstalk.com/myths-about-the-birth-control-pill-that-need-to-be-dispelled/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2019-03-14"
 ---
 
-# 9 Myths about the Birth Control Pill That Need to Be Dispelled ...
+# 9 Myths about the Birth Control Pill That Need to Be Dispelled
 
 Here’s the thing. Women’s sexuality and sexual health has always been something of a taboo topic throughout history, and because of this, we don’t tend to talk about it and hear about it as much as we should. Due to the hush-hush nature of it all, lots of rumours and myths tend to pop up with regards to things like different methods of birth control, and these rumours can sometimes be harmful and dangerous! To help make things clearer, here are nine **myths about the birth control pill that need to be dispelled**.
 
@@ -48,18 +48,18 @@ There is a common myth that taking the pill somehow results in a loss of attract
 
 ## Related Posts
 
-- [The Booming Business of Home-Based Healthcare Opti...](https://health.allwomenstalk.com/the-booming-business-of-home-based-healthcare-options/)
-- [Diabetes Guide for Women: Symptoms, Risks, and Pre...](https://health.allwomenstalk.com/diabetes-guide-for-women-symptoms-risks-and-preventive-measures/)
-- [What You Need to Know about Chlamydia ...](https://health.allwomenstalk.com/what-you-need-to-know-about-chlamydia/)
-- [6 Health Issues Women May Not Be Aware of ...](https://allwomenstalk.com/health-issues-women-may-not-be-aware-of/)
-- [Everything You Need to Know about Holi ...](https://lifestyle.allwomenstalk.com/everything-you-need-to-know-about-holi/)
-- [You Need to Know This One Thing before Buying Any ...](https://health.allwomenstalk.com/you-need-to-know-this-one-thing-before-buying-any-cbd-oil-product/)
-- [Let's Put STD Awareness Month in Perspective ...](https://health.allwomenstalk.com/lets-put-std-awareness-month-in-perspective/)
-- [Five Things DNA Testing Can do to Help You ...](https://health.allwomenstalk.com/five-things-dna-testing-can-do-to-help-you/)
+- [Everything You Need to Know about Holi](https://lifestyle.allwomenstalk.com/everything-you-need-to-know-about-holi/)
+- [Let's Put STD Awareness Month in Perspective](https://health.allwomenstalk.com/lets-put-std-awareness-month-in-perspective/)
+- [What to Know about HGH Therapy](https://health.allwomenstalk.com/what-to-know-about-hgh-therapy/)
+- [Five Things DNA Testing Can do to Help You](https://health.allwomenstalk.com/five-things-dna-testing-can-do-to-help-you/)
+- [What You Need to Know about Chlamydia](https://health.allwomenstalk.com/what-you-need-to-know-about-chlamydia/)
 - [pcos best supplements](https://health.allwomenstalk.com/top-supplements-for-women-with-pcos/)
-- [What to Know about HGH Therapy ...](https://health.allwomenstalk.com/what-to-know-about-hgh-therapy/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [10 Methods of Birth Control ...](https://parenting.allwomenstalk.com/methods-of-birth-control/)
+- [The Booming Business of Home-Based Healthcare Options](https://health.allwomenstalk.com/the-booming-business-of-home-based-healthcare-options/)
+- [Diabetes Guide for Women: Symptoms, Risks, and Preventive Measures](https://health.allwomenstalk.com/diabetes-guide-for-women-symptoms-risks-and-preventive-measures/)
+- [6 Health Issues Women May Not Be Aware of](https://allwomenstalk.com/health-issues-women-may-not-be-aware-of/)
+- [You Need to Know This One Thing before Buying Any CBD Oil Product](https://health.allwomenstalk.com/you-need-to-know-this-one-thing-before-buying-any-cbd-oil-product/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [10 Methods of Birth Control](https://parenting.allwomenstalk.com/methods-of-birth-control/)
 
 ## Site Information
 

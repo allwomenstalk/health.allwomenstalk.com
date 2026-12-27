@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Things Your Brain Does ..."
-description: "Generates Enough Electricity to Power a Lightbulb; Has 70,000 Thoughts per Day; Reads People’s Faces; Senses Danger; Cures Illnesses"
+title: "7 Amazing Things Your Brain Does"
+description: "There are so many interesting and incredible things your brain does on a day-to-day basis that you probably don’t realise!"
 url: "https://health.allwomenstalk.com/amazing-things-your-brain-does/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2014-05-01"
 ---
 
-# 7 Amazing Things Your Brain Does ...
+# 7 Amazing Things Your Brain Does
 
 There are so many interesting and incredible things your brain does on a day-to-day basis that you probably don’t realise! If you smile, think, see, get nervous or have an idea, you can thank your amazing brain. Did you know your brain can also cure illnesses? Read on to find out more amazing things your brain does!
 
@@ -42,18 +42,18 @@ It’s easy to overlook all of the amazing things your brain does daily, but hop
 
 ## Related Posts
 
-- [loreal color riche le stylo smoky shadow avant](https://lifestyle.allwomenstalk.com/wonderful-things-about-being-a-twin/)
-- [9 Everyday Things That Mess with Your Mind ...](https://health.allwomenstalk.com/everyday-things-that-mess-with-your-mind/)
-- [7 TED Talks about the Self That You Won't Stop Rav...](https://inspiration.allwomenstalk.com/ted-talks-about-the-self-that-you-wont-stop-raving-about/)
-- [7 Things Immigrants from Struggling Countries Can ...](https://lifestyle.allwomenstalk.com/things-immigrants-from-struggling-countries-can-appreciate/)
-- [never feel guilty](https://inspiration.allwomenstalk.com/things-you-should-never-feel-guilty-about/)
-- [7 Awful and Amazing Feelings Teenagers Understand ...](https://teen.allwomenstalk.com/awful-and-amazing-feelings-teenagers-understand/)
-- [7 Simple Things That Impress People around You ...](https://inspiration.allwomenstalk.com/simple-things-that-impress-people-around-you/)
-- [7 Well-kept Secrets of Highly Persuasive Speakers ...](https://inspiration.allwomenstalk.com/well-kept-secrets-of-highly-persuasive-speakers/)
-- [7 Important Things Everyone Should Know about Ther...](https://health.allwomenstalk.com/important-things-everyone-should-know-about-therapy/)
 - [how to learn from rejection](https://inspiration.allwomenstalk.com/awesome-things-to-learn-from-rejection/)
-- [7 Ways to Increase Your Brain Power ...](https://health.allwomenstalk.com/ways-to-increase-your-brain-power/)
-- [7 Ways to Improve Your Concentration ...](https://allwomenstalk.com/7-ways-to-improve-your-concentration/)
+- [7 Well-kept Secrets of Highly Persuasive Speakers](https://inspiration.allwomenstalk.com/well-kept-secrets-of-highly-persuasive-speakers/)
+- [7 Simple Things That Impress People around You](https://inspiration.allwomenstalk.com/simple-things-that-impress-people-around-you/)
+- [never feel guilty](https://inspiration.allwomenstalk.com/things-you-should-never-feel-guilty-about/)
+- [9 Everyday Things That Mess with Your Mind](https://health.allwomenstalk.com/everyday-things-that-mess-with-your-mind/)
+- [loreal color riche le stylo smoky shadow avant](https://lifestyle.allwomenstalk.com/wonderful-things-about-being-a-twin/)
+- [7 TED Talks about the Self That You Won't Stop Raving about](https://inspiration.allwomenstalk.com/ted-talks-about-the-self-that-you-wont-stop-raving-about/)
+- [7 Things Immigrants from Struggling Countries Can Appreciate](https://lifestyle.allwomenstalk.com/things-immigrants-from-struggling-countries-can-appreciate/)
+- [7 Important Things Everyone Should Know about Therapy](https://health.allwomenstalk.com/important-things-everyone-should-know-about-therapy/)
+- [7 Awful and Amazing Feelings Teenagers Understand](https://teen.allwomenstalk.com/awful-and-amazing-feelings-teenagers-understand/)
+- [7 Ways to Increase Your Brain Power](https://health.allwomenstalk.com/ways-to-increase-your-brain-power/)
+- [7 Ways to Improve Your Concentration](https://allwomenstalk.com/7-ways-to-improve-your-concentration/)
 
 ## Site Information
 

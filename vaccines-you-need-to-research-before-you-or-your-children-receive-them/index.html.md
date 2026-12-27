@@ -1,12 +1,12 @@
 ---
-title: "7 Vaccines You Need to Research before You or Your Children Receive Them ..."
-description: "Flu Vaccine; Gardasil; MMR; Hepatitis B; DTAP"
+title: "7 Vaccines You Need to Research before You or Your Children Receive Them"
+description: "There are many vaccines to research before you make the decision to get them for yourself or your children."
 url: "https://health.allwomenstalk.com/vaccines-you-need-to-research-before-you-or-your-children-receive-them/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-01-03"
 ---
 
-# 7 Vaccines You Need to Research before You or Your Children Receive Them ...
+# 7 Vaccines You Need to Research before You or Your Children Receive Them
 
 There are many vaccines to research before you make the decision to get them for yourself or your children. Truly, you don't really think about vaccines and the benefits and potential risks associated with receiving vaccines until you have you own children, and have to make more mindful decisions about another person's health. I believe some things are meant to be questioned and understood from your own research and knowledge, including decisions about your heath - I am not a medical professional and am not giving medical advice - but the best option is to always to talk to a doctor that you trust and respect! After loads of research and a lot of discussion with my own pediatrician, here are 7 vaccines to research that I feel are most important for your health and for the health of your kids!
 
@@ -42,18 +42,18 @@ The choice to vaccinate - whether fully, partially or not at all - is extremely 
 
 ## Related Posts
 
-- [Things You Absolutely Need to Talk to Your OBGYN a...](https://health.allwomenstalk.com/top-things-to-talk-to-your-obgyn-about/)
-- [7 Tips to Help You Prepare for Your Hysterectomy ....](https://health.allwomenstalk.com/tips-to-help-you-prepare-for-your-hysterectomy/)
-- [7 Old Wives' Tales about Your Health ...](https://health.allwomenstalk.com/old-wives-tales-about-your-health/)
-- [7 Questions Senior Ladies Should Ask Their Doctor ...](https://health.allwomenstalk.com/questions-senior-ladies-should-ask-their-doctor-at-their-annual-checkup/)
-- [7 Crucial Heart Health Tips for Women ...](https://health.allwomenstalk.com/crucial-heart-health-tips-for-women/)
-- [9 Differences between a Naturopath and a General P...](https://health.allwomenstalk.com/differences-between-a-naturopath-and-a-general-practitioner/)
-- [7 Causes of Fatigue and How to Resolve Them ...](https://health.allwomenstalk.com/causes-of-fatigue-and-what-you-can-do-to-resolve-it/)
+- [7 Tips to Help You Prepare for Your Hysterectomy](https://health.allwomenstalk.com/tips-to-help-you-prepare-for-your-hysterectomy/)
+- [7 Old Wives' Tales about Your Health](https://health.allwomenstalk.com/old-wives-tales-about-your-health/)
+- [7 Questions Senior Ladies Should Ask Their Doctor at Their Annual Checkup](https://health.allwomenstalk.com/questions-senior-ladies-should-ask-their-doctor-at-their-annual-checkup/)
+- [7 Crucial Heart Health Tips for Women](https://health.allwomenstalk.com/crucial-heart-health-tips-for-women/)
+- [7 Causes of Fatigue and How to Resolve Them](https://health.allwomenstalk.com/causes-of-fatigue-and-what-you-can-do-to-resolve-it/)
 - [health talk topics for ladies](https://health.allwomenstalk.com/health-topics-every-woman-should-be-more-familiar-with/)
-- [7 Facts about Knee Injuries and How to Prevent The...](https://fitness.allwomenstalk.com/facts-about-knee-injuries-and-how-to-prevent-them/)
-- [7 Things Everyone Should Know about Joint Hypermob...](https://health.allwomenstalk.com/things-everyone-should-know-about-joint-hypermobility-syndrome/)
-- [Top 7 Things to Teach Your Children ...](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
-- [7 Tips for Parents of Kids with Special Needs ...](https://parenting.allwomenstalk.com/7-tips-for-parents-of-kids-with-special-needs/)
+- [7 Facts about Knee Injuries and How to Prevent Them](https://fitness.allwomenstalk.com/facts-about-knee-injuries-and-how-to-prevent-them/)
+- [Things You Absolutely Need to Talk to Your OBGYN about](https://health.allwomenstalk.com/top-things-to-talk-to-your-obgyn-about/)
+- [7 Things Everyone Should Know about Joint Hypermobility Syndrome](https://health.allwomenstalk.com/things-everyone-should-know-about-joint-hypermobility-syndrome/)
+- [9 Differences between a Naturopath and a General Practitioner](https://health.allwomenstalk.com/differences-between-a-naturopath-and-a-general-practitioner/)
+- [Top 7 Things to Teach Your Children](https://parenting.allwomenstalk.com/top-7-things-to-teach-your-children/)
+- [7 Tips for Parents of Kids with Special Needs](https://parenting.allwomenstalk.com/7-tips-for-parents-of-kids-with-special-needs/)
 
 ## Site Information
 

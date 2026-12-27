@@ -1,12 +1,12 @@
 ---
-title: "Why a Glass of Wine a Day Keeps the Doctor Away ..."
-description: "Wine Can Help Your Memory Stay in Good Shape; A Glass of Wine Can Help You Sleep Better; The Antioxidants in Wine Boost Your Immune System"
+title: "Why a Glass of Wine a Day Keeps the Doctor Away"
+description: "We have been enjoying wine for thousands of years and there has been many a paper/thesis and article written on the benefits and downsides of wine."
 url: "https://health.allwomenstalk.com/why-a-glass-of-wine-a-day-keeps-the-doctor-away/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-02"
 ---
 
-# Why a Glass of Wine a Day Keeps the Doctor Away ...
+# Why a Glass of Wine a Day Keeps the Doctor Away
 
 We have been enjoying wine for thousands of years and there has been many a paper/thesis and article written on the benefits and downsides of wine. Most have agreed there are some great benefits to drinking wine, but the salient point is moderation. If you want to know why a glass of wine a day is good for you, read on. Cheers!
 
@@ -50,18 +50,18 @@ I’m off to crack open a bottle of Merlot. Who’s joining me?
 
 ## Related Posts
 
-- [how much protein in quinoa](https://food.allwomenstalk.com/this-is-why-everyone-is-eating-quinoa-and-you-should-too/)
-- [rich people lunch](https://food.allwomenstalk.com/this-is-why-even-rich-people-brown-bag-it/)
-- [health benefits of dark beer](https://food.allwomenstalk.com/this-is-why-beer-is-actually-good-for-you/)
 - [coconut sugar walmart](https://food.allwomenstalk.com/you-wont-believe-all-the-benefits-of-coconut-sugar/)
-- [benefits of drinking a gallon of water](https://health.allwomenstalk.com/benefits-of-drinking-one-gallon-of-water-per-day/)
-- [can u eat too much yogurt](https://health.allwomenstalk.com/can-eating-yogurt-save-your-life/)
-- [what to eat with tuna steaks](https://food.allwomenstalk.com/this-is-why-you-should-eat-tuna-fish-regularly/)
-- [components of apple cider vinegar](https://food.allwomenstalk.com/ways-to-eat-the-benefits-of-apple-cider-vinegar/)
 - [is eating pineapple good for your skin](https://beauty.allwomenstalk.com/why-you-should-be-using-pineapple-in-your-beauty-routine/)
 - [is himalayan salt radioactive](https://health.allwomenstalk.com/heres-why-you-should-buy-himalayan-pink-salt-this-week/)
-- [10 Top Beverages to Help You Keep a Healthy Heart ...](https://food.allwomenstalk.com/top-beverages-to-help-you-keep-a-healthy-heart/)
-- [7 Reasons Why a Glass of Wine is Good for You ...](https://health.allwomenstalk.com/7-reasons-why-a-glass-of-wine-is-good-for-you/)
+- [how much protein in quinoa](https://food.allwomenstalk.com/this-is-why-everyone-is-eating-quinoa-and-you-should-too/)
+- [benefits of drinking a gallon of water](https://health.allwomenstalk.com/benefits-of-drinking-one-gallon-of-water-per-day/)
+- [rich people lunch](https://food.allwomenstalk.com/this-is-why-even-rich-people-brown-bag-it/)
+- [components of apple cider vinegar](https://food.allwomenstalk.com/ways-to-eat-the-benefits-of-apple-cider-vinegar/)
+- [health benefits of dark beer](https://food.allwomenstalk.com/this-is-why-beer-is-actually-good-for-you/)
+- [what to eat with tuna steaks](https://food.allwomenstalk.com/this-is-why-you-should-eat-tuna-fish-regularly/)
+- [can u eat too much yogurt](https://health.allwomenstalk.com/can-eating-yogurt-save-your-life/)
+- [10 Top Beverages to Help You Keep a Healthy Heart](https://food.allwomenstalk.com/top-beverages-to-help-you-keep-a-healthy-heart/)
+- [7 Reasons Why a Glass of Wine is Good for You](https://health.allwomenstalk.com/7-reasons-why-a-glass-of-wine-is-good-for-you/)
 
 ## Site Information
 

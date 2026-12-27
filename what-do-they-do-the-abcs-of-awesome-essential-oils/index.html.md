@@ -1,12 +1,12 @@
 ---
-title: "What do They do? the ABCs of 19 Awesome Essential Oils ..."
-description: "Aloe Vera; Argan; Avocado; Coconut; Carrot Seed"
+title: "What do They do? the ABCs of 19 Awesome Essential Oils"
+description: "Essential oils can be used for just about anything, but it can be kind of overwhelming to figure out which oils to use, and for what. I can help!"
 url: "https://health.allwomenstalk.com/what-do-they-do-the-abcs-of-awesome-essential-oils/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# What do They do? the ABCs of 19 Awesome Essential Oils ...
+# What do They do? the ABCs of 19 Awesome Essential Oils
 
 Essential oils can be used for just about anything, but it can be kind of overwhelming to figure out which oils to use, and for what. I can help! I've scoured the interwebs for all the info you need, in a handy alphabetical format. Here are a few of the most popular essential oils and their uses.
 
@@ -88,18 +88,18 @@ Want long, luscious, thick locks? Then use a little ylang-ylang oil at the roots
 
 ## Related Posts
 
-- [what to do with unwanted perfume](https://perfumes.allwomenstalk.com/crafty-ways-to-reuse-your-old-perfume/)
-- [best holiday perfumes](https://perfumes.allwomenstalk.com/the-perfumes-youll-want-to-wear-around-the-holidays/)
-- [9 Scents That'll Take You on a Trip through Perfum...](https://perfumes.allwomenstalk.com/scents-thatll-take-you-on-a-trip-through-perfume-history/)
-- [7 Holiday Candles to Keep Your House Smelling Fest...](https://perfumes.allwomenstalk.com/holiday-candles-to-keep-your-house-smelling-festive/)
+- [Essential Oils to Place on Your Nightstand](https://beauty.allwomenstalk.com/essential-oils-to-place-on-your-nightstand/)
+- [Here's How to Better Your Mood with These Smells](https://health.allwomenstalk.com/heres-how-to-better-your-mood-with-these-smells/)
 - [how to smell good while working out](https://running.allwomenstalk.com/heres-how-to-smell-fresh-after-a-run/)
-- [Here's How to Better Your Mood with These Smells ....](https://health.allwomenstalk.com/heres-how-to-better-your-mood-with-these-smells/)
-- [Essential Oils to Place on Your Nightstand ...](https://beauty.allwomenstalk.com/essential-oils-to-place-on-your-nightstand/)
-- [Woodland Fragrances to Buy before Fall's End ...](https://perfumes.allwomenstalk.com/woodland-fragrances-to-buy-before-falls-end/)
-- [perfume ads video](https://perfumes.allwomenstalk.com/perfume-ads-thatll-make-you-want-to-spritz-on-a-scent/)
+- [what to do with unwanted perfume](https://perfumes.allwomenstalk.com/crafty-ways-to-reuse-your-old-perfume/)
+- [Woodland Fragrances to Buy before Fall's End](https://perfumes.allwomenstalk.com/woodland-fragrances-to-buy-before-falls-end/)
 - [will perfume keep mosquitoes away](https://perfumes.allwomenstalk.com/the-delicious-fragrance-thatll-keep-mosquitos-away/)
-- [10 Best Essential Oil Brands You Should Definitely...](https://vityle.com/best-essential-oil-brands/)
-- [8 Excellent Essential Oils for Beautiful Skin ...](https://skincare.allwomenstalk.com/excellent-essential-oils-for-beautiful-skin/)
+- [9 Scents That'll Take You on a Trip through Perfume History](https://perfumes.allwomenstalk.com/scents-thatll-take-you-on-a-trip-through-perfume-history/)
+- [perfume ads video](https://perfumes.allwomenstalk.com/perfume-ads-thatll-make-you-want-to-spritz-on-a-scent/)
+- [7 Holiday Candles to Keep Your House Smelling Festive](https://perfumes.allwomenstalk.com/holiday-candles-to-keep-your-house-smelling-festive/)
+- [best holiday perfumes](https://perfumes.allwomenstalk.com/the-perfumes-youll-want-to-wear-around-the-holidays/)
+- [10 Best Essential Oil Brands You Should Definitely Know about](https://vityle.com/best-essential-oil-brands/)
+- [8 Excellent Essential Oils for Beautiful Skin](https://skincare.allwomenstalk.com/excellent-essential-oils-for-beautiful-skin/)
 
 ## Site Information
 

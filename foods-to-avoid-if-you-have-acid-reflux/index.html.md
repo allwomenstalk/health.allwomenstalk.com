@@ -1,12 +1,12 @@
 ---
-title: "9 Foods to Avoid if You Have Acid Reflux ..."
-description: "Chocolate; Spicy; Tomato-Based; Citrus; Fried Foods"
+title: "9 Foods to Avoid if You Have Acid Reflux"
+description: "If you are one of many people who suffer from heartburn when eating, you may be wondering what foods to avoid if you have acid reflux."
 url: "https://health.allwomenstalk.com/foods-to-avoid-if-you-have-acid-reflux/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2020-11-18"
 ---
 
-# 9 Foods to Avoid if You Have Acid Reflux ...
+# 9 Foods to Avoid if You Have Acid Reflux
 
 If you are one of many people who suffer from heartburn when eating, you may be wondering what [foods to avoid](https://food.allwomenstalk.com/critical-foods-to-avoid-if-you-suffer-from-anxiety/) if you have acid reflux. Acid reflux happens when the esophageal sphincter opens or fails to close correctly, causing food and stomach acid to come back into the esophagus. This can leave a nasty acidic taste in the mouth and cause a burning feeling in the throat and chest. Certain foods are more likely to cause acid reflux, so by eliminating these foods from your diet, you can lessen your occurrences. Check out these foods to avoid if you have acid reflux.
 
@@ -65,17 +65,17 @@ Do you have acid reflux? What foods do you have to avoid and which ones here are
 ## Related Posts
 
 - [maca post workout](https://food.allwomenstalk.com/great-post-workout-foods-that-are-also-pretty-delicious-too/)
-- [healthy alternative to m&m's](https://food.allwomenstalk.com/healthy-vegan-candy-alternatives-that-wont-break-your-diet/)
-- [do oranges help with anxiety](https://food.allwomenstalk.com/foods-that-will-boost-your-mood-and-help-with-anxiety/)
-- [fruit pouches](https://food.allwomenstalk.com/best-pouch-snacks-for-easy-healthy-snacking/)
-- [a bad rap or bad rep](https://food.allwomenstalk.com/healthy-foods-with-a-bad-reputation/)
-- [dried fig recipes healthy](https://food.allwomenstalk.com/delicious-fig-recipes-that-will-keep-you-happy-and-healthy/)
 - [ac6 salad](https://food.allwomenstalk.com/healthy-salad-recipes-that-act-as-full-meals/)
 - [orange and calcium](https://food.allwomenstalk.com/ways-for-vegans-to-up-their-calcium-intake/)
+- [healthy alternative to m&m's](https://food.allwomenstalk.com/healthy-vegan-candy-alternatives-that-wont-break-your-diet/)
 - [kashi bars nutrition](https://food.allwomenstalk.com/yummy-nutritional-bars-to-keep-you-satisfied-on-the-go/)
 - [are artichokes fermented](https://food.allwomenstalk.com/foods-that-increase-your-good-gut-bacteria-to-help-you-feel-better-fast/)
-- [8 Foods to Avoid While Breastfeeding ...](https://parenting.allwomenstalk.com/8-foods-to-avoid-while-breastfeeding/)
-- [7 Foods to Avoid While Pregnant ...](https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/)
+- [do oranges help with anxiety](https://food.allwomenstalk.com/foods-that-will-boost-your-mood-and-help-with-anxiety/)
+- [dried fig recipes healthy](https://food.allwomenstalk.com/delicious-fig-recipes-that-will-keep-you-happy-and-healthy/)
+- [a bad rap or bad rep](https://food.allwomenstalk.com/healthy-foods-with-a-bad-reputation/)
+- [fruit pouches](https://food.allwomenstalk.com/best-pouch-snacks-for-easy-healthy-snacking/)
+- [8 Foods to Avoid While Breastfeeding](https://parenting.allwomenstalk.com/8-foods-to-avoid-while-breastfeeding/)
+- [7 Foods to Avoid While Pregnant](https://parenting.allwomenstalk.com/7-foods-to-avoid-while-pregnant/)
 
 ## Site Information
 

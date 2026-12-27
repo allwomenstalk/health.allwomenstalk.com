@@ -1,12 +1,12 @@
 ---
-title: "7 Surprisingly Useful but Quite Simple Ways to Encourage Good Health in Your Man ..."
-description: "Eat Veggies!; Extra Broccoli; Pregnancy; Sour Breath; Floss, Floss, and Floss Again!"
+title: "7 Surprisingly Useful but Quite Simple Ways to Encourage Good Health in Your Man"
+description: "As important as good health is to you, consideration needs to be given to your partner’s physical wellbeing."
 url: "https://health.allwomenstalk.com/surprisingly-useful-but-quite-simple-ways-to-encourage-good-health-in-your-man/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Surprisingly Useful but Quite Simple Ways to Encourage Good Health in Your Man ...
+# 7 Surprisingly Useful but Quite Simple Ways to Encourage Good Health in Your Man
 
 As important as good health is to you, consideration needs to be given to your partner’s physical wellbeing. Looking after yourself, having a balanced diet and taking regular exercise is terrific but you should also encourage good health in your man. The last thing you want is to be stuck with a man who can barely lift himself off of the sofa to give you a kiss on the cheek, right? Or, simply to be able to not have the constant worry that he’s not taking good care of himself. Encouraging good health is one of the foundations of a happy relationship. With these 7 Surprisingly Useful but Quite Simple Ways to Encourage Good Health in Your Man you can be sure that you will have a romantic relationship for decades to come.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [pinterest.com](https://www.pinterest.com/pin/2158210071124250
 
 ## Related Posts
 
-- [5 Tips on Getting Rid of Mosquitoes …](https://gardening.allwomenstalk.com/tips-on-getting-rid-of-mosquitoes-2/)
-- [7 Wise Ways to Avoid Back Problems ...](https://health.allwomenstalk.com/wise-ways-to-avoid-back-problems/)
-- [A Quick Hand Treatment ...](https://allwomenstalk.com/a-quick-hand-treatment/)
+- [8 Tips for Managing Spring Allergies](https://health.allwomenstalk.com/8-tips-for-managing-spring-allergies/)
+- [5 Tips on Getting Rid of Mosquitoes](https://gardening.allwomenstalk.com/tips-on-getting-rid-of-mosquitoes-2/)
+- [7 Alleged Cures for Hiccups](https://health.allwomenstalk.com/alleged-cures-for-hiccups/)
+- [7 Wise Ways to Avoid Back Problems](https://health.allwomenstalk.com/wise-ways-to-avoid-back-problems/)
+- [9 Natural Herbs You Shouldn't Be without](https://lifestyle.allwomenstalk.com/natural-herbs-you-shouldnt-be-without/)
 - [protect yourself from radiation](https://lifestyle.allwomenstalk.com/7-ways-to-protect-yourself-from-radiation/)
-- [Treats ...](https://allwomenstalk.com/treats/)
-- [8 Tips for Managing Spring Allergies ...](https://health.allwomenstalk.com/8-tips-for-managing-spring-allergies/)
+- [8 Ways to Protect against Harmful Chemicals](https://lifestyle.allwomenstalk.com/ways-to-protect-against-harmful-chemicals/)
+- [A Quick Hand Treatment](https://allwomenstalk.com/a-quick-hand-treatment/)
 - [Foot Care:  Relieving Tired and Swollen Feet](https://allwomenstalk.com/foot-care-relieving-tired-and-swollen-feet/)
-- [8 Ways to Protect against Harmful Chemicals ...](https://lifestyle.allwomenstalk.com/ways-to-protect-against-harmful-chemicals/)
-- [9 Natural Herbs You Shouldn't Be without ...](https://lifestyle.allwomenstalk.com/natural-herbs-you-shouldnt-be-without/)
-- [7 Alleged Cures for Hiccups ...](https://health.allwomenstalk.com/alleged-cures-for-hiccups/)
-- [7 Ways to Keep Your Heart Healthy ...](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
-- [7 Shortcuts to Better Health ...](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
+- [Treats](https://allwomenstalk.com/treats/)
+- [7 Ways to Keep Your Heart Healthy](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
+- [7 Shortcuts to Better Health](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
 
 ## Site Information
 

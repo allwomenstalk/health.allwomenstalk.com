@@ -1,12 +1,12 @@
 ---
-title: "7 Best Homeopathic Books ..."
-description: "Organon of the Medical Art by Samuel Hahnemann, M.D; Health through God's Pharmacy by Maria Treban"
+title: "7 Best Homeopathic Books"
+description: "With homeopathic medicine and healing leaping to the forefront, a lot of people are searching for the best homeopathic books."
 url: "https://health.allwomenstalk.com/best-homeopathic-books/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Best Homeopathic Books ...
+# 7 Best Homeopathic Books
 
 With homeopathic medicine and healing leaping to the forefront, a lot of people are searching for the best homeopathic books. Bearing that in mind, we've come up with a list of books written by the leaders of the homeopathic field. If you're looking for alternative medicines and natural remedies that rely on the similia similibus curentur philosophy, we've got the best homeopathic books to help you get started.
 
@@ -58,18 +58,18 @@ Special thanks to Tamara Masco, our Health and Beauty expert, for finding these 
 
 ## Related Posts
 
-- [top women's lifestyle magazines](https://lifestyle.allwomenstalk.com/magazines-every-woman-should-read/)
-- [reading inspirational books](https://books.allwomenstalk.com/inspirational-books-to-read-this-summer/)
-- [reasons to read a book](https://lifestyle.allwomenstalk.com/reasons-to-read-a-book/)
-- [best modern feminist books](https://lifestyle.allwomenstalk.com/modern-feminism-books-you-need-to-read/)
-- [8 Books for Teens You May Not Have Read ...](https://lifestyle.allwomenstalk.com/books-for-teens-you-may-not-have-read/)
-- [stuck on you tattoos & piercings photos](https://books.allwomenstalk.com/tattoos-inspired-by-books/)
 - [top ten kids books](https://parenting.allwomenstalk.com/best-childrens-books/)
-- [booksontape](https://books.allwomenstalk.com/beautifully-read-books-on-tape/)
-- [what books do they make you read in high school](https://books.allwomenstalk.com/books-from-high-school-you-should-re-read/)
+- [reasons to read a book](https://lifestyle.allwomenstalk.com/reasons-to-read-a-book/)
+- [8 Books for Teens You May Not Have Read](https://lifestyle.allwomenstalk.com/books-for-teens-you-may-not-have-read/)
+- [top women's lifestyle magazines](https://lifestyle.allwomenstalk.com/magazines-every-woman-should-read/)
+- [best modern feminist books](https://lifestyle.allwomenstalk.com/modern-feminism-books-you-need-to-read/)
 - [must read fiction books for young adults](https://lifestyle.allwomenstalk.com/young-adult-fiction-books-that-must-be-read/)
-- [7 Crafts to do at Home ...](https://allwomenstalk.com/7-crafts-to-do-at-home/)
-- [7 Great Books for Writers ...](https://allwomenstalk.com/7-great-books-for-writers/)
+- [stuck on you tattoos & piercings photos](https://books.allwomenstalk.com/tattoos-inspired-by-books/)
+- [what books do they make you read in high school](https://books.allwomenstalk.com/books-from-high-school-you-should-re-read/)
+- [reading inspirational books](https://books.allwomenstalk.com/inspirational-books-to-read-this-summer/)
+- [booksontape](https://books.allwomenstalk.com/beautifully-read-books-on-tape/)
+- [7 Crafts to do at Home](https://allwomenstalk.com/7-crafts-to-do-at-home/)
+- [7 Great Books for Writers](https://allwomenstalk.com/7-great-books-for-writers/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Health Benefits of Licorice You May Not Know about ..."
-description: "Weight Loss; Healthy Looking Skin; Hormones; Stomach Ulcers; Viruses"
+title: "7 Health Benefits of Licorice You May Not Know about"
+description: "There are some health benefits of licorice that you may not know about."
 url: "https://health.allwomenstalk.com/health-benefits-of-licorice-you-may-not-know-about/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Health Benefits of Licorice You May Not Know about ...
+# 7 Health Benefits of Licorice You May Not Know about
 
 There are some health benefits of licorice that you may not know about. Licorice is fifty times sweeter than sugar and contains far less calories than the refined variety. The stem from the plant is a bit of a tongue twister and is known as Glycyrrhiza glabra. This herb has been used for centuries to treat a range of health problems. The raw licorice however, contains a substance called glycyrrhizin, which can cause high blood pressure and fluid retention but this ingredient is very low in licorice flavored confectionery.
 
@@ -44,18 +44,18 @@ I love incorporating different herbs in my diet so I can benefit from a range of
 
 ## Related Posts
 
-- [7 Amazing Benefits of Aloe Vera ...](https://health.allwomenstalk.com/amazing-benefits-of-aloe-vera/)
-- [7 Benefits of Fasting That Are Worth Looking into ...](https://diet.allwomenstalk.com/benefits-of-fasting-that-are-worth-looking-into/)
-- [Crystal Clear Benefits of Cold Showers ...](https://health.allwomenstalk.com/clear-benefits-of-cold-showers-that-you-may-want-to-consider/)
-- [7 Cleansing Benefits of Cucumbers for the Body ...](https://health.allwomenstalk.com/cleansing-benefits-of-cucumbers-for-the-body/)
-- [7 Reasons to Become Acquainted with Gamma-linoleni...](https://health.allwomenstalk.com/reasons-to-become-acquainted-with-gamma-linolenic-acid/)
-- [7 Health Benefits of Carrots to Help You Love Them...](https://health.allwomenstalk.com/health-benefits-of-carrots-to-help-you-love-them-more/)
-- [7 Reasons You Need Copper in Your Diet ...](https://health.allwomenstalk.com/reasons-you-need-copper-in-your-diet/)
-- [7 Herbs That Stimulate Digestion and Enhance Your ...](https://health.allwomenstalk.com/herbs-that-stimulate-digestion-and-enhance-your-health/)
-- [9 Undeniable Benefits of Using Aloe Vera for IBS ....](https://health.allwomenstalk.com/undeniable-benefits-of-using-aloe-vera-for-ibs/)
+- [7 Amazing Benefits of Aloe Vera](https://health.allwomenstalk.com/amazing-benefits-of-aloe-vera/)
+- [Crystal Clear Benefits of Cold Showers](https://health.allwomenstalk.com/clear-benefits-of-cold-showers-that-you-may-want-to-consider/)
+- [7 Reasons to Become Acquainted with Gamma-linolenic Acid](https://health.allwomenstalk.com/reasons-to-become-acquainted-with-gamma-linolenic-acid/)
+- [7 Reasons You Need Copper in Your Diet](https://health.allwomenstalk.com/reasons-you-need-copper-in-your-diet/)
+- [7 Herbs That Stimulate Digestion and Enhance Your Health](https://health.allwomenstalk.com/herbs-that-stimulate-digestion-and-enhance-your-health/)
 - [why eat potassium rich foods](https://health.allwomenstalk.com/reasons-to-eat-potassium-rich-foods-everyday/)
-- [7 Health Benefits of Coffee You Did Not Know ...](https://health.allwomenstalk.com/health-benefits-of-coffee-you-did-not-know/)
-- [8 Little Known Benefits of Berries ...](https://diet.allwomenstalk.com/little-known-benefits-of-berries/)
+- [7 Health Benefits of Carrots to Help You Love Them More](https://health.allwomenstalk.com/health-benefits-of-carrots-to-help-you-love-them-more/)
+- [7 Benefits of Fasting That Are Worth Looking into](https://diet.allwomenstalk.com/benefits-of-fasting-that-are-worth-looking-into/)
+- [7 Cleansing Benefits of Cucumbers for the Body](https://health.allwomenstalk.com/cleansing-benefits-of-cucumbers-for-the-body/)
+- [9 Undeniable Benefits of Using Aloe Vera for IBS](https://health.allwomenstalk.com/undeniable-benefits-of-using-aloe-vera-for-ibs/)
+- [7 Health Benefits of Coffee You Did Not Know](https://health.allwomenstalk.com/health-benefits-of-coffee-you-did-not-know/)
+- [8 Little Known Benefits of Berries](https://diet.allwomenstalk.com/little-known-benefits-of-berries/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things Every Woman Should Know about Her Period ..."
-description: "What PMS is; How to Control PMS; Toxic Shock Syndrome; Too Much Flow is Actually Too Much; Discharge Patterns"
+title: "7 Things Every Woman Should Know about Her Period"
+description: "Let’s talk about one of those things we aren’t supposed to talk about: periods!"
 url: "https://health.allwomenstalk.com/things-every-woman-should-know-about-her-period/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# 7 Things Every Woman Should Know about Her Period ...
+# 7 Things Every Woman Should Know about Her Period
 
 Let’s talk about one of those things we aren’t supposed to talk about: periods! Almost every woman has one, so if there's anything to be “ashamed” of, it's not knowing everything you should know about your period. It’s a totally normal thing to learn about and discuss, so here are the things every woman should know about her period.
 
@@ -42,18 +42,18 @@ Whether you’ve just had your first period or your hundredth, there’s always 
 
 ## Related Posts
 
-- [Period Facts That You Might Not Know Yet ...](https://health.allwomenstalk.com/period-facts-that-you-might-not-know-yet/)
-- [Listen to the Vital Health Messages Your Body is S...](https://health.allwomenstalk.com/ways-your-body-says-youre-not-as-healthy-as-you-think/)
-- [What Causes Your Period to Slow or Stop Completely...](https://health.allwomenstalk.com/what-causes-your-period-to-slow-or-stop-completely/)
-- [The Lowdown on Toxic Shock Syndrome ...](https://health.allwomenstalk.com/the-lowdown-on-toxic-shock-syndrome/)
-- [These 21 Infographics Can Help You Live Longer ...](https://health.allwomenstalk.com/these-infographics-can-help-you-live-longer/)
-- [Don't Forget to Tell Your Gyno These 7 Things ...](https://health.allwomenstalk.com/dont-forget-to-tell-your-gyno-these-things/)
-- [8 Unusual Psychological Disorders No One Really Kn...](https://mindfulness.allwomenstalk.com/unusual-psychological-disorders-no-one-really-knows-about/)
-- [7 Mistakes to Avoid Making at the Gyno ...](https://health.allwomenstalk.com/mistakes-to-avoid-making-at-the-gyno/)
-- [Irregular Periods and Their Causes ...](https://health.allwomenstalk.com/irregular-periods-and-their-causes/)
-- [If These Are True for You, Your Body Needs More Wa...](https://health.allwomenstalk.com/if-these-are-true-for-you-your-body-needs-more-water/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [Top 10 Tips for Your First Period ...](https://allwomenstalk.com/top-10-tips-for-your-first-period/)
+- [What Causes Your Period to Slow or Stop Completely?](https://health.allwomenstalk.com/what-causes-your-period-to-slow-or-stop-completely/)
+- [8 Unusual Psychological Disorders No One Really Knows about](https://mindfulness.allwomenstalk.com/unusual-psychological-disorders-no-one-really-knows-about/)
+- [7 Mistakes to Avoid Making at the Gyno](https://health.allwomenstalk.com/mistakes-to-avoid-making-at-the-gyno/)
+- [Period Facts That You Might Not Know Yet](https://health.allwomenstalk.com/period-facts-that-you-might-not-know-yet/)
+- [Irregular Periods and Their Causes](https://health.allwomenstalk.com/irregular-periods-and-their-causes/)
+- [The Lowdown on Toxic Shock Syndrome](https://health.allwomenstalk.com/the-lowdown-on-toxic-shock-syndrome/)
+- [Don't Forget to Tell Your Gyno These 7 Things](https://health.allwomenstalk.com/dont-forget-to-tell-your-gyno-these-things/)
+- [Listen to the Vital Health Messages Your Body is Sending You](https://health.allwomenstalk.com/ways-your-body-says-youre-not-as-healthy-as-you-think/)
+- [These 21 Infographics Can Help You Live Longer](https://health.allwomenstalk.com/these-infographics-can-help-you-live-longer/)
+- [If These Are True for You, Your Body Needs More Water](https://health.allwomenstalk.com/if-these-are-true-for-you-your-body-needs-more-water/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [Top 10 Tips for Your First Period](https://allwomenstalk.com/top-10-tips-for-your-first-period/)
 
 ## Site Information
 

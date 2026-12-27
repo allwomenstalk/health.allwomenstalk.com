@@ -1,12 +1,12 @@
 ---
-title: "10 Tips for Staying Germ-Free at Work and School ..."
-description: "Wash Your Hands; Stay Sanitized; Don't Share; Stay Home; Keep Tissues Handy"
+title: "10 Tips for Staying Germ-Free at Work and School"
+description: "If you want to avoid getting sick this winter, there are lots of great tips to stay germ-free, especially at work and school."
 url: "https://health.allwomenstalk.com/tips-for-staying-germ-free-at-work-and-school/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2012-12-15"
 ---
 
-# 10 Tips for Staying Germ\-Free at Work and School ...
+# 10 Tips for Staying Germ\-Free at Work and School
 
 If you want to avoid getting sick this winter, there are lots of great tips to stay germ-free, especially at work and school. Both places are havens for germs, with peers unknowingly passing bacteria back and forth even if they're not outwardly sick. You can keep the flu and various winter colds at bay simply by staying germ-free – and it really is that easy. You'll have to make small changes, but they're easy to incorporate into your daily life. You just have to know what they are, so I'm here to help you learn how to avoid germs in the workplace and the classroom!
 
@@ -54,18 +54,18 @@ These are all efficient, helpful tips to stay germ-free, especially when you're 
 
 ## Related Posts
 
-- [snowboarding tips for first timers](https://lifestyle.allwomenstalk.com/tips-for-the-snowboarding-beginner/)
+- [8 Tips on How to Choose a Perfect Laptop](https://lifestyle.allwomenstalk.com/tips-on-how-to-choose-a-perfect-laptop/)
 - [bepabthen](https://bodyart.allwomenstalk.com/tips-on-caring-for-a-new-tattoo/)
-- [8 Ways to Develop Your Vocabulary ...](https://lifestyle.allwomenstalk.com/ways-to-develop-your-vocabulary/)
-- [8 Tips on How to Choose Running Shoes Perfect for ...](https://health.allwomenstalk.com/tips-on-how-to-choose-running-shoes-perfect-for-you/)
-- [8 Tips on How to Choose a Perfect Laptop ...](https://lifestyle.allwomenstalk.com/tips-on-how-to-choose-a-perfect-laptop/)
-- [8 Tips for Good Posture ...](https://health.allwomenstalk.com/tips-for-good-posture/)
-- [7 Steps to Preserve Your Eyesight ...](https://health.allwomenstalk.com/steps-to-preserve-your-eyesight/)
-- [7 Useful Tips on Having a Sober Social Life ...](https://lifestyle.allwomenstalk.com/useful-tips-on-having-a-sober-social-life/)
-- [7 Tips for Mixing Your Prints ...](https://fashion.allwomenstalk.com/tips-for-mixing-your-prints/)
-- [20 Helpful Tips for Quitting Smoking ...](https://vityle.com/helpful-tips-for-quitting-smoking/)
-- [8 Ways to Stay Safe on Campus ...](https://lifestyle.allwomenstalk.com/ways-to-stay-safe-on-campus/)
-- [5 Smart Ways to Work from Home ...](https://allwomenstalk.com/smart-ways-to-work-from-home-2/)
+- [8 Tips for Good Posture](https://health.allwomenstalk.com/tips-for-good-posture/)
+- [8 Ways to Develop Your Vocabulary](https://lifestyle.allwomenstalk.com/ways-to-develop-your-vocabulary/)
+- [7 Steps to Preserve Your Eyesight](https://health.allwomenstalk.com/steps-to-preserve-your-eyesight/)
+- [7 Tips for Mixing Your Prints](https://fashion.allwomenstalk.com/tips-for-mixing-your-prints/)
+- [8 Tips on How to Choose Running Shoes Perfect for You](https://health.allwomenstalk.com/tips-on-how-to-choose-running-shoes-perfect-for-you/)
+- [7 Useful Tips on Having a Sober Social Life](https://lifestyle.allwomenstalk.com/useful-tips-on-having-a-sober-social-life/)
+- [snowboarding tips for first timers](https://lifestyle.allwomenstalk.com/tips-for-the-snowboarding-beginner/)
+- [20 Helpful Tips for Quitting Smoking](https://vityle.com/helpful-tips-for-quitting-smoking/)
+- [8 Ways to Stay Safe on Campus](https://lifestyle.allwomenstalk.com/ways-to-stay-safe-on-campus/)
+- [5 Smart Ways to Work from Home](https://allwomenstalk.com/smart-ways-to-work-from-home-2/)
 
 ## Site Information
 

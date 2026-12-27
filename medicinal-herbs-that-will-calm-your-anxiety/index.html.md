@@ -1,12 +1,12 @@
 ---
-title: "7 Medicinal Herbs That Will Calm Your Anxiety ..."
-description: "Hops; Kava; Lemon Balm; Passion Flower; Skullcap"
+title: "7 Medicinal Herbs That Will Calm Your Anxiety"
+description: "It is a good idea to reach for medicinal herbs to calm your anxiety because it can very draining emotionally and physically."
 url: "https://health.allwomenstalk.com/medicinal-herbs-that-will-calm-your-anxiety/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Medicinal Herbs That Will Calm Your Anxiety ...
+# 7 Medicinal Herbs That Will Calm Your Anxiety
 
 It is a good idea to reach for medicinal herbs to calm your anxiety because it can very draining emotionally and physically. Feeling anxious and nervous is overwhelming, and at times even paralyzing. Some people become so anxious that they have trouble sleeping at night and concentrating during the day. For people who experience anxiety, the nervousness is a serious problem. Fortunately, there are many holistic remedies, including medicinal herbs, to calm your anxiety.
 
@@ -44,18 +44,18 @@ Johnson, Rebecca L., Steven Foster, Tieraona Low Dog, and David Kiefer. National
 
 ## Related Posts
 
-- [Is It Time for a Detox? ...](https://health.allwomenstalk.com/signs-you-need-a-detox/)
-- [7 Effective Tips for Recovering from a Cold or Flu...](https://health.allwomenstalk.com/effective-tips-for-recovering-from-a-cold-or-flu/)
-- [7 Natural Remedies for Back, Chest, and Shoulder A...](https://health.allwomenstalk.com/natural-remedies-for-back-chest-and-shoulder-acne-that-really-work/)
-- [7 Unexpected Health Tricks That Work ...](https://weightloss.allwomenstalk.com/unexpected-health-tricks-that-work/)
+- [7 Unexpected Health Tricks That Work](https://weightloss.allwomenstalk.com/unexpected-health-tricks-that-work/)
+- [7 Foods That Are Natural Painkillers](https://health.allwomenstalk.com/foods-that-are-natural-painkillers/)
+- [7 Ways to Prevent and Recover from Text Neck](https://health.allwomenstalk.com/ways-to-prevent-and-recover-from-text-neck/)
+- [7 Tips for Preventing and Treating Fever Blisters](https://health.allwomenstalk.com/tips-for-preventing-and-treating-fever-blisters/)
+- [Is It Time for a Detox?](https://health.allwomenstalk.com/signs-you-need-a-detox/)
+- [7 Natural Remedies for Back, Chest, and Shoulder Acne That Really Work](https://health.allwomenstalk.com/natural-remedies-for-back-chest-and-shoulder-acne-that-really-work/)
+- [Relieve Your Pain Naturally Using Herbs](https://health.allwomenstalk.com/herbs-for-pain-relief-the-natural-way/)
+- [10 Ways to Use Less Deodorant](https://skincare.allwomenstalk.com/ways-to-use-less-deodorant/)
+- [7 Effective Tips for Recovering from a Cold or Flu](https://health.allwomenstalk.com/effective-tips-for-recovering-from-a-cold-or-flu/)
 - [quick relief for cough and cold](https://health.allwomenstalk.com/cough-and-cold-remedies-for-quick-relief/)
-- [7 Foods That Are Natural Painkillers ...](https://health.allwomenstalk.com/foods-that-are-natural-painkillers/)
-- [7 Ways to Prevent and Recover from Text Neck ...](https://health.allwomenstalk.com/ways-to-prevent-and-recover-from-text-neck/)
-- [10 Ways to Use Less Deodorant ...](https://skincare.allwomenstalk.com/ways-to-use-less-deodorant/)
-- [7 Tips for Preventing and Treating Fever Blisters ...](https://health.allwomenstalk.com/tips-for-preventing-and-treating-fever-blisters/)
-- [Relieve Your Pain Naturally Using Herbs ...](https://health.allwomenstalk.com/herbs-for-pain-relief-the-natural-way/)
-- [5 Healing Herbs ...](https://gardening.allwomenstalk.com/5-healing-herbs/)
-- [8 Best Herbs to Grow for Homemade Remedies ...](https://gardening.allwomenstalk.com/best-herbs-to-grow-for-homemade-remedies/)
+- [5 Healing Herbs](https://gardening.allwomenstalk.com/5-healing-herbs/)
+- [8 Best Herbs to Grow for Homemade Remedies](https://gardening.allwomenstalk.com/best-herbs-to-grow-for-homemade-remedies/)
 
 ## Site Information
 

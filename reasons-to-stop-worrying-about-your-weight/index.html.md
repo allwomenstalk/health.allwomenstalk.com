@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Stop Worrying about Your Weight ..."
-description: "We Are All Different; She's Skinnier than Me; Being Healthy; Will You Ever Be Happy?; It's Not Realistic"
+title: "7 Reasons to Stop Worrying about Your Weight"
+description: "I would find it so refreshing to open up a magazine and read an article on why you should stop worrying about your weight, rather than ways you can lose…"
 url: "https://health.allwomenstalk.com/reasons-to-stop-worrying-about-your-weight/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2014-08-05"
 ---
 
-# 7 Reasons to Stop Worrying about Your Weight ...
+# 7 Reasons to Stop Worrying about Your Weight
 
 I would find it so refreshing to open up a magazine and read an article on why you should stop worrying about your weight, rather than ways you can lose it. I am sick of reading so much more about the ways to avoid food, when what I really want to be doing is eating it. I want to be healthy, of course I do - but the pressure we put on ourselves to look a certain way and the obsession in the media with the 'perfect body' is unarguably not healthy. So, after reading another article urging me to cut out sugar, and gluten, and wheat completely (and I LIKE those things), I wanted to write a post on why it's time to stop worrying about your weight and stop making ourselves miserable.
 
@@ -43,17 +43,17 @@ Obviously, there are people with genuine weight problems that need to be address
 ## Related Posts
 
 - [the 80 10 10 diet](https://diet.allwomenstalk.com/things-you-must-know-about-801010-diet-before-getting-into-it/)
-- [156 calories](https://food.allwomenstalk.com/youll-learn-so-much-from-these-calorie-infographics/)
 - [strong skinny people](https://fitness.allwomenstalk.com/reasons-to-focus-on-being-strong-instead-of-skinny/)
+- [why can't i get a six pack](https://fitness.allwomenstalk.com/reasons-six-pack-abs-are-really-overrated/)
+- [kinds of hunger](https://diet.allwomenstalk.com/types-of-hunger-you-should-be-able-to-distinguish/)
+- [low-fiber restaurant food](https://food.allwomenstalk.com/foods-to-avoid-if-youre-on-a-low-fiber-diet/)
+- [is macaroni and cheese good for acid reflux](https://food.allwomenstalk.com/fatty-foods-that-will-trigger-heartburn-or-at-least-ruin-your-diet/)
 - [is skipping meals bad](https://health.allwomenstalk.com/you-need-to-know-why-skipping-meals-is-bad-for-your-health/)
+- [156 calories](https://food.allwomenstalk.com/youll-learn-so-much-from-these-calorie-infographics/)
 - [orthorexics](https://health.allwomenstalk.com/eating-disorder-alert-see-if-you-could-be-orthorexic/)
 - [paula deen spanish rice](https://food.allwomenstalk.com/heres-why-you-should-never-run-out-of-rice/)
-- [is macaroni and cheese good for acid reflux](https://food.allwomenstalk.com/fatty-foods-that-will-trigger-heartburn-or-at-least-ruin-your-diet/)
-- [kinds of hunger](https://diet.allwomenstalk.com/types-of-hunger-you-should-be-able-to-distinguish/)
-- [why can't i get a six pack](https://fitness.allwomenstalk.com/reasons-six-pack-abs-are-really-overrated/)
-- [low-fiber restaurant food](https://food.allwomenstalk.com/foods-to-avoid-if-youre-on-a-low-fiber-diet/)
-- [7 Reasons You Might Be Struggling to Lose Weight ....](https://weightloss.allwomenstalk.com/7-reasons-you-might-be-struggling-to-lose-weight/)
-- [10 Reasons Why You Are Not Losing Weight ...](https://weightloss.allwomenstalk.com/reasons-why-you-are-not-losing-weight/)
+- [7 Reasons You Might Be Struggling to Lose Weight](https://weightloss.allwomenstalk.com/7-reasons-you-might-be-struggling-to-lose-weight/)
+- [10 Reasons Why You Are Not Losing Weight](https://weightloss.allwomenstalk.com/reasons-why-you-are-not-losing-weight/)
 
 ## Site Information
 

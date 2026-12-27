@@ -1,12 +1,12 @@
 ---
-title: "3 Top Healthcare ICOs of 2018 ..."
-description: "OPU Labs; Smart Containers Group; Basis Neuro"
+title: "3 Top Healthcare ICOs of 2018"
+description: "I'm here to talk about the top Healthcare ICOs of 2018 ."
 url: "https://health.allwomenstalk.com/top-healthcare-icos-of/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2020-12-16"
 ---
 
-# 3 Top Healthcare ICOs of 2018 ...
+# 3 Top Healthcare ICOs of 2018
 
 I'm here to talk about the **top Healthcare ICOs of 2018**. As the age of technology evolves, ICOs impact many industries, from business to education to media. An ICO is a sale of a new business’ own cryptocurrency in efforts to fund themselves when launching with blockchain technology. Sometimes there is a PreICO that can make investing all easier and more beneficial. Here are the **top Healthcare ICOs of 2018**.
 
@@ -29,18 +29,18 @@ For more information, visit the links below:
 
 ## Related Posts
 
-- [4 Awesome Things to Splurge on ...](https://money.allwomenstalk.com/awesome-things-to-splurge-on/)
-- [15 Magical Muggles You Need in Your Life ...](https://inspiration.allwomenstalk.com/magical-muggles-you-need-in-your-life/)
-- [Online Back-to-School Shopping Made Easy ...](https://parenting.allwomenstalk.com/online-back-to-school-shopping-made-easy/)
-- [Best Ever Online Thrift Stores ...](https://fashion.allwomenstalk.com/best-online-thrift-stores-for-fashion/)
-- [5 Customizable Promotional Products for Growing Yo...](https://money.allwomenstalk.com/customizable-promotional-products-for-growing-your-business/)
-- [Video Guide for 10 Things Not to Buy Anymore ...](https://money.allwomenstalk.com/video-guide-for-things-not-to-buy-anymore/)
-- [Things to Stock up on in November ...](https://money.allwomenstalk.com/things-to-stock-up-on-in-november/)
-- [The Best Menstrual Cups to Buy Right Now ⏰ ...](https://health.allwomenstalk.com/the-best-menstrual-cups-to-buy-right-now/)
-- [Awesome Marketing Ideas for Businesses in 2024 ...](https://money.allwomenstalk.com/awesome-marketing-ideas-for-businesses-in/)
+- [4 Awesome Things to Splurge on](https://money.allwomenstalk.com/awesome-things-to-splurge-on/)
+- [Best Ever Online Thrift Stores](https://fashion.allwomenstalk.com/best-online-thrift-stores-for-fashion/)
+- [Video Guide for 10 Things Not to Buy Anymore](https://money.allwomenstalk.com/video-guide-for-things-not-to-buy-anymore/)
+- [15 Magical Muggles You Need in Your Life](https://inspiration.allwomenstalk.com/magical-muggles-you-need-in-your-life/)
+- [Online Back-to-School Shopping Made Easy](https://parenting.allwomenstalk.com/online-back-to-school-shopping-made-easy/)
+- [The Best Menstrual Cups to Buy Right Now ⏰](https://health.allwomenstalk.com/the-best-menstrual-cups-to-buy-right-now/)
 - [Super Easy Ways to Earn Gift Cards Online !](https://money.allwomenstalk.com/super-easy-ways-to-earn-gift-cards-online/)
-- [81 Photos of Stand up to Cancer ...](https://celebs.allwomenstalk.com/stand-up-to-cancer/)
-- [8 Celebrity Campaigners ...](https://allwomenstalk.com/8-celebrity-campaigners/)
+- [5 Customizable Promotional Products for Growing Your Business](https://money.allwomenstalk.com/customizable-promotional-products-for-growing-your-business/)
+- [Things to Stock up on in November](https://money.allwomenstalk.com/things-to-stock-up-on-in-november/)
+- [Awesome Marketing Ideas for Businesses in 2024](https://money.allwomenstalk.com/awesome-marketing-ideas-for-businesses-in/)
+- [81 Photos of Stand up to Cancer](https://celebs.allwomenstalk.com/stand-up-to-cancer/)
+- [8 Celebrity Campaigners](https://allwomenstalk.com/8-celebrity-campaigners/)
 
 ## Site Information
 

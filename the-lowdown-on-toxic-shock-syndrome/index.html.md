@@ -1,12 +1,12 @@
 ---
-title: "The Lowdown on Toxic Shock Syndrome ..."
-description: "What is Toxic Shock Syndrome?; What Are the Symptoms of TSS?; It’s Super Rare; Be Careful when Sleeping with a Tampon in; Consider Your Tampon Size"
+title: "The Lowdown on Toxic Shock Syndrome"
+description: "Did you see the news about the model, Lauren Wasser, who lost her leg due to Toxic Shock Syndrome?"
 url: "https://health.allwomenstalk.com/the-lowdown-on-toxic-shock-syndrome/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# The Lowdown on Toxic Shock Syndrome ...
+# The Lowdown on Toxic Shock Syndrome
 
 Did you see the news about the model, Lauren Wasser, who lost her leg due to Toxic Shock Syndrome? ([people.com](https://people.com/celebrity/model-lauren-wasser-on-losing-her-leg-to-toxic-shock-syndrome/)) It’s horrifying to think that TSS, which can result from you simply forgetting to remove a tampon, could produce such devastating effects. Super scary, huh? As if Mother Nature’s gift isn’t enough of a curse every month, we get this little horror to go along with mood swings, cramps and icky mess. But what should you know about it?
 
@@ -42,18 +42,18 @@ The over-riding message to remember - TSS is rare. However, if you don’t feel 
 
 ## Related Posts
 
-- [Don't Forget to Tell Your Gyno These 7 Things ...](https://health.allwomenstalk.com/dont-forget-to-tell-your-gyno-these-things/)
-- [Destructive Habits That Ruin Your Body You Need to...](https://health.allwomenstalk.com/ways-youre-ruining-you-body-without-realizing-it/)
-- [If These Are True for You, Your Body Needs More Wa...](https://health.allwomenstalk.com/if-these-are-true-for-you-your-body-needs-more-water/)
-- [Menstrual Cups: What You Need to Know ...](https://health.allwomenstalk.com/menstrual-cups-what-you-need-to-know/)
-- [Which Type of Multivitamin Should You Be Taking .....](https://health.allwomenstalk.com/which-type-of-multivitamin-is-meant-for-you/)
-- [Listen to the Vital Health Messages Your Body is S...](https://health.allwomenstalk.com/ways-your-body-says-youre-not-as-healthy-as-you-think/)
+- [Don't Forget to Tell Your Gyno These 7 Things](https://health.allwomenstalk.com/dont-forget-to-tell-your-gyno-these-things/)
+- [Listen to the Vital Health Messages Your Body is Sending You](https://health.allwomenstalk.com/ways-your-body-says-youre-not-as-healthy-as-you-think/)
+- [These 21 Infographics Can Help You Live Longer](https://health.allwomenstalk.com/these-infographics-can-help-you-live-longer/)
+- [If These Are True for You, Your Body Needs More Water](https://health.allwomenstalk.com/if-these-are-true-for-you-your-body-needs-more-water/)
+- [See Your Doctor without Delay if You Have These Period Problems](https://health.allwomenstalk.com/period-problems-you-should-see-a-doctor-about/)
+- [Menstrual Cups: What You Need to Know](https://health.allwomenstalk.com/menstrual-cups-what-you-need-to-know/)
+- [Destructive Habits That Ruin Your Body You Need to Change Now](https://health.allwomenstalk.com/ways-youre-ruining-you-body-without-realizing-it/)
 - [age amazingly](https://skincare.allwomenstalk.com/amazingly-accurate-factors-that-affect-how-quickly-you-age/)
-- [These 21 Infographics Can Help You Live Longer ...](https://health.allwomenstalk.com/these-infographics-can-help-you-live-longer/)
-- [See Your Doctor without Delay if You Have These Pe...](https://health.allwomenstalk.com/period-problems-you-should-see-a-doctor-about/)
-- [7️⃣ Essential Things Everyone Starting a Detox Sho...](https://health.allwomenstalk.com/things-you-should-know-about-doing-a-detox/)
-- [7 Tips for Sensitive Skin ...](https://skincare.allwomenstalk.com/tips-for-sensitive-skin/)
-- [Sensitive Skin DOs and Don'ts ...](https://allwomenstalk.com/sensitive-skin-dos-and-donts/)
+- [7️⃣ Essential Things Everyone Starting a Detox Should Know 🤓](https://health.allwomenstalk.com/things-you-should-know-about-doing-a-detox/)
+- [Which Type of Multivitamin Should You Be Taking](https://health.allwomenstalk.com/which-type-of-multivitamin-is-meant-for-you/)
+- [7 Tips for Sensitive Skin](https://skincare.allwomenstalk.com/tips-for-sensitive-skin/)
+- [Sensitive Skin DOs and Don'ts](https://allwomenstalk.com/sensitive-skin-dos-and-donts/)
 
 ## Site Information
 

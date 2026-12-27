@@ -1,12 +1,12 @@
 ---
-title: "7 Best Nutrients for Your Body and Mind after a Long Day ..."
-description: "Calcium; Magnesium; Potassium; Iron; Tryptophan"
+title: "7 Best Nutrients for Your Body and Mind after a Long Day"
+description: "After a long day at the office, you might just want to kick back with some Ben and Jerry’s and call it a day, but before you do that, consider eating…"
 url: "https://health.allwomenstalk.com/best-nutrients-for-your-body-and-mind-after-a-long-day/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Best Nutrients for Your Body and Mind after a Long Day ...
+# 7 Best Nutrients for Your Body and Mind after a Long Day
 
 After a long day at the office, you might just want to kick back with some Ben and Jerry’s and call it a day, but before you do that, consider eating nutrients for your body and mind instead. Stress can trick you into thinking you need chocolate, wine, and ice cream, when really, you might just need a healthy meal and a hot bath. I realize that kale salads or steamed veggies just don’t sound great after a rough day, so instead of focusing on the food, focus on the nutrients in the food and what they can do for you. Try eating more of these nutrients for your body and mind and you’ll feel like a new person in no time. No sugary ice cream needed!
 
@@ -44,18 +44,18 @@ There are a number of ways you could combine these ingredients to make yourself 
 
 ## Related Posts
 
-- [pillows without chemicals](https://health.allwomenstalk.com/types-of-non-toxic-pillows-that-will-make-you-think-you-are-sleeping-on-a-cloud/)
-- [Are These the Reasons You Aren't Getting Enough Sl...](https://health.allwomenstalk.com/reasons-youre-not-sleeping-enough/)
-- [7 Ways That Lack of Sleep Can Mess with Your Looks...](https://beauty.allwomenstalk.com/ways-that-lack-of-sleep-can-mess-with-your-looks/)
-- [7 Ways to Wake up without Caffeine ...](https://health.allwomenstalk.com/ways-to-wake-up-without-caffeine/)
+- [7 Satisfying Snacks That Help You Sleep](https://food.allwomenstalk.com/satisfying-snacks-that-help-you-sleep/)
+- [Why You Need to Start Getting More Shut-Eye](https://health.allwomenstalk.com/realistic-reasons-to-sleep-more/)
+- [9 Ways to Sleep Better in Hot Summer Weather](https://health.allwomenstalk.com/ways-to-sleep-better-in-hot-summer-weather/)
 - [what happens if you dont get enough sleep](https://health.allwomenstalk.com/things-that-happen-if-you-dont-get-enough-sleep/)
-- [9 Ways to Sleep Better in Hot Summer Weather ...](https://health.allwomenstalk.com/ways-to-sleep-better-in-hot-summer-weather/)
-- [Why You Need to Start Getting More Shut-Eye ...](https://health.allwomenstalk.com/realistic-reasons-to-sleep-more/)
-- [7 Tips for Feeling More Refreshed in the Morning ....](https://lifestyle.allwomenstalk.com/tips-for-feeling-more-refreshed-in-the-morning/)
-- [7 Satisfying Snacks That Help You Sleep ...](https://food.allwomenstalk.com/satisfying-snacks-that-help-you-sleep/)
-- [7 Excellent Yoga Poses to Help You Sleep Better .....](https://fitness.allwomenstalk.com/excellent-yoga-poses-to-help-you-sleep-better/)
-- [7 Foods That Give You Energy ...](https://food.allwomenstalk.com/foods-that-give-you-energy/)
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
+- [7 Ways to Wake up without Caffeine](https://health.allwomenstalk.com/ways-to-wake-up-without-caffeine/)
+- [7 Ways That Lack of Sleep Can Mess with Your Looks](https://beauty.allwomenstalk.com/ways-that-lack-of-sleep-can-mess-with-your-looks/)
+- [Are These the Reasons You Aren't Getting Enough Sleep?](https://health.allwomenstalk.com/reasons-youre-not-sleeping-enough/)
+- [7 Excellent Yoga Poses to Help You Sleep Better](https://fitness.allwomenstalk.com/excellent-yoga-poses-to-help-you-sleep-better/)
+- [7 Tips for Feeling More Refreshed in the Morning](https://lifestyle.allwomenstalk.com/tips-for-feeling-more-refreshed-in-the-morning/)
+- [pillows without chemicals](https://health.allwomenstalk.com/types-of-non-toxic-pillows-that-will-make-you-think-you-are-sleeping-on-a-cloud/)
+- [7 Foods That Give You Energy](https://food.allwomenstalk.com/foods-that-give-you-energy/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
 
 ## Site Information
 

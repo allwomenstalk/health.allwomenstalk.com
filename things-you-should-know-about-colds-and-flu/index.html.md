@@ -1,12 +1,12 @@
 ---
-title: "9 Things You Should Know about Colds and Flu ..."
-description: "Antibiotics Will Not Be Effective; Don’t Starve a Fever; You Can Still Kiss <3; Vitamin C Won’t Prevent the Flu; Being Cold Doesn’t Give You a Cold"
+title: "9 Things You Should Know about Colds and Flu"
+description: "There are so many myths and old wives tales about colds and flu so isn’t it about time we learned the truth?"
 url: "https://health.allwomenstalk.com/things-you-should-know-about-colds-and-flu/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-08-01"
 ---
 
-# 9 Things You Should Know about Colds and Flu ...
+# 9 Things You Should Know about Colds and Flu
 
 There are so many myths and old wives tales about colds and flu so isn’t it about time we learned the truth? What’s the lowdown on these dreaded little plagues of the winter season? What should all health conscious women know about colds and flu?
 
@@ -50,18 +50,18 @@ I hope the truth about colds and flu helps you avoid the worst of the sniffles t
 
 ## Related Posts
 
-- [7 Important Things to Know about Your Melanoma Ris...](https://skincare.allwomenstalk.com/important-things-to-know-about-your-melanoma-risk/)
-- [7 Risks to Take before You Die ...](https://inspiration.allwomenstalk.com/risks-to-take-before-you-die/)
-- [7 Things to Know before Having Neck Enhancement Tr...](https://beauty.allwomenstalk.com/things-to-know-before-having-neck-enhancement-treatments/)
-- [7 Things to Know about Invisalign Braces ...](https://beauty.allwomenstalk.com/things-to-know-about-invisalign-braces/)
-- [8 Online Privacy Concerns Any Internet User Needs ...](https://lifestyle.allwomenstalk.com/online-privacy-concerns-any-internet-user-needs-to-know-about/)
-- [7 Medical Problems You Don't Need to Go to the Eme...](https://health.allwomenstalk.com/medical-problems-you-dont-need-to-go-to-the-emergency-room-for/)
-- [7 Ways You're Sabotaging Your Immune System ...](https://health.allwomenstalk.com/ways-youre-sabotaging-your-immune-system/)
-- [7 Positive Things about Your Period to Make You Ha...](https://health.allwomenstalk.com/positive-things-about-your-period-to-make-you-hate-it-less/)
-- [12 Ways to Mark World Cancer Day – Feb 4th 2015 .....](https://health.allwomenstalk.com/ways-to-mark-world-cancer-day-feb-th/)
-- [7 Things You Should Know about Your Tap Water ...](https://health.allwomenstalk.com/things-you-should-know-about-your-tap-water/)
-- [7 Tips for Kicking Fall Colds ...](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
-- [8 Healthy and Medically Sound Ways to Avoid a Cold...](https://health.allwomenstalk.com/healthy-and-medically-sound-ways-to-avoid-a-cold/)
+- [7 Risks to Take before You Die](https://inspiration.allwomenstalk.com/risks-to-take-before-you-die/)
+- [7 Ways You're Sabotaging Your Immune System](https://health.allwomenstalk.com/ways-youre-sabotaging-your-immune-system/)
+- [7 Positive Things about Your Period to Make You Hate It Less](https://health.allwomenstalk.com/positive-things-about-your-period-to-make-you-hate-it-less/)
+- [7 Things to Know about Invisalign Braces](https://beauty.allwomenstalk.com/things-to-know-about-invisalign-braces/)
+- [7 Medical Problems You Don't Need to Go to the Emergency Room for](https://health.allwomenstalk.com/medical-problems-you-dont-need-to-go-to-the-emergency-room-for/)
+- [7 Important Things to Know about Your Melanoma Risk](https://skincare.allwomenstalk.com/important-things-to-know-about-your-melanoma-risk/)
+- [7 Things You Should Know about Your Tap Water](https://health.allwomenstalk.com/things-you-should-know-about-your-tap-water/)
+- [12 Ways to Mark World Cancer Day – Feb 4th 2015](https://health.allwomenstalk.com/ways-to-mark-world-cancer-day-feb-th/)
+- [8 Online Privacy Concerns Any Internet User Needs to Know about](https://lifestyle.allwomenstalk.com/online-privacy-concerns-any-internet-user-needs-to-know-about/)
+- [7 Things to Know before Having Neck Enhancement Treatments](https://beauty.allwomenstalk.com/things-to-know-before-having-neck-enhancement-treatments/)
+- [7 Tips for Kicking Fall Colds](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
+- [8 Healthy and Medically Sound Ways to Avoid a Cold](https://health.allwomenstalk.com/healthy-and-medically-sound-ways-to-avoid-a-cold/)
 
 ## Site Information
 

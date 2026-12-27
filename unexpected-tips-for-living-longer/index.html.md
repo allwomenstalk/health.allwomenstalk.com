@@ -1,12 +1,12 @@
 ---
-title: "8 Unexpected Tips for Living Longer ..."
-description: "Own a Pet; Learn an Instrument; Get Massages; Exercise Every Day; Drink Wine"
+title: "8 Unexpected Tips for Living Longer"
+description: "I think everyone is interested in tips for living longer, but this list is a little different."
 url: "https://health.allwomenstalk.com/unexpected-tips-for-living-longer/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Unexpected Tips for Living Longer ...
+# 8 Unexpected Tips for Living Longer
 
 I think everyone is interested in tips for living longer, but this list is a little different. I'm sure you read tips like these every day, and hear about eating right and never smoking or, conversely, eating lots of bacon and chewing tobacco (I have 80 year old relatives who still swear by these tricks). However, I was talking to my mother-in-law to-be recently. She's a former nurse, a massage therapist, and a naturopath. In her office, she sees many, many older people of both genders and always asks them how they've come to live such long, full lives. Some of the answers are what you'd expect but, as you'll see, many of these tips for living longer are surprising and inspiring. They all come from real people between the ages of 70 and 80. Take a look – and get inspired!
 
@@ -46,18 +46,18 @@ When you look at it this way, living a long, full life seems so easy! Naturally 
 
 ## Related Posts
 
-- [7 Things to Remember when You Have a Mental Illnes...](https://health.allwomenstalk.com/things-to-remember-when-you-have-a-mental-illness/)
-- [7 Fears Everyone Should Overcome before They Die ....](https://lifestyle.allwomenstalk.com/fears-everyone-should-overcome-before-they-die/)
-- [funny things to be thankful for](https://inspiration.allwomenstalk.com/things-to-be-thankful-for-even-when-the-going-gets-tough/)
-- [I Miss My Mom - 7 Realities That Make Me Say That ...](https://parenting.allwomenstalk.com/things-you-should-know-about-being-a-mom/)
-- [9 Distorted Thinking Patterns to Avoid ...](https://health.allwomenstalk.com/distorted-thinking-patterns-to-avoid/)
-- [7 Awesome Things You Can Learn from Your Mother .....](https://inspiration.allwomenstalk.com/awesome-things-you-can-learn-from-your-mother/)
-- [9 Myths about Depression ...](https://mindfulness.allwomenstalk.com/myths-about-depression/)
-- [7 Marvelous, Meticulous Ways in Which We Can Benef...](https://lifestyle.allwomenstalk.com/marvelous-meticulous-ways-in-which-we-can-benefit-from-social-networking/)
-- [15 Common Dreams and Their Possible Meanings ...](https://paranormal.allwomenstalk.com/common-dreams-and-their-possible-meanings/)
+- [7 Fears Everyone Should Overcome before They Die](https://lifestyle.allwomenstalk.com/fears-everyone-should-overcome-before-they-die/)
+- [9 Distorted Thinking Patterns to Avoid](https://health.allwomenstalk.com/distorted-thinking-patterns-to-avoid/)
+- [7 Awesome Things You Can Learn from Your Mother](https://inspiration.allwomenstalk.com/awesome-things-you-can-learn-from-your-mother/)
+- [9 Myths about Depression](https://mindfulness.allwomenstalk.com/myths-about-depression/)
+- [I Miss My Mom - 7 Realities That Make Me Say That](https://parenting.allwomenstalk.com/things-you-should-know-about-being-a-mom/)
+- [7 Things to Remember when You Have a Mental Illness](https://health.allwomenstalk.com/things-to-remember-when-you-have-a-mental-illness/)
 - [how to tone abs female](https://fitness.allwomenstalk.com/abs-lies-that-everyone-needs-to-know/)
-- [10 Tips to Stay Healthy in Your Twenties ...](https://health.allwomenstalk.com/10-tips-to-stay-healthy-in-your-twenties/)
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
+- [15 Common Dreams and Their Possible Meanings](https://paranormal.allwomenstalk.com/common-dreams-and-their-possible-meanings/)
+- [7 Marvelous, Meticulous Ways in Which We Can Benefit from Social Networking](https://lifestyle.allwomenstalk.com/marvelous-meticulous-ways-in-which-we-can-benefit-from-social-networking/)
+- [funny things to be thankful for](https://inspiration.allwomenstalk.com/things-to-be-thankful-for-even-when-the-going-gets-tough/)
+- [10 Tips to Stay Healthy in Your Twenties](https://health.allwomenstalk.com/10-tips-to-stay-healthy-in-your-twenties/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
 
 ## Site Information
 

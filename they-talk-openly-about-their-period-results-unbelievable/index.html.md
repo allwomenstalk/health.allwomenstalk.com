@@ -1,12 +1,12 @@
 ---
-title: "They Talk Openly about Their Period - Results? Unbelievable! ..."
-description: "Options; Management; Living with a Partner; Workplace; Impact"
+title: "They Talk Openly about Their Period - Results? Unbelievable!"
+description: "You'd think that in the 21st century, we wouldn't be afraid to discuss periods."
 url: "https://health.allwomenstalk.com/they-talk-openly-about-their-period-results-unbelievable/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# They Talk Openly about Their Period \- Results? Unbelievable! ...
+# They Talk Openly about Their Period \- Results? Unbelievable!
 
 You'd think that in the 21st century, we wouldn't be afraid to discuss periods. It's something that half the population will have to deal with for more than three decades of their life. Yet we often treat menstruation as something secret and shameful. Tennis player Heather Wilson blamed losing a match on having her period, and other players noted that this is something rarely discussed in sport. But there's a lot to be gained from talking about it more openly, and not just in the sporting world …
 
@@ -42,18 +42,18 @@ So talking openly about periods is a really positive thing. It's not a 'gross' s
 
 ## Related Posts
 
-- [7 Instances when a Lady Should Remember Less is Mo...](https://lifestyle.allwomenstalk.com/instances-when-a-lady-should-remember-less-is-more/)
-- [7 False Stereotypes about What It Means to Be a La...](https://inspiration.allwomenstalk.com/false-stereotypes-about-what-it-means-to-be-a-lady/)
-- [i love being women](https://inspiration.allwomenstalk.com/why-you-should-absolutely-love-being-a-woman/)
-- [Creative Girls Need These Killer Websites in Their...](https://diy.allwomenstalk.com/wonderful-websites-every-creative-woman-should-bookmark/)
-- [Memorable Survival Tips for Girls Heading into the...](https://lifestyle.allwomenstalk.com/almost-time-to-graduate-heres-how-to-survive-in-the-real-world/)
-- [11 Things Every Girl Must Accomplish in Life and N...](https://inspiration.allwomenstalk.com/things-every-girl-must-accomplish-in-life-and-not-let-love-get-in-the-way/)
-- [Massive Changes Every Woman Goes through in Her 20...](https://lifestyle.allwomenstalk.com/massive-changes-every-woman-goes-through-in-her-20s/)
+- [Here's How These Women do It All with a Jam-Packed Schedule](https://inspiration.allwomenstalk.com/heres-how-these-women-do-it-all-with-a-jam-packed-schedule/)
+- [7 False Stereotypes about What It Means to Be a Lady](https://inspiration.allwomenstalk.com/false-stereotypes-about-what-it-means-to-be-a-lady/)
+- [7 Instances when a Lady Should Remember Less is More](https://lifestyle.allwomenstalk.com/instances-when-a-lady-should-remember-less-is-more/)
+- [11 Things Every Girl Must Accomplish in Life and Not Let Love Get in the Way](https://inspiration.allwomenstalk.com/things-every-girl-must-accomplish-in-life-and-not-let-love-get-in-the-way/)
 - [great traits in a woman](https://inspiration.allwomenstalk.com/valuable-traits-thatll-get-a-woman-far-in-life/)
-- [7 Things No Woman Wants to do, but Has to do ...](https://inspiration.allwomenstalk.com/things-no-woman-wants-to-do-but-has-to-do/)
-- [Here's How These Women do It All with a Jam-Packed...](https://inspiration.allwomenstalk.com/heres-how-these-women-do-it-all-with-a-jam-packed-schedule/)
-- [10 Things Girls Keep Secret ...](https://allwomenstalk.com/10-things-girls-keep-secret/)
-- [7 Reasons Girls Go to the Bathroom Together ...](https://lifestyle.allwomenstalk.com/reasons-girls-go-to-the-bathroom-together/)
+- [Creative Girls Need These Killer Websites in Their Lives](https://diy.allwomenstalk.com/wonderful-websites-every-creative-woman-should-bookmark/)
+- [Massive Changes Every Woman Goes through in Her 20s](https://lifestyle.allwomenstalk.com/massive-changes-every-woman-goes-through-in-her-20s/)
+- [7 Things No Woman Wants to do, but Has to do](https://inspiration.allwomenstalk.com/things-no-woman-wants-to-do-but-has-to-do/)
+- [i love being women](https://inspiration.allwomenstalk.com/why-you-should-absolutely-love-being-a-woman/)
+- [Memorable Survival Tips for Girls Heading into the Real World Post Graduation ‍‍‍‍](https://lifestyle.allwomenstalk.com/almost-time-to-graduate-heres-how-to-survive-in-the-real-world/)
+- [10 Things Girls Keep Secret](https://allwomenstalk.com/10-things-girls-keep-secret/)
+- [7 Reasons Girls Go to the Bathroom Together](https://lifestyle.allwomenstalk.com/reasons-girls-go-to-the-bathroom-together/)
 
 ## Site Information
 

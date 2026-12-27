@@ -1,12 +1,12 @@
 ---
-title: "7 Tips to Encourage Healthy Living in Your Kids ..."
-description: "Start by Example; Plan Family Activities; Make Eating Healthy Easier; Offer Healthy Replacements; Don't Buy Extra"
+title: "7 Tips to Encourage Healthy Living in Your Kids"
+description: "Healthy living for the family is important - it can't be stressed enough. Does your lifestyle encourage healthy living?"
 url: "https://health.allwomenstalk.com/7-tips-to-encourage-healthy-living-in-your-kids/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-27"
 ---
 
-# 7 Tips to Encourage Healthy Living in Your Kids ...
+# 7 Tips to Encourage Healthy Living in Your Kids
 
 Healthy living for the family is important - it can't be stressed enough. Does your lifestyle encourage healthy living? Are you lost as to where to start being healthy? Well, if that's the case, this article may be just the place to start!
 
@@ -56,18 +56,18 @@ Top Photo Credit: [sherimiya](https://www.flickr.com/photos/35552506@N08/3821682
 
 ## Related Posts
 
-- [wii game for 4 year old](https://lifestyle.allwomenstalk.com/active-wii-games-for-kids/)
-- [Send Kids Back to School with a Healthy Diet](https://allwomenstalk.com/3-24/)
-- [6 Ways to Get Kids Excited about Going Back to Sch...](https://lifestyle.allwomenstalk.com/ways-to-get-kids-excited-about-going-back-to-school/)
-- [8 Tips to Help Kids Cope with Losing a Pet ...](https://lifestyle.allwomenstalk.com/tips-to-help-kids-cope-with-losing-a-pet/)
-- [Cool Parents Get Him](https://allwomenstalk.com/cool-parents-get-him-2/)
 - [fun kids food](https://lifestyle.allwomenstalk.com/fun-ways-kids-can-eat-their-food/)
-- [Helping Kids Overcome Their Fears and Phobias](https://allwomenstalk.com/3-19/)
 - [good influences](https://lifestyle.allwomenstalk.com/ways-to-be-a-good-influence-on-your-children/)
-- [Parenting: Addressing Adults](https://allwomenstalk.com/parenting-addressing-adults/)
+- [6 Ways to Get Kids Excited about Going Back to School](https://lifestyle.allwomenstalk.com/ways-to-get-kids-excited-about-going-back-to-school/)
 - [crafty ideas](https://lifestyle.allwomenstalk.com/crafty-ideas-to-share-with-the-kids/)
-- [8 Ways to Start a Healthy Lifestyle ...](https://diet.allwomenstalk.com/ways-to-start-a-healthy-lifestyle/)
-- [7 Ways to Keep Your Heart Healthy ...](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
+- [wii game for 4 year old](https://lifestyle.allwomenstalk.com/active-wii-games-for-kids/)
+- [8 Tips to Help Kids Cope with Losing a Pet](https://lifestyle.allwomenstalk.com/tips-to-help-kids-cope-with-losing-a-pet/)
+- [Helping Kids Overcome Their Fears and Phobias](https://allwomenstalk.com/3-19/)
+- [Cool Parents Get Him](https://allwomenstalk.com/cool-parents-get-him-2/)
+- [Send Kids Back to School with a Healthy Diet](https://allwomenstalk.com/3-24/)
+- [Parenting: Addressing Adults](https://allwomenstalk.com/parenting-addressing-adults/)
+- [8 Ways to Start a Healthy Lifestyle](https://diet.allwomenstalk.com/ways-to-start-a-healthy-lifestyle/)
+- [7 Ways to Keep Your Heart Healthy](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
 
 ## Site Information
 

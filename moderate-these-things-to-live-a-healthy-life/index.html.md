@@ -1,12 +1,12 @@
 ---
-title: "Moderate These 9 Things to Live a Healthy Life ..."
-description: "Sugar; Fast Food; Electronics; Sitting down; UV Rays"
+title: "Moderate These 9 Things to Live a Healthy Life"
+description: "I’m sure you’ve heard the phrase “everything in moderation” many times in your life."
 url: "https://health.allwomenstalk.com/moderate-these-things-to-live-a-healthy-life/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2015-09-28"
 ---
 
-# Moderate These 9 Things to Live a Healthy Life ...
+# Moderate These 9 Things to Live a Healthy Life
 
 I’m sure you’ve heard the phrase “everything in moderation” many times in your life. This goes for pretty much everything and all it really means is avoiding excess. Even if you don’t believe in mantras, this is a good one to live by. Here’s the list of top things to take/do/accept in moderation to live a healthy life:
 
@@ -50,18 +50,18 @@ What things do you think you should personally moderate to make your life better
 
 ## Related Posts
 
-- [yoga sangha](https://fitness.allwomenstalk.com/how-to-find-your-yoga-sangha/)
 - [riche le stylo eye primped and previous](https://lifestyle.allwomenstalk.com/do-these-things-tonight-for-a-better-tomorrow/)
 - [inspire the uninspired](https://inspiration.allwomenstalk.com/feeling-uninspired-find-inspiration-in-these-things/)
-- [embracing my own self worth](https://inspiration.allwomenstalk.com/how-to-realize-and-embrace-your-self-worth/)
-- [how to change your lifestyle](https://inspiration.allwomenstalk.com/ways-you-can-change-your-life-in-a-week/)
 - [how to live a happy life alone](https://inspiration.allwomenstalk.com/how-to-be-happy-being-alone/)
 - [beginner chakra](https://health.allwomenstalk.com/the-beginners-guide-to-the-chakras/)
 - [boring life](https://lifestyle.allwomenstalk.com/tips-to-stop-living-a-boring-life/)
-- [brain rewiring for health and happiness](https://inspiration.allwomenstalk.com/how-to-rewire-your-brain-to-be-happier/)
+- [embracing my own self worth](https://inspiration.allwomenstalk.com/how-to-realize-and-embrace-your-self-worth/)
+- [how to change your lifestyle](https://inspiration.allwomenstalk.com/ways-you-can-change-your-life-in-a-week/)
+- [yoga sangha](https://fitness.allwomenstalk.com/how-to-find-your-yoga-sangha/)
 - [waste money gif](https://inspiration.allwomenstalk.com/life-choices-you-can-make-every-morning/)
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
-- [10 Things to Know to Stay Healthy ...](https://health.allwomenstalk.com/things-to-know-to-stay-healthy/)
+- [brain rewiring for health and happiness](https://inspiration.allwomenstalk.com/how-to-rewire-your-brain-to-be-happier/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
+- [10 Things to Know to Stay Healthy](https://health.allwomenstalk.com/things-to-know-to-stay-healthy/)
 
 ## Site Information
 

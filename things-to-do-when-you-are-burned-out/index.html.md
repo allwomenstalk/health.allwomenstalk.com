@@ -1,12 +1,12 @@
 ---
-title: "7 Things to do when You Are Burned out ..."
-description: "Yoga; Nap; Do Something for You; Watch a Movie; Take a Bath"
+title: "7 Things to do when You Are Burned out"
+description: "As a college student who is juggling school, work, and friendships, I am well versed in the things to do when you are burned out."
 url: "https://health.allwomenstalk.com/things-to-do-when-you-are-burned-out/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to do when You Are Burned out ...
+# 7 Things to do when You Are Burned out
 
 As a college student who is juggling school, work, and friendships, I am well versed in the things to do when you are burned out. I hate that feeling like I am helpless, as I get overwhelmed with work. I have found some serenity in these things, and hopefully, when you are burned out, you will too.
 
@@ -42,18 +42,18 @@ Everyone gets burned out sooner or later. That feeling that everything around yo
 
 ## Related Posts
 
-- [7 Reasons Running Relieves Stress ...](https://running.allwomenstalk.com/reasons-running-relieves-stress/)
+- [7 Simple Ways to Reduce Stress While Flying](https://travel.allwomenstalk.com/simple-ways-to-reduce-stress-while-flying/)
+- [7 Ways to Overcome Depression Naturally](https://mindfulness.allwomenstalk.com/ways-to-overcome-depression-naturally/)
 - [productive things to do in doctors waiting room](https://health.allwomenstalk.com/ways-to-be-productive-in-waiting-rooms/)
-- [7 Ways to Improve a Bad Day ...](https://inspiration.allwomenstalk.com/ways-to-improve-a-bad-day/)
-- [7 TIPS on SURVIVING STRESSFUL SITUATIONS like a SU...](https://health.allwomenstalk.com/tips-on-surviving-stressful-situations/)
-- [7 Ways to Overcome Depression Naturally ...](https://mindfulness.allwomenstalk.com/ways-to-overcome-depression-naturally/)
-- [8 Ways to Stop Being a Perfectionist ...](https://inspiration.allwomenstalk.com/ways-to-stop-being-a-perfectionist/)
+- [7 Reasons Running Relieves Stress](https://running.allwomenstalk.com/reasons-running-relieves-stress/)
+- [8 Relaxation Techniques](https://inspiration.allwomenstalk.com/relaxation-techniques/)
+- [7 Ways to Improve a Bad Day](https://inspiration.allwomenstalk.com/ways-to-improve-a-bad-day/)
+- [8 Ways to Stop Being a Perfectionist](https://inspiration.allwomenstalk.com/ways-to-stop-being-a-perfectionist/)
 - [honeymoon blues meaning](https://love.allwomenstalk.com/ways-to-beat-the-post-honeymoon-blues/)
-- [7 Simple Ways to Reduce Stress While Flying ...](https://travel.allwomenstalk.com/simple-ways-to-reduce-stress-while-flying/)
-- [8 Relaxation Techniques ...](https://inspiration.allwomenstalk.com/relaxation-techniques/)
-- [7 Things to do when You're Suffering from a Panic ...](https://health.allwomenstalk.com/things-to-do-when-youre-suffering-from-a-panic-attack/)
-- [7 Ways to Beat Post-Vacation Blues ...](https://travel.allwomenstalk.com/ways-to-beat-post-vacation-blues/)
-- [5 Things to do when Bored...](https://allwomenstalk.com/5-things-to-do-when-bored/)
+- [7 TIPS on SURVIVING STRESSFUL SITUATIONS like a SUPERHERO](https://health.allwomenstalk.com/tips-on-surviving-stressful-situations/)
+- [7 Things to do when You're Suffering from a Panic Attack](https://health.allwomenstalk.com/things-to-do-when-youre-suffering-from-a-panic-attack/)
+- [7 Ways to Beat Post-Vacation Blues](https://travel.allwomenstalk.com/ways-to-beat-post-vacation-blues/)
+- [5 Things to do when Bored](https://allwomenstalk.com/5-things-to-do-when-bored/)
 
 ## Site Information
 

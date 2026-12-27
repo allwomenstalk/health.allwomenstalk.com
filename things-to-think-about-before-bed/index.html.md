@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Think about before Bed ..."
-description: "7 Things to Be Grateful for Today; What Made You Laugh Today?; Your Next Vacation Destination; Absolutely Nothing...; Your Pet"
+title: "7 Things to Think about before Bed"
+description: "The day is done, the fires have been fought, and now it’s time to limit the things to think about before bed to turning off the lights and your head."
 url: "https://health.allwomenstalk.com/things-to-think-about-before-bed/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Think about before Bed ...
+# 7 Things to Think about before Bed
 
 The day is done, the fires have been fought, and now it’s time to limit the things to think about before bed to turning off the lights and your head. Easier said than done, right? Here are some things to think about before bed that will lull you into a sweet slumber.
 
@@ -43,17 +43,17 @@ It’s so important to get a good night’s rest, and much of this includes bein
 ## Related Posts
 
 - [is tea a dehydrant](https://food.allwomenstalk.com/tricks-to-beating-the-caffeine-habit/)
-- [interesting theories in psychology](https://health.allwomenstalk.com/interesting-theories-that-explain-why-sleep-is-necessary-in-the-first-place/)
-- [what gets you out of bed in the morning funny](https://funny.allwomenstalk.com/hilarious-reasons-to-get-out-of-bed-each-morning/)
-- [money worries cant sleep](https://money.allwomenstalk.com/amazing-ways-to-overcome-money-related-insomnia/)
-- [no matter what i do i can't sleep](https://health.allwomenstalk.com/things-to-do-when-you-cant-sleep-no-matter-how-much-you-try/)
-- [how to make bedtime fun](https://parenting.allwomenstalk.com/bedtime-rituals-that-your-kids-will-love/)
 - [sleeping hours of successful person](https://lifestyle.allwomenstalk.com/sleep-habits-of-successful-people-that-you-should-always-consider/)
-- [why use satin pillowcase](https://beauty.allwomenstalk.com/beauty-benefits-of-sleeping-on-a-satin-pillowcase/)
-- [how to change sleep cycle](https://health.allwomenstalk.com/very-useful-tips-on-how-to-change-your-sleep-schedule/)
+- [no matter what i do i can't sleep](https://health.allwomenstalk.com/things-to-do-when-you-cant-sleep-no-matter-how-much-you-try/)
+- [what gets you out of bed in the morning funny](https://funny.allwomenstalk.com/hilarious-reasons-to-get-out-of-bed-each-morning/)
 - [nutrients for better sleep](https://health.allwomenstalk.com/nutrients-that-help-you-sleep-better/)
-- [11 Tips to Help You Sleep Better ...](https://allwomenstalk.com/6-natural-remedies-to-help-you-sleep-better/)
-- [7 Tips for Getting to Sleep More Quickly ...](https://allwomenstalk.com/7-tips-for-getting-to-sleep-more-quickly/)
+- [money worries cant sleep](https://money.allwomenstalk.com/amazing-ways-to-overcome-money-related-insomnia/)
+- [how to change sleep cycle](https://health.allwomenstalk.com/very-useful-tips-on-how-to-change-your-sleep-schedule/)
+- [interesting theories in psychology](https://health.allwomenstalk.com/interesting-theories-that-explain-why-sleep-is-necessary-in-the-first-place/)
+- [how to make bedtime fun](https://parenting.allwomenstalk.com/bedtime-rituals-that-your-kids-will-love/)
+- [why use satin pillowcase](https://beauty.allwomenstalk.com/beauty-benefits-of-sleeping-on-a-satin-pillowcase/)
+- [11 Tips to Help You Sleep Better](https://allwomenstalk.com/6-natural-remedies-to-help-you-sleep-better/)
+- [7 Tips for Getting to Sleep More Quickly](https://allwomenstalk.com/7-tips-for-getting-to-sleep-more-quickly/)
 
 ## Site Information
 

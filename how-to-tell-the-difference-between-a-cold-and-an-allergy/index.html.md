@@ -1,12 +1,12 @@
 ---
-title: "How to Tell the Difference between a Cold and an Allergy ..."
-description: "Length of Illness; Timing; Speed of Illness; Cough; Body Ache"
+title: "How to Tell the Difference between a Cold and an Allergy"
+description: "Winter brings us cold weather colds and flu and warmer months bring us hay fever. And then there's fall with unseasonal flowering plants and leaf mold."
 url: "https://health.allwomenstalk.com/how-to-tell-the-difference-between-a-cold-and-an-allergy/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-03-17"
 ---
 
-# How to Tell the Difference between a Cold and an Allergy ...
+# How to Tell the Difference between a Cold and an Allergy
 
 Winter brings us cold weather colds and flu and warmer months bring us hay fever. And then there's fall with unseasonal flowering plants and leaf mold. If you experience watery eyes, the sniffles and a scratchy throat, how do you know if you're allergic to something or have been fit by a virus?
 
@@ -42,18 +42,18 @@ When I lived in London I had what I was told was "city hay fever" although it wa
 
 ## Related Posts
 
-- [Super Great Tips to Help You Avoid SAD This Coming...](https://mindfulness.allwomenstalk.com/super-great-tips-to-help-you-avoid-sad-this-coming-season/)
-- [8 Foods You Should Eat More of in the Winter ...](https://diet.allwomenstalk.com/foods-you-should-eat-more-of-in-winter/)
+- [Super Great Tips to Help You Avoid SAD This Coming Season](https://mindfulness.allwomenstalk.com/super-great-tips-to-help-you-avoid-sad-this-coming-season/)
 - [how to motivate yourself to go outside](https://fitness.allwomenstalk.com/excellent-ways-to-motivate-yourself-to-hit-the-outdoors-for-exercise-when-the-temps-drop/)
-- [The Best Ways to Protect Your Skin during the Wint...](https://skincare.allwomenstalk.com/best-ways-to-protect-your-skin-in-winter/)
-- [Genius Tips on How to Avoid Getting Sick This Cold...](https://health.allwomenstalk.com/how-to-avoid-getting-sick-in-cold-and-flu-season/)
-- [6 Tips and Ways to Beat the Winter Blues ...](https://health.allwomenstalk.com/ways-to-beat-the-winter-blues-2/)
-- [Ways to Deal with Seasonal Affective Disorder for ...](https://health.allwomenstalk.com/ways-to-deal-with-seasonal-affective-disorder/)
-- [Winter Blues Are Real: Ways to Cope with Seasonal ...](https://health.allwomenstalk.com/ways-to-cope-with-seasonal-affective-disorder/)
-- [Self-Care Evry Girl Must do for Herself in Winter ...](https://health.allwomenstalk.com/self-care-you-must-do-in-winter/)
-- [What You Should Know about Cuffing Season ...](https://love.allwomenstalk.com/what-you-should-know-about-cuffing-season/)
-- [7 Unbelievably Simple but Highly Effective Ways to...](https://health.allwomenstalk.com/unbelievably-simple-but-highly-effective-ways-to-treat-a-cold/)
-- [7 Remedies to Treat a Cold ...](https://allwomenstalk.com/7-remedies-to-treat-a-cold/)
+- [6 Tips and Ways to Beat the Winter Blues](https://health.allwomenstalk.com/ways-to-beat-the-winter-blues-2/)
+- [Ways to Deal with Seasonal Affective Disorder for Girls Suffering](https://health.allwomenstalk.com/ways-to-deal-with-seasonal-affective-disorder/)
+- [What You Should Know about Cuffing Season](https://love.allwomenstalk.com/what-you-should-know-about-cuffing-season/)
+- [Winter Blues Are Real: Ways to Cope with Seasonal Affective Disorder](https://health.allwomenstalk.com/ways-to-cope-with-seasonal-affective-disorder/)
+- [The Best Ways to Protect Your Skin during the Winter](https://skincare.allwomenstalk.com/best-ways-to-protect-your-skin-in-winter/)
+- [Self-Care Evry Girl Must do for Herself in Winter](https://health.allwomenstalk.com/self-care-you-must-do-in-winter/)
+- [Genius Tips on How to Avoid Getting Sick This Cold and Flu Season](https://health.allwomenstalk.com/how-to-avoid-getting-sick-in-cold-and-flu-season/)
+- [8 Foods You Should Eat More of in the Winter](https://diet.allwomenstalk.com/foods-you-should-eat-more-of-in-winter/)
+- [7 Unbelievably Simple but Highly Effective Ways to Treat a Cold](https://health.allwomenstalk.com/unbelievably-simple-but-highly-effective-ways-to-treat-a-cold/)
+- [7 Remedies to Treat a Cold](https://allwomenstalk.com/7-remedies-to-treat-a-cold/)
 
 ## Site Information
 

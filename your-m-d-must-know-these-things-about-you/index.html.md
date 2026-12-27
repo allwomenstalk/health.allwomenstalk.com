@@ -1,12 +1,12 @@
 ---
-title: "Your M.D. Must Know These 7 Things about You ..."
-description: "You Have to Tell Him if You Smoke, Drink or do Drugs; Make a List of All the Meds and Supplements You Take"
+title: "Your M.D. Must Know These 7 Things about You"
+description: "If you’re doing things the right way, you’re seeing your doctor every year or so for a checkup."
 url: "https://health.allwomenstalk.com/your-m-d-must-know-these-things-about-you/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Your M.D. Must Know These 7 Things about You ...
+# Your M.D. Must Know These 7 Things about You
 
 If you’re doing things the right way, you’re seeing your doctor every year or so for a checkup. At the very least, you need to be seen every couple of years, especially as you get older. Heading in to see your M.D. is important because he can watch for health issues and help you treat current problems. However, your doctor can’t do this properly if you don’t share some important information with him. Here’s what you absolutely must tell, no matter how embarrassing.
 
@@ -42,18 +42,18 @@ Which of these things are you holding back from your doctor?
 
 ## Related Posts
 
-- [10 Things Most Women Don't Know about Their Bodies...](https://health.allwomenstalk.com/things-most-women-dont-know-about-their-bodies/)
+- [10 Things Most Women Don't Know about Their Bodies 🤔](https://health.allwomenstalk.com/things-most-women-dont-know-about-their-bodies/)
 - [what are ten misconceptions about drinking](https://lifestyle.allwomenstalk.com/dangerous-misconceptions-about-alcohol/)
-- [Watch out Ladies! Diseases You Can Get Just by Kis...](https://health.allwomenstalk.com/watch-out-ladies-diseases-you-can-get-just-by-kissing/)
-- [Top Things All Women Need to Know 🤔 about Vaginal...](https://health.allwomenstalk.com/every-woman-should-know-about-this-about-her-vaginal-health/)
-- [All the Facts You Need about Flotation Therapy ...](https://health.allwomenstalk.com/all-the-facts-you-need-about-flotation-therapy/)
-- [7 Things You Should Know before Picking up an Egg ...](https://food.allwomenstalk.com/things-you-should-know-before-picking-up-an-egg-carton/)
-- [What is Your Stomach Pain Saying about Your Health...](https://health.allwomenstalk.com/what-is-your-stomach-pain-saying-about-your-health/)
-- [These Office Habits Are Making You Unhealthy ...](https://lifestyle.allwomenstalk.com/these-office-habits-are-making-you-unhealthy/)
-- [Facts about Zika Virus All Health Obsessed People ...](https://health.allwomenstalk.com/facts-about-zika-virus-all-health-obsessed-people-should-read/)
-- [7 Reasons Your Period is Acting Crazy ...](https://health.allwomenstalk.com/reasons-your-period-is-acting-crazy/)
-- [7 Things to Remember when Going to Your OB Doc ...](https://parenting.allwomenstalk.com/7-things-to-remember-when-going-to-your-ob-doc/)
-- [7 Period Problems You Shouldn't Ignore ...](https://allwomenstalk.com/7-period-problems-you-shouldnt-ignore/)
+- [7 Things You Should Know before Picking up an Egg Carton](https://food.allwomenstalk.com/things-you-should-know-before-picking-up-an-egg-carton/)
+- [What is Your Stomach Pain Saying about Your Health?](https://health.allwomenstalk.com/what-is-your-stomach-pain-saying-about-your-health/)
+- [All the Facts You Need about Flotation Therapy](https://health.allwomenstalk.com/all-the-facts-you-need-about-flotation-therapy/)
+- [Facts about Zika Virus All Health Obsessed People Should Read](https://health.allwomenstalk.com/facts-about-zika-virus-all-health-obsessed-people-should-read/)
+- [Watch out Ladies! Diseases You Can Get Just by Kissing](https://health.allwomenstalk.com/watch-out-ladies-diseases-you-can-get-just-by-kissing/)
+- [These Office Habits Are Making You Unhealthy](https://lifestyle.allwomenstalk.com/these-office-habits-are-making-you-unhealthy/)
+- [Top Things All Women Need to Know 🤔 about Vaginal Health 🤒](https://health.allwomenstalk.com/every-woman-should-know-about-this-about-her-vaginal-health/)
+- [7 Reasons Your Period is Acting Crazy](https://health.allwomenstalk.com/reasons-your-period-is-acting-crazy/)
+- [7 Things to Remember when Going to Your OB Doc](https://parenting.allwomenstalk.com/7-things-to-remember-when-going-to-your-ob-doc/)
+- [7 Period Problems You Shouldn't Ignore](https://allwomenstalk.com/7-period-problems-you-shouldnt-ignore/)
 
 ## Site Information
 

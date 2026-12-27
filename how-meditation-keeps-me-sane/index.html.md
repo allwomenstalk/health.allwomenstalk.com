@@ -1,12 +1,12 @@
 ---
-title: "Inspirational Reasons How Meditation Keeps Me Sane ..."
-description: "I'm going to tell you how meditation keeps me sane . Have you ever tried to meditate? Mindfulness is all the rage these days, but does it actually work? I…"
+title: "Inspirational Reasons How Meditation Keeps Me Sane"
+description: "I'm going to tell you how meditation keeps me sane . Have you ever tried to meditate?"
 url: "https://health.allwomenstalk.com/how-meditation-keeps-me-sane/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-03-01"
 ---
 
-# Inspirational Reasons How Meditation Keeps Me Sane ...
+# Inspirational Reasons How Meditation Keeps Me Sane
 
 I'm going to tell you **how meditation keeps me sane**. Have you ever tried to meditate? Mindfulness is all the rage these days, but does it actually work? I took it to practice when I was in grad school and was teaching courses to keep my tuition covered. I was overloaded, to say the least. I had to ask myself to slow down while brushing my teeth and planning out my day and tying my shoes at the same time. I had to have myself sit on my bed and take a moment to breathe. I was running at lightning speed and didn't know how to slow down.
 
@@ -25,17 +25,17 @@ If you're not practicing meditation yet, you definitely should! Reach out to me 
 ## Related Posts
 
 - [coffee and stress](https://health.allwomenstalk.com/the-relationship-between-coffee-and-stress/)
-- [10 Easy Ways to Instantly ⏱ Boost Your Mood ...](https://inspiration.allwomenstalk.com/easy-ways-to-get-an-instant-mood-boost/)
-- [When Being Emotionally Exhausted is a Good Feeling...](https://lifestyle.allwomenstalk.com/when-being-emotionally-exhausted-is-a-good-feeling/)
-- [Top 5 🤚 Self Care Plans to Cope with Mental Illne...](https://health.allwomenstalk.com/self-care-plan-to-cope-with-mental-illness/)
-- [4 Great Ways to Handle a Panic Attack ...](https://health.allwomenstalk.com/ways-to-handle-a-panic-attack/)
-- [Inspirational Ways to Prioritize 🥇 Your Life for ...](https://inspiration.allwomenstalk.com/ways-to-prioritize-your-life/)
-- [The Difference between Stress and Anxiety ...](https://health.allwomenstalk.com/the-difference-between-stress-and-anxiety/)
-- [Perfect Ways to Reduce Occasional ⏳ Anxiety ...](https://inspiration.allwomenstalk.com/ways-to-reduce-occasional-anxiety/)
-- [Perfect Ways to Be Stress Free ...](https://mindfulness.allwomenstalk.com/how-to-be-stress-free/)
-- [5 Easy Tips to Start a Self-Care Routine ...](https://inspiration.allwomenstalk.com/easy-tips-to-start-a-self-care-routine/)
-- [Finding Peace of Mind ...](https://allwomenstalk.com/finding-peace-of-mind-in-2021/)
-- [8 Tips for Practising Meditation ...](https://allwomenstalk.com/8-tips-for-practising-meditation/)
+- [Inspirational Ways to Prioritize 🥇 Your Life for Less Stress](https://inspiration.allwomenstalk.com/ways-to-prioritize-your-life/)
+- [Perfect Ways to Reduce Occasional ⏳ Anxiety](https://inspiration.allwomenstalk.com/ways-to-reduce-occasional-anxiety/)
+- [Perfect Ways to Be Stress Free](https://mindfulness.allwomenstalk.com/how-to-be-stress-free/)
+- [10 Easy Ways to Instantly ⏱ Boost Your Mood](https://inspiration.allwomenstalk.com/easy-ways-to-get-an-instant-mood-boost/)
+- [The Difference between Stress and Anxiety](https://health.allwomenstalk.com/the-difference-between-stress-and-anxiety/)
+- [Top 5 🤚 Self Care Plans to Cope with Mental Illness](https://health.allwomenstalk.com/self-care-plan-to-cope-with-mental-illness/)
+- [When Being Emotionally Exhausted is a Good Feeling](https://lifestyle.allwomenstalk.com/when-being-emotionally-exhausted-is-a-good-feeling/)
+- [4 Great Ways to Handle a Panic Attack](https://health.allwomenstalk.com/ways-to-handle-a-panic-attack/)
+- [5 Easy Tips to Start a Self-Care Routine](https://inspiration.allwomenstalk.com/easy-tips-to-start-a-self-care-routine/)
+- [Finding Peace of Mind](https://allwomenstalk.com/finding-peace-of-mind-in-2021/)
+- [8 Tips for Practising Meditation](https://allwomenstalk.com/8-tips-for-practising-meditation/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "10 Fun Things We Did as a Kid That We Should do Now ..."
-description: "Writing Notes; Have Sleepovers; Have a Secret Crush; Celebrate Your Birthday like a National Holiday; Enjoy Every Moment"
+title: "10 Fun Things We Did as a Kid That We Should do Now"
+description: "I’m bringing silly back with 10 fun things to do that you did as a kid but rarely do now."
 url: "https://health.allwomenstalk.com/fun-things-we-did-as-a-kid-that-we-should-do-now/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 10 Fun Things We Did as a Kid That We Should do Now ...
+# 10 Fun Things We Did as a Kid That We Should do Now
 
 I’m bringing silly **back with 10 fun things to do** that you did as a kid but rarely do now. Remember all those fun times being a little girl without a care in the world? Well, even if you feel like you carry the weight of the world on your shoulders, we should all take some time out for some fun! Here are 10 ideas on fun things we did as a kid that we should definitely start doing now!
 
@@ -52,22 +52,20 @@ Remember being bored as a kid without any **fun things to do but playing a** gam
 
 Do you have your own ideas of fun things to do as a kid we should do now? I hope you got some ideas of some fun things to do to bring some fun and entertainment into your day! It really doesn’t take much money or time to have some fun, just think back to when you were a child and all the fun times you had then!
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/25769104)
-
 ## Related Posts
 
-- [8 Great Ways to Entertain Children Indoors ...](https://parenting.allwomenstalk.com/great-ways-to-entertain-children-indoors/)
-- [7 St. Patrick's Day Activities for Kids ...](https://parenting.allwomenstalk.com/st-patricks-day-activities-for-kids/)
-- [8 Wicked Ways to Get the Most out of Your Weekend ...](https://lifestyle.allwomenstalk.com/wicked-ways-to-get-the-most-out-of-your-weekend/)
-- [reykjavik new years eve](https://travel.allwomenstalk.com/ways-to-spend-new-years-eve-around-the-world/)
-- [5 Things to do or Make for Thanksgiving…](https://allwomenstalk.com/5-things-to-do-or-make-for-thanksgiving/)
-- [paris riche le stylo golden emerald](https://lifestyle.allwomenstalk.com/great-philanthropies-to-get-involved-with/)
-- [most fun 5k races](https://health.allwomenstalk.com/fun-5k-races-to-run/)
-- [cheap fun things to do with friends](https://lifestyle.allwomenstalk.com/cheap-and-fun-things-to-do-with-friends/)
-- [8 Fun and Memorable Things to do in Las Vegas besi...](https://travel.allwomenstalk.com/fun-and-memorable-things-to-do-in-las-vegas-besides-gambling/)
+- [8 Great Ways to Entertain Children Indoors](https://parenting.allwomenstalk.com/great-ways-to-entertain-children-indoors/)
+- [8 Wicked Ways to Get the Most out of Your Weekend](https://lifestyle.allwomenstalk.com/wicked-ways-to-get-the-most-out-of-your-weekend/)
+- [8 Fun and Memorable Things to do in Las Vegas besides Gambling](https://travel.allwomenstalk.com/fun-and-memorable-things-to-do-in-las-vegas-besides-gambling/)
 - [what can you do in the fall](https://lifestyle.allwomenstalk.com/things-to-do-in-your-city-for-fall/)
-- [7 Fun Experiences to Give Your 10 Year-Old ...](https://parenting.allwomenstalk.com/7-fun-experiences-to-give-your-10-year-old/)
-- [10 Things to do with Your Kids when It Rains ...](https://parenting.allwomenstalk.com/10-things-to-do-with-your-kids-when-it-rains/)
+- [paris riche le stylo golden emerald](https://lifestyle.allwomenstalk.com/great-philanthropies-to-get-involved-with/)
+- [5 Things to do or Make for Thanksgiving](https://allwomenstalk.com/5-things-to-do-or-make-for-thanksgiving/)
+- [most fun 5k races](https://health.allwomenstalk.com/fun-5k-races-to-run/)
+- [reykjavik new years eve](https://travel.allwomenstalk.com/ways-to-spend-new-years-eve-around-the-world/)
+- [cheap fun things to do with friends](https://lifestyle.allwomenstalk.com/cheap-and-fun-things-to-do-with-friends/)
+- [7 St. Patrick's Day Activities for Kids](https://parenting.allwomenstalk.com/st-patricks-day-activities-for-kids/)
+- [7 Fun Experiences to Give Your 10 Year-Old](https://parenting.allwomenstalk.com/7-fun-experiences-to-give-your-10-year-old/)
+- [10 Things to do with Your Kids when It Rains](https://parenting.allwomenstalk.com/10-things-to-do-with-your-kids-when-it-rains/)
 
 ## Site Information
 

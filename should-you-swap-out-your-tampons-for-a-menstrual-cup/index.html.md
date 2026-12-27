@@ -1,9 +1,9 @@
 ---
 title: "Should You Swap out Your Tampons for a Menstrual Cup?"
-description: "PRO: They're Budget-friendly; CON: the Mess; CON: the Learning Curve; PRO: They're Ideal for the Outdoors; CON: the Environment"
+description: "When I first saw an ad for menstrual cups, I was mystified and more than a little squicked out. In the age-old debate of tampons vs."
 url: "https://health.allwomenstalk.com/should-you-swap-out-your-tampons-for-a-menstrual-cup/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
 # Should You Swap out Your Tampons for a Menstrual Cup?
@@ -67,17 +67,17 @@ So... any questions? Will you try a cup? Or, if you already have, what pros and 
 ## Related Posts
 
 - [paris color smoky avant azure](https://love.allwomenstalk.com/do-you-do-these-soppy-things-when-youre-in-love/)
-- [Do You Work in One of the Unhealthiest Jobs in Ame...](https://vityle.com/do-you-work-in-one-of-the-unhealthiest-jobs-in-america/)
+- [Do You Work in One of the Unhealthiest Jobs in America?](https://vityle.com/do-you-work-in-one-of-the-unhealthiest-jobs-in-america/)
 - [Should You Spring Clean Your Relationship Too?](https://love.allwomenstalk.com/should-you-spring-clean-your-relationship-too/)
-- [The Latest Thing! Would You Consider Getting a Non...](https://beauty.allwomenstalk.com/the-latest-thing-would-you-consider-getting-a-non-surgical-nose-job/)
-- [If Your Political Views Are Polarized Should You B...](https://love.allwomenstalk.com/if-your-political-views-are-polarized-should-you-be-with-him/)
-- [A Short Story : What is Love ?](https://love.allwomenstalk.com/what-is-love/)
-- [Are You Just Anxious or do You Have Anxiety ?](https://health.allwomenstalk.com/are-you-just-anxious-or-do-you-have-anxiety/)
-- [comes along with](https://love.allwomenstalk.com/will-you-recognize-mr-right-when-he-comes-along/)
 - [purse lips gif](https://love.allwomenstalk.com/are-you-actually-ready-to-lose-your-virginity/)
+- [If Your Political Views Are Polarized Should You Be with Him?](https://love.allwomenstalk.com/if-your-political-views-are-polarized-should-you-be-with-him/)
+- [The Latest Thing! Would You Consider Getting a Non-Surgical Nose Job?](https://beauty.allwomenstalk.com/the-latest-thing-would-you-consider-getting-a-non-surgical-nose-job/)
+- [comes along with](https://love.allwomenstalk.com/will-you-recognize-mr-right-when-he-comes-along/)
+- [Are You Just Anxious or do You Have Anxiety ?](https://health.allwomenstalk.com/are-you-just-anxious-or-do-you-have-anxiety/)
+- [A Short Story : What is Love ?](https://love.allwomenstalk.com/what-is-love/)
 - [Can You Handle 🤔 a Relationship Crisis ?](https://love.allwomenstalk.com/how-to-deal-with-a-relationship-in-crisis/)
-- [Sly Tricks for Keeping Your Period a Secret ...](https://health.allwomenstalk.com/ways-to-keep-your-period-a-secret/)
-- [️How to Make Your Period More Bearable ‌﻿‌‌ ﻿‌﻿ .....](https://health.allwomenstalk.com/that-time-of-the-month-heres-how-to-make-your-period-more-bearable/)
+- [Sly Tricks for Keeping Your Period a Secret](https://health.allwomenstalk.com/ways-to-keep-your-period-a-secret/)
+- [️How to Make Your Period More Bearable ‌﻿‌‌ ﻿‌](https://health.allwomenstalk.com/that-time-of-the-month-heres-how-to-make-your-period-more-bearable/)
 
 ## Site Information
 

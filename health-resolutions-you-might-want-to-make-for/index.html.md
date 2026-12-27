@@ -1,12 +1,12 @@
 ---
-title: "9 Health Resolutions You Might Want to Make for 2015 ..."
-description: "Sleep on Time; Exercise; Beat the Caffeine Addiction; Drink More Water; Don’t Skip Meals"
+title: "9 Health Resolutions You Might Want to Make for 2015"
+description: "It’s that time of the year again when everyone is making New Year resolutions and I’m reminded of all the health resolutions I made last year and never…"
 url: "https://health.allwomenstalk.com/health-resolutions-you-might-want-to-make-for/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 9 Health Resolutions You Might Want to Make for 2015 ...
+# 9 Health Resolutions You Might Want to Make for 2015
 
 It’s that time of the year again when everyone is making New Year resolutions and I’m reminded of all the health resolutions I made last year and never kept! But this New Year is going to be different. I’m going to take it slow and you should too. The first thing to do is make a list that is doable and not overwhelming. So read on to find the 9 health resolutions you might want to make for 2015 (and actually keep).
 
@@ -50,18 +50,18 @@ Your health is the most important thing you have. And you need to remember to ta
 
 ## Related Posts
 
-- [7 Healthy Things to do Every Day ...](https://health.allwomenstalk.com/healthy-things-to-do-every-day/)
-- [how can i help make the world a better place](https://inspiration.allwomenstalk.com/ways-you-can-help-make-the-world-a-better-place/)
 - [how to be more resilient](https://lifestyle.allwomenstalk.com/ways-to-be-more-resilient/)
-- [Seeking Excitement Every Day Will Improve Your Lif...](https://inspiration.allwomenstalk.com/ways-seeking-everyday-excitement-can-improve-your-life/)
+- [7 Healthy Things to do Every Day](https://health.allwomenstalk.com/healthy-things-to-do-every-day/)
+- [The Secret to Success, Even if You're Young](https://inspiration.allwomenstalk.com/ways-to-be-successful-while-youre-still-young/)
 - [craziest new year's resolutions](https://inspiration.allwomenstalk.com/new-years-resolutions-to-consider/)
-- [Small but Vital Changes to Improve Your Life in th...](https://inspiration.allwomenstalk.com/small-changes-to-improve-your-life-in-the-new-year/)
-- [The Secret to Success, Even if You're Young ...](https://inspiration.allwomenstalk.com/ways-to-be-successful-while-youre-still-young/)
-- [7 Vital Pieces of Advice for Teens Struggling to L...](https://teen.allwomenstalk.com/vital-pieces-of-advice-for-teens-struggling-to-love-themselves/)
-- [January Jumpstart: Start the New Year off Right wi...](https://inspiration.allwomenstalk.com/things-to-do-in-january-for-a-great-start-to-the-new-year/)
-- [7 Mentalities That Keep You from Getting Healthy a...](https://health.allwomenstalk.com/mentalities-that-keep-you-from-getting-healthy-and-how-to-fix-them/)
-- [9 Classic New Years Resolutions You Should Conside...](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
-- [13 Fashion Resolutions for the New Year ...](https://fashion.allwomenstalk.com/fashion-resolutions-for-the-new-year/)
+- [Small but Vital Changes to Improve Your Life in the New Year](https://inspiration.allwomenstalk.com/small-changes-to-improve-your-life-in-the-new-year/)
+- [January Jumpstart: Start the New Year off Right with These Tips](https://inspiration.allwomenstalk.com/things-to-do-in-january-for-a-great-start-to-the-new-year/)
+- [7 Mentalities That Keep You from Getting Healthy and How to Fix Them](https://health.allwomenstalk.com/mentalities-that-keep-you-from-getting-healthy-and-how-to-fix-them/)
+- [how can i help make the world a better place](https://inspiration.allwomenstalk.com/ways-you-can-help-make-the-world-a-better-place/)
+- [7 Vital Pieces of Advice for Teens Struggling to Love Themselves](https://teen.allwomenstalk.com/vital-pieces-of-advice-for-teens-struggling-to-love-themselves/)
+- [Seeking Excitement Every Day Will Improve Your Life](https://inspiration.allwomenstalk.com/ways-seeking-everyday-excitement-can-improve-your-life/)
+- [9 Classic New Years Resolutions You Should Consider](https://lifestyle.allwomenstalk.com/classic-new-years-resolutions-you-should-consider/)
+- [13 Fashion Resolutions for the New Year](https://fashion.allwomenstalk.com/fashion-resolutions-for-the-new-year/)
 
 ## Site Information
 

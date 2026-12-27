@@ -1,12 +1,12 @@
 ---
-title: "The Busy Girl's Guide to Starting Yoga ..."
-description: "Locale Doesn't Matter; Sacrifice Unhealthy Habits; Forget the Gear; Get Your Yoga Fix Delivered; Change Your Routine"
+title: "The Busy Girl's Guide to Starting Yoga"
+description: "Hands up if you've been saying you wanted to start doing yoga for longer than you can count."
 url: "https://health.allwomenstalk.com/the-busy-girls-guide-to-starting-yoga/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-02-17"
 ---
 
-# The Busy Girl's Guide to Starting Yoga ...
+# The Busy Girl's Guide to Starting Yoga
 
 Hands up if you've been saying you wanted to start doing yoga for longer than you can count. Lack of time, too many commitments, fear of making a complete fool of yourself, fear that you're as flexible as a two-by-four, laziness – all kinds of excuses and worries factor in, but you can win the struggle. We'll do it together, because my hand would be in the air if I wasn't typing. You just need a few yoga hacks and you'll be practicing your Downward Dog even if you only have five minutes to spare every day.
 
@@ -56,18 +56,18 @@ These excuses just won't cut it anymore. We should seriously do this together! G
 
 ## Related Posts
 
+- [7 Resolutions to Commit to That Will Take Your Workout to the Next Level](https://fitness.allwomenstalk.com/resolutions-to-commit-to-that-willtake-your-workout-to-the-next-level/)
+- [7 Exercises to up the Intensity of Your Workouts](https://fitness.allwomenstalk.com/exercises-to-up-the-intensity-of-your-workouts/)
+- [7 Fitness Inspirations for 2015](https://inspiration.allwomenstalk.com/fitness-inspirations-for/)
+- [13 Awesome Pieces of Home Exercise Equipment](https://fitness.allwomenstalk.com/awesome-pieces-of-home-exercise-equipment/)
+- [7 Ways Exercise Can Boost Other Areas of Your Life Too](https://health.allwomenstalk.com/ways-exercise-can-boost-other-areas-of-your-life-too/)
+- [7 Workouts for a Body to Rock Any Outfit like a Celebrity](https://fitness.allwomenstalk.com/workouts-for-a-body-to-rock-any-outfit-like-a-celebrity/)
 - [cool workout gadgets](https://fitness.allwomenstalk.com/workout-gadgets-you-should-consider/)
-- [7 Workouts for a Body to Rock Any Outfit like a Ce...](https://fitness.allwomenstalk.com/workouts-for-a-body-to-rock-any-outfit-like-a-celebrity/)
-- [7 Fitness Inspirations for 2015 ...](https://inspiration.allwomenstalk.com/fitness-inspirations-for/)
-- [7 Ways Exercise Can Boost Other Areas of Your Life...](https://health.allwomenstalk.com/ways-exercise-can-boost-other-areas-of-your-life-too/)
-- [13 Awesome Pieces of Home Exercise Equipment ...](https://fitness.allwomenstalk.com/awesome-pieces-of-home-exercise-equipment/)
-- [7 Resolutions to Commit to That Will Take Your Wor...](https://fitness.allwomenstalk.com/resolutions-to-commit-to-that-willtake-your-workout-to-the-next-level/)
+- [7 Exercises That Can Be Done with or without Weights](https://fitness.allwomenstalk.com/exercises-that-can-be-done-with-or-without-weights/)
 - [quick workouts](https://fitness.allwomenstalk.com/quick-workouts-to-squeeze-into-your-day/)
 - [sit and reach scoring](https://fitness.allwomenstalk.com/stretching-exercises-you-can-do-at-your-desk/)
-- [7 Exercises to up the Intensity of Your Workouts ....](https://fitness.allwomenstalk.com/exercises-to-up-the-intensity-of-your-workouts/)
-- [7 Exercises That Can Be Done with or without Weigh...](https://fitness.allwomenstalk.com/exercises-that-can-be-done-with-or-without-weights/)
-- [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
-- [Yoga for the Time-Challenged, Busy Woman ...](https://allwomenstalk.com/yoga-for-the-time-challenged-busy-woman/)
+- [7 Yoga Poses for Beginners](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
+- [Yoga for the Time-Challenged, Busy Woman](https://allwomenstalk.com/yoga-for-the-time-challenged-busy-woman/)
 
 ## Site Information
 

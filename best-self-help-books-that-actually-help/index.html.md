@@ -1,12 +1,12 @@
 ---
-title: "7 Best Self Help Books That Actually Help ..."
-description: "The Power of Now; F**k It; The Alchemist; Skinny Bitch; Conversations with God"
+title: "7 Best Self Help Books That Actually Help"
+description: "There are a plethora of self help books out there; pick an issue and you’ll find a book claiming how to help you solve it."
 url: "https://health.allwomenstalk.com/best-self-help-books-that-actually-help/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2012-12-19"
 ---
 
-# 7 Best Self Help Books That Actually Help ...
+# 7 Best Self Help Books That Actually Help
 
 There are a plethora of self help books out there; pick an issue and you’ll find a book claiming how to help you solve it. However, once in a while you come across a book that shakes you to the core, sees you glued to its pages and actually makes a difference to your life. The 7 books that follow are my pick of self-help books that actually help - their pages well worn and words etched in my mind - I hope they have the same effect on you…
 
@@ -42,18 +42,18 @@ The best self-help books inspire, motivate and encourage us to make the most out
 
 ## Related Posts
 
-- [9 Best Book Series That I Love ...](https://lifestyle.allwomenstalk.com/best-book-series-that-i-love/)
-- [7 Dating Books That'll Rejuvenate Your Dates ...](https://love.allwomenstalk.com/dating-books-thatll-rejuvenate-your-dates/)
+- [9 Best Book Series That I Love](https://lifestyle.allwomenstalk.com/best-book-series-that-i-love/)
 - [loreal paris color riche le smoky avant azure](https://lifestyle.allwomenstalk.com/types-of-books-to-read-next/)
-- [8 Books to Read This Summer ...](https://lifestyle.allwomenstalk.com/books-to-read-this-summer/)
-- [8 Books for Summer ...](https://lifestyle.allwomenstalk.com/books-for-summer/)
-- [8 Books to Read in 2013 before They Become Movies ...](https://movies.allwomenstalk.com/books-to-read-in-before-they-become-movies/)
-- [7 Best Biography Books You've Got to Read ...](https://lifestyle.allwomenstalk.com/best-biography-books-youve-got-to-read/)
-- [7 TV Shows Made from Books ...](https://movies.allwomenstalk.com/tv-shows-made-from-books/)
-- [10 Young Adult Books to Read ...](https://lifestyle.allwomenstalk.com/young-adult-books-to-read/)
-- [7 Celebrity Cookbooks to Own ...](https://eatial.com/celebrity-cookbooks-to-own/)
-- [7 Tips on Self-Discipline ...](https://lifestyle.allwomenstalk.com/7-tips-on-self-discipline/)
-- [7 Tips for Successful Self Learning ...](https://allwomenstalk.com/7-tips-for-successful-self-learning/)
+- [7 TV Shows Made from Books](https://movies.allwomenstalk.com/tv-shows-made-from-books/)
+- [7 Best Biography Books You've Got to Read](https://lifestyle.allwomenstalk.com/best-biography-books-youve-got-to-read/)
+- [10 Young Adult Books to Read](https://lifestyle.allwomenstalk.com/young-adult-books-to-read/)
+- [7 Dating Books That'll Rejuvenate Your Dates](https://love.allwomenstalk.com/dating-books-thatll-rejuvenate-your-dates/)
+- [7 Celebrity Cookbooks to Own](https://eatial.com/celebrity-cookbooks-to-own/)
+- [8 Books for Summer](https://lifestyle.allwomenstalk.com/books-for-summer/)
+- [8 Books to Read This Summer](https://lifestyle.allwomenstalk.com/books-to-read-this-summer/)
+- [8 Books to Read in 2013 before They Become Movies](https://movies.allwomenstalk.com/books-to-read-in-before-they-become-movies/)
+- [7 Tips on Self-Discipline](https://lifestyle.allwomenstalk.com/7-tips-on-self-discipline/)
+- [7 Tips for Successful Self Learning](https://allwomenstalk.com/7-tips-for-successful-self-learning/)
 
 ## Site Information
 

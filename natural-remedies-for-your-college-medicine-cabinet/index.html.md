@@ -1,12 +1,12 @@
 ---
-title: "7 Natural Remedies for Your College Medicine Cabinet ..."
-description: "Bothersome Bloating; Annoying Nausea; Super-Sore Muscles; Trouble Sleeping; Bear with a Sore Head"
+title: "7 Natural Remedies for Your College Medicine Cabinet"
+description: "If you're currently a student, you might be interested in some natural remedies to stock up your college medicine cabinet with."
 url: "https://health.allwomenstalk.com/natural-remedies-for-your-college-medicine-cabinet/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Natural Remedies for Your College Medicine Cabinet ...
+# 7 Natural Remedies for Your College Medicine Cabinet
 
 If you're currently a student, you might be interested in some natural remedies to stock up your college medicine cabinet with. As tempting as it might be to pop a pill for every ill you suffer, there are some more natural ways to soothe your aches and pains and here are a few natural remedies to turn to in times of trouble.
 
@@ -48,18 +48,18 @@ These are just a few of the natural remedies you should have in your college med
 
 ## Related Posts
 
-- [7 Natural Remedies for Back, Chest, and Shoulder A...](https://health.allwomenstalk.com/natural-remedies-for-back-chest-and-shoulder-acne-that-really-work/)
-- [Is It Time for a Detox? ...](https://health.allwomenstalk.com/signs-you-need-a-detox/)
-- [Relieve Your Pain Naturally Using Herbs ...](https://health.allwomenstalk.com/herbs-for-pain-relief-the-natural-way/)
-- [7 Tips for Preventing and Treating Fever Blisters ...](https://health.allwomenstalk.com/tips-for-preventing-and-treating-fever-blisters/)
-- [7 Effective Tips for Recovering from a Cold or Flu...](https://health.allwomenstalk.com/effective-tips-for-recovering-from-a-cold-or-flu/)
-- [7 Ways to Prevent and Recover from Text Neck ...](https://health.allwomenstalk.com/ways-to-prevent-and-recover-from-text-neck/)
-- [7 Foods That Are Natural Painkillers ...](https://health.allwomenstalk.com/foods-that-are-natural-painkillers/)
-- [7 Unexpected Health Tricks That Work ...](https://weightloss.allwomenstalk.com/unexpected-health-tricks-that-work/)
-- [7 Medicinal Herbs That Will Calm Your Anxiety ...](https://health.allwomenstalk.com/medicinal-herbs-that-will-calm-your-anxiety/)
-- [10 Ways to Use Less Deodorant ...](https://skincare.allwomenstalk.com/ways-to-use-less-deodorant/)
-- [7 Remedies for an Aching Stomach ...](https://health.allwomenstalk.com/7-remedies-for-an-aching-stomach/)
-- [7 Things to Keep in Your Medicine Cabinet ...](https://allwomenstalk.com/7-things-to-keep-in-your-medicine-cabinet/)
+- [7 Medicinal Herbs That Will Calm Your Anxiety](https://health.allwomenstalk.com/medicinal-herbs-that-will-calm-your-anxiety/)
+- [7 Unexpected Health Tricks That Work](https://weightloss.allwomenstalk.com/unexpected-health-tricks-that-work/)
+- [7 Foods That Are Natural Painkillers](https://health.allwomenstalk.com/foods-that-are-natural-painkillers/)
+- [7 Ways to Prevent and Recover from Text Neck](https://health.allwomenstalk.com/ways-to-prevent-and-recover-from-text-neck/)
+- [7 Tips for Preventing and Treating Fever Blisters](https://health.allwomenstalk.com/tips-for-preventing-and-treating-fever-blisters/)
+- [Is It Time for a Detox?](https://health.allwomenstalk.com/signs-you-need-a-detox/)
+- [7 Natural Remedies for Back, Chest, and Shoulder Acne That Really Work](https://health.allwomenstalk.com/natural-remedies-for-back-chest-and-shoulder-acne-that-really-work/)
+- [Relieve Your Pain Naturally Using Herbs](https://health.allwomenstalk.com/herbs-for-pain-relief-the-natural-way/)
+- [10 Ways to Use Less Deodorant](https://skincare.allwomenstalk.com/ways-to-use-less-deodorant/)
+- [7 Effective Tips for Recovering from a Cold or Flu](https://health.allwomenstalk.com/effective-tips-for-recovering-from-a-cold-or-flu/)
+- [7 Remedies for an Aching Stomach](https://health.allwomenstalk.com/7-remedies-for-an-aching-stomach/)
+- [7 Things to Keep in Your Medicine Cabinet](https://allwomenstalk.com/7-things-to-keep-in-your-medicine-cabinet/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Holistic Treatments for Common Childhood Illnesses ..."
-description: "Earaches and Middle Ear Infections; Colds; Sinusitis; Tonsillitis; Bronchitis"
+title: "7 Holistic Treatments for Common Childhood Illnesses"
+description: "When I substitute taught ballet, I was around many children, and without failure at least one of them was always sick with one of the many common…"
 url: "https://health.allwomenstalk.com/holistic-treatments-for-common-childhood-illnesses/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Holistic Treatments for Common Childhood Illnesses ...
+# 7 Holistic Treatments for Common Childhood Illnesses
 
 When I substitute taught ballet, I was around many children, and without failure at least one of them was always sick with one of the many common childhood illnesses. My heart went out to them because I knew they felt miserable, but the uncomfortable symptoms of common childhood illnesses can be treated with holistic remedies. These remedies are safe and usually much more palatable than medicine that tastes bad. Next time your child gets sick, try one of these holistic treatments.
 
@@ -45,18 +45,18 @@ Shealy, C. Norman. Illustrated Encyclopedia of Healing Remedies. London: HarperC
 
 ## Related Posts
 
-- [9 Ways to Battle a Bloated Belly Fast ...](https://health.allwomenstalk.com/ways-to-battle-a-bloated-belly-fast/)
-- [7 Essential Oils with Medicinal Uses to Keep in Yo...](https://health.allwomenstalk.com/essential-oils-with-medicinal-uses-to-keep-in-your-medicine-cabinet/)
-- [9 Ways to Lower Your Blood Pressure Quickly ...](https://health.allwomenstalk.com/ways-to-lower-your-blood-pressure-quickly/)
-- [7 Vitamins and Minerals to Fight the Flu ...](https://health.allwomenstalk.com/vitamins-and-minerals-to-fight-the-flu/)
-- [7 Ways to Fight off the Top Three Causes of Death ...](https://health.allwomenstalk.com/ways-to-fight-off-the-top-three-causes-of-death-for-women/)
-- [7 Natural Ways to Treat Sciatica That Might Help ....](https://health.allwomenstalk.com/natural-ways-to-treat-sciatica-that-you-should-know-of/)
-- [7 Natural Remedies for Better Health of Your Gums ...](https://health.allwomenstalk.com/natural-remedies-for-better-health-of-your-gums/)
-- [7 Easy Ways to Keep Your Kidneys Healthy ...](https://health.allwomenstalk.com/easy-ways-to-keep-your-kidneys-healthy/)
-- [7 Ways to Reduce Your Risk of Alzheimer's Disease ...](https://health.allwomenstalk.com/ways-to-reduce-your-risk-of-alzheimers-disease-2/)
-- [7 Ways to Get Spa like Treatments at Home ...](https://diy.allwomenstalk.com/ways-to-get-spa-like-treatments-at-home/)
-- [7 Foods That Help Ease Pain Naturally ...](https://food.allwomenstalk.com/foods-that-help-ease-pain-naturally/)
-- [7 Unbelievably Simple but Highly Effective Ways to...](https://health.allwomenstalk.com/unbelievably-simple-but-highly-effective-ways-to-treat-a-cold/)
+- [7 Natural Remedies for Better Health of Your Gums](https://health.allwomenstalk.com/natural-remedies-for-better-health-of-your-gums/)
+- [7 Natural Ways to Treat Sciatica That Might Help](https://health.allwomenstalk.com/natural-ways-to-treat-sciatica-that-you-should-know-of/)
+- [7 Ways to Fight off the Top Three Causes of Death for Women](https://health.allwomenstalk.com/ways-to-fight-off-the-top-three-causes-of-death-for-women/)
+- [7 Vitamins and Minerals to Fight the Flu](https://health.allwomenstalk.com/vitamins-and-minerals-to-fight-the-flu/)
+- [9 Ways to Lower Your Blood Pressure Quickly](https://health.allwomenstalk.com/ways-to-lower-your-blood-pressure-quickly/)
+- [7 Essential Oils with Medicinal Uses to Keep in Your Medicine Cabinet](https://health.allwomenstalk.com/essential-oils-with-medicinal-uses-to-keep-in-your-medicine-cabinet/)
+- [7 Ways to Get Spa like Treatments at Home](https://diy.allwomenstalk.com/ways-to-get-spa-like-treatments-at-home/)
+- [9 Ways to Battle a Bloated Belly Fast](https://health.allwomenstalk.com/ways-to-battle-a-bloated-belly-fast/)
+- [7 Easy Ways to Keep Your Kidneys Healthy](https://health.allwomenstalk.com/easy-ways-to-keep-your-kidneys-healthy/)
+- [7 Ways to Reduce Your Risk of Alzheimer's Disease](https://health.allwomenstalk.com/ways-to-reduce-your-risk-of-alzheimers-disease-2/)
+- [7 Foods That Help Ease Pain Naturally](https://food.allwomenstalk.com/foods-that-help-ease-pain-naturally/)
+- [7 Unbelievably Simple but Highly Effective Ways to Treat a Cold](https://health.allwomenstalk.com/unbelievably-simple-but-highly-effective-ways-to-treat-a-cold/)
 
 ## Site Information
 

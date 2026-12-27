@@ -1,12 +1,12 @@
 ---
-title: "7 Healthy Drinks to Substitute for Your Coffee This Week ..."
-description: "Herbal Tea; Herbal Coffee; Green Tea; White Tea; Juices"
+title: "7 Healthy Drinks to Substitute for Your Coffee This Week"
+description: "There are a bunch of healthy alternative drinks to coffee, whether you just need a break or have been told to stop drinking coffee."
 url: "https://health.allwomenstalk.com/healthy-drinks-to-substitute-for-your-coffee-this-week/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Healthy Drinks to Substitute for Your Coffee This Week ...
+# 7 Healthy Drinks to Substitute for Your Coffee This Week
 
 There are a bunch of healthy alternative drinks to coffee, whether you just need a break or have been told to stop drinking coffee. Either way, quitting coffee doesn’t have to be completely awful, even if it may feel like it! There are awesome and tasty alternative drinks to coffee to help ease the transition! You’ll be coffee-free in no time!
 
@@ -56,18 +56,18 @@ There are a ton of different drinks to substitute for coffee! Whether you need t
 
 ## Related Posts
 
-- [7 Creative Alternatives to Coffee That You'll Love...](https://food.allwomenstalk.com/creative-alternatives-to-coffee-that-youll-love/)
-- [7 Reasons to Put That Soda down and Choose a Healt...](https://health.allwomenstalk.com/reasons-to-put-that-soda-down-and-choose-a-healthy-drink-instead/)
-- [7 Delicious and Easy Things to do with Champagne ....](https://food.allwomenstalk.com/delicious-and-easy-things-to-do-with-champagne/)
-- [7 Yummy Hot Drink Ideas to Try This Season ...](https://food.allwomenstalk.com/yummy-hot-drink-ideas-to-try-this-season/)
-- [7 Different Teas to Try out This Year ...](https://food.allwomenstalk.com/different-teas-to-try-out-this-year/)
-- [7 Best Wines for Novices That Will Not Disappoint ...](https://food.allwomenstalk.com/best-wines-for-novices-that-will-not-disappoint/)
-- [7 Helpful Ways to Drink 8 Glasses of Water a Day a...](https://health.allwomenstalk.com/helpful-ways-to-drink-8-glasses-of-water-a-day-and-enjoy-them/)
-- [9 Special Uses for Beer ...](https://diy.allwomenstalk.com/special-uses-for-beer-you-should-know-about/)
-- [detox diet drinks](https://diet.allwomenstalk.com/detox-diet-drinks-that-actually-taste-good/)
 - [enhance your drinking water](https://food.allwomenstalk.com/tasty-ways-to-enhance-drinking-water-this-fall/)
-- [7 Low-Calorie Coffee Drinks ...](https://diet.allwomenstalk.com/low-calorie-coffee-drinks/)
-- [7 Good Drinks to Quench Your Thirst ...](https://allwomenstalk.com/7-good-drinks-to-quench-your-thirst/)
+- [7 Best Wines for Novices That Will Not Disappoint](https://food.allwomenstalk.com/best-wines-for-novices-that-will-not-disappoint/)
+- [7 Yummy Hot Drink Ideas to Try This Season](https://food.allwomenstalk.com/yummy-hot-drink-ideas-to-try-this-season/)
+- [7 Delicious and Easy Things to do with Champagne](https://food.allwomenstalk.com/delicious-and-easy-things-to-do-with-champagne/)
+- [7 Reasons to Put That Soda down and Choose a Healthy Drink Instead](https://health.allwomenstalk.com/reasons-to-put-that-soda-down-and-choose-a-healthy-drink-instead/)
+- [9 Special Uses for Beer](https://diy.allwomenstalk.com/special-uses-for-beer-you-should-know-about/)
+- [7 Different Teas to Try out This Year](https://food.allwomenstalk.com/different-teas-to-try-out-this-year/)
+- [detox diet drinks](https://diet.allwomenstalk.com/detox-diet-drinks-that-actually-taste-good/)
+- [7 Creative Alternatives to Coffee That You'll Love](https://food.allwomenstalk.com/creative-alternatives-to-coffee-that-youll-love/)
+- [7 Helpful Ways to Drink 8 Glasses of Water a Day and Enjoy Them](https://health.allwomenstalk.com/helpful-ways-to-drink-8-glasses-of-water-a-day-and-enjoy-them/)
+- [7 Low-Calorie Coffee Drinks](https://diet.allwomenstalk.com/low-calorie-coffee-drinks/)
+- [7 Good Drinks to Quench Your Thirst](https://allwomenstalk.com/7-good-drinks-to-quench-your-thirst/)
 
 ## Site Information
 

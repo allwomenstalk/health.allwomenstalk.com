@@ -1,12 +1,12 @@
 ---
-title: "A Delicious Smoothie Bowl to Fight Candida and Belly Fat ..."
-description: "You need a smoothie bowl to fight candida right now. Why? Because candida can be quite uncomfortable and you want to get rid of it as soon as possible. Do…"
+title: "A Delicious Smoothie Bowl to Fight Candida and Belly Fat"
+description: "You need a smoothie bowl to fight candida right now. Why?"
 url: "https://health.allwomenstalk.com/smoothie-bowl-to-fight-candida/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-07-13"
 ---
 
-# A Delicious Smoothie Bowl to Fight Candida and Belly Fat ...
+# A Delicious Smoothie Bowl to Fight Candida and Belly Fat
 
 You need a **smoothie bowl to fight candida** right now. Why? Because candida can be quite uncomfortable and you want to get rid of it as soon as possible. Do just that by eating something yummy.
 
@@ -39,18 +39,18 @@ Combine kale, dandelion greens, sweet potatoes, quinoa, and garlic. Cook on high
 
 ## Related Posts
 
-- [fitness breas](https://diet.allwomenstalk.com/what-is-fitness-bread/)
-- [foods that are natural appetite suppressants](https://weightloss.allwomenstalk.com/foods-that-are-the-best-natural-appetite-suppressants/)
-- [women health food](https://diet.allwomenstalk.com/best-foods-for-womens-health/)
-- [healthiest spreads for toast](https://food.allwomenstalk.com/healthy-toppings-for-toast/)
-- [does horlicks stain teeth](https://beauty.allwomenstalk.com/the-worst-foods-for-staining-your-teeth/)
-- [banana flower how to eat](https://food.allwomenstalk.com/reasons-to-eat-banana-flowers/)
-- [anxiety relief food](https://food.allwomenstalk.com/foods-that-reduce-anxiety/)
-- [foods with lots of energy](https://food.allwomenstalk.com/foods-to-give-you-energy-all-day/)
 - [clean eating breakfast recipes for weight loss](https://diet.allwomenstalk.com/clean-eating-breakfast-ideas/)
+- [foods with lots of energy](https://food.allwomenstalk.com/foods-to-give-you-energy-all-day/)
+- [banana flower how to eat](https://food.allwomenstalk.com/reasons-to-eat-banana-flowers/)
+- [foods that are natural appetite suppressants](https://weightloss.allwomenstalk.com/foods-that-are-the-best-natural-appetite-suppressants/)
+- [fitness breas](https://diet.allwomenstalk.com/what-is-fitness-bread/)
+- [women health food](https://diet.allwomenstalk.com/best-foods-for-womens-health/)
 - [healthy food for women](https://food.allwomenstalk.com/healthy-foods-every-woman-should-eat/)
-- [10 Delicious Detox Smoothies for Health and Beauty...](https://health.allwomenstalk.com/delicious-detox-smoothies-for-health-and-beauty/)
-- [10 Green Smoothie Recipes for a Spring Detox ...](https://diet.allwomenstalk.com/green-smoothie-recipes-for-a-spring-detox/)
+- [healthiest spreads for toast](https://food.allwomenstalk.com/healthy-toppings-for-toast/)
+- [anxiety relief food](https://food.allwomenstalk.com/foods-that-reduce-anxiety/)
+- [does horlicks stain teeth](https://beauty.allwomenstalk.com/the-worst-foods-for-staining-your-teeth/)
+- [10 Delicious Detox Smoothies for Health and Beauty](https://health.allwomenstalk.com/delicious-detox-smoothies-for-health-and-beauty/)
+- [10 Green Smoothie Recipes for a Spring Detox](https://diet.allwomenstalk.com/green-smoothie-recipes-for-a-spring-detox/)
 
 ## Site Information
 

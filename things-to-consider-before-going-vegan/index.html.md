@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Consider before Going Vegan ..."
-description: "Why Are You Choosing to Eat a Vegan Diet?; How Will You Respond to Critics?; Where Will You Get Your B12; Where Will You Get Your Iron?"
+title: "7 Things to Consider before Going Vegan"
+description: "Regardless of your current diet, there are several things to consider before going vegan."
 url: "https://health.allwomenstalk.com/things-to-consider-before-going-vegan/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Consider before Going Vegan ...
+# 7 Things to Consider before Going Vegan
 
 Regardless of your current diet, there are several things to consider before going vegan. A vegan diet is one that is void of all animal products such as meat, dairy, eggs, etc. Depending on personal preference, many vegans choose not to eat honey as well. A well-planned vegan diet can be a very healthy diet and can provide everything that your body needs to stay healthy. In order to find success when choosing to a diet void of animal products, here are 7 things to consider before going vegan.
 
@@ -42,18 +42,18 @@ As you can see, a well-balanced vegan diet is a perfectly healthy diet as long a
 
 ## Related Posts
 
-- [7 Diets around the World That Are Worth Looking in...](https://vityle.com/diets-around-the-world-that-are-worth-looking-into/)
-- [7 Food Chemicals You Should Know about ...](https://food.allwomenstalk.com/food-chemicals-you-should-know-about/)
-- [7 Food Ingredients You Should Avoid ...](https://health.allwomenstalk.com/food-ingredients-you-should-avoid/)
-- [7 Things You Must Eat to Boost Vitamin E Intake .....](https://food.allwomenstalk.com/things-you-must-eat-to-boost-vitamin-e-intake/)
-- [7 Important Nutrients for Your Gut Health ...](https://health.allwomenstalk.com/important-nutrients-for-your-gut-health/)
-- [7 Ways to Try New Fruits and Vegetables ...](https://eatial.com/ways-to-try-new-fruits-and-vegetables/)
+- [7 Ways to Try New Fruits and Vegetables](https://eatial.com/ways-to-try-new-fruits-and-vegetables/)
+- [7 Types of Food Poisoning You're Going to Want to Avoid](https://health.allwomenstalk.com/types-of-food-poisoning-youre-going-to-want-to-avoid/)
+- [7 Most Healthy Nutrients for Your Skin to Eat More of](https://eatial.com/most-healthy-nutrients-for-your-skin-to-eat-more-of/)
 - [yummy frozen foods](https://food.allwomenstalk.com/yummy-frozen-foods-that-youll-love/)
-- [7 Sneaky Ways the Junk Food Industry Entices You i...](https://food.allwomenstalk.com/sneaky-ways-the-junk-food-industry-entices-you-in/)
-- [7 Types of Food Poisoning You're Going to Want to ...](https://health.allwomenstalk.com/types-of-food-poisoning-youre-going-to-want-to-avoid/)
-- [7 Most Healthy Nutrients for Your Skin to Eat More...](https://eatial.com/most-healthy-nutrients-for-your-skin-to-eat-more-of/)
-- [10 Factors to Consider when Looking for a Pet ...](https://allwomenstalk.com/10-factors-to-consider-when-looking-for-a-pet/)
-- [7 Things to Ponder about Life ...](https://allwomenstalk.com/things-to-ponder-about-life/)
+- [7 Important Nutrients for Your Gut Health](https://health.allwomenstalk.com/important-nutrients-for-your-gut-health/)
+- [7 Food Ingredients You Should Avoid](https://health.allwomenstalk.com/food-ingredients-you-should-avoid/)
+- [7 Sneaky Ways the Junk Food Industry Entices You in](https://food.allwomenstalk.com/sneaky-ways-the-junk-food-industry-entices-you-in/)
+- [7 Food Chemicals You Should Know about](https://food.allwomenstalk.com/food-chemicals-you-should-know-about/)
+- [7 Diets around the World That Are Worth Looking into](https://vityle.com/diets-around-the-world-that-are-worth-looking-into/)
+- [7 Things You Must Eat to Boost Vitamin E Intake](https://food.allwomenstalk.com/things-you-must-eat-to-boost-vitamin-e-intake/)
+- [10 Factors to Consider when Looking for a Pet](https://allwomenstalk.com/10-factors-to-consider-when-looking-for-a-pet/)
+- [7 Things to Ponder about Life](https://allwomenstalk.com/things-to-ponder-about-life/)
 
 ## Site Information
 

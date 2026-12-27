@@ -1,12 +1,12 @@
 ---
-title: "How to Protect Your Heart if You Have a Job That Requires a Lot of Sitting ..."
-description: "Take a Little Walk Several Times Throughout the Day; Include Some NEAT Activities in Your Day; Watch Your Fat Intake at Lunchtime (and Always)"
+title: "How to Protect Your Heart if You Have a Job That Requires a Lot of Sitting"
+description: "You’ve probably heard the research that says the more you sit, the higher your risk of health conditions. Once such issue that can arise is heart disease."
 url: "https://health.allwomenstalk.com/how-to-protect-your-heart-if-you-have-a-job-that-requires-a-lot-of-sitting/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# How to Protect Your Heart if You Have a Job That Requires a Lot of Sitting ...
+# How to Protect Your Heart if You Have a Job That Requires a Lot of Sitting
 
 You’ve probably heard the research that says the more you sit, the higher your risk of health conditions. Once such issue that can arise is heart disease. Because your heart relies on a healthy amount of physical activity, a sedentary job can increase your risk of developing the disease. Fortunately, you don’t have to take it sitting down (pun intended). There are some easy things you can do to protect your heart, even if you have to sit down all day at work.
 
@@ -42,18 +42,18 @@ Does your sedentary job worry you? What steps do you take to protect your heart?
 
 ## Related Posts
 
-- [Ways to Boost Your Confidence before an Interview ...](https://money.allwomenstalk.com/ways-to-boost-your-confidence-before-an-interview/)
-- [17 Questions to Ask 🤔 Yourself when Trying to Fin...](https://money.allwomenstalk.com/questions-thatll-help-you-discover-your-dream-job/)
-- [onelife fitness front desk salary](https://fitness.allwomenstalk.com/how-to-redefine-your-desk-job-to-keep-active/)
-- [Do These Things and Never Miss Another Deadline .....](https://lifestyle.allwomenstalk.com/do-these-things-and-never-miss-another-deadline/)
-- [Anyone Looking for a Job Will Laugh at These 7 Twe...](https://money.allwomenstalk.com/anyone-looking-for-a-job-will-laugh-at-these-tweets/)
+- [17 Interview Infographics to Help You Land Your Dream Job](https://money.allwomenstalk.com/interview-infographics-to-help-you-land-your-dream-job/)
+- [This is How to Get a Better Work Life Balance](https://inspiration.allwomenstalk.com/this-is-how-to-get-a-better-work-life-balance/)
+- [Ways to Boost Your Confidence before an Interview](https://money.allwomenstalk.com/ways-to-boost-your-confidence-before-an-interview/)
 - [how to ace a video interview](https://money.allwomenstalk.com/how-to-ace-a-video-interview/)
-- [You Need to Stop These Behaviors to Be a Better Em...](https://money.allwomenstalk.com/stop-doing-these-things-at-work-if-you-want-to-be-a-better-employee/)
-- [17 Mixed up Feelings We All Experience when Job Hu...](https://funny.allwomenstalk.com/feelings-youll-have-when-on-a-job-hunt/)
-- [This is How to Get a Better Work Life Balance ...](https://inspiration.allwomenstalk.com/this-is-how-to-get-a-better-work-life-balance/)
-- [17 Interview Infographics to Help You Land Your Dr...](https://money.allwomenstalk.com/interview-infographics-to-help-you-land-your-dream-job/)
-- [7 Ways to Exercise during a Busy Day ...](https://health.allwomenstalk.com/ways-to-exercise-during-a-busy-day/)
-- [7 Tips to Make More Time for Exercise ...](https://health.allwomenstalk.com/tips-to-make-more-time-for-exercise/)
+- [17 Questions to Ask 🤔 Yourself when Trying to Find Your Dream Job](https://money.allwomenstalk.com/questions-thatll-help-you-discover-your-dream-job/)
+- [Do These Things and Never Miss Another Deadline](https://lifestyle.allwomenstalk.com/do-these-things-and-never-miss-another-deadline/)
+- [17 Mixed up Feelings We All Experience when Job Hunting](https://funny.allwomenstalk.com/feelings-youll-have-when-on-a-job-hunt/)
+- [Anyone Looking for a Job Will Laugh at These 7 Tweets](https://money.allwomenstalk.com/anyone-looking-for-a-job-will-laugh-at-these-tweets/)
+- [onelife fitness front desk salary](https://fitness.allwomenstalk.com/how-to-redefine-your-desk-job-to-keep-active/)
+- [You Need to Stop These Behaviors to Be a Better Employee](https://money.allwomenstalk.com/stop-doing-these-things-at-work-if-you-want-to-be-a-better-employee/)
+- [7 Ways to Exercise during a Busy Day](https://health.allwomenstalk.com/ways-to-exercise-during-a-busy-day/)
+- [7 Tips to Make More Time for Exercise](https://health.allwomenstalk.com/tips-to-make-more-time-for-exercise/)
 
 ## Site Information
 

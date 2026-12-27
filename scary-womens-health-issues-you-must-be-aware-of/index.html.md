@@ -1,12 +1,12 @@
 ---
-title: "7 Scary Women's Health Issues You Should Be Aware of ..."
-description: "Heart Disease; Mental Health Issues; Sexually Transmitted Diseases; Breast Cancer; Lung Cancer"
+title: "7 Scary Women's Health Issues You Should Be Aware of"
+description: "Women’s health issues are something that every girl should understand and take seriously."
 url: "https://health.allwomenstalk.com/scary-womens-health-issues-you-must-be-aware-of/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Scary Women's Health Issues You Should Be Aware of ...
+# 7 Scary Women's Health Issues You Should Be Aware of
 
 Women’s health issues are something that every girl should understand and take seriously. Ignoring scary problems can lead to expensive treatments and you could even lose your life. It’s important to see your doctor on a regular basis to be sure your health is in tip-top shape and that any problems are detected before it’s too late. Read through these women’s health issues so you’re aware of issues you might face.
 
@@ -42,18 +42,18 @@ What women’s health condition scares you the most? What do you do to prevent i
 
 ## Related Posts
 
-- [7 Things to Know about DHEA and Your Hormone Healt...](https://health.allwomenstalk.com/things-to-know-about-dhea-and-your-hormone-health/)
-- [9 Worst Health Schemes Not to Fall for This Year ....](https://health.allwomenstalk.com/worst-health-schemes-not-to-fall-for-this-year/)
-- [7 Bodily Signs of Malnutrition to Be Aware of ...](https://health.allwomenstalk.com/bodily-signs-of-malnutrition-to-be-aware-of/)
-- [7 Reasons to Call Your Gynecologist Now ...](https://health.allwomenstalk.com/reasons-to-call-your-gynecologist-now/)
-- [7 Chakras of the Body and What You Need to Know ab...](https://health.allwomenstalk.com/chakras-of-the-body-and-what-you-need-to-know-about-them/)
-- [7 Things to Look for when Choosing Supplements ...](https://health.allwomenstalk.com/things-to-look-for-when-choosing-supplements/)
-- [9 Common Health Issues Many Women Face Today ...](https://vityle.com/common-health-issues-many-women-face-today/)
-- [7 Common Overuse Injuries That Athletes Get ...](https://fitness.allwomenstalk.com/common-overuse-injuries-that-athletes-get/)
-- [7 Misconceptions about Self-Harm That You Should K...](https://health.allwomenstalk.com/misconceptions-about-self-harm-that-you-should-know-of/)
-- [7 Crucial Facts about Blood Sugar You Need to Know...](https://health.allwomenstalk.com/facts-about-your-blood-sugar-that-every-woman-should-know/)
-- [10 Things Pregnant Women Should Know ...](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
-- [7 Pregnancy Facts You Should Know ...](https://parenting.allwomenstalk.com/pregnancy-facts-you-should-know/)
+- [7 Bodily Signs of Malnutrition to Be Aware of](https://health.allwomenstalk.com/bodily-signs-of-malnutrition-to-be-aware-of/)
+- [9 Common Health Issues Many Women Face Today](https://vityle.com/common-health-issues-many-women-face-today/)
+- [7 Things to Look for when Choosing Supplements](https://health.allwomenstalk.com/things-to-look-for-when-choosing-supplements/)
+- [7 Common Overuse Injuries That Athletes Get](https://fitness.allwomenstalk.com/common-overuse-injuries-that-athletes-get/)
+- [9 Worst Health Schemes Not to Fall for This Year](https://health.allwomenstalk.com/worst-health-schemes-not-to-fall-for-this-year/)
+- [7 Misconceptions about Self-Harm That You Should Know of](https://health.allwomenstalk.com/misconceptions-about-self-harm-that-you-should-know-of/)
+- [7 Crucial Facts about Blood Sugar You Need to Know](https://health.allwomenstalk.com/facts-about-your-blood-sugar-that-every-woman-should-know/)
+- [7 Things to Know about DHEA and Your Hormone Health](https://health.allwomenstalk.com/things-to-know-about-dhea-and-your-hormone-health/)
+- [7 Reasons to Call Your Gynecologist Now](https://health.allwomenstalk.com/reasons-to-call-your-gynecologist-now/)
+- [7 Chakras of the Body and What You Need to Know about Them](https://health.allwomenstalk.com/chakras-of-the-body-and-what-you-need-to-know-about-them/)
+- [10 Things Pregnant Women Should Know](https://parenting.allwomenstalk.com/10-things-pregnant-women-should-know/)
+- [7 Pregnancy Facts You Should Know](https://parenting.allwomenstalk.com/pregnancy-facts-you-should-know/)
 
 ## Site Information
 

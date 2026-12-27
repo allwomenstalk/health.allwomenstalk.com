@@ -1,12 +1,12 @@
 ---
-title: "17 Diet and Exercise Hacks All Healthy Students Know ..."
-description: "Good Breakfast; Veggies; Avoid Pills; Water; Less Meat and Dairy"
+title: "17 Diet and Exercise Hacks All Healthy Students Know"
+description: "Why should you be healthy in college?"
 url: "https://health.allwomenstalk.com/diet-and-exercise-hacks-all-healthy-students-know/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-04-26"
 ---
 
-# 17 Diet and Exercise Hacks All Healthy Students Know ...
+# 17 Diet and Exercise Hacks All Healthy Students Know
 
 Why should you be healthy in college? Don’t you have enough to cope with juggling a schedule of classes, assignments, maybe a part-time job as well as socializing? You’re at college as an investment in your career and success but looking after your health is an investment in your future too. Make time to be a healthy student as well as one who gets good grades.
 
@@ -114,18 +114,18 @@ Having a confident grasp on all areas of your life from education scheduling to 
 
 ## Related Posts
 
-- [how to prevent weight gain during period](https://weightloss.allwomenstalk.com/ways-to-not-gain-weight-when-you-have-your-period/)
-- [Make These Tiny Tweaks to Make a Huge Difference ↪...](https://health.allwomenstalk.com/make-these-tiny-tweaks-to-make-a-huge-difference-to-your-health/)
-- [How to Reprogram Your Appetite to Crave Healthy Fo...](https://weightloss.allwomenstalk.com/how-to-reprogram-your-appetite-to-crave-healthy-foods/)
-- [naturally suppress appetite](https://diet.allwomenstalk.com/ways-to-naturally-suppress-your-appetite-for-girls-who-get-cravings/)
-- [A Girl's Guide to Cutting Sugar and Getting Health...](https://diet.allwomenstalk.com/a-girls-guide-to-cutting-sugar-and-getting-healthy-in-weeks/)
-- [The Ultimate Guide to Improving Your Relationship ...](https://diet.allwomenstalk.com/do-these-things-if-you-want-a-better-relationship-with-food/)
-- [Knockout Tips to Avoid Overeating when Dining with...](https://weightloss.allwomenstalk.com/how-to-avoid-overeating-when-eating-with-other-people/)
+- [How Every Woman Can Embrace Sustainable Eating](https://food.allwomenstalk.com/how-every-woman-can-embrace-sustainable-eating/)
 - [part time vegetarian name](https://diet.allwomenstalk.com/ways-to-be-a-part-time-vegetarian/)
+- [Knockout Tips to Avoid Overeating when Dining with Others](https://weightloss.allwomenstalk.com/how-to-avoid-overeating-when-eating-with-other-people/)
+- [The Ultimate Guide to Improving Your Relationship with Food for a Better You](https://diet.allwomenstalk.com/do-these-things-if-you-want-a-better-relationship-with-food/)
+- [how to prevent weight gain during period](https://weightloss.allwomenstalk.com/ways-to-not-gain-weight-when-you-have-your-period/)
+- [Make These Tiny Tweaks to Make a Huge Difference ↪️ to Your Health 🤒](https://health.allwomenstalk.com/make-these-tiny-tweaks-to-make-a-huge-difference-to-your-health/)
 - [how to eat extremely cheap](https://diet.allwomenstalk.com/how-to-eat-healthy-on-a-budget/)
-- [How Every Woman Can Embrace Sustainable Eating ...](https://food.allwomenstalk.com/how-every-woman-can-embrace-sustainable-eating/)
-- [20 Diet and Exercise Tips That Work ...](https://vityle.com/diet-and-exercise-tips-that-work/)
-- [7 Time-saving Exercise Tips ...](https://allwomenstalk.com/7-time-saving-exercise-tips/)
+- [naturally suppress appetite](https://diet.allwomenstalk.com/ways-to-naturally-suppress-your-appetite-for-girls-who-get-cravings/)
+- [How to Reprogram Your Appetite to Crave Healthy Foods](https://weightloss.allwomenstalk.com/how-to-reprogram-your-appetite-to-crave-healthy-foods/)
+- [A Girl's Guide to Cutting Sugar and Getting Healthy 🤒 in 13 Weeks](https://diet.allwomenstalk.com/a-girls-guide-to-cutting-sugar-and-getting-healthy-in-weeks/)
+- [20 Diet and Exercise Tips That Work](https://vityle.com/diet-and-exercise-tips-that-work/)
+- [7 Time-saving Exercise Tips](https://allwomenstalk.com/7-time-saving-exercise-tips/)
 
 ## Site Information
 

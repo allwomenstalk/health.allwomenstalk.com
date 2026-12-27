@@ -1,12 +1,12 @@
 ---
-title: "Why is This Newlywed Choosing to Die? ..."
-description: "The story of Brittany Maynard has recently gone viral. She's a 29-year-old newlywed who will be ending her own life in just under a month. Why? Well, Brittany…"
+title: "Why is This Newlywed Choosing to Die?"
+description: "The story of Brittany Maynard has recently gone viral. She's a 29-year-old newlywed who will be ending her own life in just under a month."
 url: "https://health.allwomenstalk.com/why-is-this-newly-wed-choosing-to-die/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Why is This Newlywed Choosing to Die? ...
+# Why is This Newlywed Choosing to Die?
 
 The story of Brittany Maynard has recently gone viral. She's a 29-year-old newlywed who will be ending her own life in just under a month. Why? Well, Brittany was diagnosed with glioblastoma multiforme, the most aggressive and lethal form of brain cancer. Doctors told her that her death would come slowly and painfully as the tumors grew, and so she's choosing to end her own life before her illness takes it away from her. She recently made the move to Oregon from California so she could have access to Oregon's Death with Dignity Act ([public.health.oregon.gov](https://www.oregon.gov/oha/ph/ProviderPartnerResources/EvaluationResearch/DeathwithDignityAct/Pages/index.aspx)).
 
@@ -20,18 +20,18 @@ What are your thoughts?
 
 ## Related Posts
 
-- [7 Reasons You Should Learn to Say No to Others ...](https://inspiration.allwomenstalk.com/reasons-you-should-learn-to-say-no-to-others/)
-- [7 Reasons Not to Travel That do Not Compute ...](https://travel.allwomenstalk.com/reasons-not-to-travel-that-do-not-compute/)
+- [7 Reasons You Should Learn to Say No to Others](https://inspiration.allwomenstalk.com/reasons-you-should-learn-to-say-no-to-others/)
+- [7 Reasons Not to Travel That do Not Compute](https://travel.allwomenstalk.com/reasons-not-to-travel-that-do-not-compute/)
+- [7 Reasons Why We All Need Alone Time](https://lifestyle.allwomenstalk.com/reasons-why-we-all-need-alone-time/)
+- [7 Reasons You Need Friends Who Don't Have Kids](https://parenting.allwomenstalk.com/reasons-you-need-friends-who-dont-have-kids/)
+- [7 Reasons Why Being Sore after Exercising Isn't Good](https://fitness.allwomenstalk.com/reasons-why-being-sore-after-exercising-isnt-good/)
 - [adult meltdowns](https://inspiration.allwomenstalk.com/reasons-youre-having-meltdowns-as-an-adult/)
-- [7 Reasons Not to Compare Relationships ...](https://love.allwomenstalk.com/reasons-not-to-compare-relationships/)
-- [7 Reasons to Be Less Judgmental ...](https://inspiration.allwomenstalk.com/reasons-to-be-less-judgmental/)
-- [7 Reasons Why Being Sore after Exercising Isn't Go...](https://fitness.allwomenstalk.com/reasons-why-being-sore-after-exercising-isnt-good/)
-- [7 Reasons to Travel with a Guy before You Marry Hi...](https://love.allwomenstalk.com/reasons-to-travel-with-a-guy-before-you-marry-him/)
-- [7 Reasons Why You Should Get Married, for Real ...](https://funny.allwomenstalk.com/reasons-why-you-should-get-married-for-real/)
-- [7 Reasons Why We All Need Alone Time ...](https://lifestyle.allwomenstalk.com/reasons-why-we-all-need-alone-time/)
-- [7 Reasons You Need Friends Who Don't Have Kids ...](https://parenting.allwomenstalk.com/reasons-you-need-friends-who-dont-have-kids/)
-- [Drug Therapy for Couples - Start a New Life Togeth...](https://allwomenstalk.com/drug-therapy-for-couples/)
-- [My Wife Doesn't Work ...](https://allwomenstalk.com/my-wife-doesnt-work/)
+- [7 Reasons Why You Should Get Married, for Real](https://funny.allwomenstalk.com/reasons-why-you-should-get-married-for-real/)
+- [7 Reasons to Be Less Judgmental](https://inspiration.allwomenstalk.com/reasons-to-be-less-judgmental/)
+- [7 Reasons Not to Compare Relationships](https://love.allwomenstalk.com/reasons-not-to-compare-relationships/)
+- [7 Reasons to Travel with a Guy before You Marry Him](https://love.allwomenstalk.com/reasons-to-travel-with-a-guy-before-you-marry-him/)
+- [Drug Therapy for Couples - Start a New Life Together](https://allwomenstalk.com/drug-therapy-for-couples/)
+- [My Wife Doesn't Work](https://allwomenstalk.com/my-wife-doesnt-work/)
 
 ## Site Information
 

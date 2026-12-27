@@ -1,12 +1,12 @@
 ---
-title: "7 Bach Flower Remedies Groups and Remedy Options ..."
-description: "Despondency or Despair; Fear Group; Oversensitivity Group; Uncertainty Group; Overcare for Welfare of Others Group"
+title: "7 Bach Flower Remedies Groups and Remedy Options"
+description: "Have you ever heard of Bach Flower Remedies? I’m not sure if it’s just a UK thing or if they are available all over."
 url: "https://health.allwomenstalk.com/bach-flower-remedies-groups-and-remedy-options/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2013-07-08"
 ---
 
-# 7 Bach Flower Remedies Groups and Remedy Options ...
+# 7 Bach Flower Remedies Groups and Remedy Options
 
 Have you ever heard of Bach Flower Remedies? I’m not sure if it’s just a UK thing or if they are available all over. The Bach Flower Remedies were created by English doctor Edward Bach. The remedies, all based on flowers, were his approach for real and lasting healing through treating the causes of illness rather than just the symptoms, which back in the 1930s was visionary. The remedies are particularly aimed at spiritual and emotional conditions rather than physical and are divided between seven main groups. Within each group there is a selection of various preparations – 38 in total. Here are those 7 groups along with some of the individual Bach Flower Remedies you might like to try.
 
@@ -42,18 +42,18 @@ You should see after reading about the 7 groups that they are all inter-related 
 
 ## Related Posts
 
-- [uncommon herbs](https://health.allwomenstalk.com/uncommon-herbs-that-are-used-by-herbalists/)
-- [messenger bag hurts shoulder](https://bags.allwomenstalk.com/ways-to-reduce-neck-and-shoulder-pain-caused-by-a-heavy-handbag/)
-- [anti yeast foods](https://food.allwomenstalk.com/unique-foods-to-fight-off-candida-yeast-in-the-body-fast/)
 - [ocean potion with lidocaine](https://skincare.allwomenstalk.com/sure-fire-ways-to-deal-with-sunburn/)
-- [pain relieving pressure points](https://health.allwomenstalk.com/pain-relieving-pressure-points-in-your-body/)
-- [things to do while sick at home](https://health.allwomenstalk.com/things-to-do-when-you-are-sick/)
-- [grandma's home remedies](https://lifestyle.allwomenstalk.com/natural-old-fashioned-remedies-that-your-grandma-swears-by/)
-- [tea tree oil uses for nails](https://skincare.allwomenstalk.com/amazing-uses-for-tea-tree-oil-youve-got-to-try/)
+- [anti yeast foods](https://food.allwomenstalk.com/unique-foods-to-fight-off-candida-yeast-in-the-body-fast/)
+- [messenger bag hurts shoulder](https://bags.allwomenstalk.com/ways-to-reduce-neck-and-shoulder-pain-caused-by-a-heavy-handbag/)
 - [juicing gerson therapy](https://health.allwomenstalk.com/principles-of-the-gerson-therapy-that-are-thought-to-heal-the-body-from-cancer/)
+- [pain relieving pressure points](https://health.allwomenstalk.com/pain-relieving-pressure-points-in-your-body/)
+- [tea tree oil uses for nails](https://skincare.allwomenstalk.com/amazing-uses-for-tea-tree-oil-youve-got-to-try/)
+- [grandma's home remedies](https://lifestyle.allwomenstalk.com/natural-old-fashioned-remedies-that-your-grandma-swears-by/)
+- [uncommon herbs](https://health.allwomenstalk.com/uncommon-herbs-that-are-used-by-herbalists/)
 - [windburned skin](https://skincare.allwomenstalk.com/top-tips-to-treat-and-prevent-windburn/)
-- [5 Healing Herbs ...](https://gardening.allwomenstalk.com/5-healing-herbs/)
-- [7 Remedies for an Aching Stomach ...](https://health.allwomenstalk.com/7-remedies-for-an-aching-stomach/)
+- [things to do while sick at home](https://health.allwomenstalk.com/things-to-do-when-you-are-sick/)
+- [5 Healing Herbs](https://gardening.allwomenstalk.com/5-healing-herbs/)
+- [7 Remedies for an Aching Stomach](https://health.allwomenstalk.com/7-remedies-for-an-aching-stomach/)
 
 ## Site Information
 

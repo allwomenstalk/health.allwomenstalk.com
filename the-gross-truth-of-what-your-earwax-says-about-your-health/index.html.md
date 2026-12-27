@@ -1,12 +1,12 @@
 ---
-title: "The Gross Truth of What Your Earwax Says about Your Health ..."
-description: "If It Has a Really Bad Odor; If It's Super Flaky and Breaks off; If It Feels like Something is Stuck in Your Ear; If It's Really Dry and Brittle"
+title: "The Gross Truth of What Your Earwax Says about Your Health"
+description: "Fair warning: It's about to get real in here."
 url: "https://health.allwomenstalk.com/the-gross-truth-of-what-your-earwax-says-about-your-health/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# The Gross Truth of What Your Earwax Says about Your Health ...
+# The Gross Truth of What Your Earwax Says about Your Health
 
 Fair warning: It's about to get real in here. Believe it or not, there are a lot of things you can learn about your health simply by taking a look at what's in your ears 👂🏼. Looking at your earwax may make you squeamish but it has serious benefits. For starters, it keeps our ears clean, moisturized and protects them from dust and bacteria. The list goes on.
 
@@ -44,18 +44,18 @@ Sometimes, when your ear doesn't produce enough ear wax, your ear canal may feel
 
 ## Related Posts
 
-- [Things You Should Know about Endometriosis 🤐: the...](https://health.allwomenstalk.com/things-you-should-know-about-endometriosis/)
-- [The Link between Drugs and 🤔 Depression & Anxiety...](https://health.allwomenstalk.com/the-link-between-drugs-and-depression/)
-- [Causes of Common Allergies 🤧 and First-Aid Treatm...](https://health.allwomenstalk.com/causes-of-common-allergies/)
-- [7 Shocking Things I Discovered when I Stopped Shav...](https://skincare.allwomenstalk.com/shocking-things-i-discovered-when-i-stopped-shaving-for-a-month/)
+- [7 Shocking Things I Discovered when I Stopped Shaving for a Month](https://skincare.allwomenstalk.com/shocking-things-i-discovered-when-i-stopped-shaving-for-a-month/)
+- [5 QuestionsEvery Woman in Her 20s Should Be Able to Answer about Her Health](https://health.allwomenstalk.com/questions-every-woman-in-her-20s-should-be-able-to-answer-about-her-health/)
+- [Causes of Common Allergies 🤧 and First-Aid Treatment for Anaphylactic Shock](https://health.allwomenstalk.com/causes-of-common-allergies/)
+- [The Link between Drugs and 🤔 Depression & Anxiety](https://health.allwomenstalk.com/the-link-between-drugs-and-depression/)
+- [Everything You Should Know about Trauma Bonding](https://health.allwomenstalk.com/what-is-trauma-bonding/)
+- [Things You Should Know about Endometriosis 🤐: the Truth](https://health.allwomenstalk.com/things-you-should-know-about-endometriosis/)
+- [The Health Risks of Soy for People Who Don't Know 🤔](https://health.allwomenstalk.com/the-health-risks-of-soy/)
 - [microstroking](https://beauty.allwomenstalk.com/all-the-things-to-know-about-microblading/)
-- [5 QuestionsEvery Woman in Her 20s Should Be Able t...](https://health.allwomenstalk.com/questions-every-woman-in-her-20s-should-be-able-to-answer-about-her-health/)
-- [Everything You Should Know about Trauma Bonding .....](https://health.allwomenstalk.com/what-is-trauma-bonding/)
-- [Underlying Causes of Common Health Problems You Ma...](https://vityle.com/underlying-causes-of-common-health-problems/)
-- [5 Simple Health Checks All Women Should do Regular...](https://health.allwomenstalk.com/simple-health-checks-all-women-should-do-regularly/)
-- [The Health Risks of Soy for People Who Don't Know ...](https://health.allwomenstalk.com/the-health-risks-of-soy/)
-- [6 Incredibly Important Health Issues You Must Know...](https://health.allwomenstalk.com/incredibly-important-health-issues-you-must-know-about/)
-- [Eye Care, What You Should Know ...](https://allwomenstalk.com/eye-care-what-you-should-know-2/)
+- [Underlying Causes of Common Health Problems You May Not Be considering](https://vityle.com/underlying-causes-of-common-health-problems/)
+- [5 Simple Health Checks All Women Should do Regularly](https://health.allwomenstalk.com/simple-health-checks-all-women-should-do-regularly/)
+- [6 Incredibly Important Health Issues You Must Know about](https://health.allwomenstalk.com/incredibly-important-health-issues-you-must-know-about/)
+- [Eye Care, What You Should Know](https://allwomenstalk.com/eye-care-what-you-should-know-2/)
 
 ## Site Information
 

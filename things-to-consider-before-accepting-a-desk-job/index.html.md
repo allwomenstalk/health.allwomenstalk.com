@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Consider before Accepting a Desk Job ..."
-description: "Slowed Metabolism; Increased Mortality Rates; Balance Calories; Confined Space; Slowed Circulation"
+title: "7 Things to Consider before Accepting a Desk Job"
+description: "There are several things to consider before accepting a desk job, or any job for that matter, but along with a desk job comes a whole slew of other…"
 url: "https://health.allwomenstalk.com/things-to-consider-before-accepting-a-desk-job/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Things to Consider before Accepting a Desk Job ...
+# 7 Things to Consider before Accepting a Desk Job
 
 There are several things to consider before accepting a desk job, or any job for that matter, but along with a desk job comes a whole slew of other things to think about! When you interview with a company, if you're anything like me, you think about things like if you are a good match for the company, if the company is a good match for you, if you will enjoy the day-to-day work and if you can see yourself growing within the company. Unless the work conditions are just horrible, you might not even think about the physical conditions of the job. Until taking a desk job recently myself, I never thought about the following things that should definitely be considered before accepting a desk job!
 
@@ -42,18 +42,18 @@ Working a desk job has several rewards, however, health benefits are certainly n
 
 ## Related Posts
 
-- [7 Companies That Are Great to Volunteer for ...](https://lifestyle.allwomenstalk.com/companies-that-are-great-to-volunteer-for/)
-- [9 Things You Need to Know if You Want to Work for ...](https://money.allwomenstalk.com/things-you-need-to-know-if-you-want-to-work-for-yourself/)
-- [7 Insightful Ways to Take Control of Your Career ....](https://lifestyle.allwomenstalk.com/insightful-ways-to-take-control-of-your-career/)
-- [7 Ways to Work Smarter than Others That You Should...](https://lifestyle.allwomenstalk.com/ways-to-work-smarter-than-others-that-you-should-pay-attention-to/)
-- [7 Interesting Tips on How to Have Fun at Work ...](https://lifestyle.allwomenstalk.com/interesting-tips-on-how-to-have-fun-at-work/)
-- [7 Realistic Ways to Get Ahead at Work ...](https://money.allwomenstalk.com/realistic-ways-to-get-ahead-at-work/)
-- [7 Tips for Avoiding Negativity from Your Parents a...](https://parenting.allwomenstalk.com/tips-for-avoiding-negativity-from-your-parents-about-a-job/)
-- [7 Things to Think about before Taking an Unpaid In...](https://money.allwomenstalk.com/things-to-think-about-before-taking-an-unpaid-internship/)
-- [7 Ways to Start a New Job the Right Way ...](https://money.allwomenstalk.com/ways-to-start-a-new-job-the-right-way/)
-- [7 Careers with the Best Growth Potential ...](https://money.allwomenstalk.com/careers-with-the-best-growth-potential/)
-- [8 Reasons to Quit Your Job ...](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
-- [8 Reasons to Quit Your Day Job ...](https://allwomenstalk.com/8-reasons-to-quit-your-day-job/)
+- [7 Things to Think about before Taking an Unpaid Internship](https://money.allwomenstalk.com/things-to-think-about-before-taking-an-unpaid-internship/)
+- [7 Tips for Avoiding Negativity from Your Parents about a Job](https://parenting.allwomenstalk.com/tips-for-avoiding-negativity-from-your-parents-about-a-job/)
+- [7 Insightful Ways to Take Control of Your Career](https://lifestyle.allwomenstalk.com/insightful-ways-to-take-control-of-your-career/)
+- [7 Interesting Tips on How to Have Fun at Work](https://lifestyle.allwomenstalk.com/interesting-tips-on-how-to-have-fun-at-work/)
+- [7 Companies That Are Great to Volunteer for](https://lifestyle.allwomenstalk.com/companies-that-are-great-to-volunteer-for/)
+- [7 Realistic Ways to Get Ahead at Work](https://money.allwomenstalk.com/realistic-ways-to-get-ahead-at-work/)
+- [7 Ways to Work Smarter than Others That You Should Pay Attention to](https://lifestyle.allwomenstalk.com/ways-to-work-smarter-than-others-that-you-should-pay-attention-to/)
+- [9 Things You Need to Know if You Want to Work for Yourself](https://money.allwomenstalk.com/things-you-need-to-know-if-you-want-to-work-for-yourself/)
+- [7 Ways to Start a New Job the Right Way](https://money.allwomenstalk.com/ways-to-start-a-new-job-the-right-way/)
+- [7 Careers with the Best Growth Potential](https://money.allwomenstalk.com/careers-with-the-best-growth-potential/)
+- [8 Reasons to Quit Your Job](https://allwomenstalk.com/8-reasons-to-quit-your-job/)
+- [8 Reasons to Quit Your Day Job](https://allwomenstalk.com/8-reasons-to-quit-your-day-job/)
 
 ## Site Information
 

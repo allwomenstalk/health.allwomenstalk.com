@@ -1,12 +1,12 @@
 ---
-title: "5 Doctor's Appointments You Shouldn't Skip ..."
-description: "Gynecologist; Your General Doctor; Ophthalmologist; Dermatologist; Dentist"
+title: "5 Doctor's Appointments You Shouldn't Skip"
+description: "There are several doctor's appointments you should not skip . Doctors, hospitals, blood tests…all things we want to avoid."
 url: "https://health.allwomenstalk.com/doctors-appointments-you-should-not-skip/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 5 Doctor's Appointments You Shouldn't Skip ...
+# 5 Doctor's Appointments You Shouldn't Skip
 
 There are several **doctor's appointments you should not skip**. Doctors, hospitals, blood tests…all things we want to avoid. So people make up a million excuses to avoid them if they are not completely necessary. The most common excuses are lack of insurance, lack of time and not obvious reasons to go. But here are some **doctor's appointments you should not skip**.
 
@@ -34,18 +34,18 @@ Visiting a doctor when there is not an obvious reason to do so can be stressful 
 
 ## Related Posts
 
-- [10 Things to Know about Collagen Supplements ...](https://skincare.allwomenstalk.com/things-to-know-about-collagen-supplements/)
-- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/womens-health-issues/)
-- [The Risks of Plastic Surgery ...](https://beauty.allwomenstalk.com/the-risks-of-plastic-surgery/)
-- [Different Types of Water Sources to Know about ...](https://diet.allwomenstalk.com/different-types-of-water-sources-to-know-about/)
-- [7 Body Smells You Should Never Ignore ...](https://health.allwomenstalk.com/body-smells-you-should-never-ignore/)
+- [10 Things to Know about Collagen Supplements](https://skincare.allwomenstalk.com/things-to-know-about-collagen-supplements/)
+- [Common Disabilities We Should All Know](https://health.allwomenstalk.com/common-disabilities-everyone-should-be-aware-of/)
+- [Information Every Woman Should Know about Breast Cancer](https://health.allwomenstalk.com/information-every-woman-should-know-about-breast-cancer/)
+- [Different Types of Water Sources to Know about](https://diet.allwomenstalk.com/different-types-of-water-sources-to-know-about/)
 - [where to get botox to look younger](https://beauty.allwomenstalk.com/all-you-need-to-know-about-botox-for-women-who-want-to-look-younger-instantly/)
-- [What You Should Know about Dry Brushing ...](https://skincare.allwomenstalk.com/what-you-should-know-about-dry-brushing/)
-- [Common Disabilities We Should All Know ...](https://health.allwomenstalk.com/common-disabilities-everyone-should-be-aware-of/)
-- [The Causes of Dark Circles under the Eyes ...](https://beauty.allwomenstalk.com/the-causes-of-dark-circles-under-the-eyes/)
-- [Information Every Woman Should Know about Breast C...](https://health.allwomenstalk.com/information-every-woman-should-know-about-breast-cancer/)
-- [9 Reasons to Go to the Dentist ...](https://health.allwomenstalk.com/9-reasons-to-go-to-the-dentist/)
-- [10 Reasons to Get Regular Checkups ...](https://health.allwomenstalk.com/10-reasons-to-get-regular-checkups/)
+- [site:health.allwomenstalk.com](https://health.allwomenstalk.com/womens-health-issues/)
+- [The Risks of Plastic Surgery](https://beauty.allwomenstalk.com/the-risks-of-plastic-surgery/)
+- [The Causes of Dark Circles under the Eyes](https://beauty.allwomenstalk.com/the-causes-of-dark-circles-under-the-eyes/)
+- [What You Should Know about Dry Brushing](https://skincare.allwomenstalk.com/what-you-should-know-about-dry-brushing/)
+- [7 Body Smells You Should Never Ignore](https://health.allwomenstalk.com/body-smells-you-should-never-ignore/)
+- [9 Reasons to Go to the Dentist](https://health.allwomenstalk.com/9-reasons-to-go-to-the-dentist/)
+- [10 Reasons to Get Regular Checkups](https://health.allwomenstalk.com/10-reasons-to-get-regular-checkups/)
 
 ## Site Information
 

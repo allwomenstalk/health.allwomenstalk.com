@@ -1,12 +1,12 @@
 ---
-title: "7 Points to Consider regarding Women and Substance Abuse ..."
-description: "Number of Women Affected; Causes; Differences between Men and Women; Consequences; Treatment"
+title: "7 Points to Consider regarding Women and Substance Abuse"
+description: "Addiction to drugs and alcohol have classically been viewed as a men’s issue."
 url: "https://health.allwomenstalk.com/points-to-consider-regarding-woman-and-substance-abuse/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Points to Consider regarding Women and Substance Abuse ...
+# 7 Points to Consider regarding Women and Substance Abuse
 
 Addiction to drugs and alcohol have classically been viewed as a men’s issue. In fact, most [drug rehab](https://goo.gl/hUvq6o) programs that have been developed tend to cater specifically to men. Women have traditionally been seen as less susceptible to drug abuse, and those women who do face addictions are often stigmatized. However, given that ⅓ of all alcoholics are women, and nearly half of all illegal-drug abusers are women, social scientists have started to pay more attention to the unique effect illicit chemicals have on females. Here are seven points to keep in mind when considering the connection between women and substance abuse.
 
@@ -40,18 +40,18 @@ As with most substance abuse problems, the key factors in prevention are educati
 
 ## Related Posts
 
-- [7 Dangers of Caffeine You Might Not Be Aware of .....](https://health.allwomenstalk.com/dangers-of-caffeine-you-might-not-be-aware-of/)
-- [7 Things You Need to Know about Earbud Headphones ...](https://lifestyle.allwomenstalk.com/things-you-need-to-know-about-earbud-headphones/)
-- [7 Strange Health Facts That Could Predict Your Fut...](https://health.allwomenstalk.com/strange-health-facts-that-could-predict-your-future/)
-- [7 Shocking Human Diseases You Should Know about .....](https://health.allwomenstalk.com/shocking-human-diseases-you-should-know-about/)
-- [7 Doctor's Appointments You Need to Make Now ...](https://health.allwomenstalk.com/doctors-appointments-you-need-to-make-now/)
-- [9 Symptoms of Malnutrition and What to do about It...](https://health.allwomenstalk.com/symptoms-of-malnutrition-and-what-to-do-about-it/)
-- [7 Marvelous Things to Know about Functional Medici...](https://health.allwomenstalk.com/marvelous-things-to-know-about-functional-medicine/)
-- [7 Things You Need to Know about Celiac Disease ...](https://health.allwomenstalk.com/things-you-need-to-know-about-celiac-disease/)
-- [7 Current and Common Health Problems That Could Be...](https://health.allwomenstalk.com/current-and-common-health-problems-that-could-be-bogging-you-down/)
-- [7 Important  Things You Should Know about the Pill...](https://health.allwomenstalk.com/important-things-you-should-know-about-the-pill/)
-- [7 Tips on Self-Discipline ...](https://lifestyle.allwomenstalk.com/7-tips-on-self-discipline/)
-- [7 Positive Tips to Avoid Peer Pressure ...](https://lifestyle.allwomenstalk.com/positive-tips-to-avoid-peer-pressure/)
+- [7 Important  Things You Should Know about the Pill](https://health.allwomenstalk.com/important-things-you-should-know-about-the-pill/)
+- [7 Marvelous Things to Know about Functional Medicine](https://health.allwomenstalk.com/marvelous-things-to-know-about-functional-medicine/)
+- [7 Shocking Human Diseases You Should Know about](https://health.allwomenstalk.com/shocking-human-diseases-you-should-know-about/)
+- [7 Strange Health Facts That Could Predict Your Future](https://health.allwomenstalk.com/strange-health-facts-that-could-predict-your-future/)
+- [7 Things You Need to Know about Earbud Headphones](https://lifestyle.allwomenstalk.com/things-you-need-to-know-about-earbud-headphones/)
+- [7 Doctor's Appointments You Need to Make Now](https://health.allwomenstalk.com/doctors-appointments-you-need-to-make-now/)
+- [7 Dangers of Caffeine You Might Not Be Aware of](https://health.allwomenstalk.com/dangers-of-caffeine-you-might-not-be-aware-of/)
+- [7 Current and Common Health Problems That Could Be Bogging You down](https://health.allwomenstalk.com/current-and-common-health-problems-that-could-be-bogging-you-down/)
+- [9 Symptoms of Malnutrition and What to do about It](https://health.allwomenstalk.com/symptoms-of-malnutrition-and-what-to-do-about-it/)
+- [7 Things You Need to Know about Celiac Disease](https://health.allwomenstalk.com/things-you-need-to-know-about-celiac-disease/)
+- [7 Tips on Self-Discipline](https://lifestyle.allwomenstalk.com/7-tips-on-self-discipline/)
+- [7 Positive Tips to Avoid Peer Pressure](https://lifestyle.allwomenstalk.com/positive-tips-to-avoid-peer-pressure/)
 
 ## Site Information
 

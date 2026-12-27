@@ -1,12 +1,12 @@
 ---
-title: "10 Tips to Take Care of You when Life Gets Too Crazy ..."
-description: "Take a Hot Bath; Drink More Water; Go to Bed Early Tonight; Take a Social Media Break; Just Breathe for Two Minutes"
+title: "10 Tips to Take Care of You when Life Gets Too Crazy"
+description: "Everyone experiences little blips when life gets out of control crazy."
 url: "https://health.allwomenstalk.com/tips-for-taking-care-of-yourself-when-life-gets-crazy/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-06-10"
 ---
 
-# 10 Tips to Take Care of You when Life Gets Too Crazy ...
+# 10 Tips to Take Care of You when Life Gets Too Crazy
 
 Everyone experiences little blips when life gets out of control crazy. For me that time usually comes when my son is in the midst of basketball season and he practices for hours every night and has several games per week. It just ended for this year, but I can attest to the need for a little TLC when everything around you is so crazy. Feeling the same? Try one of these simple things to help you get back a sense of control and feel like things have slowed down just a bit. You’ll be so glad you did.
 
@@ -56,16 +56,16 @@ Which of these ideas do you want to try first?
 
 - [letting go of negative energy](https://health.allwomenstalk.com/easy-ways-to-meditate-and-let-go-of-the-negative-energy/)
 - [bengal spice tea weight loss](https://health.allwomenstalk.com/herbal-teas-for-people-who-feel-constantly-stressed/)
-- [successful digital detox](https://health.allwomenstalk.com/tips-for-success-when-doing-a-digital-detox/)
 - [best movies when you're stressed](https://movies.allwomenstalk.com/tv-shows-to-watch-on-netflix-when-youre-feeling-stressed-af/)
 - [setting the mood for romance](https://love.allwomenstalk.com/captivating-ways-to-set-the-mood-after-a-long-day/)
-- [things to do to unwind](https://health.allwomenstalk.com/ways-to-unwind-and-relax/)
 - [adult coloring book target](https://lifestyle.allwomenstalk.com/relaxing-activities-to-try-if-coloring-isnt-your-thing/)
+- [successful digital detox](https://health.allwomenstalk.com/tips-for-success-when-doing-a-digital-detox/)
+- [how to cheer someone up after a bad day](https://inspiration.allwomenstalk.com/ways-to-cheer-up-on-a-bad-day/)
+- [things to do to unwind](https://health.allwomenstalk.com/ways-to-unwind-and-relax/)
 - [after christmas blues](https://inspiration.allwomenstalk.com/tips-for-getting-over-the-post-christmas-blues/)
 - [how to get your sanity back](https://health.allwomenstalk.com/steps-to-get-your-sanity-back/)
-- [how to cheer someone up after a bad day](https://inspiration.allwomenstalk.com/ways-to-cheer-up-on-a-bad-day/)
-- [10 Ways to Stop Stress ...](https://allwomenstalk.com/10-ways-to-stop-stress/)
-- [8 Helpful Tips when You Need to Calm down ...](https://health.allwomenstalk.com/helpful-tips-when-you-need-to-calm-down/)
+- [10 Ways to Stop Stress](https://allwomenstalk.com/10-ways-to-stop-stress/)
+- [8 Helpful Tips when You Need to Calm down](https://health.allwomenstalk.com/helpful-tips-when-you-need-to-calm-down/)
 
 ## Site Information
 

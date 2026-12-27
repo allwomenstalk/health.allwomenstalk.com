@@ -1,12 +1,12 @@
 ---
-title: "8 Ways to Stop Worrying ..."
-description: "Write It down; Talk It out; Put It in Perspective; Exercise; Tune out"
+title: "8 Ways to Stop Worrying"
+description: "With as many things as there are to worry about in this world – money, grades at school, stress at work, your boyfriend’s quirks – there are just as many…"
 url: "https://health.allwomenstalk.com/ways-to-stop-worrying/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Ways to Stop Worrying ...
+# 8 Ways to Stop Worrying
 
 With as many things as there are to worry about in this world – money, grades at school, stress at work, your boyfriend’s quirks – there are just as many ways to stop worrying about these things. Sometimes, all you need is a little perspective, or a little cup of tea. But sometimes, you need a short list of ways to stop worrying that are a little more hard-core. If this is one of those times, keep reading, my dear. Brew that cup of tea, and get ready to un-worry.
 
@@ -46,18 +46,18 @@ See? Nothing to worry about, at least not for long! Which of these anti-worrying
 
 ## Related Posts
 
+- [7 Ways to Make a Bad Day Better](https://health.allwomenstalk.com/ways-to-make-a-bad-day-better/)
+- [10 Simple Lifestyle Changes to Reduce Anxiety](https://mindfulness.allwomenstalk.com/simple-lifestyle-changes-to-reduce-anxiety/)
+- [10 Easy Ways to Beat Stress](https://health.allwomenstalk.com/easy-ways-to-beat-stress/)
+- [7 Surprising Causes of Anxiety](https://health.allwomenstalk.com/surprising-causes-of-anxiety/)
+- [7 Quick Ways to Boost Your Mood](https://lifestyle.allwomenstalk.com/quick-ways-to-boost-your-mood/)
 - [emotional detox steps](https://health.allwomenstalk.com/simple-steps-to-an-emotional-detox/)
-- [10 Easy Ways to Beat Stress ...](https://health.allwomenstalk.com/easy-ways-to-beat-stress/)
-- [7 Simple Ways to Reduce Stress While Flying ...](https://travel.allwomenstalk.com/simple-ways-to-reduce-stress-while-flying/)
-- [7 Things to do when You Are Burned out ...](https://health.allwomenstalk.com/things-to-do-when-you-are-burned-out/)
-- [7 Quick Ways to Boost Your Mood ...](https://lifestyle.allwomenstalk.com/quick-ways-to-boost-your-mood/)
-- [7 Surprising Causes of Anxiety ...](https://health.allwomenstalk.com/surprising-causes-of-anxiety/)
-- [7 Amazing Stretches to Relieve Stress ...](https://health.allwomenstalk.com/amazing-stretches-to-relieve-stress/)
-- [10 Simple Lifestyle Changes to Reduce Anxiety ...](https://mindfulness.allwomenstalk.com/simple-lifestyle-changes-to-reduce-anxiety/)
-- [7 Ways to Make a Bad Day Better ...](https://health.allwomenstalk.com/ways-to-make-a-bad-day-better/)
-- [7 Ways to Overcome Depression Naturally ...](https://mindfulness.allwomenstalk.com/ways-to-overcome-depression-naturally/)
-- [8 Quick Stress Busters ...](https://health.allwomenstalk.com/8-quick-stress-busters/)
-- [10 Ways to Stop Stress ...](https://allwomenstalk.com/10-ways-to-stop-stress/)
+- [7 Amazing Stretches to Relieve Stress](https://health.allwomenstalk.com/amazing-stretches-to-relieve-stress/)
+- [7 Things to do when You Are Burned out](https://health.allwomenstalk.com/things-to-do-when-you-are-burned-out/)
+- [7 Simple Ways to Reduce Stress While Flying](https://travel.allwomenstalk.com/simple-ways-to-reduce-stress-while-flying/)
+- [7 Ways to Overcome Depression Naturally](https://mindfulness.allwomenstalk.com/ways-to-overcome-depression-naturally/)
+- [8 Quick Stress Busters](https://health.allwomenstalk.com/8-quick-stress-busters/)
+- [10 Ways to Stop Stress](https://allwomenstalk.com/10-ways-to-stop-stress/)
 
 ## Site Information
 

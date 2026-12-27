@@ -1,12 +1,12 @@
 ---
-title: "7 Things That Damage Your Eyesight to Stop Doing Right Now ..."
-description: "No Shades; Drop Happy; Dry Eyes; Screen Time; Contact Chaos"
+title: "7 Things That Damage Your Eyesight to Stop Doing Right Now"
+description: "So we all know that sitting to close to the TV is one of them, but how many other things that damage your eyesight could you name?"
 url: "https://health.allwomenstalk.com/things-that-damage-your-eyesight-to-stop-doing-right-now/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-09-12"
 ---
 
-# 7 Things That Damage Your Eyesight to Stop Doing Right Now ...
+# 7 Things That Damage Your Eyesight to Stop Doing Right Now
 
 So we all know that sitting to close to the TV is one of them, but how many other things that damage your eyesight could you name? Your eyes are seriously important, but our maintenance of them tends to be poor. Only half the people that attend yearly dental appointments bother to make annual eye examinations, and 37% of people who are told that they need glasses decide to wait until their eyesight worsens before they actually buy any. When it comes to the eyes, prevention is definitely better than cure, so check out these things that damage your eyesight and make sure that you aren’t worsening your vision accidentally.
 
@@ -42,18 +42,18 @@ So, now that you know the top things that damage eyesight unintentionally, you c
 
 ## Related Posts
 
-- [7 Things You Shouldn't Discuss at Work ...](https://lifestyle.allwomenstalk.com/things-you-shouldnt-discuss-at-work/)
-- [7 Things You Shouldn't Get Annoyed about ...](https://health.allwomenstalk.com/things-you-shouldnt-get-annoyed-about/)
-- [7 Reasons You Should Not Wear Flip Flops ...](https://shoes.allwomenstalk.com/reasons-you-should-not-wear-flip-flops/)
+- [7 Things You Shouldn't Discuss at Work](https://lifestyle.allwomenstalk.com/things-you-shouldnt-discuss-at-work/)
+- [7 Things to Avoid Saying during a First Date](https://funny.allwomenstalk.com/things-to-avoid-saying-during-a-first-date/)
+- [7 Reasons You Should Not Wear Flip Flops](https://shoes.allwomenstalk.com/reasons-you-should-not-wear-flip-flops/)
 - [loreal paris riche le stylo smoky endless pearl](https://lifestyle.allwomenstalk.com/things-you-shouldnt-feel-pressurized-into-doing/)
-- [7 Silly Selfie Mistakes to Avoid at All Costs ...](https://funny.allwomenstalk.com/selfie-mistakes-to-avoid-at-all-costs/)
-- [7 Things to Avoid Saying during a First Date ...](https://funny.allwomenstalk.com/things-to-avoid-saying-during-a-first-date/)
+- [7 Silly Selfie Mistakes to Avoid at All Costs](https://funny.allwomenstalk.com/selfie-mistakes-to-avoid-at-all-costs/)
+- [7 Things Highly Focused People Don't do](https://inspiration.allwomenstalk.com/things-highly-focused-people-dont-do/)
 - [flight attendant attitude](https://travel.allwomenstalk.com/things-to-never-say-to-a-flight-attendant/)
-- [7 Things You Don't Want to Hear on a First Date .....](https://funny.allwomenstalk.com/things-you-dont-want-to-hear-on-a-first-date/)
-- [7 Questionable Things You Should Never Snapchat .....](https://apps.allwomenstalk.com/questionable-things-you-should-never-snapchat/)
-- [7 Things Highly Focused People Don't do ...](https://inspiration.allwomenstalk.com/things-highly-focused-people-dont-do/)
-- [10 Things That Are Ruining Your Smile ...](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
-- [7 Reasons to Get an Eye Examination ...](https://health.allwomenstalk.com/reasons-to-get-an-eye-examination/)
+- [7 Things You Shouldn't Get Annoyed about](https://health.allwomenstalk.com/things-you-shouldnt-get-annoyed-about/)
+- [7 Things You Don't Want to Hear on a First Date](https://funny.allwomenstalk.com/things-you-dont-want-to-hear-on-a-first-date/)
+- [7 Questionable Things You Should Never Snapchat](https://apps.allwomenstalk.com/questionable-things-you-should-never-snapchat/)
+- [10 Things That Are Ruining Your Smile](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
+- [7 Reasons to Get an Eye Examination](https://health.allwomenstalk.com/reasons-to-get-an-eye-examination/)
 
 ## Site Information
 

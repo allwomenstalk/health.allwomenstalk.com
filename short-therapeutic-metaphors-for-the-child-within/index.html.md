@@ -1,12 +1,12 @@
 ---
-title: "7 Short Therapeutic Metaphors for the Child within ..."
-description: "The Fence; The Story of Two Cats; Keep on Going; The Magnet; Learn from Mistakes"
+title: "7 Short Therapeutic Metaphors for the Child within"
+description: "Metaphors are among the most used techniques in all schools of psychotherapy because they offer such a great deal of spectacular results in so little…"
 url: "https://health.allwomenstalk.com/short-therapeutic-metaphors-for-the-child-within/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-08-02"
 ---
 
-# 7 Short Therapeutic Metaphors for the Child within ...
+# 7 Short Therapeutic Metaphors for the Child within
 
 Metaphors are among the most used techniques in all schools of psychotherapy because they offer such a great deal of spectacular results in so little time, and that’s why I thought it would be nice of me to share a few of these short therapeutic metaphors with you. I could say that Milton Erickson was a legend in this field, a true king of short therapeutic metaphors by being world renowned for his ability to assist people in making some incredible personal change. A big part of his amazing technique consisted in the way he was telling a lot of these apparently simple stories, parables or jokes and he made it look so easy that he often fooled the experts. The secret of his work laid in the fact that through these stories, he managed to bypass conscious resistance and this way, change was able to occur because people saw themselves in the stories they heard and became part of the incredible events presented there. I hope you’ll enjoy these little stories and that you will find them useful in dealing with everyday situations.
 
@@ -78,18 +78,18 @@ _julieteccleston.com_ and [academictips.org](https://academictips.org/blogs/)
 
 ## Related Posts
 
-- [why is my baby licking the floor](https://parenting.allwomenstalk.com/things-i-learned-from-my-1-year-old/)
-- [apps to help kids talk](https://apps.allwomenstalk.com/best-apps-to-teach-your-child-to-read/)
-- [babysitting tips and tricks](https://money.allwomenstalk.com/fun-and-simple-babysitting-tips-that-will-make-you-a-pro/)
-- [how can i help my community as a kid](https://parenting.allwomenstalk.com/ways-children-can-volunteer-in-their-community/)
-- [fraternal twins](https://parenting.allwomenstalk.com/tips-for-raising-fraternal-twins/)
-- [annoying tv shows](https://parenting.allwomenstalk.com/least-annoying-kid-shows-that-will-actually-teach-your-child-something/)
-- [mom contact](https://parenting.allwomenstalk.com/clever-and-thoughtful-ways-to-connect-with-your-mom/)
 - [i love being an only child](https://parenting.allwomenstalk.com/amazing-things-about-being-and-having-an-only-child/)
-- [2 year old chores](https://parenting.allwomenstalk.com/chores-your-2-year-old-can-help-with/)
+- [fraternal twins](https://parenting.allwomenstalk.com/tips-for-raising-fraternal-twins/)
+- [apps to help kids talk](https://apps.allwomenstalk.com/best-apps-to-teach-your-child-to-read/)
+- [why is my baby licking the floor](https://parenting.allwomenstalk.com/things-i-learned-from-my-1-year-old/)
+- [annoying tv shows](https://parenting.allwomenstalk.com/least-annoying-kid-shows-that-will-actually-teach-your-child-something/)
 - [losing a parent you weren't close to quotes](https://inspiration.allwomenstalk.com/ways-to-cope-after-losing-a-parent-at-a-very-young-age/)
-- [7 Ways to Calm an Unhappy Child ...](https://parenting.allwomenstalk.com/7-ways-to-calm-an-unhappy-child/)
-- [7 Ways to Make Your Little One Smile ...](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
+- [how can i help my community as a kid](https://parenting.allwomenstalk.com/ways-children-can-volunteer-in-their-community/)
+- [babysitting tips and tricks](https://money.allwomenstalk.com/fun-and-simple-babysitting-tips-that-will-make-you-a-pro/)
+- [mom contact](https://parenting.allwomenstalk.com/clever-and-thoughtful-ways-to-connect-with-your-mom/)
+- [2 year old chores](https://parenting.allwomenstalk.com/chores-your-2-year-old-can-help-with/)
+- [7 Ways to Calm an Unhappy Child](https://parenting.allwomenstalk.com/7-ways-to-calm-an-unhappy-child/)
+- [7 Ways to Make Your Little One Smile](https://parenting.allwomenstalk.com/7-ways-to-make-your-little-one-smile/)
 
 ## Site Information
 

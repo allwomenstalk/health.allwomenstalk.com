@@ -1,12 +1,12 @@
 ---
-title: "8 Baby Steps to Spiritual Health ..."
-description: "Technology Free; The Importance of Exercise; De Clutter Your Life; Cut out Alcohol; Get into Gardening"
+title: "8 Baby Steps to Spiritual Health"
+description: "The key to making those first steps to spiritual health is to not try to take a giant leap but to limit yourself to baby steps."
 url: "https://health.allwomenstalk.com/baby-steps-to-spiritual-health/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Baby Steps to Spiritual Health ...
+# 8 Baby Steps to Spiritual Health
 
 The key to making those first steps to spiritual health is to not try to take a giant leap but to limit yourself to baby steps. Spiritual health is not something achieved overnight, nor in leaps and bounds. It is an intuitive and holistic process that comes with time – essentially you grow into it. If you want a sustained sense of inner-wealth and well-being, here are some baby steps to spiritual health.
 
@@ -46,18 +46,18 @@ The great thing about these baby steps to spiritual health is they cost nothing 
 
 ## Related Posts
 
+- [8 Habits of Happy People](https://health.allwomenstalk.com/habits-of-happy-people/)
+- [9 High Maintenance Habits That Are Good for You](https://mindfulness.allwomenstalk.com/high-maintenance-habits-that-are-good-for-you/)
+- [13 Ways to Live a Simpler Life](https://lifestyle.allwomenstalk.com/ways-to-live-a-simpler-life/)
+- [8 Ways Reading Improves Your Mind](https://lifestyle.allwomenstalk.com/ways-reading-improves-your-mind/)
 - [how to decide what you want to do in life](https://inspiration.allwomenstalk.com/ways-to-help-you-decide-what-you-want-to-do-with-your-life/)
-- [7 Ways Playing Sports Builds Your Confidence ...](https://weightloss.allwomenstalk.com/ways-playing-sports-builds-your-confidence/)
-- [8 Ways Reading Improves Your Mind ...](https://lifestyle.allwomenstalk.com/ways-reading-improves-your-mind/)
-- [7 Ways to Feel Inspired ...](https://inspiration.allwomenstalk.com/ways-to-feel-inspired/)
-- [7 Stupendous Ways to Simplify Your Life ...](https://inspiration.allwomenstalk.com/stupendous-ways-to-simplify-your-life/)
-- [7 Smart Changes to Make in Your Life ...](https://lifestyle.allwomenstalk.com/smart-changes-to-make-in-your-life/)
-- [13 Ways to Live a Simpler Life ...](https://lifestyle.allwomenstalk.com/ways-to-live-a-simpler-life/)
-- [7 Powerful Daily Reminders ...](https://inspiration.allwomenstalk.com/powerful-daily-reminders/)
-- [9 High Maintenance Habits That Are Good for You .....](https://mindfulness.allwomenstalk.com/high-maintenance-habits-that-are-good-for-you/)
-- [8 Habits of Happy People ...](https://health.allwomenstalk.com/habits-of-happy-people/)
-- [8 Ways to Make Yourself a Better Person ...](https://lifestyle.allwomenstalk.com/ways-to-make-yourself-a-better-person/)
-- [8 Tips to Change Your Life ...](https://lifestyle.allwomenstalk.com/tips-to-change-your-life/)
+- [7 Powerful Daily Reminders](https://inspiration.allwomenstalk.com/powerful-daily-reminders/)
+- [7 Ways to Feel Inspired](https://inspiration.allwomenstalk.com/ways-to-feel-inspired/)
+- [7 Ways Playing Sports Builds Your Confidence](https://weightloss.allwomenstalk.com/ways-playing-sports-builds-your-confidence/)
+- [7 Smart Changes to Make in Your Life](https://lifestyle.allwomenstalk.com/smart-changes-to-make-in-your-life/)
+- [7 Stupendous Ways to Simplify Your Life](https://inspiration.allwomenstalk.com/stupendous-ways-to-simplify-your-life/)
+- [8 Ways to Make Yourself a Better Person](https://lifestyle.allwomenstalk.com/ways-to-make-yourself-a-better-person/)
+- [8 Tips to Change Your Life](https://lifestyle.allwomenstalk.com/tips-to-change-your-life/)
 
 ## Site Information
 

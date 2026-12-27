@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Become Nutrition Savvy ..."
-description: "Read Health and Fitness Magazines; Read Labels; Check out Online Websites; Visit the Library; Get an App"
+title: "7 Ways to Become Nutrition Savvy"
+description: "Ten years ago I had no interest in nutrition until I decided to become nutrition savvy for my own health."
 url: "https://health.allwomenstalk.com/ways-to-become-nutrition-savvy/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Ways to Become Nutrition Savvy ...
+# 7 Ways to Become Nutrition Savvy
 
 Ten years ago I had no interest in nutrition until I decided to become nutrition savvy for my own health. Turning to a healthy lifestyle saved me from a lifelong battle with depression, poor self esteem by giving me an energy and zest for life again. Not only do I feel better, but I'm also happier, plus I even look younger than I did in high school, which is a nice bonus! Learning to become nutrition savvy isn’t hard at all. I didn’t learn everything in a classroom initially, though my passion for nutrition did later lead me to my college degree in the field. At a very young age, I developed certain ways to learn more about the food I was eating, and why I should care. Here are my top ways to become nutrition savvy that you can implement into your life to make a huge difference in more ways than you can imagine.
 
@@ -48,18 +48,18 @@ It is pretty obvious to most people that I have a strong passion for nutrition, 
 
 ## Related Posts
 
-- [how to sneak veggies into meals for picky eaters](https://food.allwomenstalk.com/ways-to-sneak-veggies-into-your-picky-eaters-meals/)
 - [healthy food app](https://diet.allwomenstalk.com/apps-for-healthy-eating/)
-- [binge starve cycle](https://diet.allwomenstalk.com/tips-on-how-to-talk-yourself-out-of-binge-eating/)
+- [how to sneak veggies into meals for picky eaters](https://food.allwomenstalk.com/ways-to-sneak-veggies-into-your-picky-eaters-meals/)
 - [eat body](https://diet.allwomenstalk.com/ways-to-eat-for-the-body-you-want/)
-- [how to get back on track after binge eating](https://diet.allwomenstalk.com/ways-to-get-back-on-track-after-binge-eating-and-start-feeling-great-again/)
-- [discouraged weight loss](https://diet.allwomenstalk.com/ways-to-not-get-discouraged-when-dieting/)
 - [orthorexia recovery](https://health.allwomenstalk.com/tips-for-overcoming-orthorexia/)
 - [eating healthy while traveling](https://travel.allwomenstalk.com/helpful-tips-on-eating-healthy-while-traveling/)
+- [binge starve cycle](https://diet.allwomenstalk.com/tips-on-how-to-talk-yourself-out-of-binge-eating/)
 - [can allergies make you gain weight](https://health.allwomenstalk.com/healthy-ways-to-gain-weight-if-you-have-food-allergies/)
+- [discouraged weight loss](https://diet.allwomenstalk.com/ways-to-not-get-discouraged-when-dieting/)
 - [eating out too much](https://lifestyle.allwomenstalk.com/fail-safe-ways-to-keep-from-overeating-at-restaurants/)
-- [7 Tips to Get Your Kids Eating Healthy ...](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
-- [7 Inexpensive Tips to Improve Your Diet ...](https://diet.allwomenstalk.com/inexpensive-tips-to-improve-your-diet/)
+- [how to get back on track after binge eating](https://diet.allwomenstalk.com/ways-to-get-back-on-track-after-binge-eating-and-start-feeling-great-again/)
+- [7 Tips to Get Your Kids Eating Healthy](https://parenting.allwomenstalk.com/7-tips-to-get-your-kids-eating-healthy/)
+- [7 Inexpensive Tips to Improve Your Diet](https://diet.allwomenstalk.com/inexpensive-tips-to-improve-your-diet/)
 
 ## Site Information
 

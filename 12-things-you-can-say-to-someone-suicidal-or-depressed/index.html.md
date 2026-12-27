@@ -1,12 +1,12 @@
 ---
-title: "12 Things You Can Say to Someone Suicidal or Depressed ..."
-description: "I Love You; You Are Not Alone; I’m Here for You; We Can Get through This Together; Let Me Help You Feel Better"
+title: "12 Things You Can Say to Someone Suicidal or Depressed"
+description: "Depression and being suicidal are two mental health problems that are still surrounded by a lot of stigma and misconceptions."
 url: "https://health.allwomenstalk.com/12-things-you-can-say-to-someone-suicidal-or-depressed/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-07-12"
 ---
 
-# 12 Things You Can Say to Someone Suicidal or Depressed ...
+# 12 Things You Can Say to Someone Suicidal or Depressed
 
 Depression and being suicidal are two mental health problems that are still surrounded by a lot of stigma and misconceptions. We all know, even without completely understanding, that depression or being suicidal is hard on the sufferer. However, we cannot deny that friends and family of the sufferer also have a hard time dealing with these problems. If you ever had a friend who was depressed or suicidal, you know that you sometimes have to walk on eggshells. You don’t know the right thing to say or do and it can be stressful on your part. Now don’t fret. I suffer from depression and being suicidal so I thought I would share some statements that we wouldn’t mind hearing from our loved ones. Here are some things that you can say to someone who is depressed or suicidal without aggravating the situation.
 
@@ -64,18 +64,18 @@ Top Photo Credit: [Amanda♫](https://www.flickr.com/photos/amandang/3161239469/
 
 ## Related Posts
 
-- [difficult daughter in law problems](https://lifestyle.allwomenstalk.com/ways-to-deal-with-a-difficult-daughter-in-law/)
 - [how to overcome envy](https://lifestyle.allwomenstalk.com/tips-to-overcome-envy/)
-- [dealing with bullying at school](https://lifestyle.allwomenstalk.com/ways-to-deal-with-bullying-at-school/)
-- [7 People to Ask for Advice ...](https://lifestyle.allwomenstalk.com/people-to-ask-for-advice/)
+- [7 People to Ask for Advice](https://lifestyle.allwomenstalk.com/people-to-ask-for-advice/)
 - [how to help others](https://lifestyle.allwomenstalk.com/ways-to-help-other-people/)
-- [7 Ways to Thank Your Teacher ...](https://lifestyle.allwomenstalk.com/ways-to-thank-your-teacher/)
+- [difficult daughter in law problems](https://lifestyle.allwomenstalk.com/ways-to-deal-with-a-difficult-daughter-in-law/)
+- [9 Easy Ways to Overcome Your Shyness](https://lifestyle.allwomenstalk.com/easy-ways-to-overcome-your-shyness/)
 - [how to deal with insults from friends](https://lifestyle.allwomenstalk.com/ways-to-handle-an-insult/)
-- [9 Easy Ways to Overcome Your Shyness ...](https://lifestyle.allwomenstalk.com/easy-ways-to-overcome-your-shyness/)
+- [7 Ways to Thank Your Teacher](https://lifestyle.allwomenstalk.com/ways-to-thank-your-teacher/)
 - [how to avoid peer pressure](https://lifestyle.allwomenstalk.com/positive-tips-to-avoid-peer-pressure/)
-- [7 Ways to Say No to Your Boss ...](https://lifestyle.allwomenstalk.com/ways-to-say-no-to-your-boss/)
-- [7 Things You Should Not Say to Someone with Depres...](https://allwomenstalk.com/7-things-you-should-not-say-to-someone-with-depression/)
-- [7 Inspirational Things from Me to Those Feeling Su...](https://allwomenstalk.com/7-inspirational-things-from-me-to-those-feeling-suicidal/)
+- [dealing with bullying at school](https://lifestyle.allwomenstalk.com/ways-to-deal-with-bullying-at-school/)
+- [7 Ways to Say No to Your Boss](https://lifestyle.allwomenstalk.com/ways-to-say-no-to-your-boss/)
+- [7 Things You Should Not Say to Someone with Depression](https://allwomenstalk.com/7-things-you-should-not-say-to-someone-with-depression/)
+- [7 Inspirational Things from Me to Those Feeling Suicidal](https://allwomenstalk.com/7-inspirational-things-from-me-to-those-feeling-suicidal/)
 
 ## Site Information
 

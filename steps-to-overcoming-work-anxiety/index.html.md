@@ -1,12 +1,12 @@
 ---
-title: "7 Steps to Overcoming Work Anxiety ..."
-description: "Identify the Source of Your Anxiety; Use Avoidance if Possible; Come up with a Plan; Learn Some Breathing Techniques; Give Yourself an Inner Pep Talk"
+title: "7 Steps to Overcoming Work Anxiety"
+description: "Work anxiety is never pleasant to deal with. It affects your attitude toward your job as well as your ability to perform it."
 url: "https://health.allwomenstalk.com/steps-to-overcoming-work-anxiety/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Steps to Overcoming Work Anxiety ...
+# 7 Steps to Overcoming Work Anxiety
 
 Work anxiety is never pleasant to deal with. It affects your attitude toward your job as well as your ability to perform it. It can make you dread going to work and make you worry about your work situation when you’re off. These are some things that you can do to overcome your work anxiety once and for all.
 
@@ -42,18 +42,18 @@ These are 7 things you can do to deal with work anxiety. Have you been in this s
 
 ## Related Posts
 
-- [Ready to Learn? Get Podcast Happy ...](https://apps.allwomenstalk.com/ready-to-learn-get-podcast-happy/)
-- [Once-in-a-Lifetime Cruises You Definitely Need to ...](https://travel.allwomenstalk.com/once-in-a-lifetime-cruises-to-save-your-cash-for/)
-- [she shed man cave](https://gardening.allwomenstalk.com/move-over-man-cave-the-she-shed-is-here/)
-- [A Date? Thank You, but ...](https://love.allwomenstalk.com/a-date-thank-you-but/)
-- [Ways to Amp up Your Fitness Device so It Motivates...](https://fitness.allwomenstalk.com/ways-to-amp-up-your-fitness-device-so-it-motivates-you-more/)
-- [This Week's Challenge: for Me #BestFriend is ...](https://lifestyle.allwomenstalk.com/this-weeks-challenge-for-me-bestfriend-is/)
-- [#TodayILearnt Challenge ... and the Winner is ...](https://lifestyle.allwomenstalk.com/todayilearnt-challenge/)
-- [These People Are Risking Lives over Pokemon Go!](https://gadgets.allwomenstalk.com/these-people-are-risking-lives-over-pokemon-go/)
-- [riche le stylo smoky shadow spark](https://lifestyle.allwomenstalk.com/congratulations-vrinda-winner-of-this-weeks-challenge/)
 - [Say Yes to the Print on Print Trend!](https://fashion.allwomenstalk.com/say-yes-to-the-print-on-print-trend/)
-- [13 Ways to Eliminate Stress at Work ...](https://allwomenstalk.com/13-ways-to-eliminate-stress-at-work/)
-- [10 Ways to Eliminate Stress at Work ...](https://allwomenstalk.com/10-ways-to-eliminate-stress-at-work/)
+- [Ready to Learn? Get Podcast Happy](https://apps.allwomenstalk.com/ready-to-learn-get-podcast-happy/)
+- [riche le stylo smoky shadow spark](https://lifestyle.allwomenstalk.com/congratulations-vrinda-winner-of-this-weeks-challenge/)
+- [#TodayILearnt Challenge ... and the Winner is](https://lifestyle.allwomenstalk.com/todayilearnt-challenge/)
+- [Once-in-a-Lifetime Cruises You Definitely Need to Start Putting Change in the Jar for!!](https://travel.allwomenstalk.com/once-in-a-lifetime-cruises-to-save-your-cash-for/)
+- [This Week's Challenge: for Me #BestFriend is](https://lifestyle.allwomenstalk.com/this-weeks-challenge-for-me-bestfriend-is/)
+- [she shed man cave](https://gardening.allwomenstalk.com/move-over-man-cave-the-she-shed-is-here/)
+- [A Date? Thank You, but](https://love.allwomenstalk.com/a-date-thank-you-but/)
+- [These People Are Risking Lives over Pokemon Go!](https://gadgets.allwomenstalk.com/these-people-are-risking-lives-over-pokemon-go/)
+- [Ways to Amp up Your Fitness Device so It Motivates You More](https://fitness.allwomenstalk.com/ways-to-amp-up-your-fitness-device-so-it-motivates-you-more/)
+- [13 Ways to Eliminate Stress at Work](https://allwomenstalk.com/13-ways-to-eliminate-stress-at-work/)
+- [10 Ways to Eliminate Stress at Work](https://allwomenstalk.com/10-ways-to-eliminate-stress-at-work/)
 
 ## Site Information
 

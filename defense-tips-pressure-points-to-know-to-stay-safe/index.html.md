@@ -1,12 +1,12 @@
 ---
-title: "Defense Tips: Pressure Points to Know to Stay Safe ..."
-description: "Temples; Neck; Ribs; Groin; Shin"
+title: "Defense Tips: Pressure Points to Know to Stay Safe"
+description: "If you're ever placed in danger, knowing the body's pressure points could save your life."
 url: "https://health.allwomenstalk.com/defense-tips-pressure-points-to-know-to-stay-safe/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Defense Tips: Pressure Points to Know to Stay Safe ...
+# Defense Tips: Pressure Points to Know to Stay Safe
 
 If you're ever placed in danger, knowing the body's pressure points could save your life. If you're grabbed, you might not be able to break free right away, but you should be able to jab your elbows, kick your legs, or move your head in order to hurt your attacker. Once you cause some damage, you'll be able to run away or call for help. That's why you should be aware of these pressure points that'll keep you safe:
 
@@ -42,18 +42,18 @@ You never know when you'll be stuck in a dangerous situation with no one around 
 
 ## Related Posts
 
-- [7 Essential First Aid Tips That Could Help You sav...](https://health.allwomenstalk.com/first-aid-tips-that-could-help-you-save-a-life/)
-- [I-Phone Too Slow? Try These Tips to Speed It up .....](https://apps.allwomenstalk.com/i-phone-too-slow-try-these-tips-to-speed-it-up/)
-- [25 Epic Tips for All the Runners out There ...](https://running.allwomenstalk.com/ultimate-tips-for-runners/)
-- [This is What You Need to Know about Wine Not to Lo...](https://food.allwomenstalk.com/this-is-what-you-need-to-know-about-wine-not-to-look-like-a-novice/)
-- [A Few Bits of Advice from AWS to Caitlyn Jenner .....](https://inspiration.allwomenstalk.com/a-few-bits-of-advice-from-aws-to-caitlyn-jenner/)
-- [How to Avoid Your Project Ending up as a #Pinteres...](https://diy.allwomenstalk.com/how-to-avoid-your-project-ending-up-as-a-pinterest-fail/)
-- [Excellent Tips for Those Who do Not Want to Lose T...](https://lifestyle.allwomenstalk.com/how-to-make-sure-your-long-distance-friendships-last-in-college/)
-- [7 Tips for Running a Long Distance Race ...](https://running.allwomenstalk.com/tips-for-running-a-long-distance-race/)
-- [Be a Better Kisser by following These Tips to Keep...](https://health.allwomenstalk.com/be-a-better-kisser-by-following-these-tips-to-keep-your-teeth-clean/)
-- [Can't Get That a? How to Take Notes the Right Way ...](https://teen.allwomenstalk.com/cant-get-that-a-how-to-take-notes-the-right-way/)
-- [8 Quick Stress Busters ...](https://health.allwomenstalk.com/8-quick-stress-busters/)
-- [Easy Stress-Busting Tips to Set You Free ...](https://allwomenstalk.com/easy-stress-busting-tips-to-set-you-free/)
+- [Be a Better Kisser by following These Tips to Keep Your Teeth Clean](https://health.allwomenstalk.com/be-a-better-kisser-by-following-these-tips-to-keep-your-teeth-clean/)
+- [This is What You Need to Know about Wine Not to Look like a Novice](https://food.allwomenstalk.com/this-is-what-you-need-to-know-about-wine-not-to-look-like-a-novice/)
+- [How to Avoid Your Project Ending up as a #Pinterest Fail](https://diy.allwomenstalk.com/how-to-avoid-your-project-ending-up-as-a-pinterest-fail/)
+- [Can't Get That a? How to Take Notes the Right Way](https://teen.allwomenstalk.com/cant-get-that-a-how-to-take-notes-the-right-way/)
+- [7 Essential First Aid Tips That Could Help You save a Life](https://health.allwomenstalk.com/first-aid-tips-that-could-help-you-save-a-life/)
+- [A Few Bits of Advice from AWS to Caitlyn Jenner](https://inspiration.allwomenstalk.com/a-few-bits-of-advice-from-aws-to-caitlyn-jenner/)
+- [25 Epic Tips for All the Runners out There](https://running.allwomenstalk.com/ultimate-tips-for-runners/)
+- [Excellent Tips for Those Who do Not Want to Lose Their Long Distance Friends](https://lifestyle.allwomenstalk.com/how-to-make-sure-your-long-distance-friendships-last-in-college/)
+- [I-Phone Too Slow? Try These Tips to Speed It up](https://apps.allwomenstalk.com/i-phone-too-slow-try-these-tips-to-speed-it-up/)
+- [7 Tips for Running a Long Distance Race](https://running.allwomenstalk.com/tips-for-running-a-long-distance-race/)
+- [8 Quick Stress Busters](https://health.allwomenstalk.com/8-quick-stress-busters/)
+- [Easy Stress-Busting Tips to Set You Free](https://allwomenstalk.com/easy-stress-busting-tips-to-set-you-free/)
 
 ## Site Information
 

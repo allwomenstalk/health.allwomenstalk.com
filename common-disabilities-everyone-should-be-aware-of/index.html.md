@@ -1,12 +1,12 @@
 ---
-title: "Common Disabilities We Should All Know ..."
-description: "Sotos Syndrome; Down Syndrome; Asperger Syndrome; Autism; Cystic Fibrosis"
+title: "Common Disabilities We Should All Know"
+description: "There are some common disabilities everyone should be aware of . People with disabilities often live isolated lives on the fringes of society."
 url: "https://health.allwomenstalk.com/common-disabilities-everyone-should-be-aware-of/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2020-12-16"
 ---
 
-# Common Disabilities We Should All Know ...
+# Common Disabilities We Should All Know
 
 There are some **common disabilities everyone should be aware of**. People with disabilities often live isolated lives on the fringes of society. Just like anyone else, people with disabilities, whether they are medical, mental, cognitive, or physical or a combination, want friendships just like any person not afflicted with a problem. People with disabilities are often judged, bullied, and have myths about them or their condition that need to be broken. Whether you have a neighbor or former high school classmate with disabilities, reach out to them. Call them if you live far away and make plans to get together if you live close by picking them up. If you have time for a manicure you have time to go out of your way to make someone smile. Don’t force a friendship, but if one develops, then great! Here are some **common disabilities everyone should be aware of**. By learning about them we break down stereotypes.
 
@@ -56,18 +56,18 @@ Remember that every person with a disability is their own unique self. Get to kn
 
 ## Related Posts
 
-- [Different Types of Water Sources to Know about ...](https://diet.allwomenstalk.com/different-types-of-water-sources-to-know-about/)
+- [Information Every Woman Should Know about Breast Cancer](https://health.allwomenstalk.com/information-every-woman-should-know-about-breast-cancer/)
+- [Different Types of Water Sources to Know about](https://diet.allwomenstalk.com/different-types-of-water-sources-to-know-about/)
 - [where to get botox to look younger](https://beauty.allwomenstalk.com/all-you-need-to-know-about-botox-for-women-who-want-to-look-younger-instantly/)
-- [The Causes of Dark Circles under the Eyes ...](https://beauty.allwomenstalk.com/the-causes-of-dark-circles-under-the-eyes/)
-- [7 Body Smells You Should Never Ignore ...](https://health.allwomenstalk.com/body-smells-you-should-never-ignore/)
-- [The Risks of Plastic Surgery ...](https://beauty.allwomenstalk.com/the-risks-of-plastic-surgery/)
-- [What You Should Know about Dry Brushing ...](https://skincare.allwomenstalk.com/what-you-should-know-about-dry-brushing/)
-- [Information Every Woman Should Know about Breast C...](https://health.allwomenstalk.com/information-every-woman-should-know-about-breast-cancer/)
-- [Menopausal Women Beware of "Vaginal Rejuvenation" ...](https://health.allwomenstalk.com/menopausal-women-beware-of-vaginal-rejuvenation/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/womens-health-issues/)
-- [Fashion Habits That Are Killing You ...](https://fashion.allwomenstalk.com/fashion-habits-that-are-killing-you/)
-- [8 Incurable Diseases ...](https://health.allwomenstalk.com/incurable-diseases/)
-- [7 Things You Should Not Take for Granted ...](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
+- [The Risks of Plastic Surgery](https://beauty.allwomenstalk.com/the-risks-of-plastic-surgery/)
+- [The Causes of Dark Circles under the Eyes](https://beauty.allwomenstalk.com/the-causes-of-dark-circles-under-the-eyes/)
+- [What You Should Know about Dry Brushing](https://skincare.allwomenstalk.com/what-you-should-know-about-dry-brushing/)
+- [7 Body Smells You Should Never Ignore](https://health.allwomenstalk.com/body-smells-you-should-never-ignore/)
+- [Fashion Habits That Are Killing You](https://fashion.allwomenstalk.com/fashion-habits-that-are-killing-you/)
+- [Menopausal Women Beware of "Vaginal Rejuvenation"](https://health.allwomenstalk.com/menopausal-women-beware-of-vaginal-rejuvenation/)
+- [8 Incurable Diseases](https://health.allwomenstalk.com/incurable-diseases/)
+- [7 Things You Should Not Take for Granted](https://health.allwomenstalk.com/things-you-should-not-take-for-granted/)
 
 ## Site Information
 

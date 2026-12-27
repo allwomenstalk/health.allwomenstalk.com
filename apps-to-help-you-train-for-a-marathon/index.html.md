@@ -1,12 +1,12 @@
 ---
-title: "7 Apps to Help You Train for a Marathon ..."
-description: "Nike Training Club; RunKeeper; Runner's World; 5k Runner; Pedometer"
+title: "7 Apps to Help You Train for a Marathon"
+description: "I admire marathoners so much (we have a few on staff here at AWS, actually!) and they've inspired me to Train for a Marathon next year."
 url: "https://health.allwomenstalk.com/apps-to-help-you-train-for-a-marathon/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Apps to Help You Train for a Marathon ...
+# 7 Apps to Help You Train for a Marathon
 
 I admire marathoners so much (we have a few on staff here at AWS, actually!) and they've inspired me to Train for a Marathon next year. I'm a sprinter, so this is going to be tough! But I can do it, especially with their inspiration, and a little help from a tiny app or two. Here are 7 apps to help you train for a marathon. Best of all, most of them are FREE!
 
@@ -53,22 +53,20 @@ Why would you pay $2 for an app to help you train for a marathon, when all of th
 
 Download one or more of these running apps, and see which ones help you train for a marathon... I especially adore the two by Runner's World, and the Couch-to-5k one... which do you think you'll like best, or is there another marathon training app you think I ought to consider? Please let me know!
 
-Top Image Source: _pinterest.com_
-
 ## Related Posts
 
-- [loreal paris riche stylo glistening](https://fashion.allwomenstalk.com/fun-fashion-apps-for-the-ipad-2/)
-- [fashion apps](https://fashion.allwomenstalk.com/great-fashion-apps/)
-- [photo sharing apps for events](https://lifestyle.allwomenstalk.com/best-picture-sharing-apps/)
-- [8 Best and Enchantingly Amazing Dating Apps ...](https://love.allwomenstalk.com/best-and-enchantingly-amazing-dating-apps/)
-- [8 Incredibly Smart Uses of a Phone for Dating ...](https://love.allwomenstalk.com/incredibly-smart-uses-of-a-phone-for-dating/)
-- [healthy diet app android](https://lifestyle.allwomenstalk.com/diet-apps-for-your-android-smartphone/)
 - [daily apps](https://lifestyle.allwomenstalk.com/useful-apps-i-use-every-day/)
+- [healthy diet app android](https://lifestyle.allwomenstalk.com/diet-apps-for-your-android-smartphone/)
+- [8 Best and Enchantingly Amazing Dating Apps](https://love.allwomenstalk.com/best-and-enchantingly-amazing-dating-apps/)
+- [photo sharing apps for events](https://lifestyle.allwomenstalk.com/best-picture-sharing-apps/)
+- [8 Incredibly Smart Uses of a Phone for Dating](https://love.allwomenstalk.com/incredibly-smart-uses-of-a-phone-for-dating/)
+- [fashion apps](https://fashion.allwomenstalk.com/great-fashion-apps/)
+- [loreal paris riche stylo glistening](https://fashion.allwomenstalk.com/fun-fashion-apps-for-the-ipad-2/)
 - [zynga card games](https://allwomenstalk.com/7-best-zynga-online-games/)
 - [cool things you can do with your phone](https://allwomenstalk.com/8-cool-things-your-cell-phone-can-do/)
 - [clickgamer angry birds](https://allwomenstalk.com/8-awesome-iphone-games/)
-- [10 Amazing Marathon Training Tips to Use ...](https://health.allwomenstalk.com/amazing-marathon-training-tips-to-use/)
-- [8 Steps to Train Yourself to Run ...](https://health.allwomenstalk.com/steps-to-train-yourself-to-run/)
+- [10 Amazing Marathon Training Tips to Use](https://health.allwomenstalk.com/amazing-marathon-training-tips-to-use/)
+- [8 Steps to Train Yourself to Run](https://health.allwomenstalk.com/steps-to-train-yourself-to-run/)
 
 ## Site Information
 

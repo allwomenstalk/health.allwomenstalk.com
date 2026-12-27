@@ -1,12 +1,12 @@
 ---
-title: "7 Amazing Facts about Your Sense of Smell ..."
-description: "Women Have a Better Sense of Smell than Men; A Person’s Sense of Smell Fades as the Years Pass; Sense of Taste is Connected to Your Sense of Smell"
+title: "7 Amazing Facts about Your Sense of Smell"
+description: "I majored in Biology in college because it seemed to fall right in with my love of science and life in general."
 url: "https://health.allwomenstalk.com/amazing-facts-about-your-sense-of-smell/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-08-02"
 ---
 
-# 7 Amazing Facts about Your Sense of Smell ...
+# 7 Amazing Facts about Your Sense of Smell
 
 I majored in Biology in college because it seemed to fall right in with my love of science and life in general. I often read articles in science magazines and pick up tidbits here and there about random scientific facts. Here are 7 amazing facts about your sense of smell you might be interested in. Maybe you can get a boring dinner conversation rolling by sharing some of your knowledge on a human’s sense of smell!
 
@@ -44,18 +44,18 @@ Top Photo Credit: [Cristiano Betta](https://www.flickr.com/photos/cristiano_bett
 
 ## Related Posts
 
-- [facts about 9/11 you didn't know](https://lifestyle.allwomenstalk.com/interesting-facts-about-911/)
-- [7 Things You Didn't Know about Parasites ...](https://health.allwomenstalk.com/7-things-you-didnt-know-about-parasites/)
-- [harry potter book facts you didn't know](https://lifestyle.allwomenstalk.com/fun-harry-potter-facts-you-didnt-know/)
+- [9 Uncommon Facts about the Human Body](https://health.allwomenstalk.com/uncommon-facts-about-the-human-body/)
 - [who is tiffany from tiffany and co](https://jewelry.allwomenstalk.com/7-interesting-facts-about-tiffany-co-you-may-not-know/)
-- [physical geography facts](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
-- [9 Uncommon Facts about the Human Body ...](https://health.allwomenstalk.com/uncommon-facts-about-the-human-body/)
-- [7 Facts about Coffee ...](https://lifestyle.allwomenstalk.com/7-facts-about-coffee/)
+- [7 Things You Didn't Know about Parasites](https://health.allwomenstalk.com/7-things-you-didnt-know-about-parasites/)
+- [7 Facts about Coffee](https://lifestyle.allwomenstalk.com/7-facts-about-coffee/)
 - [cool and interesting facts about diamonds](https://jewelry.allwomenstalk.com/unique-facts-about-diamonds-you-did-not-know/)
+- [harry potter book facts you didn't know](https://lifestyle.allwomenstalk.com/fun-harry-potter-facts-you-didnt-know/)
 - [facts about myth](https://lifestyle.allwomenstalk.com/interesting-facts-about-mythology/)
+- [facts about 9/11 you didn't know](https://lifestyle.allwomenstalk.com/interesting-facts-about-911/)
 - [pawn shop 9 mile](https://lifestyle.allwomenstalk.com/9-things-you-might-not-know-about-pawn-shops/)
-- [7 Travel Tips You Should Know ...](https://travel.allwomenstalk.com/travel-tips-you-should-know/)
-- [7 Ways to Scent Your Home ...](https://lifestyle.allwomenstalk.com/ways-to-scent-your-home/)
+- [physical geography facts](https://lifestyle.allwomenstalk.com/interesting-geography-facts/)
+- [7 Travel Tips You Should Know](https://travel.allwomenstalk.com/travel-tips-you-should-know/)
+- [7 Ways to Scent Your Home](https://lifestyle.allwomenstalk.com/ways-to-scent-your-home/)
 
 ## Site Information
 

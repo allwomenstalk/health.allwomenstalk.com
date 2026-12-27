@@ -1,12 +1,12 @@
 ---
-title: "8 Tips to Stick to Your Diet when Eating out ..."
-description: "Half It; Veggies; Salad; Soup; Drinks"
+title: "8 Tips to Stick to Your Diet when Eating out"
+description: "If you are trying to eat healthy you may be looking for tips to stick to your diet when eating out. For most dieters, eating out can be quite a challenge."
 url: "https://health.allwomenstalk.com/tips-to-stick-to-your-diet-when-eating-out/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Tips to Stick to Your Diet when Eating out ...
+# 8 Tips to Stick to Your Diet when Eating out
 
 If you are trying to eat healthy you may be looking for tips to stick to your diet when eating out. For most dieters, eating out can be quite a challenge. When you aren’t in control of cooking, staying on plan gets hard. Luckily these tried and true tips to stick to your diet at a restaurant means you can enjoy dinner out with friends and family without wrecking your progress.
 
@@ -46,18 +46,18 @@ These tips for sticking to your diet while out to dinner should help you stay on
 
 ## Related Posts
 
-- [7 Healthy Foods to Indulge in While Dieting ...](https://diet.allwomenstalk.com/healthy-foods-to-indulge-in-while-dieting/)
-- [10 Ways to Stop Stress Eating and Slim down ...](https://weightloss.allwomenstalk.com/ways-to-stop-stress-eating-and-slim-down/)
-- [10 Tips on How to Control Holiday Eating ...](https://diet.allwomenstalk.com/tips-on-how-to-control-holiday-eating/)
-- [8 Health Tips for the Holidays ...](https://health.allwomenstalk.com/health-tips-for-the-holidays/)
-- [7 Simple Ways to Improve Your Diet ...](https://health.allwomenstalk.com/simple-ways-to-improve-your-diet/)
-- [8 Ways to Eat Healthy While Being Stuck in a Cubic...](https://diet.allwomenstalk.com/ways-to-eat-healthy-while-being-stuck-in-a-cubicle/)
-- [8 Essential Healthy Eating Tips for Teens and Pret...](https://diet.allwomenstalk.com/essential-healthy-eating-tips-for-teens-and-preteens/)
-- [8 Places to Find Diet Encouragement ...](https://diet.allwomenstalk.com/places-to-find-diet-encouragement/)
-- [8 Ways to Stop Overeating ...](https://weightloss.allwomenstalk.com/ways-to-stop-overeating/)
-- [7 Tips to Setting Realistic Health Goals for 2013....](https://health.allwomenstalk.com/tips-to-setting-realistic-health-goals-for/)
-- [11 Tips on How to Keep to Your Diet ...](https://allwomenstalk.com/tips-on-how-to-keep-to-your-diet/)
-- [7 Ways to Eat out without Messing up Your Diet ...](https://allwomenstalk.com/7-ways-to-eat-out-without-messing-up-your-diet/)
+- [10 Ways to Stop Stress Eating and Slim down](https://weightloss.allwomenstalk.com/ways-to-stop-stress-eating-and-slim-down/)
+- [10 Tips on How to Control Holiday Eating](https://diet.allwomenstalk.com/tips-on-how-to-control-holiday-eating/)
+- [8 Ways to Stop Overeating](https://weightloss.allwomenstalk.com/ways-to-stop-overeating/)
+- [8 Essential Healthy Eating Tips for Teens and Preteens](https://diet.allwomenstalk.com/essential-healthy-eating-tips-for-teens-and-preteens/)
+- [7 Tips to Setting Realistic Health Goals for 2013](https://health.allwomenstalk.com/tips-to-setting-realistic-health-goals-for/)
+- [8 Health Tips for the Holidays](https://health.allwomenstalk.com/health-tips-for-the-holidays/)
+- [7 Simple Ways to Improve Your Diet](https://health.allwomenstalk.com/simple-ways-to-improve-your-diet/)
+- [8 Ways to Eat Healthy While Being Stuck in a Cubicle](https://diet.allwomenstalk.com/ways-to-eat-healthy-while-being-stuck-in-a-cubicle/)
+- [8 Places to Find Diet Encouragement](https://diet.allwomenstalk.com/places-to-find-diet-encouragement/)
+- [7 Healthy Foods to Indulge in While Dieting](https://diet.allwomenstalk.com/healthy-foods-to-indulge-in-while-dieting/)
+- [11 Tips on How to Keep to Your Diet](https://allwomenstalk.com/tips-on-how-to-keep-to-your-diet/)
+- [7 Ways to Eat out without Messing up Your Diet](https://allwomenstalk.com/7-ways-to-eat-out-without-messing-up-your-diet/)
 
 ## Site Information
 

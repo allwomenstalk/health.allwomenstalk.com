@@ -1,12 +1,12 @@
 ---
-title: "Do You Have Depression : Questions to Ask Yourself ..."
-description: "Have You Ever Felt so down, Miserable and Unable to Feel Happy for a Period of Two Weeks or More?"
+title: "Do You Have Depression : Questions to Ask Yourself"
+description: "Are you depressed? Questions to ask yourself will be discussed here."
 url: "https://health.allwomenstalk.com/are-you-depressed-questions-to-ask-yourself/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-03-19"
 ---
 
-# Do You Have Depression : Questions to Ask Yourself ...
+# Do You Have Depression : Questions to Ask Yourself
 
 **Are you depressed? Questions to ask yourself** will be discussed here. Depression is not an unusual word for the world as there are a lot of people who are suffering from this illness. Famous Hollywood stars like Amy Winehouse and Robin Williams took their own life because of this illness and the most recent incident is the lead singer of Linkin Park who had ended his life while fighting with this illness. I have seen a lot of patients who are suffering from this illness because they failed to get early treatment. This is a very serious illness which starts small but it gets very big.
 
@@ -70,18 +70,18 @@ Post-partum depression is another type of depression which happens within 6 week
 
 ## Related Posts
 
-- [Totally Acceptable Ways Your Quarter Life Crisis i...](https://inspiration.allwomenstalk.com/ways-a-quarter-life-crisis-is-good-for-you/)
-- [There's No Shame in Making Mental Health 🤒 a Prio...](https://health.allwomenstalk.com/theres-no-shame-in-taking-care-of-your-mental-health/)
-- [Unique Genetic Traits That We Inherit ...](https://health.allwomenstalk.com/unique-genetic-traits-that-we-inherit/)
-- [Inspirational Things You Learn 🤓 as You Grow up ....](https://inspiration.allwomenstalk.com/things-you-learn-as-you-grow/)
-- [5 Adulthood Lessons You'll Only Learn 🤓 after Gra...](https://inspiration.allwomenstalk.com/adulthood-lessons-youll-only-learn-after-graduation/)
-- [5 Podcasts about Mental Health You Need to Listen ...](https://health.allwomenstalk.com/podcasts-about-mental-health/)
-- [Life is a Gift ...](https://inspiration.allwomenstalk.com/life-is-a-gift/)
+- [Totally Acceptable Ways Your Quarter Life Crisis is Good for You](https://inspiration.allwomenstalk.com/ways-a-quarter-life-crisis-is-good-for-you/)
+- [There's No Shame in Making Mental Health 🤒 a Priority](https://health.allwomenstalk.com/theres-no-shame-in-taking-care-of-your-mental-health/)
+- [5 Podcasts about Mental Health You Need to Listen to](https://health.allwomenstalk.com/podcasts-about-mental-health/)
+- [Words Everyone Needs to Hear](https://inspiration.allwomenstalk.com/words-everyone-needs-to-hear-2/)
+- [Inspirational Things You Learn 🤓 as You Grow up](https://inspiration.allwomenstalk.com/things-you-learn-as-you-grow/)
+- [Life is a Gift](https://inspiration.allwomenstalk.com/life-is-a-gift/)
+- [Unique Genetic Traits That We Inherit](https://health.allwomenstalk.com/unique-genetic-traits-that-we-inherit/)
 - [adulthood things](https://inspiration.allwomenstalk.com/things-you-should-know-about-adulthood/)
-- [5 Magical Lessons to Learn 🤓 from Dad ‍‍ ...](https://inspiration.allwomenstalk.com/magical-lessons-to-learn-from-dad/)
-- [Words Everyone Needs to Hear ...](https://inspiration.allwomenstalk.com/words-everyone-needs-to-hear-2/)
-- [9 Questions to Ask Yourself before Making a Major ...](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-making-a-major-decision/)
-- [11 Things to Live for when You're Feeling Depresse...](https://inspiration.allwomenstalk.com/things-to-live-for-when-youre-feeling-depressed/)
+- [5 Adulthood Lessons You'll Only Learn 🤓 after Graduation](https://inspiration.allwomenstalk.com/adulthood-lessons-youll-only-learn-after-graduation/)
+- [5 Magical Lessons to Learn 🤓 from Dad ‍‍](https://inspiration.allwomenstalk.com/magical-lessons-to-learn-from-dad/)
+- [9 Questions to Ask Yourself before Making a Major Decision](https://inspiration.allwomenstalk.com/questions-to-ask-yourself-before-making-a-major-decision/)
+- [11 Things to Live for when You're Feeling Depressed](https://inspiration.allwomenstalk.com/things-to-live-for-when-youre-feeling-depressed/)
 
 ## Site Information
 

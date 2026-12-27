@@ -1,12 +1,12 @@
 ---
-title: "Here's How to Know if You Eat Enough Veggies ..."
-description: "You Always Feel Hungry; You Seem to Get Sick a Lot; You Have Skin Problems; You Rely on Multivitamins for Nutrition; You’re Always Tired"
+title: "Here's How to Know if You Eat Enough Veggies"
+description: "Quite simply, most of us do not eat enough vegetables."
 url: "https://health.allwomenstalk.com/heres-how-to-know-if-you-eat-enough-veggies/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Here's How to Know if You Eat Enough Veggies ...
+# Here's How to Know if You Eat Enough Veggies
 
 Quite simply, most of us do not eat enough vegetables. We’re all very aware of the recommendation of five portions of vegetables and fruit every day (although this has recently been increased to seven) but how many of us actually achieve it? The Centers for Disease Control and Prevention (CDC) reported in 2010 that only 33% of American adults were eating the daily recommended amount of fruit, and even fewer - 27% - were meeting their veggie quota. The numbers for teens were worse. So do you think you eat enough veggies? Here’s signs that you should look for that say no and you need to eat more:
 
@@ -42,18 +42,18 @@ So now – tell me – do you need to add more veggies to your shopping cart thi
 
 ## Related Posts
 
-- [Follow These Tips to Make Your Takeout Healthier ....](https://diet.allwomenstalk.com/follow-these-tips-to-make-your-takeout-healthier/)
-- [7 Healthy Things to do While Binge Watching 🤤 Net...](https://health.allwomenstalk.com/healthy-things-to-do-while-watching-netflix/)
-- [7 Ways to Reverse Bad Diet Decisions ...](https://weightloss.allwomenstalk.com/ways-to-reverse-bad-diet-decisions/)
-- [7 Ways to Reduce Your Sodium Intake Today ...](https://diet.allwomenstalk.com/ways-to-reduce-your-sodium-intake-today/)
-- [Kick These Unhealthy Eating Habits to the Curb ...](https://money.allwomenstalk.com/kick-these-unhealthy-eating-habits-to-the-curb/)
-- [Don't Let These Sneaky Menu Words Make You Eat Unh...](https://health.allwomenstalk.com/dont-let-these-sneaky-menu-words-make-you-eat-unhealthy/)
-- [How to Eat Fish to Get Maximum Health Benefits ...](https://diet.allwomenstalk.com/how-to-eat-fish-to-get-maximum-health-benefits/)
-- [7 Ways to Make Your Breakfasts Healthier for You ....](https://health.allwomenstalk.com/ways-to-make-your-breakfasts-healthier-for-you/)
+- [7 Ways to Reverse Bad Diet Decisions](https://weightloss.allwomenstalk.com/ways-to-reverse-bad-diet-decisions/)
+- [7 Healthy Things to do While Binge Watching 🤤 Netflix](https://health.allwomenstalk.com/healthy-things-to-do-while-watching-netflix/)
+- [Kick These Unhealthy Eating Habits to the Curb](https://money.allwomenstalk.com/kick-these-unhealthy-eating-habits-to-the-curb/)
+- [Don't Let These Sneaky Menu Words Make You Eat Unhealthy](https://health.allwomenstalk.com/dont-let-these-sneaky-menu-words-make-you-eat-unhealthy/)
+- [How to Eat Fish to Get Maximum Health Benefits](https://diet.allwomenstalk.com/how-to-eat-fish-to-get-maximum-health-benefits/)
 - [healthy dining out](https://food.allwomenstalk.com/ways-to-eat-healthy-when-dining-out-2/)
 - [healthiest option at mexican restaurant](https://food.allwomenstalk.com/foolproof-tips-for-eating-healthy-if-you-love-mexican-food/)
-- [7 Reasons Why You Should Become Vegetarian ...](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
-- [5 Reasons to Use a Calendar to Keep Track of Your ...](https://gardening.allwomenstalk.com/5-reasons-to-use-a-calendar-to-keep-track-of-your-vegetables/)
+- [Follow These Tips to Make Your Takeout Healthier](https://diet.allwomenstalk.com/follow-these-tips-to-make-your-takeout-healthier/)
+- [7 Ways to Reduce Your Sodium Intake Today](https://diet.allwomenstalk.com/ways-to-reduce-your-sodium-intake-today/)
+- [7 Ways to Make Your Breakfasts Healthier for You](https://health.allwomenstalk.com/ways-to-make-your-breakfasts-healthier-for-you/)
+- [7 Reasons Why You Should Become Vegetarian](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
+- [5 Reasons to Use a Calendar to Keep Track of Your Vegetables](https://gardening.allwomenstalk.com/5-reasons-to-use-a-calendar-to-keep-track-of-your-vegetables/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Things You Need to Know about Pesticides and Your Health ..."
-description: "Pesticide Load; Brain Health; Development Problems in Children; Reproductive Health; Allergies"
+title: "7 Things You Need to Know about Pesticides and Your Health"
+description: "There are many things you need to know about pesticides, chief of which is they are harmful to your health."
 url: "https://health.allwomenstalk.com/things-you-need-to-know-about-pesticides-and-your-health/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-28"
 ---
 
-# 7 Things You Need to Know about Pesticides and Your Health ...
+# 7 Things You Need to Know about Pesticides and Your Health
 
 There are many things you need to know about pesticides, chief of which is they are harmful to your health. If you consider that pesticides are meant to kill insects, weeds, and diseases, you can understand how they can be so detrimental to your wellbeing. Unfortunately, pesticide use has exploded in the last couple of decades. One reason is due to genetically modified crops, which has led to the creation of superweeds and superbugs that require more and stronger pesticides. Also, the government has increased the amount of pesticides it allows to be used in crops. As a result of GM crops and changes in legislation, in 2011, 90 million pounds of pesticides were sprayed. This is a vast difference from the 1.5 million pounds of pesticides used in 1999. Obviously, the amount of pesticides used is just one of things you need to know about pesticides, but there are many more facts you should be aware of regarding the chemicals sprayed on your food.
 
@@ -44,18 +44,18 @@ If seeing all these health risks that are caused by pesticides alarms you, you s
 
 ## Related Posts
 
-- [7 Crucial Heart Health Tips for Women ...](https://health.allwomenstalk.com/crucial-heart-health-tips-for-women/)
-- [7 Symptoms of Adrenal Fatigue You Need to Be Aware...](https://health.allwomenstalk.com/symptoms-of-adrenal-fatigue-you-need-to-be-aware-of/)
-- [7 Signs of Vitamin D Deficiency to Be Aware of ...](https://health.allwomenstalk.com/signs-of-vitamin-d-deficiency-to-be-aware-of/)
+- [7 Symptoms of Adrenal Fatigue You Need to Be Aware of](https://health.allwomenstalk.com/symptoms-of-adrenal-fatigue-you-need-to-be-aware-of/)
+- [7 Signs of Vitamin D Deficiency to Be Aware of](https://health.allwomenstalk.com/signs-of-vitamin-d-deficiency-to-be-aware-of/)
+- [7 Vaccines You Need to Research before You or Your Children Receive Them](https://health.allwomenstalk.com/vaccines-you-need-to-research-before-you-or-your-children-receive-them/)
+- [7 Tips to Help You Prepare for Your Hysterectomy](https://health.allwomenstalk.com/tips-to-help-you-prepare-for-your-hysterectomy/)
+- [7 Old Wives' Tales about Your Health](https://health.allwomenstalk.com/old-wives-tales-about-your-health/)
+- [7 Questions Senior Ladies Should Ask Their Doctor at Their Annual Checkup](https://health.allwomenstalk.com/questions-senior-ladies-should-ask-their-doctor-at-their-annual-checkup/)
+- [7 Crucial Heart Health Tips for Women](https://health.allwomenstalk.com/crucial-heart-health-tips-for-women/)
+- [7 Causes of Fatigue and How to Resolve Them](https://health.allwomenstalk.com/causes-of-fatigue-and-what-you-can-do-to-resolve-it/)
 - [health talk topics for ladies](https://health.allwomenstalk.com/health-topics-every-woman-should-be-more-familiar-with/)
-- [7 Questions Senior Ladies Should Ask Their Doctor ...](https://health.allwomenstalk.com/questions-senior-ladies-should-ask-their-doctor-at-their-annual-checkup/)
-- [7 Vaccines You Need to Research before You or Your...](https://health.allwomenstalk.com/vaccines-you-need-to-research-before-you-or-your-children-receive-them/)
-- [7 Tips to Help You Prepare for Your Hysterectomy ....](https://health.allwomenstalk.com/tips-to-help-you-prepare-for-your-hysterectomy/)
-- [7 Facts about Knee Injuries and How to Prevent The...](https://fitness.allwomenstalk.com/facts-about-knee-injuries-and-how-to-prevent-them/)
-- [7 Old Wives' Tales about Your Health ...](https://health.allwomenstalk.com/old-wives-tales-about-your-health/)
-- [7 Causes of Fatigue and How to Resolve Them ...](https://health.allwomenstalk.com/causes-of-fatigue-and-what-you-can-do-to-resolve-it/)
-- [5 Ways to Keep Pests out of Your Garden ...](https://gardening.allwomenstalk.com/5-ways-to-keep-pests-out-of-your-garden/)
-- [8 Things to Know about Antioxidants ...](https://health.allwomenstalk.com/8-things-to-know-about-antioxidants/)
+- [7 Facts about Knee Injuries and How to Prevent Them](https://fitness.allwomenstalk.com/facts-about-knee-injuries-and-how-to-prevent-them/)
+- [5 Ways to Keep Pests out of Your Garden](https://gardening.allwomenstalk.com/5-ways-to-keep-pests-out-of-your-garden/)
+- [8 Things to Know about Antioxidants](https://health.allwomenstalk.com/8-things-to-know-about-antioxidants/)
 
 ## Site Information
 

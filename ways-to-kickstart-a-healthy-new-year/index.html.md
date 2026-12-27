@@ -1,12 +1,12 @@
 ---
-title: "4 Totally do-able Ways to Kickstart a Healthy New Year ..."
-description: "Be Prepared; Get Inspired; Be a Little Selfish; Try Something New!"
+title: "4 Totally do-able Ways to Kickstart a Healthy New Year"
+description: "Looking for some ways to kickstart a healthy new year ? 2018 is in full swing!"
 url: "https://health.allwomenstalk.com/ways-to-kickstart-a-healthy-new-year/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-12-29"
 ---
 
-# 4 Totally do\-able Ways to Kickstart a Healthy New Year ...
+# 4 Totally do\-able Ways to Kickstart a Healthy New Year
 
 Looking for some **ways to kickstart a healthy new year**?
 2018 is in full swing! And with the holidays over it's time to get back to business and start working on our goals for the new year. However, sometimes we can overwhelm ourselves when our resolutions seem too daunting and we end up practically burnt out before we even begin! (We've all been there before). But, luckily with a little planning and some major self-care we can properly equip ourselves to reach our goals and feel good while doing it! So here are some **ways to kickstart a healthy new year**.
@@ -29,18 +29,18 @@ Learning a new skill can be rewarding in many ways! And it can help you unwind a
 
 ## Related Posts
 
-- [Healthy Daily Habits to Be Happier and More Succes...](https://inspiration.allwomenstalk.com/healthy-daily-habits-that-will-make-you-happier-and-more-successful/)
-- [How to Plan to Make 2018 Your Best Year Ever 🤗 .....](https://inspiration.allwomenstalk.com/how-to-plan-to-have-the-best-year-ever/)
-- [loreal paris color riche le stylo unforgettable li...](https://inspiration.allwomenstalk.com/love-yourself-whatever-your-resolutions-are/)
+- [Healthy Daily Habits to Be Happier and More Successful](https://inspiration.allwomenstalk.com/healthy-daily-habits-that-will-make-you-happier-and-more-successful/)
+- [How to Plan to Make 2018 Your Best Year Ever 🤗](https://inspiration.allwomenstalk.com/how-to-plan-to-have-the-best-year-ever/)
+- [loreal paris color riche le stylo unforgettable lilac](https://inspiration.allwomenstalk.com/love-yourself-whatever-your-resolutions-are/)
+- [The Push You Need to Be in Charge of Your Own Life](https://inspiration.allwomenstalk.com/be-in-charge-of-your-own-life/)
+- [Inspiring Ways on How to Stay Motivated in Your Goals](https://inspiration.allwomenstalk.com/the-best-ways-to-keep-yourself-motivated/)
+- [Inspirational Ways to Be More Mindful Every Day](https://inspiration.allwomenstalk.com/ways-to-be-more-mindful-every-day/)
+- [7 Ways to Resolve to Read More This Year](https://books.allwomenstalk.com/ways-to-resolve-to-read-more-this-year/)
 - [loreal stylo garde azure](https://inspiration.allwomenstalk.com/healthy-habits-for-a-better-you/)
 - [palette maximalist eyeshadow blinged brilliant](https://inspiration.allwomenstalk.com/how-to-be-happy-every-day/)
-- [The Push You Need to Be in Charge of Your Own Life...](https://inspiration.allwomenstalk.com/be-in-charge-of-your-own-life/)
-- [7 Ways to Resolve to Read More This Year ...](https://books.allwomenstalk.com/ways-to-resolve-to-read-more-this-year/)
-- [Inspirational Ways to Value Yourself More ...](https://inspiration.allwomenstalk.com/ways-to-value-yourself-more/)
-- [Inspirational Ways to Be More Mindful Every Day .....](https://inspiration.allwomenstalk.com/ways-to-be-more-mindful-every-day/)
-- [Inspiring Ways on How to Stay Motivated in Your Go...](https://inspiration.allwomenstalk.com/the-best-ways-to-keep-yourself-motivated/)
-- [10 Quick Healthy Ways to Lose Weight ...](https://vityle.com/quick-healthy-ways-to-lose-weight/)
-- [10 New Year's Diet Resolutions That'll Get You the...](https://diet.allwomenstalk.com/new-years-diet-resolutions-thatll-get-you-the-body-youve-always-wanted/)
+- [Inspirational Ways to Value Yourself More](https://inspiration.allwomenstalk.com/ways-to-value-yourself-more/)
+- [10 Quick Healthy Ways to Lose Weight](https://vityle.com/quick-healthy-ways-to-lose-weight/)
+- [10 New Year's Diet Resolutions That'll Get You the Body You've Always Wanted](https://diet.allwomenstalk.com/new-years-diet-resolutions-thatll-get-you-the-body-youve-always-wanted/)
 
 ## Site Information
 

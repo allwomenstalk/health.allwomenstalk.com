@@ -3,7 +3,7 @@ title: "Your Period Is a Heart-Health Clue: What the New Women’s Heart Guidanc
 description: "What periods, pregnancy history, PMOS and perimenopause can tell your clinician about heart risk, plus heart attack signs and call-911-first guidance."
 url: "https://health.allwomenstalk.com/things-every-woman-needs-to-know-about-heart-disease/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
 # Your Period Is a Heart\-Health Clue: What the New Women’s Heart Guidance Means at Every Age
@@ -94,18 +94,18 @@ _Editorial review pending: a cardiologist or obstetrician-gynecologist should re
 
 ## Related Posts
 
-- [fluoride negative effects](https://health.allwomenstalk.com/negative-effects-of-fluoride-on-your-health/)
-- [what to know before getting a tattoo](https://lifestyle.allwomenstalk.com/things-to-consider-before-getting-a-tattoo/)
 - [weird addictions](https://health.allwomenstalk.com/totally-strange-addictions-that-youve-got-to-check-out/)
 - [minerals your body needs daily](https://health.allwomenstalk.com/minerals-your-body-needs-every-day/)
 - [controversial supplements](https://health.allwomenstalk.com/controversial-health-supplements-and-what-you-need-to-know/)
-- [what do feet tell you about your health](https://health.allwomenstalk.com/things-your-feet-can-tell-you-about-your-health/)
-- [detox symptoms from juicing](https://health.allwomenstalk.com/effects-of-cleansing-to-be-aware-of-before-you-start/)
 - [things you sign](https://lifestyle.allwomenstalk.com/things-you-should-sign-up-for/)
-- [what gives away your age](https://beauty.allwomenstalk.com/body-parts-that-can-give-away-your-age/)
+- [detox symptoms from juicing](https://health.allwomenstalk.com/effects-of-cleansing-to-be-aware-of-before-you-start/)
 - [ensure anorexia](https://health.allwomenstalk.com/signs-you-may-need-to-take-ensure-supplements/)
-- [7 Ways to Keep Your Heart Healthy ...](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
-- [10 Things to Know to Stay Healthy ...](https://health.allwomenstalk.com/things-to-know-to-stay-healthy/)
+- [fluoride negative effects](https://health.allwomenstalk.com/negative-effects-of-fluoride-on-your-health/)
+- [what gives away your age](https://beauty.allwomenstalk.com/body-parts-that-can-give-away-your-age/)
+- [what to know before getting a tattoo](https://lifestyle.allwomenstalk.com/things-to-consider-before-getting-a-tattoo/)
+- [what do feet tell you about your health](https://health.allwomenstalk.com/things-your-feet-can-tell-you-about-your-health/)
+- [7 Ways to Keep Your Heart Healthy](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
+- [10 Things to Know to Stay Healthy](https://health.allwomenstalk.com/things-to-know-to-stay-healthy/)
 
 ## Site Information
 

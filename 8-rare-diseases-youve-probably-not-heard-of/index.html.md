@@ -1,12 +1,12 @@
 ---
-title: "8 Rare Diseases You've Probably Not Heard of ..."
-description: "Stevens-Johnson Syndrome; Pompe Disease; Laryngeal Papillomatosis; Batten Disease; Eumycetoma"
+title: "8 Rare Diseases You've Probably Not Heard of"
+description: "I’ve read up on a lot of diseases and disorders, but the following list contains descriptions of disease that I didn’t know about."
 url: "https://health.allwomenstalk.com/8-rare-diseases-youve-probably-not-heard-of/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-25"
 ---
 
-# 8 Rare Diseases You've Probably Not Heard of ...
+# 8 Rare Diseases You've Probably Not Heard of
 
 I’ve read up on a lot of diseases and disorders, but the following list contains descriptions of disease that I didn’t know about. These are 8 rare diseases you’ve probably no t heard of either. Take a look at the list and see if you recognize any of them.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [InWaves](https://www.flickr.com/photos/inwaves/3928004716/)
 
 ## Related Posts
 
-- [sunburn bags under eyes](https://allwomenstalk.com/4-things-that-cause-your-under-eye-dark-circles-and-puffiness/)
-- [disadvantages of pads](https://allwomenstalk.com/10-pros-and-cons-of-using-pads-for-your-period/)
-- [5 Mysterious Medical Issues Men Face ...](https://lifestyle.allwomenstalk.com/mysterious-medical-issues-men-face/)
-- [pros and cons of the pill](https://allwomenstalk.com/18-pros-and-cons-of-birth-control-pills/)
-- [disadvantage of tampons](https://allwomenstalk.com/10-pros-and-cons-of-using-tampons-for-your-period/)
-- [Eye Care, What You Should Know ...](https://allwomenstalk.com/eye-care-what-you-should-know-2/)
-- [11 Things You Should Know about Farmer's Markets ....](https://lifestyle.allwomenstalk.com/things-you-should-know-about-farmers-markets/)
-- [Common Foot Problems ...](https://allwomenstalk.com/common-foot-problems/)
-- [pros and cons to liposuction](https://allwomenstalk.com/10-liposuction-pros-and-cons/)
+- [5 Mysterious Medical Issues Men Face](https://lifestyle.allwomenstalk.com/mysterious-medical-issues-men-face/)
+- [11 Things You Should Know about Farmer's Markets](https://lifestyle.allwomenstalk.com/things-you-should-know-about-farmers-markets/)
+- [Common Foot Problems](https://allwomenstalk.com/common-foot-problems/)
+- [Eye Care, What You Should Know](https://allwomenstalk.com/eye-care-what-you-should-know-2/)
 - [detox facts](https://allwomenstalk.com/15-important-facts-about-detox-you-must-know/)
-- [8 Horrifying Problems Faced by Children across the...](https://parenting.allwomenstalk.com/8-horrifying-problems-faced-by-children-across-the-world/)
-- [8 Incurable Diseases ...](https://health.allwomenstalk.com/incurable-diseases/)
+- [sunburn bags under eyes](https://allwomenstalk.com/4-things-that-cause-your-under-eye-dark-circles-and-puffiness/)
+- [disadvantage of tampons](https://allwomenstalk.com/10-pros-and-cons-of-using-tampons-for-your-period/)
+- [disadvantages of pads](https://allwomenstalk.com/10-pros-and-cons-of-using-pads-for-your-period/)
+- [pros and cons of the pill](https://allwomenstalk.com/18-pros-and-cons-of-birth-control-pills/)
+- [pros and cons to liposuction](https://allwomenstalk.com/10-liposuction-pros-and-cons/)
+- [8 Horrifying Problems Faced by Children across the World](https://parenting.allwomenstalk.com/8-horrifying-problems-faced-by-children-across-the-world/)
+- [8 Incurable Diseases](https://health.allwomenstalk.com/incurable-diseases/)
 
 ## Site Information
 

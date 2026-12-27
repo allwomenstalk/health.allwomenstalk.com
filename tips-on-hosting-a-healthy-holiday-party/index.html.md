@@ -1,12 +1,12 @@
 ---
-title: "7 Tips on Hosting a Healthy Holiday Party ..."
-description: "Healthy Holiday Eating Tips; Get Creative; What about Drinking?; Fitness Holiday Tips; More Health Tips"
+title: "7 Tips on Hosting a Healthy Holiday Party"
+description: "Are you looking to host a healthy holiday party without signaling to all your guests that you are trying to lose weight?"
 url: "https://health.allwomenstalk.com/tips-on-hosting-a-healthy-holiday-party/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Tips on Hosting a Healthy Holiday Party ...
+# 7 Tips on Hosting a Healthy Holiday Party
 
 Are you looking to host a healthy holiday party without signaling to all your guests that you are trying to lose weight? You don’t want to sabotage your outstanding efforts with one day of over indulgence, so how do you stay on track? With healthier recipes, a morning workout and moderation, you can have the healthiest party. Let me help you get started with these healthy holiday party tips:
 
@@ -43,17 +43,17 @@ Hope you have enjoyed all these tips for helping you to host a healthy holiday p
 ## Related Posts
 
 - [sticking to diet](https://diet.allwomenstalk.com/tips-for-sticking-to-your-diet-this-year/)
-- [9 Realistic Ways to Start and Stick to Healthier H...](https://health.allwomenstalk.com/realistic-ways-to-start-and-stick-to-healthier-habits/)
 - [cut down on calorie intake](https://weightloss.allwomenstalk.com/ways-to-reduce-your-calorie-intake-over-christmas/)
-- [7 Ways to Say No to Food Peer Pressure during the ...](https://diet.allwomenstalk.com/ways-to-say-no-to-food-peer-pressure-during-the-holidays/)
-- [7 Healthy Spending Habits ...](https://money.allwomenstalk.com/healthy-spending-habits/)
-- [7 Ways to Eat Healthy during the Holidays ...](https://diet.allwomenstalk.com/ways-to-eat-healthy-during-the-holidays/)
-- [How to Prevent Overeating after Working out ...](https://diet.allwomenstalk.com/tips-to-prevent-overeating-after-working-out/)
-- [7 Healthy Meal Ideas to Start off 2019 ...](https://food.allwomenstalk.com/healthy-meal-ideas-to-start-off/)
-- [7 Simple Ways to Prevent Food Poisoning ...](https://health.allwomenstalk.com/simple-ways-to-prevent-food-poisoning/)
-- [7 Healthy Cooking Resolutions to Make in 2019 ...](https://food.allwomenstalk.com/healthy-cooking-resolutions-to-make-in/)
-- [7 Tips for Hosting an Awesome Potluck Meal ...](https://cooking.allwomenstalk.com/7-tips-for-hosting-an-awesome-potluck-meal/)
-- [7 Tips for Throwing a Dinner Party at the Last Min...](https://cooking.allwomenstalk.com/7-tips-for-throwing-a-dinner-party-at-the-last-minute/)
+- [7 Healthy Meal Ideas to Start off 2019](https://food.allwomenstalk.com/healthy-meal-ideas-to-start-off/)
+- [7 Simple Ways to Prevent Food Poisoning](https://health.allwomenstalk.com/simple-ways-to-prevent-food-poisoning/)
+- [How to Prevent Overeating after Working out](https://diet.allwomenstalk.com/tips-to-prevent-overeating-after-working-out/)
+- [7 Ways to Say No to Food Peer Pressure during the Holidays](https://diet.allwomenstalk.com/ways-to-say-no-to-food-peer-pressure-during-the-holidays/)
+- [7 Healthy Spending Habits](https://money.allwomenstalk.com/healthy-spending-habits/)
+- [7 Healthy Cooking Resolutions to Make in 2019](https://food.allwomenstalk.com/healthy-cooking-resolutions-to-make-in/)
+- [7 Ways to Eat Healthy during the Holidays](https://diet.allwomenstalk.com/ways-to-eat-healthy-during-the-holidays/)
+- [9 Realistic Ways to Start and Stick to Healthier Habits](https://health.allwomenstalk.com/realistic-ways-to-start-and-stick-to-healthier-habits/)
+- [7 Tips for Hosting an Awesome Potluck Meal](https://cooking.allwomenstalk.com/7-tips-for-hosting-an-awesome-potluck-meal/)
+- [7 Tips for Throwing a Dinner Party at the Last Minute](https://cooking.allwomenstalk.com/7-tips-for-throwing-a-dinner-party-at-the-last-minute/)
 
 ## Site Information
 

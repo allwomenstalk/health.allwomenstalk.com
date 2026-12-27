@@ -1,12 +1,12 @@
 ---
-title: "7 Ways Yoga Can Help You Recover from Your Eating Disorder ..."
-description: "Mind/Body Connection; Mindfulness; Kind; Muscle Memory; Listening to Your Body"
+title: "7 Ways Yoga Can Help You Recover from Your Eating Disorder"
+description: "When you recover from your eating disorder, you may find yourself on your yoga mat to fast-forward the process."
 url: "https://health.allwomenstalk.com/ways-yoga-can-help-you-recover-from-your-eating-disorder/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways Yoga Can Help You Recover from Your Eating Disorder ...
+# 7 Ways Yoga Can Help You Recover from Your Eating Disorder
 
 When you recover from your eating disorder, you may find yourself on your yoga mat to fast-forward the process. I started yoga following a group therapy session where we did yoga. I couldn’t believe how one session made me more connected to my body already. These are some ways that yoga can help you recover from your eating disorder.
 
@@ -42,18 +42,18 @@ Recovering from an eating disorder is difficult but not impossible. Yoga has pro
 
 ## Related Posts
 
-- [what type of chocolate has health benefits](https://food.allwomenstalk.com/healthy-ways-to-eat-more-chocolate/)
 - [power up meal](https://food.allwomenstalk.com/ways-to-power-up-your-morning-meal-with-delicious-food/)
-- [healthy easter](https://fitness.allwomenstalk.com/fitness-tips-for-a-healthy-easter/)
-- [fettanteil reduzieren](https://food.allwomenstalk.com/smart-ways-to-reduce-the-fat-content-in-food/)
-- [cookie alternative food](https://food.allwomenstalk.com/ways-to-make-your-cookies-healthier/)
 - [french diet plan](https://diet.allwomenstalk.com/french-diet-tips-that-will-work-for-you/)
-- [are tacos healthy for weight loss](https://food.allwomenstalk.com/ways-to-make-tacos-healthier/)
-- [what is raw diet](https://food.allwomenstalk.com/ways-to-eat-more-raw-foods/)
 - [adding fat to diet](https://food.allwomenstalk.com/tips-for-adding-more-healthy-fat-to-your-diet/)
+- [healthy easter](https://fitness.allwomenstalk.com/fitness-tips-for-a-healthy-easter/)
+- [cookie alternative food](https://food.allwomenstalk.com/ways-to-make-your-cookies-healthier/)
+- [fettanteil reduzieren](https://food.allwomenstalk.com/smart-ways-to-reduce-the-fat-content-in-food/)
+- [are tacos healthy for weight loss](https://food.allwomenstalk.com/ways-to-make-tacos-healthier/)
 - [lowest calorie dip](https://food.allwomenstalk.com/tips-for-making-low-cal-and-low-fat-dips/)
-- [7 Ways to Repair Your Relationship with Food ...](https://diet.allwomenstalk.com/ways-to-repair-your-relationship-with-food/)
-- [7 Tips on How to Recover from a Food Binge ...](https://health.allwomenstalk.com/tips-on-how-to-recover-from-a-food-binge/)
+- [what is raw diet](https://food.allwomenstalk.com/ways-to-eat-more-raw-foods/)
+- [what type of chocolate has health benefits](https://food.allwomenstalk.com/healthy-ways-to-eat-more-chocolate/)
+- [7 Ways to Repair Your Relationship with Food](https://diet.allwomenstalk.com/ways-to-repair-your-relationship-with-food/)
+- [7 Tips on How to Recover from a Food Binge](https://health.allwomenstalk.com/tips-on-how-to-recover-from-a-food-binge/)
 
 ## Site Information
 

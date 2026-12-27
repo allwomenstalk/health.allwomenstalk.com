@@ -1,12 +1,12 @@
 ---
-title: "Things You Should Know about Female Viagra ..."
-description: "It Wasn’t Approved the First Time ... or the Second; They Still Have Reservations; It's Nothing like Viagra!; What about the Testing?"
+title: "Things You Should Know about Female Viagra"
+description: "In case you haven’t heard, in August 2015, the FDA approved a so-called “Female Viagra.”"
 url: "https://health.allwomenstalk.com/things-you-should-know-about-female-viagra/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Things You Should Know about Female Viagra ...
+# Things You Should Know about Female Viagra
 
 In case you haven’t heard, in August 2015, the FDA approved a so-called “Female Viagra.” Sold under the name “Addyi”, the medication is targeted at women with a low libido. It is described as a sexual desire disorder medication. Is it the answer to some women’s prayers or will it leave them cold? Here’s what you should know about pink Viagra.
 
@@ -61,18 +61,18 @@ Further reading
 
 ## Related Posts
 
-- [Myths about Birth Control Pills That Sexually Acti...](https://health.allwomenstalk.com/myths-about-birth-control-pills-that-sexually-active-women-should-know/)
-- [These Things Are Actually Making Your Period Worse...](https://health.allwomenstalk.com/these-things-are-actually-making-your-period-worse/)
-- [The Answers to All of Your Embarrassing Period Que...](https://health.allwomenstalk.com/the-answers-to-all-of-your-embarrassing-period-questions/)
-- [Skip the Doctor : This Chart Will Tell You Why You...](https://health.allwomenstalk.com/skip-the-doctor-this-chart-will-tell-you-why-youre-sick/)
-- [brushing teeth wrong](https://health.allwomenstalk.com/ways-youve-been-brushing-your-teeth-wrong/)
-- [The inside Scoop on the Essential Elements Your Bo...](https://health.allwomenstalk.com/the-low-down-on-the-elements-your-body-needs/)
-- [The 7 Biggest Health Questions from around the Wor...](https://health.allwomenstalk.com/the-biggest-health-questions-from-around-the-world/)
 - [unhealthy activities](https://health.allwomenstalk.com/unhealthy-activities-as-dangerous-as-smoking/)
-- [These Shocking Things Are Triggering Your Anxiety ...](https://health.allwomenstalk.com/these-shocking-things-are-triggering-your-anxiety-watch-out/)
-- [What to Expect during Your Very First Gynecologica...](https://health.allwomenstalk.com/what-to-expect-during-your-very-first-gynecological-visit/)
-- [10 Things Every Woman Should Know How to do ...](https://allwomenstalk.com/10-things-every-woman-should-know-how-to-do/)
-- [23 Things You Should Know about Your Vagina ...](https://health.allwomenstalk.com/things-you-should-know-about-your-vagina/)
+- [The 7 Biggest Health Questions from around the World](https://health.allwomenstalk.com/the-biggest-health-questions-from-around-the-world/)
+- [The inside Scoop on the Essential Elements Your Body Needs](https://health.allwomenstalk.com/the-low-down-on-the-elements-your-body-needs/)
+- [brushing teeth wrong](https://health.allwomenstalk.com/ways-youve-been-brushing-your-teeth-wrong/)
+- [Myths about Birth Control Pills That Sexually Active Women Should Know](https://health.allwomenstalk.com/myths-about-birth-control-pills-that-sexually-active-women-should-know/)
+- [Skip the Doctor : This Chart Will Tell You Why You're Sick 🤒](https://health.allwomenstalk.com/skip-the-doctor-this-chart-will-tell-you-why-youre-sick/)
+- [These Things Are Actually Making Your Period Worse](https://health.allwomenstalk.com/these-things-are-actually-making-your-period-worse/)
+- [What to Expect during Your Very First Gynecological Visit](https://health.allwomenstalk.com/what-to-expect-during-your-very-first-gynecological-visit/)
+- [The Answers to All of Your Embarrassing Period Questions](https://health.allwomenstalk.com/the-answers-to-all-of-your-embarrassing-period-questions/)
+- [These Shocking Things Are Triggering Your Anxiety - Watch out!](https://health.allwomenstalk.com/these-shocking-things-are-triggering-your-anxiety-watch-out/)
+- [10 Things Every Woman Should Know How to do](https://allwomenstalk.com/10-things-every-woman-should-know-how-to-do/)
+- [23 Things You Should Know about Your Vagina](https://health.allwomenstalk.com/things-you-should-know-about-your-vagina/)
 
 ## Site Information
 

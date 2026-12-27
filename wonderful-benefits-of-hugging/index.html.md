@@ -1,12 +1,12 @@
 ---
-title: "7 Wonderful Benefits of Hugging ..."
-description: "Hugs Prevent Illness and Disease; Hugging Raises Feel-good Chemicals in Our Bodies; Hugging Increases Self-esteem; Hugs Calm Men down"
+title: "7 Wonderful Benefits of Hugging"
+description: "Before I launch into the benefits of hugging I want to share with you a wonderful sentiment."
 url: "https://health.allwomenstalk.com/wonderful-benefits-of-hugging/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-02-02"
 ---
 
-# 7 Wonderful Benefits of Hugging ...
+# 7 Wonderful Benefits of Hugging
 
 Before I launch into the benefits of hugging I want to share with you a wonderful sentiment. Virginia Satir – a renowned family therapist and social worker said “We need 4 hugs a day for survival. We need 8 hugs a day for maintenance. We need 12 hugs a day for growth.” She obviously thought hugs are a magical thing but also a necessity in life. So let’s take a look at some of the wonderful benefits of hugging.
 
@@ -42,18 +42,18 @@ Now you know the benefits of hugging nothing should hold you back from giving or
 
 ## Related Posts
 
-- [7 Reasons Green Tea is Good for You ...](https://health.allwomenstalk.com/reasons-green-tea-is-good-for-you/)
-- [7 Supplements to Boost Your Immunity ...](https://health.allwomenstalk.com/supplements-to-boost-your-immunity/)
-- [10 Facts about Warm Lemon Water to Motivate You to...](https://health.allwomenstalk.com/facts-about-warm-lemon-water-to-motivate-you-to-drink-it-every-morning/)
-- [In Case You Needed More Great Reasons to Eat Whole...](https://food.allwomenstalk.com/reasons-to-eat-whole-grains/)
-- [7 Reasons Why Cinnamon is a Super Spice ...](https://health.allwomenstalk.com/reasons-why-cinnamon-is-a-super-spice/)
-- [7 Reasons to Use Lemon Balm ...](https://health.allwomenstalk.com/reasons-to-use-lemon-balm/)
-- [7 Reasons to Eat Leafy Green Veggies ...](https://food.allwomenstalk.com/reasons-to-eat-leafy-green-veggies/)
-- [7 Advantages of Cutting out Alcohol for a Month .....](https://health.allwomenstalk.com/advantages-of-cutting-out-alcohol-for-a-month/)
+- [10 Facts about Warm Lemon Water to Motivate You to Drink It Every Morning](https://health.allwomenstalk.com/facts-about-warm-lemon-water-to-motivate-you-to-drink-it-every-morning/)
+- [In Case You Needed More Great Reasons to Eat Whole Grains](https://food.allwomenstalk.com/reasons-to-eat-whole-grains/)
+- [7 Reasons to Eat Leafy Green Veggies](https://food.allwomenstalk.com/reasons-to-eat-leafy-green-veggies/)
 - [advantages of broccoli](https://food.allwomenstalk.com/healthy-benefits-of-broccoli-that-makes-it-shine-as-veggie/)
-- [7 Natural Ingredients to Enhance Your Health ...](https://food.allwomenstalk.com/natural-ingredients-to-enhance-your-health/)
-- [7 Secret Body Languages ...](https://allwomenstalk.com/7-secret-body-languages/)
-- [7 Ways to Make Friends ...](https://lifestyle.allwomenstalk.com/ways-to-make-friends/)
+- [7 Advantages of Cutting out Alcohol for a Month](https://health.allwomenstalk.com/advantages-of-cutting-out-alcohol-for-a-month/)
+- [7 Reasons Why Cinnamon is a Super Spice](https://health.allwomenstalk.com/reasons-why-cinnamon-is-a-super-spice/)
+- [7 Natural Ingredients to Enhance Your Health](https://food.allwomenstalk.com/natural-ingredients-to-enhance-your-health/)
+- [7 Reasons to Use Lemon Balm](https://health.allwomenstalk.com/reasons-to-use-lemon-balm/)
+- [7 Supplements to Boost Your Immunity](https://health.allwomenstalk.com/supplements-to-boost-your-immunity/)
+- [7 Reasons Green Tea is Good for You](https://health.allwomenstalk.com/reasons-green-tea-is-good-for-you/)
+- [7 Secret Body Languages](https://allwomenstalk.com/7-secret-body-languages/)
+- [7 Ways to Make Friends](https://lifestyle.allwomenstalk.com/ways-to-make-friends/)
 
 ## Site Information
 

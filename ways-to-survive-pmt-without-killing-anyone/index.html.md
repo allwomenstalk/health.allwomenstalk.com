@@ -1,12 +1,12 @@
 ---
-title: "5 Ways to Survive PMT without Killing Anyone ..."
-description: "Wallow in It. That’s Right – Why Fight It?; Watch B Grade Movies and Eat Cupcakes; Sleep; Hang out with Girlfriends; Boxercise"
+title: "5 Ways to Survive PMT without Killing Anyone"
+description: "PMS or PMT (Pre-Menstrual Tension) as it's being referred to nowadays, is seriously something I think all girls can relate to and that's why you need…"
 url: "https://health.allwomenstalk.com/ways-to-survive-pmt-without-killing-anyone/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-08-12"
 ---
 
-# 5 Ways to Survive PMT without Killing Anyone ...
+# 5 Ways to Survive PMT without Killing Anyone
 
 PMS or PMT (Pre-Menstrual Tension) as it's being referred to nowadays, is seriously something I think all girls can relate to and that's why you need **ways to survive PMT**. That horrible time right before your period where you can't decide if you're going to cry, scream, or hide is tough for all girls. Well, here are 5 **ways to survive PMT** without going off the deep end.
 
@@ -42,18 +42,18 @@ Studies show that during the few days before your period, you burn more calories
 
 ## Related Posts
 
-- [10 Ways to Deal with Energy Vampires in Your Life ...](https://inspiration.allwomenstalk.com/ways-to-deal-with-energy-vampires/)
-- [7 Ways to Cope with an Addicted Partner ...](https://love.allwomenstalk.com/ways-to-cope-with-an-addicted-partner/)
-- [stellar ways online](https://apps.allwomenstalk.com/ways-to-defeat-online-trolls/)
-- [3 Ways to Deal with Peer Pressure in Your Friends ...](https://inspiration.allwomenstalk.com/ways-to-deal-with-peer-pressure-in-your-friends-group/)
-- [Ways to Deal with People Who Have a Bad Attitude ....](https://inspiration.allwomenstalk.com/ways-to-deal-with-people-who-have-a-bad-attitude/)
-- [Respectful Lines to Use to Break up in a Healthy W...](https://love.allwomenstalk.com/healthy-breakup-phrases/)
-- [5 Discreet Ways to Stay in Touch with Difficult Si...](https://lifestyle.allwomenstalk.com/ways-to-stay-in-touch-with-difficult-siblings/)
+- [7 Ways to Cope with an Addicted Partner](https://love.allwomenstalk.com/ways-to-cope-with-an-addicted-partner/)
 - [forgiver](https://inspiration.allwomenstalk.com/ways-to-be-a-good-forgiver/)
-- [8 Easy Ways to Be a Good Friend if You Feel You're...](https://lifestyle.allwomenstalk.com/easy-ways-to-be-a-good-friend/)
 - [how to aplogize](https://lifestyle.allwomenstalk.com/non-verbal-ways-to-aplogize/)
-- [7 Ways for the Single Girl to Survive a Wedding .....](https://lifestyle.allwomenstalk.com/ways-for-the-single-girl-to-survive-a-wedding/)
-- [7 Ways to Survive the Holiday Stress as a Couple ....](https://love.allwomenstalk.com/ways-to-survive-the-holiday-stress-as-a-couple/)
+- [Respectful Lines to Use to Break up in a Healthy Way](https://love.allwomenstalk.com/healthy-breakup-phrases/)
+- [8 Easy Ways to Be a Good Friend if You Feel You're Falling Short](https://lifestyle.allwomenstalk.com/easy-ways-to-be-a-good-friend/)
+- [10 Ways to Deal with Energy Vampires in Your Life](https://inspiration.allwomenstalk.com/ways-to-deal-with-energy-vampires/)
+- [stellar ways online](https://apps.allwomenstalk.com/ways-to-defeat-online-trolls/)
+- [Ways to Deal with People Who Have a Bad Attitude](https://inspiration.allwomenstalk.com/ways-to-deal-with-people-who-have-a-bad-attitude/)
+- [5 Discreet Ways to Stay in Touch with Difficult Siblings You'd Rather Keep Your Distance from](https://lifestyle.allwomenstalk.com/ways-to-stay-in-touch-with-difficult-siblings/)
+- [3 Ways to Deal with Peer Pressure in Your Friends Group](https://inspiration.allwomenstalk.com/ways-to-deal-with-peer-pressure-in-your-friends-group/)
+- [7 Ways for the Single Girl to Survive a Wedding](https://lifestyle.allwomenstalk.com/ways-for-the-single-girl-to-survive-a-wedding/)
+- [7 Ways to Survive the Holiday Stress as a Couple](https://love.allwomenstalk.com/ways-to-survive-the-holiday-stress-as-a-couple/)
 
 ## Site Information
 

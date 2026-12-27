@@ -1,12 +1,12 @@
 ---
-title: "Your Favorite Childhood Snacks Get a Healthier Upgrade ..."
-description: "Ready-to-eat Meal Boxes; Crackers; Yogurt; Pretzels; Pudding"
+title: "Your Favorite Childhood Snacks Get a Healthier Upgrade"
+description: "If you're still snacking on Snack Pack pudding cups and Ritz's cheez dip, it's time to upgrade to a, well, healthier alternative."
 url: "https://health.allwomenstalk.com/your-favorite-childhood-snacks-get-a-healthier-upgrade/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# Your Favorite Childhood Snacks Get a Healthier Upgrade ...
+# Your Favorite Childhood Snacks Get a Healthier Upgrade
 
 If you're still snacking on Snack Pack pudding cups and Ritz's cheez dip, it's time to upgrade to a, well, healthier alternative. It'll still give you the satisfaction you're after and make you feel a lot better about yourself whilst eating it! Here are some of the most classic childhood snacks and what you can trade them for:
 
@@ -54,18 +54,18 @@ Want more alternatives? Check out [seventeen.com](https://www.seventeen.com/life
 
 ## Related Posts
 
-- [tips for low-carb thanksgiving](https://food.allwomenstalk.com/low-carb-options-for-thanksgiving/)
-- [pesticide levels in bananas](https://food.allwomenstalk.com/fruits-and-vegetables-that-are-not-on-the-dirty-dozen-list-that-you-should-try-to-buy-organic/)
-- [yelllow food](https://food.allwomenstalk.com/yellow-foods-you-should-be-eating/)
-- [does rice make your but bigger](https://food.allwomenstalk.com/foods-that-make-your-butt-bigger/)
-- [fall fruit in season](https://food.allwomenstalk.com/autumn-fruits-that-you-should-be-eating-this-fall/)
-- [downright healthy foods](https://food.allwomenstalk.com/healthy-comfort-foods-for-fall/)
-- [is canned mango good](https://food.allwomenstalk.com/canned-and-frozen-produce-items-that-just-as-good-as-fresh-produce/)
-- [rainbow pasta prisma](https://food.allwomenstalk.com/foods-that-taste-great-in-the-colder-months/)
-- [where are the orbs in find the pop tarts](https://food.allwomenstalk.com/foods-from-your-childhood-that-you-probably-miss/)
 - [food that don't need to be refrigerated](https://food.allwomenstalk.com/foods-that-dont-need-to-be-refrigerated/)
-- [7 Healthy Snacks That Are Not so Healthy ...](https://diet.allwomenstalk.com/7-healthy-snacks-that-are-not-so-healthy/)
-- [7 Tasty & Healthy Snacks for Kids ...](https://health.allwomenstalk.com/tasty-healthy-snacks-for-kids/)
+- [where are the orbs in find the pop tarts](https://food.allwomenstalk.com/foods-from-your-childhood-that-you-probably-miss/)
+- [is canned mango good](https://food.allwomenstalk.com/canned-and-frozen-produce-items-that-just-as-good-as-fresh-produce/)
+- [fall fruit in season](https://food.allwomenstalk.com/autumn-fruits-that-you-should-be-eating-this-fall/)
+- [yelllow food](https://food.allwomenstalk.com/yellow-foods-you-should-be-eating/)
+- [pesticide levels in bananas](https://food.allwomenstalk.com/fruits-and-vegetables-that-are-not-on-the-dirty-dozen-list-that-you-should-try-to-buy-organic/)
+- [rainbow pasta prisma](https://food.allwomenstalk.com/foods-that-taste-great-in-the-colder-months/)
+- [tips for low-carb thanksgiving](https://food.allwomenstalk.com/low-carb-options-for-thanksgiving/)
+- [downright healthy foods](https://food.allwomenstalk.com/healthy-comfort-foods-for-fall/)
+- [does rice make your but bigger](https://food.allwomenstalk.com/foods-that-make-your-butt-bigger/)
+- [7 Healthy Snacks That Are Not so Healthy](https://diet.allwomenstalk.com/7-healthy-snacks-that-are-not-so-healthy/)
+- [7 Tasty & Healthy Snacks for Kids](https://health.allwomenstalk.com/tasty-healthy-snacks-for-kids/)
 
 ## Site Information
 

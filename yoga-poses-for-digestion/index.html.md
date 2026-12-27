@@ -1,12 +1,12 @@
 ---
-title: "7 Yoga Poses That Are Great for Digestion ..."
-description: "Seated Twist (Half Fish); Child's Pose; Extended Triangle Pose; Head to Knee Forward Bend; Fire Log Pose"
+title: "7 Yoga Poses That Are Great for Digestion"
+description: "After discovering the benefits of yoga in helping my chronic IBS, I fell in love with certain yoga poses for digestion."
 url: "https://health.allwomenstalk.com/yoga-poses-for-digestion/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Yoga Poses That Are Great for Digestion ...
+# 7 Yoga Poses That Are Great for Digestion
 
 After discovering the benefits of yoga in helping my chronic IBS, I fell in love with certain yoga poses for digestion. Don’t get me wrong; I love yoga for getting in a great toning workout, but it can also be a great healing exercise for many ailments. Yoga can heal depression, which also has a direct effect on digestion, but it also stimulates your lymph fluids and massages your inner organs all the same. All of these benefits play a role in your digestion. I don’t recommend eating a heavy meal before yoga, but these yoga poses for digestion can help after encountering a food you may be sensitive to, or when you're simply feeling stressed. These exercises are also great to do when you’re not feeling well enough for your regular workout and want to still include some movement into your day.
 
@@ -56,18 +56,18 @@ Yoga is a fantastic way to get in touch with your body, and for this reason alon
 
 ## Related Posts
 
-- [7 Workout Moves You Can Actually do at Work ...](https://fitness.allwomenstalk.com/workout-moves-you-can-actually-do-at-work/)
-- [7 Incredible Benefits of Taking Fitness Classes Th...](https://health.allwomenstalk.com/benefits-of-taking-fitness-classes/)
-- [7 Ways to Rev up Your Runs ...](https://running.allwomenstalk.com/ways-to-rev-up-your-runs/)
-- [7 Super Ways to Workout Outdoors Efficiently ...](https://weightloss.allwomenstalk.com/super-ways-to-workout-outdoors-efficiently/)
-- [8 Amazing Ways to Increase Your Strength Right Awa...](https://fitene.com/ways-to-increase-your-strength/)
-- [11 Fittest Cities in America That Will Inspire You...](https://vityle.com/fittest-cities-in-america-that-will-inspire-you-to-work-out/)
-- [7 Pre Running Fuel from Your Trainer ...](https://running.allwomenstalk.com/pre-running-fuel-from-your-trainer/)
-- [7 Tips for Finding the Right Exercise for You ...](https://fitness.allwomenstalk.com/tips-for-finding-the-right-exercise-for-you/)
-- [7 Amazing Calorie Killing Exercises Celebrities Sw...](https://fitene.com/amazing-calorie-killing-exercises-celebrities-swear-by/)
-- [7  Fun Tips for Working out as a Couple ...](https://love.allwomenstalk.com/tips-for-working-out-as-a-couple/)
-- [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
-- [7 Yoga Poses to Help You Sleep ...](https://allwomenstalk.com/7-yoga-poses-to-help-you-sleep/)
+- [7 Pre Running Fuel from Your Trainer](https://running.allwomenstalk.com/pre-running-fuel-from-your-trainer/)
+- [8 Amazing Ways to Increase Your Strength Right Away](https://fitene.com/ways-to-increase-your-strength/)
+- [7 Ways to Rev up Your Runs](https://running.allwomenstalk.com/ways-to-rev-up-your-runs/)
+- [7 Super Ways to Workout Outdoors Efficiently](https://weightloss.allwomenstalk.com/super-ways-to-workout-outdoors-efficiently/)
+- [11 Fittest Cities in America That Will Inspire You to Work out](https://vityle.com/fittest-cities-in-america-that-will-inspire-you-to-work-out/)
+- [7  Fun Tips for Working out as a Couple](https://love.allwomenstalk.com/tips-for-working-out-as-a-couple/)
+- [7 Incredible Benefits of Taking Fitness Classes That'll Convince You to Try One](https://health.allwomenstalk.com/benefits-of-taking-fitness-classes/)
+- [7 Workout Moves You Can Actually do at Work](https://fitness.allwomenstalk.com/workout-moves-you-can-actually-do-at-work/)
+- [7 Amazing Calorie Killing Exercises Celebrities Swear by](https://fitene.com/amazing-calorie-killing-exercises-celebrities-swear-by/)
+- [7 Tips for Finding the Right Exercise for You](https://fitness.allwomenstalk.com/tips-for-finding-the-right-exercise-for-you/)
+- [7 Yoga Poses for Beginners](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
+- [7 Yoga Poses to Help You Sleep](https://allwomenstalk.com/7-yoga-poses-to-help-you-sleep/)
 
 ## Site Information
 

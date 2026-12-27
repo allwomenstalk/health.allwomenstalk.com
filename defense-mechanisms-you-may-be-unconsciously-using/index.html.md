@@ -1,12 +1,12 @@
 ---
-title: "7 Defense Mechanisms You May Be Using without Realizing It ..."
-description: "Denial; Projection; Intellectualization; Suppression; Humor"
+title: "7 Defense Mechanisms You May Be Using without Realizing It"
+description: "Defense mechanisms are coping skills you use unconsciously to protect yourself."
 url: "https://health.allwomenstalk.com/defense-mechanisms-you-may-be-unconsciously-using/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2019-02-22"
 ---
 
-# 7 Defense Mechanisms You May Be Using without Realizing It ...
+# 7 Defense Mechanisms You May Be Using without Realizing It
 
 Defense mechanisms are coping skills you use unconsciously to protect yourself. It’s the way you deal with tough emotions or situations when they are too rough to face head-on. Psychotherapy helps open our awareness to our defense mechanisms if we’ve never learned about them before. Check out this **list of defense mechanisms** and see which ones you might be using!
 
@@ -42,18 +42,18 @@ Defense mechanisms affect everyone in some way, shape, and form. What are some o
 
 ## Related Posts
 
-- [7 Essentials of Happiness We Forget as We Age ...](https://inspiration.allwomenstalk.com/important-things-about-happiness-we-forget-as-we-age/)
+- [7 Powerful Lessons from Beyonce That You Simply Can't Ignore](https://celebs.allwomenstalk.com/powerful-lessons-from-beyonce-that-you-simply-cant-ignore/)
+- [9 Important Environmental Choices We Make Every Single Day](https://lifestyle.allwomenstalk.com/important-environmental-choices-we-make-every-single-day/)
+- [7 Developmental Psychologists and What They Have to Say](https://health.allwomenstalk.com/developmental-psychologists-and-what-they-have-to-say/)
 - [20 social media etiquette](https://lifestyle.allwomenstalk.com/rules-of-social-media-etiquette-every-generation-should-be-aware-of/)
-- [7 Bad Habits That Damage Your Emotional Heath ...](https://health.allwomenstalk.com/bad-habits-that-damage-your-emotional-heath/)
-- [7 Powerful Lessons from Beyonce That You Simply Ca...](https://celebs.allwomenstalk.com/powerful-lessons-from-beyonce-that-you-simply-cant-ignore/)
-- [7 Lessons You Can Learn from the Movie "Now and th...](https://movies.allwomenstalk.com/lessons-you-can-learn-from-the-movie-now-and-then/)
-- [7 Things You Should Learn from Optimists ...](https://inspiration.allwomenstalk.com/things-you-should-learn-from-optimists/)
-- [9 Important Environmental Choices We Make Every Si...](https://lifestyle.allwomenstalk.com/important-environmental-choices-we-make-every-single-day/)
-- [7 Lies We All Choose to Believe to Stay Happy ...](https://funny.allwomenstalk.com/lies-we-all-choose-to-believe-to-stay-happy/)
-- [7 Things You Don't Have to Worry about when You Ar...](https://teen.allwomenstalk.com/things-you-dont-have-to-worry-about-when-you-are-with-your-best-friend/)
-- [7 Developmental Psychologists and What They Have t...](https://health.allwomenstalk.com/developmental-psychologists-and-what-they-have-to-say/)
-- [7 Ways People Manipulate You ...](https://allwomenstalk.com/7-ways-people-manipulate-you/)
-- [7 Ways to Deal with Insecurity ...](https://allwomenstalk.com/7-ways-to-deal-with-insecurity/)
+- [7 Essentials of Happiness We Forget as We Age](https://inspiration.allwomenstalk.com/important-things-about-happiness-we-forget-as-we-age/)
+- [7 Bad Habits That Damage Your Emotional Heath](https://health.allwomenstalk.com/bad-habits-that-damage-your-emotional-heath/)
+- [7 Lessons You Can Learn from the Movie "Now and then"](https://movies.allwomenstalk.com/lessons-you-can-learn-from-the-movie-now-and-then/)
+- [7 Things You Should Learn from Optimists](https://inspiration.allwomenstalk.com/things-you-should-learn-from-optimists/)
+- [7 Things You Don't Have to Worry about when You Are with Your Best Friend](https://teen.allwomenstalk.com/things-you-dont-have-to-worry-about-when-you-are-with-your-best-friend/)
+- [7 Lies We All Choose to Believe to Stay Happy](https://funny.allwomenstalk.com/lies-we-all-choose-to-believe-to-stay-happy/)
+- [7 Ways People Manipulate You](https://allwomenstalk.com/7-ways-people-manipulate-you/)
+- [7 Ways to Deal with Insecurity](https://allwomenstalk.com/7-ways-to-deal-with-insecurity/)
 
 ## Site Information
 

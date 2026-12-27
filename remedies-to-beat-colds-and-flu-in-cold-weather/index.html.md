@@ -1,12 +1,12 @@
 ---
-title: "5 Remedies to Beat Colds and Flu in Cold Weather ..."
-description: "Use Ginger Gloves; Onion Juice or Soup; Cinnamon,garlic and Lemon; Plenty of Water; Lemon Water"
+title: "5 Remedies to Beat Colds and Flu in Cold Weather"
+description: "This state of weather brings with it endless tales of cold and flu. Here are five remedies that come in handy in such a time."
 url: "https://health.allwomenstalk.com/remedies-to-beat-colds-and-flu-in-cold-weather/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 5 Remedies to Beat Colds and Flu in Cold Weather ...
+# 5 Remedies to Beat Colds and Flu in Cold Weather
 
 The temperatures are advancing to low,the winds getting more busy around the weather cycle and the dust rising up high enough to unbotton my blouse.This state of weather brings with it endless tales of cold and flu.
 Here are five remedies that come in handy in such a time.
@@ -35,18 +35,18 @@ It is said that an [apple a day](https://food.allwomenstalk.com/different-ways-t
 
 ## Related Posts
 
-- [Fight SAD with These Easy Ways to Stay Happy in a ...](https://health.allwomenstalk.com/fight-sad-with-these-easy-ways-to-stay-happy-in-a-dark-cold-winter/)
-- [Video Guide to Winter Survival when You Don't like...](https://health.allwomenstalk.com/video-guide-to-winter-survival-when-you-dont-like-the-cold/)
-- [Best Ways to Get More Vitamin D in Winter ...](https://health.allwomenstalk.com/best-ways-to-get-more-vitamin-d-in-winter/)
-- [My Favorite Winter Skincare Tips ...](https://skincare.allwomenstalk.com/my-favorite-winter-skincare-tips/)
-- [10 Great Ways to Warm up on a Cold Day ...](https://health.allwomenstalk.com/great-ways-to-warm-up-on-a-cold-day/)
-- [These Wintertime Health Habits Will Add Years to Y...](https://health.allwomenstalk.com/these-wintertime-health-habits-will-add-years-to-your-life/)
-- [How to Upgrade Your Home for Winter ...](https://diy.allwomenstalk.com/upgrade-your-home-for-winter/)
+- [Video Guide to Winter Survival when You Don't like the Cold](https://health.allwomenstalk.com/video-guide-to-winter-survival-when-you-dont-like-the-cold/)
+- [10 Great Ways to Warm up on a Cold Day](https://health.allwomenstalk.com/great-ways-to-warm-up-on-a-cold-day/)
+- [How to Avoid Emotional Eating in the Winter](https://diet.allwomenstalk.com/how-to-avoid-emotional-eating-in-the-winter/)
+- [These Wintertime Health Habits Will Add Years to Your Life](https://health.allwomenstalk.com/these-wintertime-health-habits-will-add-years-to-your-life/)
+- [Fight SAD with These Easy Ways to Stay Happy in a Dark Cold Winter](https://health.allwomenstalk.com/fight-sad-with-these-easy-ways-to-stay-happy-in-a-dark-cold-winter/)
 - [how to avoid winter weight gain](https://weightloss.allwomenstalk.com/how-to-avoid-weight-gain-in-the-winter/)
-- [Pro Tips to Get Rid of the Winter Blues ...](https://health.allwomenstalk.com/pro-tips-to-get-rid-of-the-winter-blues/)
-- [How to Avoid Emotional Eating in the Winter ...](https://diet.allwomenstalk.com/how-to-avoid-emotional-eating-in-the-winter/)
-- [7 Tips for Kicking Fall Colds ...](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
-- [8 Healthy and Medically Sound Ways to Avoid a Cold...](https://health.allwomenstalk.com/healthy-and-medically-sound-ways-to-avoid-a-cold/)
+- [My Favorite Winter Skincare Tips](https://skincare.allwomenstalk.com/my-favorite-winter-skincare-tips/)
+- [Best Ways to Get More Vitamin D in Winter](https://health.allwomenstalk.com/best-ways-to-get-more-vitamin-d-in-winter/)
+- [Pro Tips to Get Rid of the Winter Blues](https://health.allwomenstalk.com/pro-tips-to-get-rid-of-the-winter-blues/)
+- [How to Upgrade Your Home for Winter](https://diy.allwomenstalk.com/upgrade-your-home-for-winter/)
+- [7 Tips for Kicking Fall Colds](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
+- [8 Healthy and Medically Sound Ways to Avoid a Cold](https://health.allwomenstalk.com/healthy-and-medically-sound-ways-to-avoid-a-cold/)
 
 ## Site Information
 

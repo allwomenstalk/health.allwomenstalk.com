@@ -1,12 +1,12 @@
 ---
-title: "7 Things to Avoid when You Quit Smoking ..."
-description: "Smoke-filled Places; Being Alone with Friends Who Will Pressure You to Smoke; Candy; Junk Food; Eating Because You Are Bored"
+title: "7 Things to Avoid when You Quit Smoking"
+description: "Giving up cigarettes is a difficult process for most people. A few can quit cold turkey and not experience any withdrawal symptoms at all."
 url: "https://health.allwomenstalk.com/7-things-to-avoid-when-you-quit-smoking/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Things to Avoid when You Quit Smoking ...
+# 7 Things to Avoid when You Quit Smoking
 
 Giving up cigarettes is a difficult process for most people. A few can quit cold turkey and not experience any withdrawal symptoms at all. But, for most ex-smokers there are some things that should be avoided, in order to continue being able to ditch the smoking habit. Here are 7 things to avoid when you quit smoking.
 
@@ -44,18 +44,18 @@ Top Photo Credit: [sendroiu](https://www.flickr.com/photos/7537146@N06/357732191
 
 ## Related Posts
 
-- [stop saying, "if you will"](https://lifestyle.allwomenstalk.com/negative-things-you-should-stop-saying/)
-- [7 Exercises to Avoid ...](https://fitene.com/exercises-to-avoid/)
-- [8 Habits That Are Bad for Your Heart ...](https://health.allwomenstalk.com/8-habits-that-are-bad-for-your-heart/)
-- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
-- [7 things you should always keep secret](https://lifestyle.allwomenstalk.com/things-you-should-keep-secret/)
+- [10 Things That Are Ruining Your Smile](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
+- [7 Things to Stop Doing Right Now](https://health.allwomenstalk.com/things-to-stop-doing-right-now/)
+- [8 Habits That Are Bad for Your Heart](https://health.allwomenstalk.com/8-habits-that-are-bad-for-your-heart/)
+- [7 Exercises to Avoid](https://fitene.com/exercises-to-avoid/)
 - [stylo primped previous](https://hair.allwomenstalk.com/things-that-wont-help-grow-your-hair-faster/)
-- [7 Things to Stop Doing Right Now ...](https://health.allwomenstalk.com/things-to-stop-doing-right-now/)
-- [lgbt sterotypes](https://lifestyle.allwomenstalk.com/common-gay-stereotypes-you-should-avoid/)
+- [site:lifestyle.allwomenstalk.com](https://lifestyle.allwomenstalk.com/worst-interview-mistakes/)
 - [le stylo timeless spark](https://lifestyle.allwomenstalk.com/table-manners-you-dont-want-to-forget/)
-- [10 Things That Are Ruining Your Smile ...](https://health.allwomenstalk.com/10-things-that-are-ruining-your-smile/)
-- [7 Worst Jobs for the Health of Your Lungs ...](https://health.allwomenstalk.com/7-worst-jobs-for-the-health-of-your-lungs/)
-- [7 Reasons to Quit Smoking ...](https://allwomenstalk.com/7-reasons-to-quit-smoking/)
+- [7 things you should always keep secret](https://lifestyle.allwomenstalk.com/things-you-should-keep-secret/)
+- [lgbt sterotypes](https://lifestyle.allwomenstalk.com/common-gay-stereotypes-you-should-avoid/)
+- [stop saying, "if you will"](https://lifestyle.allwomenstalk.com/negative-things-you-should-stop-saying/)
+- [7 Worst Jobs for the Health of Your Lungs](https://health.allwomenstalk.com/7-worst-jobs-for-the-health-of-your-lungs/)
+- [7 Reasons to Quit Smoking](https://allwomenstalk.com/7-reasons-to-quit-smoking/)
 
 ## Site Information
 

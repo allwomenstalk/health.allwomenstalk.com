@@ -1,12 +1,12 @@
 ---
-title: "7 Signs It's Time to Visit the Dentist ..."
-description: "Pain; Sensitivity; Swollen Gums; Dry Mouth; Bad Breath"
+title: "7 Signs It's Time to Visit the Dentist"
+description: "I don't think that anyone really likes to go, but when you see signs it's time to visit the dentist, you shouldn't overlook them."
 url: "https://health.allwomenstalk.com/signs-its-time-to-visit-the-dentist/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Signs It's Time to Visit the Dentist ...
+# 7 Signs It's Time to Visit the Dentist
 
 I don't think that anyone really likes to go, but when you see signs it's time to visit the dentist, you shouldn't overlook them. Even though it is recommended that we visit our dentist about every six months, most people don't. We tend to wait until we have a problem that won't go away. Here are 7 signs it's time to visit the dentist that should never be overlooked.
 
@@ -42,18 +42,18 @@ Most people know of a time when they overlooked signs that they should go to the
 
 ## Related Posts
 
-- [too busy for a relationship signs](https://lifestyle.allwomenstalk.com/signs-youre-too-busy-in-life/)
+- [7 Body Signals That Give You Away](https://lifestyle.allwomenstalk.com/body-signals-that-give-you-away/)
+- [9 Signs That It's Time to Detox Your Wardrobe](https://fashion.allwomenstalk.com/signs-that-its-time-to-detox-your-wardrobe/)
+- [7 Signs You Need a Mental Health Day](https://health.allwomenstalk.com/signs-you-need-a-mental-health-day/)
 - [signs of a nervous breakdown](https://health.allwomenstalk.com/signs-of-a-nervous-breakdown/)
-- [7 Signs You Are Sleep Deprived ...](https://health.allwomenstalk.com/signs-you-are-sleep-deprived/)
-- [7 Signs You Might Need a Cleanse That You Shouldn'...](https://health.allwomenstalk.com/signs-you-might-need-a-cleanse-that-you-shouldnt-ignore/)
-- [7 Signs of Orthorexia That Are Different than Just...](https://health.allwomenstalk.com/signs-of-orthorexia-that-are-different-than-just-eating-healthy/)
-- [9 Signs That It's Time to Detox Your Wardrobe ...](https://fashion.allwomenstalk.com/signs-that-its-time-to-detox-your-wardrobe/)
-- [7 Signs You Need a Mental Health Day ...](https://health.allwomenstalk.com/signs-you-need-a-mental-health-day/)
-- [9 Pretty Convincing Signs You're Doing Better than...](https://inspiration.allwomenstalk.com/pretty-convincing-signs-youre-doing-better-than-you-think/)
-- [7 Body Signals That Give You Away ...](https://lifestyle.allwomenstalk.com/body-signals-that-give-you-away/)
-- [15 Signs Ghosts Are All around You ...](https://paranormal.allwomenstalk.com/signs-ghosts-are-all-around-you/)
-- [7 Signs You're in Good Health ...](https://health.allwomenstalk.com/7-signs-youre-in-good-health/)
-- [7 Top Tips for Cleaning Your Teeth ...](https://health.allwomenstalk.com/top-tips-for-cleaning-your-teeth/)
+- [9 Pretty Convincing Signs You're Doing Better than You Think](https://inspiration.allwomenstalk.com/pretty-convincing-signs-youre-doing-better-than-you-think/)
+- [7 Signs of Orthorexia That Are Different than Just Eating Healthy](https://health.allwomenstalk.com/signs-of-orthorexia-that-are-different-than-just-eating-healthy/)
+- [15 Signs Ghosts Are All around You](https://paranormal.allwomenstalk.com/signs-ghosts-are-all-around-you/)
+- [too busy for a relationship signs](https://lifestyle.allwomenstalk.com/signs-youre-too-busy-in-life/)
+- [7 Signs You Are Sleep Deprived](https://health.allwomenstalk.com/signs-you-are-sleep-deprived/)
+- [7 Signs You Might Need a Cleanse That You Shouldn't Ignore](https://health.allwomenstalk.com/signs-you-might-need-a-cleanse-that-you-shouldnt-ignore/)
+- [7 Signs You're in Good Health](https://health.allwomenstalk.com/7-signs-youre-in-good-health/)
+- [7 Top Tips for Cleaning Your Teeth](https://health.allwomenstalk.com/top-tips-for-cleaning-your-teeth/)
 
 ## Site Information
 

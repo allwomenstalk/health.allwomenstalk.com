@@ -1,12 +1,12 @@
 ---
-title: "Inventive New Ways Your Phone is Probably Wrecking Your Health ..."
-description: "It Can Cause Nomophobia; You Might Get Rinxiety; Phones Are Known to Cause FOMO; Your Phone Might Make You Depressed"
+title: "Inventive New Ways Your Phone is Probably Wrecking Your Health"
+description: "Kudos to Cosmo for revealing some new ways your phone can hurt you. Some problems are understandable, even logical."
 url: "https://health.allwomenstalk.com/inventive-new-ways-your-phone-is-probably-wrecking-your-health/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# Inventive New Ways Your Phone is Probably Wrecking Your Health ...
+# Inventive New Ways Your Phone is Probably Wrecking Your Health
 
 Kudos to [Cosmo](https://www.cosmopolitan.com/health-fitness/a47126/ways-your-phone-is-ruining-your-health/) for revealing some new ways your phone can hurt you. Some problems are understandable, even logical. You risk eye strain, back and shoulder pain, and spinal problems if you spend too much time on your phone. Face-to-face situations get a little awkward, you don't sleep well, your skin breaks out a lot. Plus, just never use your phone while driving or walking. Just don't.
 
@@ -56,18 +56,18 @@ h/t: [cosmopolitan.com](https://www.cosmopolitan.com/health-fitness/a47126/ways-
 
 ## Related Posts
 
-- [Things You Should Know about Female Viagra ...](https://health.allwomenstalk.com/things-you-should-know-about-female-viagra/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/fixes-for-common-period-problems/)
-- [Skip the Doctor : This Chart Will Tell You Why You...](https://health.allwomenstalk.com/skip-the-doctor-this-chart-will-tell-you-why-youre-sick/)
+- [Things You Should Know about Female Viagra](https://health.allwomenstalk.com/things-you-should-know-about-female-viagra/)
 - [unhealthy activities](https://health.allwomenstalk.com/unhealthy-activities-as-dangerous-as-smoking/)
+- [The 7 Biggest Health Questions from around the World](https://health.allwomenstalk.com/the-biggest-health-questions-from-around-the-world/)
+- [The inside Scoop on the Essential Elements Your Body Needs](https://health.allwomenstalk.com/the-low-down-on-the-elements-your-body-needs/)
 - [brushing teeth wrong](https://health.allwomenstalk.com/ways-youve-been-brushing-your-teeth-wrong/)
-- [The 7 Biggest Health Questions from around the Wor...](https://health.allwomenstalk.com/the-biggest-health-questions-from-around-the-world/)
-- [Myths about Birth Control Pills That Sexually Acti...](https://health.allwomenstalk.com/myths-about-birth-control-pills-that-sexually-active-women-should-know/)
-- [These Things Are Actually Making Your Period Worse...](https://health.allwomenstalk.com/these-things-are-actually-making-your-period-worse/)
-- [The inside Scoop on the Essential Elements Your Bo...](https://health.allwomenstalk.com/the-low-down-on-the-elements-your-body-needs/)
-- [What to Expect during Your Very First Gynecologica...](https://health.allwomenstalk.com/what-to-expect-during-your-very-first-gynecological-visit/)
-- [Health Tips for Women: 7 Astonishing Ways That Clo...](https://health.allwomenstalk.com/health-tips-for-women-7-astonishing-ways-that-clothes-can-damage-your-health/)
-- [8 Things You Should Stop Doing to Yourself ...](https://lifestyle.allwomenstalk.com/things-you-should-stop-doing-to-yourself/)
+- [Myths about Birth Control Pills That Sexually Active Women Should Know](https://health.allwomenstalk.com/myths-about-birth-control-pills-that-sexually-active-women-should-know/)
+- [Skip the Doctor : This Chart Will Tell You Why You're Sick 🤒](https://health.allwomenstalk.com/skip-the-doctor-this-chart-will-tell-you-why-youre-sick/)
+- [These Things Are Actually Making Your Period Worse](https://health.allwomenstalk.com/these-things-are-actually-making-your-period-worse/)
+- [What to Expect during Your Very First Gynecological Visit](https://health.allwomenstalk.com/what-to-expect-during-your-very-first-gynecological-visit/)
+- [Health Tips for Women: 7 Astonishing Ways That Clothes Can Damage Your Health](https://health.allwomenstalk.com/health-tips-for-women-7-astonishing-ways-that-clothes-can-damage-your-health/)
+- [8 Things You Should Stop Doing to Yourself](https://lifestyle.allwomenstalk.com/things-you-should-stop-doing-to-yourself/)
 
 ## Site Information
 

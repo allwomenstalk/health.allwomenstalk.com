@@ -1,12 +1,12 @@
 ---
-title: "The Food You Think is Healthy That May Actually Be Hurting You ..."
-description: "Pre-Made Juices and Smoothies; Frozen Yogurt; “Fat-Free” Options; Protein Bars; Diet Drinks"
+title: "The Food You Think is Healthy That May Actually Be Hurting You"
+description: "Everyone loves eating. It’s as simple as that."
 url: "https://health.allwomenstalk.com/the-food-you-think-is-healthy-that-may-actually-be-hurting-you/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# The Food You Think is Healthy That May Actually Be Hurting You ...
+# The Food You Think is Healthy That May Actually Be Hurting You
 
 Everyone loves eating. It’s as simple as that. However, if you’re turning over a new leaf and want to eat healthy, it can be tough to decipher the good food from the bad food. In fact, a lot of the time, food is advertised as healthy when it’s really not. If you’re trying to eat healthy but don’t know where to start, these are the foods that you should avoid, or at the very least, be wary of!
 
@@ -42,18 +42,18 @@ Were you surprised by any of these? Have you ever eaten foods only to find out t
 
 ## Related Posts
 
-- [The Secrets to Making Comfort Foods Healthy ...](https://food.allwomenstalk.com/the-secrets-to-making-comfort-foods-healthy/)
-- [7 Chocolatey Breakfasts to Have on Your Cheat Days...](https://food.allwomenstalk.com/chocolatey-breakfasts-to-stuff-your-face-with-on-cheat-days/)
-- [Gluten Free Isn't All It's Cracked up to Be – Here...](https://health.allwomenstalk.com/gluten-free-isnt-all-its-cracked-up-to-be-heres-why-you-should-keep-eating-it/)
-- [Eat These Foods before a Workout to Keep Your Ener...](https://food.allwomenstalk.com/eat-these-foods-before-a-workout-to-keep-your-energy-up/)
-- [9 Probiotic Foods You Need to Be Putting in Your S...](https://food.allwomenstalk.com/probiotic-foods-you-need-to-be-putting-in-your-shopping-cart/)
-- [9 Street Foods It's Worth Kicking Your Diet to the...](https://eatial.com/street-foods-its-worth-kicking-your-diet-to-the-curb-for/)
-- [7 Surprising Sources of Protein You Many Not Have ...](https://food.allwomenstalk.com/surprising-sources-of-protein-you-many-not-have-considered/)
-- [Skip the Store - 7 Healthy Foods to Grow in Your O...](https://food.allwomenstalk.com/skip-the-store-healthy-foods-to-grow-in-your-own-garden/)
+- [7 Surprising Sources of Protein You Many Not Have Considered](https://food.allwomenstalk.com/surprising-sources-of-protein-you-many-not-have-considered/)
+- [9 Probiotic Foods You Need to Be Putting in Your Shopping Cart](https://food.allwomenstalk.com/probiotic-foods-you-need-to-be-putting-in-your-shopping-cart/)
+- [Gluten Free Isn't All It's Cracked up to Be – Here's Why You Should Keep Eating It](https://health.allwomenstalk.com/gluten-free-isnt-all-its-cracked-up-to-be-heres-why-you-should-keep-eating-it/)
+- [The Secrets to Making Comfort Foods Healthy](https://food.allwomenstalk.com/the-secrets-to-making-comfort-foods-healthy/)
+- [9 Street Foods It's Worth Kicking Your Diet to the Curb for](https://eatial.com/street-foods-its-worth-kicking-your-diet-to-the-curb-for/)
+- [Skip the Store - 7 Healthy Foods to Grow in Your Own Garden](https://food.allwomenstalk.com/skip-the-store-healthy-foods-to-grow-in-your-own-garden/)
+- [Eat These Foods before a Workout to Keep Your Energy up](https://food.allwomenstalk.com/eat-these-foods-before-a-workout-to-keep-your-energy-up/)
 - [is eating too much cauliflower bad for you](https://food.allwomenstalk.com/cutting-down-on-carbs-eat-more-cauliflower/)
-- [Beat Every Type of Craving with These Healthy Snac...](https://food.allwomenstalk.com/beat-every-type-of-craving-with-these-healthy-snacks/)
-- [7 Most Unhealthy Foods to Avoid ...](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
-- [8 Healthy Foods That Actually Aren't That Good for...](https://allwomenstalk.com/8-healthy-foods-that-actually-arent-that-good-for-you/)
+- [7 Chocolatey Breakfasts to Have on Your Cheat Days](https://food.allwomenstalk.com/chocolatey-breakfasts-to-stuff-your-face-with-on-cheat-days/)
+- [Beat Every Type of Craving with These Healthy Snacks](https://food.allwomenstalk.com/beat-every-type-of-craving-with-these-healthy-snacks/)
+- [7 Most Unhealthy Foods to Avoid](https://health.allwomenstalk.com/most-unhealthy-foods-to-avoid/)
+- [8 Healthy Foods That Actually Aren't That Good for You](https://allwomenstalk.com/8-healthy-foods-that-actually-arent-that-good-for-you/)
 
 ## Site Information
 

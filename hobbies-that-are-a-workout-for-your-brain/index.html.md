@@ -1,12 +1,12 @@
 ---
-title: "Hobbies That Are a Workout for Your Brain ..."
-description: "A Maze; Sudoku; Jigsaw Puzzle; Crossword; Riddles"
+title: "Hobbies That Are a Workout for Your Brain"
+description: "There are loads of hobbies that are a workout for your brain ."
 url: "https://health.allwomenstalk.com/hobbies-that-are-a-workout-for-your-brain/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-02-09"
 ---
 
-# Hobbies That Are a Workout for Your Brain ...
+# Hobbies That Are a Workout for Your Brain
 
 There are loads of **hobbies that are a workout for your brain**. As a society, we are becoming more and more invested in the physical side of health, of eating the right foods and doing the right exercises to ensure that our bodies are as healthy as they can possibly be. However, there is also another equally important side to your health, and that is overall brain and mental health. By this point we are all aware that hitting the gym and enjoying fresh fruits and vegetables is the way to treat our bodies well, but what about when it comes to the mental side of things? You should really be paying as much attention to your brain training as you do your body training. To help you get started, here are some **hobbies that are a workout for your brain**.
 
@@ -37,17 +37,17 @@ Word ladders were invented by none other than Lewis Carroll, the genius author. 
 ## Related Posts
 
 - [lazy thigh workout](https://fitness.allwomenstalk.com/workout-infographics/)
-- [simple exercises to burn belly fat](https://weightloss.allwomenstalk.com/simple-exercises-to-burn-belly-fat/)
 - [ways to make exercise fun](https://fitness.allwomenstalk.com/ways-to-make-exercise-fun/)
-- [worked out body](https://fitness.allwomenstalk.com/listen-to-your-body-to-find-the-perfect-time-to-work-out/)
-- [pug on treadmill](https://lifestyle.allwomenstalk.com/things-to-consider-before-treadmill-exercising-your-dog/)
+- [pole dancing artinya](https://fitness.allwomenstalk.com/ways-to-train-like-a-dancer/)
 - [exercise hacks](https://fitness.allwomenstalk.com/exercise-hacks-for-better-workouts-2/)
 - [new exercise dvds](https://fitness.allwomenstalk.com/unique-workout-videos/)
-- [pole dancing artinya](https://fitness.allwomenstalk.com/ways-to-train-like-a-dancer/)
+- [worked out body](https://fitness.allwomenstalk.com/listen-to-your-body-to-find-the-perfect-time-to-work-out/)
+- [simple exercises to burn belly fat](https://weightloss.allwomenstalk.com/simple-exercises-to-burn-belly-fat/)
 - [5 minute high intensity workout](https://fitness.allwomenstalk.com/this-minute-workout-is-better-than-hiit/)
 - [zumba funny gif](https://fitness.allwomenstalk.com/the-best-workout-according-to-your-mood/)
-- [10 Ways to Make Exercise Fun ...](https://weightloss.allwomenstalk.com/10-ways-to-make-exercise-fun/)
-- [7 Amazing Ways to Exercise ...](https://weightloss.allwomenstalk.com/amazing-ways-to-exercise/)
+- [pug on treadmill](https://lifestyle.allwomenstalk.com/things-to-consider-before-treadmill-exercising-your-dog/)
+- [10 Ways to Make Exercise Fun](https://weightloss.allwomenstalk.com/10-ways-to-make-exercise-fun/)
+- [7 Amazing Ways to Exercise](https://weightloss.allwomenstalk.com/amazing-ways-to-exercise/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Signs You Need a Mental Health Day ..."
-description: "Sleep Deprivation; Stress; Anxiety; Your Work is Suffering; You're Feeling Unhappy"
+title: "7 Signs You Need a Mental Health Day"
+description: "Sometimes life can get the best of us, and when that happens it’s important to take a step back and consider indulging in a much-needed mental health day."
 url: "https://health.allwomenstalk.com/signs-you-need-a-mental-health-day/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Signs You Need a Mental Health Day ...
+# 7 Signs You Need a Mental Health Day
 
 Sometimes life can get the best of us, and when that happens it’s important to take a step back and consider indulging in a much-needed mental health day. While an existence free of all pressure may be unfathomable, it is still important to maintain a healthy sense of stability. If you are feeling overwhelmed, under the weather or overworked, maybe a mental health day is exactly what you need to recharge yourself inside and out. Here are seven signs it's time for a break.
 
@@ -43,17 +43,17 @@ If any or dare I say all of these signs are resonating with you, maybe its time 
 ## Related Posts
 
 - [signs of a nervous breakdown](https://health.allwomenstalk.com/signs-of-a-nervous-breakdown/)
-- [9 Pretty Convincing Signs You're Doing Better than...](https://inspiration.allwomenstalk.com/pretty-convincing-signs-youre-doing-better-than-you-think/)
-- [7 Signs You Are Sleep Deprived ...](https://health.allwomenstalk.com/signs-you-are-sleep-deprived/)
-- [13 Signs You're a Foodie for Sure ...](https://food.allwomenstalk.com/signs-youre-a-foodie-for-sure/)
-- [7 Signs of Orthorexia That Are Different than Just...](https://health.allwomenstalk.com/signs-of-orthorexia-that-are-different-than-just-eating-healthy/)
-- [7 Hidden Signs of Depression You Might Not Be Awar...](https://health.allwomenstalk.com/hidden-signs-of-depression-you-might-not-be-aware-of/)
-- [15 Signs Ghosts Are All around You ...](https://paranormal.allwomenstalk.com/signs-ghosts-are-all-around-you/)
-- [7 Warning Signs Your Testosterone is Low ...](https://health.allwomenstalk.com/warning-signs-your-testosterone-is-low/)
+- [9 Pretty Convincing Signs You're Doing Better than You Think](https://inspiration.allwomenstalk.com/pretty-convincing-signs-youre-doing-better-than-you-think/)
+- [7 Signs of Orthorexia That Are Different than Just Eating Healthy](https://health.allwomenstalk.com/signs-of-orthorexia-that-are-different-than-just-eating-healthy/)
+- [15 Signs Ghosts Are All around You](https://paranormal.allwomenstalk.com/signs-ghosts-are-all-around-you/)
 - [too busy for a relationship signs](https://lifestyle.allwomenstalk.com/signs-youre-too-busy-in-life/)
-- [7 Signs You Might Need a Cleanse That You Shouldn'...](https://health.allwomenstalk.com/signs-you-might-need-a-cleanse-that-you-shouldnt-ignore/)
-- [10 Signs That You Need a Vacation ...](https://travel.allwomenstalk.com/10-signs-that-you-need-a-vacation/)
-- [6 Signs You Need to Go on a Vacation ...](https://allwomenstalk.com/6-signs-you-need-to-go-on-a-vacation/)
+- [7 Signs You Are Sleep Deprived](https://health.allwomenstalk.com/signs-you-are-sleep-deprived/)
+- [7 Signs You Might Need a Cleanse That You Shouldn't Ignore](https://health.allwomenstalk.com/signs-you-might-need-a-cleanse-that-you-shouldnt-ignore/)
+- [13 Signs You're a Foodie for Sure](https://food.allwomenstalk.com/signs-youre-a-foodie-for-sure/)
+- [7 Hidden Signs of Depression You Might Not Be Aware of](https://health.allwomenstalk.com/hidden-signs-of-depression-you-might-not-be-aware-of/)
+- [7 Warning Signs Your Testosterone is Low](https://health.allwomenstalk.com/warning-signs-your-testosterone-is-low/)
+- [10 Signs That You Need a Vacation](https://travel.allwomenstalk.com/10-signs-that-you-need-a-vacation/)
+- [6 Signs You Need to Go on a Vacation](https://allwomenstalk.com/6-signs-you-need-to-go-on-a-vacation/)
 
 ## Site Information
 

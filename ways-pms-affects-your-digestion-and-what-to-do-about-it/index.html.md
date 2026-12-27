@@ -1,12 +1,12 @@
 ---
-title: "7 Ways PMS Affects Your Digestion and What to do about It ..."
-description: "Constipation; Diarrhea; Gas; Gurgling; IBS Symptoms"
+title: "7 Ways PMS Affects Your Digestion and What to do about It"
+description: "There are many ways PMS affects your digestion you may not be aware of."
 url: "https://health.allwomenstalk.com/ways-pms-affects-your-digestion-and-what-to-do-about-it/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-05-27"
 ---
 
-# 7 Ways PMS Affects Your Digestion and What to do about It ...
+# 7 Ways PMS Affects Your Digestion and What to do about It
 
 There are many ways PMS affects your digestion you may not be aware of. Hormonal changes during PMS can cause changes to the way your digestive tract functions, since your hormones affect every aspect of your nervous system. Many nerves have a direct or indirect connection to your digestive tract, which means your nervous system affects your digestion and vice versa. Therefore anytime your hormones are out of balance, or simply change rapidly, your digestion is bound to be affected. The two hormones, estrogen and progesterone are the top two hormones that change the most during your menstrual cycle, and both directly affect your digestion as they speed up and slow down at varying points of the month. Read up on the ways PMS affects your digestion, so you can be ready when your monthly friend stops by for a visit, and you can take care of your tummy..
 
@@ -44,18 +44,18 @@ PMS is no fun as we all know, and poor digestion is usually the reason so many o
 
 ## Related Posts
 
-- [7 Important Things You Need to Know about Iodine ....](https://health.allwomenstalk.com/important-things-you-need-to-know-about-iodine/)
-- [10 Essential Vitamins and Supplements That Every W...](https://health.allwomenstalk.com/essential-vitamins-and-supplements-that-every-woman-should-know-about/)
-- [7 Things Your Eyes Say about Your Health ...](https://health.allwomenstalk.com/things-your-eyes-say-about-your-health/)
-- [7 Things You Should Know about Spring Allergies .....](https://health.allwomenstalk.com/things-you-should-know-about-spring-allergies/)
-- [7 Things That Can Influence Your Memory You Might ...](https://inspiration.allwomenstalk.com/things-that-can-influence-your-memory-you-might-not-know-about/)
-- [7 Important Things You Need to Know about Antibiot...](https://vityle.com/important-things-you-need-to-know-about-antibiotics/)
-- [7 Things You Need to Know before Going Paleo ...](https://diet.allwomenstalk.com/things-you-need-to-know-before-going-paleo/)
+- [7 Important Things You Need to Know about Antibiotics](https://vityle.com/important-things-you-need-to-know-about-antibiotics/)
 - [face mapping for health](https://health.allwomenstalk.com/things-face-mapping-can-tell-you-about-your-health/)
-- [15 Milestones in the History of Menstruation ...](https://health.allwomenstalk.com/milestones-in-the-history-of-menstruation/)
-- [7 Things to Consider before Getting Botox ...](https://skincare.allwomenstalk.com/things-to-consider-before-getting-botox/)
-- [7 Remedies for PMS Cramps ...](https://health.allwomenstalk.com/7-remedies-for-pms-cramps/)
-- [8 Foods That Fight PMS ...](https://allwomenstalk.com/8-foods-that-fight-pms/)
+- [15 Milestones in the History of Menstruation](https://health.allwomenstalk.com/milestones-in-the-history-of-menstruation/)
+- [7 Important Things You Need to Know about Iodine](https://health.allwomenstalk.com/important-things-you-need-to-know-about-iodine/)
+- [7 Things That Can Influence Your Memory You Might Not Know about](https://inspiration.allwomenstalk.com/things-that-can-influence-your-memory-you-might-not-know-about/)
+- [10 Essential Vitamins and Supplements That Every Woman Should Know about](https://health.allwomenstalk.com/essential-vitamins-and-supplements-that-every-woman-should-know-about/)
+- [7 Things You Should Know about Spring Allergies](https://health.allwomenstalk.com/things-you-should-know-about-spring-allergies/)
+- [7 Things Your Eyes Say about Your Health](https://health.allwomenstalk.com/things-your-eyes-say-about-your-health/)
+- [7 Things You Need to Know before Going Paleo](https://diet.allwomenstalk.com/things-you-need-to-know-before-going-paleo/)
+- [7 Things to Consider before Getting Botox](https://skincare.allwomenstalk.com/things-to-consider-before-getting-botox/)
+- [7 Remedies for PMS Cramps](https://health.allwomenstalk.com/7-remedies-for-pms-cramps/)
+- [8 Foods That Fight PMS](https://allwomenstalk.com/8-foods-that-fight-pms/)
 
 ## Site Information
 

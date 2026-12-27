@@ -1,12 +1,12 @@
 ---
-title: "The Importance of a Support System when You Have a Mental Illness ..."
-description: "Educate Yourself on the Illness; Be Patient; Love Us; Listen; Involve Yourself"
+title: "The Importance of a Support System when You Have a Mental Illness"
+description: "A support system is a group of people in an individual's life that provide you with support both emotionally and physically."
 url: "https://health.allwomenstalk.com/the-importance-of-a-support-system-when-you-have-a-mental-illness/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-10-13"
 ---
 
-# The Importance of a Support System when You Have a Mental Illness ...
+# The Importance of a Support System when You Have a Mental Illness
 
 A support system is a group of people in an individual's life that provide you with support both emotionally and physically. Most of us need help on a daily basis. Help with the kids, with our workload, with the stress, with the bills and much more. What we fail to understand today is that we cannot do it all alone. It takes a village to remain sane.
 
@@ -49,18 +49,18 @@ There are tons of ways to help or get involved as a support system for others. P
 
 ## Related Posts
 
-- [The Easiest Way Isn't Always the Easiest Way ...](https://inspiration.allwomenstalk.com/the-easiest-way-isnt-always-the-easiest-way/)
 - [pumpkin seeds quotes](https://inspiration.allwomenstalk.com/keep-the-faith-even-the-size-of-a-pumpkin-seed/)
-- [Don't Take Your Second 2️⃣ and Third 3️⃣ Chance fo...](https://inspiration.allwomenstalk.com/dont-take-your-second-2-and-third-3-chance-for-granted/)
-- [Why Being a Geek Isn't a Bad Thing ...](https://inspiration.allwomenstalk.com/why-being-a-geek-isnt-a-bad-thing/)
-- [Silly Mistakes Consumers Make ...](https://money.allwomenstalk.com/silly-mistakes-consumers-make/)
-- [Why Forgiveness is Good for You ...](https://inspiration.allwomenstalk.com/why-forgiveness-is-good-for-you/)
+- [Don't Take Your Second 2️⃣ and Third 3️⃣ Chance for Granted](https://inspiration.allwomenstalk.com/dont-take-your-second-2-and-third-3-chance-for-granted/)
+- [When 🤔 Not to Talk Yourself out of It](https://inspiration.allwomenstalk.com/when-not-to-talk-yourself-out-of-it/)
+- [Why Being a Geek Isn't a Bad Thing](https://inspiration.allwomenstalk.com/why-being-a-geek-isnt-a-bad-thing/)
+- [A Better Way to Look at Death](https://inspiration.allwomenstalk.com/a-better-way-to-look-at-death/)
+- [Why Forgiveness is Good for You](https://inspiration.allwomenstalk.com/why-forgiveness-is-good-for-you/)
+- [The Easiest Way Isn't Always the Easiest Way](https://inspiration.allwomenstalk.com/the-easiest-way-isnt-always-the-easiest-way/)
+- [15 Toxic Thoughts You Need to Let Go of to Be Happier](https://inspiration.allwomenstalk.com/toxic-thoughts-you-need-to-let-go-of-to-be-happier/)
+- [Silly Mistakes Consumers Make](https://money.allwomenstalk.com/silly-mistakes-consumers-make/)
 - [stop expecting from others quotes](https://inspiration.allwomenstalk.com/things-you-should-stop-expecting-from-others-to-earn-your-independence/)
-- [A Better Way to Look at Death ...](https://inspiration.allwomenstalk.com/a-better-way-to-look-at-death/)
-- [When 🤔 Not to Talk Yourself out of It ...](https://inspiration.allwomenstalk.com/when-not-to-talk-yourself-out-of-it/)
-- [15 Toxic Thoughts You Need to Let Go of to Be Happ...](https://inspiration.allwomenstalk.com/toxic-thoughts-you-need-to-let-go-of-to-be-happier/)
-- [7 Great Books on Mental Illness ...](https://health.allwomenstalk.com/great-books-on-mental-illness/)
-- [7 Good Reasons Not to Be Ashamed of Mental Health ...](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
+- [7 Great Books on Mental Illness](https://health.allwomenstalk.com/great-books-on-mental-illness/)
+- [7 Good Reasons Not to Be Ashamed of Mental Health Problems](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
 
 ## Site Information
 

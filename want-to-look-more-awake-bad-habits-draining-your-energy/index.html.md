@@ -1,12 +1,12 @@
 ---
-title: "Want to Look More Awake? 7 Bad Habits Draining Your Energy ..."
-description: "All Night Study Sessions; IPad Addiction; Not Drinking Enough Water; Sedentary Lifestyle; Skipping Meals"
+title: "Want to Look More Awake? 7 Bad Habits Draining Your Energy"
+description: "Do your friends notice the tired bags under your eyes? Do you find it difficult to keep your eyes open at work or school?"
 url: "https://health.allwomenstalk.com/want-to-look-more-awake-bad-habits-draining-your-energy/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Want to Look More Awake? 7 Bad Habits Draining Your Energy ...
+# Want to Look More Awake? 7 Bad Habits Draining Your Energy
 
 Do your friends notice the tired bags under your eyes? Do you find it difficult to keep your eyes open at work or school? Well, you're not alone. Tiredness, fatigue and sluggishness are major epidemics. But if you recognize bad habits draining your energy, you'll feel and look more alert.
 
@@ -42,18 +42,18 @@ If you work, have a family and other obligations, you need as much energy as pos
 
 ## Related Posts
 
-- [Accomplish More in a Day by Becoming an Early Rise...](https://lifestyle.allwomenstalk.com/accomplish-more-in-a-day-by-becoming-an-early-riser/)
-- [Are You Always Tired? How to Make It through the D...](https://health.allwomenstalk.com/are-you-always-tired-how-to-make-it-through-the-day-without-caffeine/)
-- [How to Have a Spectacular Slumber Party for Free ....](https://teen.allwomenstalk.com/how-to-have-a-spectacular-slumber-party-for-free/)
-- [Before You Snooze, Make Sure You do These 7 Things...](https://lifestyle.allwomenstalk.com/before-you-snooze-make-sure-you-do-these-things/)
-- [7 Simple and Cute Sleeping Masks to Make ...](https://diy.allwomenstalk.com/simple-and-cute-sleeping-masks-to-make/)
+- [Are You Always Tired? How to Make It through the Day without Caffeine](https://health.allwomenstalk.com/are-you-always-tired-how-to-make-it-through-the-day-without-caffeine/)
+- [Before You Snooze, Make Sure You do These 7 Things](https://lifestyle.allwomenstalk.com/before-you-snooze-make-sure-you-do-these-things/)
 - [activity at night](https://health.allwomenstalk.com/avoid-these-late-night-activities-so-you-can-enjoy-the-best-sleep-ever/)
-- [How to Look Your Best when You're Short on Sleep ....](https://beauty.allwomenstalk.com/how-to-look-your-best-when-youre-short-on-sleep/)
-- [If You Have Trouble Falling Asleep, Here's What Yo...](https://health.allwomenstalk.com/if-you-have-trouble-falling-asleep-heres-what-you-should-be-doing-every-day/)
-- [Waking up Won't Be so Hard when You Have One of Th...](https://lifestyle.allwomenstalk.com/waking-up-wont-be-so-hard-when-you-have-one-of-these-bedside-clocks/)
-- [7 Stretches to Help You Doze off ...](https://health.allwomenstalk.com/stretches-to-help-you-doze-off/)
-- [7 Unhealthy Habits and How to Stop Them ...](https://health.allwomenstalk.com/unhealthy-habits-and-how-to-stop-them/)
-- [7 Bad Habits to Kick ...](https://allwomenstalk.com/7-bad-habits-to-kick/)
+- [How to Have a Spectacular Slumber Party for Free](https://teen.allwomenstalk.com/how-to-have-a-spectacular-slumber-party-for-free/)
+- [7 Simple and Cute Sleeping Masks to Make](https://diy.allwomenstalk.com/simple-and-cute-sleeping-masks-to-make/)
+- [Waking up Won't Be so Hard when You Have One of These Bedside Clocks](https://lifestyle.allwomenstalk.com/waking-up-wont-be-so-hard-when-you-have-one-of-these-bedside-clocks/)
+- [If You Have Trouble Falling Asleep, Here's What You Should Be Doing Every Day](https://health.allwomenstalk.com/if-you-have-trouble-falling-asleep-heres-what-you-should-be-doing-every-day/)
+- [Accomplish More in a Day by Becoming an Early Riser](https://lifestyle.allwomenstalk.com/accomplish-more-in-a-day-by-becoming-an-early-riser/)
+- [How to Look Your Best when You're Short on Sleep](https://beauty.allwomenstalk.com/how-to-look-your-best-when-youre-short-on-sleep/)
+- [7 Stretches to Help You Doze off](https://health.allwomenstalk.com/stretches-to-help-you-doze-off/)
+- [7 Unhealthy Habits and How to Stop Them](https://health.allwomenstalk.com/unhealthy-habits-and-how-to-stop-them/)
+- [7 Bad Habits to Kick](https://allwomenstalk.com/7-bad-habits-to-kick/)
 
 ## Site Information
 

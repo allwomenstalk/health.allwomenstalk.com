@@ -1,12 +1,12 @@
 ---
-title: "9 Uncommon Herbs That Are Used by Herbalists ..."
-description: "Horsetail; Codonopsis; Meadowsweet; Devil’s Claw; Yellow Dock Root"
+title: "9 Uncommon Herbs That Are Used by Herbalists"
+description: "Herbs like chamomile, parsley, and lavender are herbs that are used by herbalists that you may be familiar with, but there are many uncommon herbs that…"
 url: "https://health.allwomenstalk.com/uncommon-herbs-that-are-used-by-herbalists/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 9 Uncommon Herbs That Are Used by Herbalists ...
+# 9 Uncommon Herbs That Are Used by Herbalists
 
 Herbs like chamomile, parsley, and lavender are herbs that are used by herbalists that you may be familiar with, but there are many uncommon herbs that herbalists use to treat a variety of ailments. I am fascinated by all the different plants that can be employed for medicinal purposes. Often, these herbs are very safe and can be very effective when taken properly. In learning about herbalism, I have come across many uncommon herbs that have long standing uses in herbalism. I invite you to learn about these herbs, and maybe you will find one you might consider trying.
 
@@ -72,16 +72,16 @@ Although some of the names of these uncommon herbs are strange and barely pronou
 
 - [windburned skin](https://skincare.allwomenstalk.com/top-tips-to-treat-and-prevent-windburn/)
 - [things to do while sick at home](https://health.allwomenstalk.com/things-to-do-when-you-are-sick/)
-- [how to identify real cinnamon](https://food.allwomenstalk.com/ways-to-tell-if-your-cinnamon-is-true-cinnamon/)
-- [gram lentil soup recipe to delay periods](https://health.allwomenstalk.com/ways-to-delay-your-period-that-are-worth-trying/)
-- [7 Ways to Use Foods to Treat Parasites and Yeast i...](https://health.allwomenstalk.com/ways-to-use-foods-to-treat-parasites-and-yeast-in-the-body/)
-- [herbs that help acne](https://skincare.allwomenstalk.com/wonderful-herbs-to-eat-that-combat-acne/)
-- [dark circles food](https://skincare.allwomenstalk.com/natural-ways-to-reduce-under-eye-circles/)
 - [ways to eat honey](https://diy.allwomenstalk.com/ways-to-use-honey-other-than-eating-it/)
-- [to reduce exposure to pesticides](https://food.allwomenstalk.com/ways-to-reduce-your-exposure-to-pesticides/)
+- [herbs that help acne](https://skincare.allwomenstalk.com/wonderful-herbs-to-eat-that-combat-acne/)
+- [gram lentil soup recipe to delay periods](https://health.allwomenstalk.com/ways-to-delay-your-period-that-are-worth-trying/)
+- [7 Ways to Use Foods to Treat Parasites and Yeast in the Body](https://health.allwomenstalk.com/ways-to-use-foods-to-treat-parasites-and-yeast-in-the-body/)
 - [honeymoon cysitis](https://wedding.allwomenstalk.com/tips-to-help-you-prevent-getting-honeymoon-cystitis-on-your-honeymoon/)
-- [5 Herbs to Grow in Your Garden ...](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
-- [5 Healing Herbs ...](https://gardening.allwomenstalk.com/5-healing-herbs/)
+- [dark circles food](https://skincare.allwomenstalk.com/natural-ways-to-reduce-under-eye-circles/)
+- [to reduce exposure to pesticides](https://food.allwomenstalk.com/ways-to-reduce-your-exposure-to-pesticides/)
+- [how to identify real cinnamon](https://food.allwomenstalk.com/ways-to-tell-if-your-cinnamon-is-true-cinnamon/)
+- [5 Herbs to Grow in Your Garden](https://gardening.allwomenstalk.com/5-herbs-to-grow-in-your-garden/)
+- [5 Healing Herbs](https://gardening.allwomenstalk.com/5-healing-herbs/)
 
 ## Site Information
 

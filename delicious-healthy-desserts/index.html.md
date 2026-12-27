@@ -1,12 +1,12 @@
 ---
-title: "8 Delicious Healthy Desserts ..."
-description: "Decadent Chocolate Cake; Strawberry Shortcakes; Low-Fat Cheesecake; Frozen Peanut Butter Pie; Made-over Deep Dish Brownies"
+title: "8 Delicious Healthy Desserts"
+description: "Healthy desserts are just as delicious as their more fattening, calorie packed counterparts – if not more so."
 url: "https://health.allwomenstalk.com/delicious-healthy-desserts/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 8 Delicious Healthy Desserts ...
+# 8 Delicious Healthy Desserts
 
 Healthy desserts are just as delicious as their more fattening, calorie packed counterparts – if not more so. Trust me, as a girl who shamelessly loves pastries and sweet things, I've really researched this topic to dessert heaven and back. The result? So many healthy treats that you won't know what to make first! If you have a favorite dessert, I promise you that there's a healthier alternative that will taste just as scrumptious. Start out by drooling over these healthy dessert recipes and see what you think.
 
@@ -246,22 +246,20 @@ In a large bowl, combine cream cheese, condensed milk and pasteurized egg produc
 
 From chocolatey heaven to divine, fruity treats, these healthy desserts give you all the pleasure without any of the guilt. Feel free to indulge your sweet tooth and to treat your friends and family as well, without worrying about high calories and fat content. Remember to experiment as well – that makes baking fun, and so many of these recipes lend themselves well to experimentation. Do you have any healthy dessert recipes you'd be willing to share?
 
-Top Image Source: [weheartit.com](https://weheartit.com/entry/28274881)
-
 ## Related Posts
 
-- [8 Desserts You Have to Try ...](https://thecrepescafe.com/8-desserts-you-have-to-try/)
-- [8 Awesome Desserts Made with Fruit ...](https://thecrepescafe.com/8-awesome-desserts-made-with-fruit/)
-- [7 Top Vegan Desserts ...](https://cooking.allwomenstalk.com/top-vegan-desserts/)
-- [8 Chocolate Desserts for Those on a Diet ...](https://diet.allwomenstalk.com/chocolate-desserts-for-those-on-a-diet/)
-- [9 Delightful and Easy-to-Make Desserts ...](https://food.allwomenstalk.com/delightful-and-easy-to-make-desserts/)
-- [8 Fabulous Desserts for Christmas ...](https://eatial.com/8-fabulous-desserts-for-christmas/)
-- [7 Organic Desserts to Indulge in ...](https://thecrepescafe.com/7-organic-desserts-to-indulge-in/)
-- [9 Delicious Holiday Desserts ...](https://allwomenstalk.com/9-delicious-holiday-desserts/)
-- [8 Divinely Delicious Winter Desserts ...](https://thecrepescafe.com/divinely-delicious-winter-desserts/)
-- [8 Healthy but Delicious Cake Recipes ...](https://thecrepescafe.com/healthy-but-delicious-cake-recipes/)
-- [20 Delicious Nutella Desserts ...](https://food.allwomenstalk.com/delicious-nutella-desserts/)
-- [7 Delicious Diet Desserts ...](https://diet.allwomenstalk.com/delicious-diet-desserts/)
+- [8 Desserts You Have to Try](https://thecrepescafe.com/8-desserts-you-have-to-try/)
+- [8 Awesome Desserts Made with Fruit](https://thecrepescafe.com/8-awesome-desserts-made-with-fruit/)
+- [7 Top Vegan Desserts](https://cooking.allwomenstalk.com/top-vegan-desserts/)
+- [8 Chocolate Desserts for Those on a Diet](https://diet.allwomenstalk.com/chocolate-desserts-for-those-on-a-diet/)
+- [9 Delightful and Easy-to-Make Desserts](https://food.allwomenstalk.com/delightful-and-easy-to-make-desserts/)
+- [8 Fabulous Desserts for Christmas](https://eatial.com/8-fabulous-desserts-for-christmas/)
+- [7 Organic Desserts to Indulge in](https://thecrepescafe.com/7-organic-desserts-to-indulge-in/)
+- [9 Delicious Holiday Desserts](https://allwomenstalk.com/9-delicious-holiday-desserts/)
+- [8 Divinely Delicious Winter Desserts](https://thecrepescafe.com/divinely-delicious-winter-desserts/)
+- [8 Healthy but Delicious Cake Recipes](https://thecrepescafe.com/healthy-but-delicious-cake-recipes/)
+- [20 Delicious Nutella Desserts](https://food.allwomenstalk.com/delicious-nutella-desserts/)
+- [7 Delicious Diet Desserts](https://diet.allwomenstalk.com/delicious-diet-desserts/)
 
 ## Site Information
 

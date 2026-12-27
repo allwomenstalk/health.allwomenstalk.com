@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Break Your Food Addiction for Good ..."
-description: "Be Honest; Write It out; Make a Choice; Think about the Real Issue; Remember, It’s Just Food"
+title: "7 Ways to Break Your Food Addiction for Good"
+description: "Addictions are merely sustained habits we develop over time, so if you’re looking for ways to break your food addiction, start by looking at your habits."
 url: "https://health.allwomenstalk.com/ways-to-break-your-food-addiction-for-good/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 7 Ways to Break Your Food Addiction for Good ...
+# 7 Ways to Break Your Food Addiction for Good
 
 Addictions are merely sustained habits we develop over time, so if you’re looking for ways to break your food addiction, start by looking at your habits. What habits contribute to your addiction? Maybe it’s rituals of eating alone, or perhaps choosing fast food or [high sugar foods](https://food.allwomenstalk.com/awesome-foods-that-regulate-your-blood-sugar/) for your meals and snacks. Or, maybe you have some habits with disordered eating that need to be dealt with. Whatever the case, food addiction is something you can overcome. I know, because I’ve been there. Most of my teens I was addicted to sugar, breads and refined starches. I chose these foods every meal I ate, and I'm not even kidding. This later led me to binging on sugary foods at night in college when I went through a depression in seriously large, copious amounts to the point of being sick everyday. I realized at 19, I was doing nothing but numbing my emotions by getting on a sugar high when doing this. Luckily, I forced myself to overcome my addiction, and I’d like to show you some ways to break your food addiction, whatever it might be, if you have one too.
 
@@ -42,18 +42,18 @@ Food addictions are serious issues, not just a sign of weakness or defeat. But g
 
 ## Related Posts
 
-- [7 Celebrity Cooking Tips to Make You a Healthier C...](https://food.allwomenstalk.com/celebrity-cooking-tips-to-make-you-a-healthier-chef/)
-- [9 Steps to a Whole Foods Lifestyle Anyone Can Take...](https://eatial.com/steps-to-a-whole-foods-diet-anyone-can-do/)
+- [7 Ways to Change Unhealthy Eating Habits](https://diet.allwomenstalk.com/ways-to-change-unhealthy-eating-habits/)
+- [7 Celebrity Cooking Tips to Make You a Healthier Chef](https://food.allwomenstalk.com/celebrity-cooking-tips-to-make-you-a-healthier-chef/)
+- [7 Tips to Boost Your Intake of Healthy Calories](https://health.allwomenstalk.com/tips-for-eating-more-healthy-calories/)
+- [9 Steps to a Whole Foods Lifestyle Anyone Can Take](https://eatial.com/steps-to-a-whole-foods-diet-anyone-can-do/)
+- [7 Easy Ways to Cut 500 Calories out of Your Diet](https://weightloss.allwomenstalk.com/easy-ways-to-cut-500-calories-out-of-your-diet/)
 - [how to forgive yourself after a binge](https://mindfulness.allwomenstalk.com/ways-to-deal-with-binge-eating-that-dont-include-dieting/)
-- [7 Easy Ways to Cut 500 Calories out of Your Diet ....](https://weightloss.allwomenstalk.com/easy-ways-to-cut-500-calories-out-of-your-diet/)
-- [7 Tips for Vegan Athletes for Maximum Performance ...](https://eatial.com/tips-for-vegan-athletes-for-maximum-performance/)
-- [7 Foods to Fight Sugar Addiction for a Healthier Y...](https://vityle.com/foods-that-fight-sugar-addiction-in-the-body/)
-- [7 Ways to Change Unhealthy Eating Habits ...](https://diet.allwomenstalk.com/ways-to-change-unhealthy-eating-habits/)
-- [nutrition for improved recovery](https://fitness.allwomenstalk.com/things-to-keep-in-mind-regarding-recovery-nutrition/)
+- [7 Foods to Fight Sugar Addiction for a Healthier You](https://vityle.com/foods-that-fight-sugar-addiction-in-the-body/)
 - [tumblr diet plan](https://diet.allwomenstalk.com/tips-for-women-learning-how-to-meal-plan/)
-- [7 Tips to Boost Your Intake of Healthy Calories .....](https://health.allwomenstalk.com/tips-for-eating-more-healthy-calories/)
-- [7 Ways to Control Your Cravings ...](https://cooking.allwomenstalk.com/7-ways-to-control-your-cravings/)
-- [7 Steps to Fight Your Cravings ...](https://allwomenstalk.com/7-steps-to-fight-your-cravings/)
+- [nutrition for improved recovery](https://fitness.allwomenstalk.com/things-to-keep-in-mind-regarding-recovery-nutrition/)
+- [7 Tips for Vegan Athletes for Maximum Performance](https://eatial.com/tips-for-vegan-athletes-for-maximum-performance/)
+- [7 Ways to Control Your Cravings](https://cooking.allwomenstalk.com/7-ways-to-control-your-cravings/)
+- [7 Steps to Fight Your Cravings](https://allwomenstalk.com/7-steps-to-fight-your-cravings/)
 
 ## Site Information
 

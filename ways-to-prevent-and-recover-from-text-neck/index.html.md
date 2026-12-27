@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Prevent and Recover from Text Neck ..."
-description: "Shift Your Phone; Raise Your Screen; Practice Good Posture; Take an anti-Inflammatory Medication; Try Some Ice or Heat"
+title: "7 Ways to Prevent and Recover from Text Neck"
+description: "Text neck is an injury you get from holding your neck in a downward position for too long."
 url: "https://health.allwomenstalk.com/ways-to-prevent-and-recover-from-text-neck/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Ways to Prevent and Recover from Text Neck ...
+# 7 Ways to Prevent and Recover from Text Neck
 
 Text neck is an injury you get from holding your neck in a downward position for too long. It is most often caused by looking down to text too much but it can also come from looking down at an iPad, laptop or other devices. Text neck is very painful. I have personally had text neck and had to seek medical treatment for it. These are some of the secrets of recovering from it.
 
@@ -42,18 +42,18 @@ Do you have any symptoms of text neck? Do you have any tips for dealing with it?
 
 ## Related Posts
 
+- [7 Tips for Preventing and Treating Fever Blisters](https://health.allwomenstalk.com/tips-for-preventing-and-treating-fever-blisters/)
+- [Is It Time for a Detox?](https://health.allwomenstalk.com/signs-you-need-a-detox/)
+- [7 Natural Remedies for Back, Chest, and Shoulder Acne That Really Work](https://health.allwomenstalk.com/natural-remedies-for-back-chest-and-shoulder-acne-that-really-work/)
+- [Relieve Your Pain Naturally Using Herbs](https://health.allwomenstalk.com/herbs-for-pain-relief-the-natural-way/)
+- [10 Ways to Use Less Deodorant](https://skincare.allwomenstalk.com/ways-to-use-less-deodorant/)
+- [7 Effective Tips for Recovering from a Cold or Flu](https://health.allwomenstalk.com/effective-tips-for-recovering-from-a-cold-or-flu/)
 - [quick relief for cough and cold](https://health.allwomenstalk.com/cough-and-cold-remedies-for-quick-relief/)
-- [Relieve Your Pain Naturally Using Herbs ...](https://health.allwomenstalk.com/herbs-for-pain-relief-the-natural-way/)
-- [9 Ways to Ease Constipation and Feel Yourself Agai...](https://health.allwomenstalk.com/ways-to-ease-constipation-and-feel-yourself-again/)
-- [7 Natural Remedies for Back, Chest, and Shoulder A...](https://health.allwomenstalk.com/natural-remedies-for-back-chest-and-shoulder-acne-that-really-work/)
-- [10 Ways to Use Less Deodorant ...](https://skincare.allwomenstalk.com/ways-to-use-less-deodorant/)
-- [7 Effective Tips for Recovering from a Cold or Flu...](https://health.allwomenstalk.com/effective-tips-for-recovering-from-a-cold-or-flu/)
-- [7 Easy Ways to Fight Puffy Eyes ...](https://beauty.allwomenstalk.com/easy-ways-to-fight-puffy-eyes/)
-- [Is It Time for a Detox? ...](https://health.allwomenstalk.com/signs-you-need-a-detox/)
-- [7 Ways to Keep Your Eyes Healthy ...](https://health.allwomenstalk.com/ways-to-keep-your-eyes-healthy/)
-- [7 Tips for Preventing and Treating Fever Blisters ...](https://health.allwomenstalk.com/tips-for-preventing-and-treating-fever-blisters/)
-- [7 Practical Tips to Deal with Headaches ...](https://health.allwomenstalk.com/practical-tips-to-deal-with-headaches/)
-- [7 Wise Ways to Avoid Back Problems ...](https://health.allwomenstalk.com/wise-ways-to-avoid-back-problems/)
+- [7 Easy Ways to Fight Puffy Eyes](https://beauty.allwomenstalk.com/easy-ways-to-fight-puffy-eyes/)
+- [9 Ways to Ease Constipation and Feel Yourself Again](https://health.allwomenstalk.com/ways-to-ease-constipation-and-feel-yourself-again/)
+- [7 Ways to Keep Your Eyes Healthy](https://health.allwomenstalk.com/ways-to-keep-your-eyes-healthy/)
+- [7 Practical Tips to Deal with Headaches](https://health.allwomenstalk.com/practical-tips-to-deal-with-headaches/)
+- [7 Wise Ways to Avoid Back Problems](https://health.allwomenstalk.com/wise-ways-to-avoid-back-problems/)
 
 ## Site Information
 

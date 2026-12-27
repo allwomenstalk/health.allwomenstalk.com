@@ -1,12 +1,12 @@
 ---
-title: "7 Health Benefits of Doing Yard Work ..."
-description: "Cardiovascular Exercise; Involves Your Entire Body; Prevents Aging; Lowers Depression; Improves Flexibility"
+title: "7 Health Benefits of Doing Yard Work"
+description: "Since I was a young girl, I’ve watched my mom work in our yard and as she has aged so slowly, I”ve noticed all the benefits of doing yard work she…"
 url: "https://health.allwomenstalk.com/health-benefits-of-doing-yard-work/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2013-11-03"
 ---
 
-# 7 Health Benefits of Doing Yard Work ...
+# 7 Health Benefits of Doing Yard Work
 
 Since I was a young girl, I’ve watched my mom work in our yard and as she has aged so slowly, I”ve noticed all the benefits of doing yard work she displays. She loves to get into our yard and it’s her time to herself. She weeds, pulls, plants and sows, nurtures, digs, feeds and waters. For hours at a time, she works in the yard, and makes it look so incredible. She’s also reaping the health benefits of doing yard work in the meantime, without even intending to. I have to admit, I’m not one to enjoy yard work AT ALL. In fact, I really despise it. While I don’t think it’s for everyone, I do believe 100% in the benefits of doing yard work. If you’re looking for a new way to take care of yourself or your yard, consider spending more time outside and check out the reasons why below.
 
@@ -42,18 +42,18 @@ Do you like to work in the yard or know of anyone who does? If so, what do you, 
 
 ## Related Posts
 
-- [muller kefir smoothie](https://food.allwomenstalk.com/benefits-of-using-kefir-in-your-smoothies/)
-- [elaichi benefits for female](https://food.allwomenstalk.com/sweet-benefits-of-using-cardamom-in-your-foods/)
-- [why do i need music all the time](https://music.allwomenstalk.com/amazing-benefits-of-listening-to-music-everyday/)
 - [camu camu extract benefits](https://food.allwomenstalk.com/amazing-benefits-of-camu-camu-that-you-should-know/)
-- [unexpected uses of beer](https://food.allwomenstalk.com/unexpected-benefits-of-beer-that-you-should-always-consider/)
 - [cacao nibs caffeine](https://food.allwomenstalk.com/reasons-to-use-cacao-nibs-in-your-next-recipe/)
-- [yoghurt for digestion](https://food.allwomenstalk.com/reasons-kefir-is-better-than-yogurt-sometimes/)
 - [minerals for healthy bones](https://health.allwomenstalk.com/essential-vitamins-and-minerals-for-healthy-bones/)
-- [how to add cloves to your diet](https://food.allwomenstalk.com/reasons-to-add-cloves-to-your-dishes-more-often/)
+- [elaichi benefits for female](https://food.allwomenstalk.com/sweet-benefits-of-using-cardamom-in-your-foods/)
+- [muller kefir smoothie](https://food.allwomenstalk.com/benefits-of-using-kefir-in-your-smoothies/)
+- [why do i need music all the time](https://music.allwomenstalk.com/amazing-benefits-of-listening-to-music-everyday/)
+- [yoghurt for digestion](https://food.allwomenstalk.com/reasons-kefir-is-better-than-yogurt-sometimes/)
 - [chromium vitamins benefits](https://health.allwomenstalk.com/reasons-to-use-chromium-as-a-supplement/)
-- [5 Benefits of Having a Garden ...](https://gardening.allwomenstalk.com/5-benefits-of-having-a-garden/)
-- [5 Reasons to Start a Garden ...](https://gardening.allwomenstalk.com/5-reasons-to-start-a-garden/)
+- [unexpected uses of beer](https://food.allwomenstalk.com/unexpected-benefits-of-beer-that-you-should-always-consider/)
+- [how to add cloves to your diet](https://food.allwomenstalk.com/reasons-to-add-cloves-to-your-dishes-more-often/)
+- [5 Benefits of Having a Garden](https://gardening.allwomenstalk.com/5-benefits-of-having-a-garden/)
+- [5 Reasons to Start a Garden](https://gardening.allwomenstalk.com/5-reasons-to-start-a-garden/)
 
 ## Site Information
 

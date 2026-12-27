@@ -1,12 +1,12 @@
 ---
-title: "How to save a Life: Signs of a Heart Attack in Women ..."
-description: "Symptoms; What You Can do; Calling for Help; What if You're Having a Heart Attack?; Family History"
+title: "How to save a Life: Signs of a Heart Attack in Women"
+description: "If you're a woman, it's vital to know the signs of a heart attack in women ."
 url: "https://health.allwomenstalk.com/signs-of-a-heart-attack-in-women/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-31"
 ---
 
-# How to save a Life: Signs of a Heart Attack in Women ...
+# How to save a Life: Signs of a Heart Attack in Women
 
 If you're a woman, it's vital to know the **signs of a heart attack in women**. Heart disease is a serious issue in North America, and it’s the number one killer of women. Warning signs of an impending heart attack can occur months before the actual attack. In women, these early warning signs include shortness of breath from casual exercise, a heavy feeling in the left arm, jaw ache, and pain in the shoulder blades. A woman can have no signs or symptoms the day of the heart attack other than just generally not feeling well.
 
@@ -56,18 +56,18 @@ If you have any questions or concerns please contact your primary care physician
 
 ## Related Posts
 
-- [Basic Rules for Prime Oral Health ...](https://health.allwomenstalk.com/the-rules-of-basic-oral-health/)
-- [5 Doctor's Appointments You Shouldn't Skip ...](https://health.allwomenstalk.com/doctors-appointments-you-should-not-skip/)
-- [Important Things to Know about Ocular Migraines .....](https://health.allwomenstalk.com/things-you-should-know-about-ocular-migraines/)
-- [The 5 Secrets to Lifelong ⏳ Health 🤒 Everyone Nee...](https://health.allwomenstalk.com/secrets-to-lifelong-health/)
-- [6 Things to Consider to Know if Lipo is Right for ...](https://weightloss.allwomenstalk.com/how-to-decide-if-liposuction-is-for-you/)
-- [10 Things to Know about Collagen Supplements ...](https://skincare.allwomenstalk.com/things-to-know-about-collagen-supplements/)
-- [Common Disabilities We Should All Know ...](https://health.allwomenstalk.com/common-disabilities-everyone-should-be-aware-of/)
-- [Information Every Woman Should Know about Breast C...](https://health.allwomenstalk.com/information-every-woman-should-know-about-breast-cancer/)
-- [How Augmented Reality is Transforming Healthcare �...](https://health.allwomenstalk.com/how-augmented-reality-is-changing-health-care/)
-- [Important Facts about Condoms Every Girl Should Kn...](https://love.allwomenstalk.com/facts-about-condoms/)
-- [9 Common Men's Health Problems to Look out for ...](https://allwomenstalk.com/9-common-mens-health-problems-to-look-out-for/)
-- [7 Things a Woman Should Not Give up ...](https://allwomenstalk.com/7-things-a-woman-should-not-give-up/)
+- [Important Facts about Condoms Every Girl Should Know](https://love.allwomenstalk.com/facts-about-condoms/)
+- [The 5 Secrets to Lifelong ⏳ Health 🤒 Everyone Needs to Know](https://health.allwomenstalk.com/secrets-to-lifelong-health/)
+- [Important Things to Know about Ocular Migraines](https://health.allwomenstalk.com/things-you-should-know-about-ocular-migraines/)
+- [Basic Rules for Prime Oral Health](https://health.allwomenstalk.com/the-rules-of-basic-oral-health/)
+- [How Augmented Reality is Transforming Healthcare 🤒](https://health.allwomenstalk.com/how-augmented-reality-is-changing-health-care/)
+- [6 Things to Consider to Know if Lipo is Right for You](https://weightloss.allwomenstalk.com/how-to-decide-if-liposuction-is-for-you/)
+- [5 Doctor's Appointments You Shouldn't Skip](https://health.allwomenstalk.com/doctors-appointments-you-should-not-skip/)
+- [10 Things to Know about Collagen Supplements](https://skincare.allwomenstalk.com/things-to-know-about-collagen-supplements/)
+- [Common Disabilities We Should All Know](https://health.allwomenstalk.com/common-disabilities-everyone-should-be-aware-of/)
+- [Information Every Woman Should Know about Breast Cancer](https://health.allwomenstalk.com/information-every-woman-should-know-about-breast-cancer/)
+- [9 Common Men's Health Problems to Look out for](https://allwomenstalk.com/9-common-mens-health-problems-to-look-out-for/)
+- [7 Things a Woman Should Not Give up](https://allwomenstalk.com/7-things-a-woman-should-not-give-up/)
 
 ## Site Information
 

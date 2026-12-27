@@ -1,12 +1,12 @@
 ---
-title: "7 Healing Spices and Supplements to Try This Winter ..."
-description: "Boswellia; Ginger; Turmeric; Cinnamon; Chaste Tree Berry"
+title: "7 Healing Spices and Supplements to Try This Winter"
+description: "When trying to stay healthy from the inside out, let me introduce you to a few healing spices and supplements to add to your diet this winter."
 url: "https://health.allwomenstalk.com/healing-spices-and-supplements-to-try-this-winter/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-01-21"
 ---
 
-# 7 Healing Spices and Supplements to Try This Winter ...
+# 7 Healing Spices and Supplements to Try This Winter
 
 When trying to stay healthy from the inside out, let me introduce you to a few healing spices and supplements to add to your diet this winter. While most of us tend to reach toward the medicine cabinet when we feel an illness coming on, we should actually be looking right in our very own kitchen. Foods, spices and herbs provide the best medicine when it comes to staying healthy. Instead of letting a cold or the flu strike, fight back with these seven healing spices and supplements for a healthy holiday season!
 
@@ -56,18 +56,18 @@ Whether you choose to take over-the-counter medications when fighting the flu or
 
 ## Related Posts
 
-- [9 Pleasing Ideas for Wonderful Winter Group Dates ...](https://love.allwomenstalk.com/pleasing-ideas-for-wonderful-winter-group-dates/)
-- [7 Cost-Efficient Ways to Winterize Your Home ...](https://money.allwomenstalk.com/cost-efficient-ways-to-winterize-your-home/)
-- [7 Ways to Take Care of Yourself This Winter ...](https://health.allwomenstalk.com/ways-to-take-care-of-yourself-this-winter/)
-- [7 Sunscreens for Winter to Never Leave Your House ...](https://skincare.allwomenstalk.com/sunscreens-for-winter-to-never-leave-your-house-without/)
-- [7 Ways to Cope with Extreme Cold Weather ...](https://health.allwomenstalk.com/ways-to-cope-with-extreme-cold-weather/)
-- [9 Ways to Fight Seasonal Affective Disorder to Be ...](https://health.allwomenstalk.com/ways-to-fight-seasonal-affective-disorder-to-be-happier-and-healthier/)
-- [9 Ways to Boost Your Immunity This Season ...](https://health.allwomenstalk.com/ways-to-boost-your-immunity-this-season/)
-- [7 Warm Places to Dream about when the Weather's Co...](https://travel.allwomenstalk.com/warm-places-to-dream-about-when-the-weathers-cold/)
 - [winter holidays activities](https://lifestyle.allwomenstalk.com/fun-holiday-activities-to-check-off-you-list-this-winter-season/)
-- [9 Winter Veggies to Keep You Warm and Healthy This...](https://eatial.com/winter-veggies-to-keep-you-warm-and-healthy-this-winter/)
-- [5 Healing Herbs ...](https://gardening.allwomenstalk.com/5-healing-herbs/)
-- [7 Remedies to Treat a Cold ...](https://allwomenstalk.com/7-remedies-to-treat-a-cold/)
+- [7 Cost-Efficient Ways to Winterize Your Home](https://money.allwomenstalk.com/cost-efficient-ways-to-winterize-your-home/)
+- [9 Ways to Fight Seasonal Affective Disorder to Be Happier and Healthier](https://health.allwomenstalk.com/ways-to-fight-seasonal-affective-disorder-to-be-happier-and-healthier/)
+- [9 Winter Veggies to Keep You Warm and Healthy This Winter](https://eatial.com/winter-veggies-to-keep-you-warm-and-healthy-this-winter/)
+- [7 Ways to Take Care of Yourself This Winter](https://health.allwomenstalk.com/ways-to-take-care-of-yourself-this-winter/)
+- [7 Warm Places to Dream about when the Weather's Cold](https://travel.allwomenstalk.com/warm-places-to-dream-about-when-the-weathers-cold/)
+- [9 Pleasing Ideas for Wonderful Winter Group Dates](https://love.allwomenstalk.com/pleasing-ideas-for-wonderful-winter-group-dates/)
+- [7 Sunscreens for Winter to Never Leave Your House without](https://skincare.allwomenstalk.com/sunscreens-for-winter-to-never-leave-your-house-without/)
+- [9 Ways to Boost Your Immunity This Season](https://health.allwomenstalk.com/ways-to-boost-your-immunity-this-season/)
+- [7 Ways to Cope with Extreme Cold Weather](https://health.allwomenstalk.com/ways-to-cope-with-extreme-cold-weather/)
+- [5 Healing Herbs](https://gardening.allwomenstalk.com/5-healing-herbs/)
+- [7 Remedies to Treat a Cold](https://allwomenstalk.com/7-remedies-to-treat-a-cold/)
 
 ## Site Information
 

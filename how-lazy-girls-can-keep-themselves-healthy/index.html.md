@@ -1,12 +1,12 @@
 ---
-title: "How Lazy Girls Can Keep Themselves Healthy ..."
-description: "Buy Frozen Fruits and Veggies; Make a Snack Box; Use Your Slow Cooker; Eat off Smaller Plates; Exercise in Front of the TV"
+title: "How Lazy Girls Can Keep Themselves Healthy"
+description: "Being lazy is a wonderful thing from time to time. It's great to take a chill out break and lay around with nothing on the agenda."
 url: "https://health.allwomenstalk.com/how-lazy-girls-can-keep-themselves-healthy/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-01-17"
 ---
 
-# How Lazy Girls Can Keep Themselves Healthy ...
+# How Lazy Girls Can Keep Themselves Healthy
 
 Being lazy is a wonderful thing from time to time. It's great to take a chill out break and lay around with nothing on the agenda. If you find yourself in that state more often than most, then I'm a little jealous. If you don't particularly want to give up your lazy ways, but also want to be healthier, here's what you can do without having to sacrifice your time on the couch or in bed. Here's to great health now and forever.
 
@@ -116,18 +116,18 @@ Which of these lazy girl hacks is your favorite? Do you have any others to add t
 
 ## Related Posts
 
-- [act of deliciousness](https://funny.allwomenstalk.com/every-woman-will-understand-these-delicious-acts/)
 - [short girl problems meme](https://funny.allwomenstalk.com/embarrassing-situations-every-short-woman-has-lived-through/)
-- [yoga positions for anxiety](https://fitness.allwomenstalk.com/yoga-poses-for-women-with-social-anxiety/)
-- [lesson note on concept of moderation](https://lifestyle.allwomenstalk.com/things-women-should-only-do-in-moderation/)
-- [high heels broken](https://shoes.allwomenstalk.com/how-to-survive-when-your-heels-break/)
-- [learn how to twerk for beginners](https://lifestyle.allwomenstalk.com/ladies-its-time-to-learn-how-to-twerk/)
-- [when he calls you a strong woman](https://inspiration.allwomenstalk.com/bitchy-qualities-that-actually-make-you-a-strong-woman/)
-- [big but](https://beauty.allwomenstalk.com/struggles-that-women-with-big-butts-deal-with/)
 - [college girl do](https://lifestyle.allwomenstalk.com/every-college-girl-should-do-these-things-at-least-once/)
+- [when he calls you a strong woman](https://inspiration.allwomenstalk.com/bitchy-qualities-that-actually-make-you-a-strong-woman/)
+- [act of deliciousness](https://funny.allwomenstalk.com/every-woman-will-understand-these-delicious-acts/)
+- [learn how to twerk for beginners](https://lifestyle.allwomenstalk.com/ladies-its-time-to-learn-how-to-twerk/)
+- [big but](https://beauty.allwomenstalk.com/struggles-that-women-with-big-butts-deal-with/)
+- [high heels broken](https://shoes.allwomenstalk.com/how-to-survive-when-your-heels-break/)
+- [lesson note on concept of moderation](https://lifestyle.allwomenstalk.com/things-women-should-only-do-in-moderation/)
 - [women style tips](https://fashion.allwomenstalk.com/every-woman-in-her-20s-should-follow-these-style-rules/)
-- [13 Healthy Eating Tips for Busy Women ...](https://eatial.com/healthy-eating-tips-for-busy-women/)
-- [Gasp! You Can Be a Lazy Girl and Still Lose Weight...](https://weightloss.allwomenstalk.com/gasp-you-can-be-a-lazy-girl-and-still-lose-weight/)
+- [yoga positions for anxiety](https://fitness.allwomenstalk.com/yoga-poses-for-women-with-social-anxiety/)
+- [13 Healthy Eating Tips for Busy Women](https://eatial.com/healthy-eating-tips-for-busy-women/)
+- [Gasp! You Can Be a Lazy Girl and Still Lose Weight](https://weightloss.allwomenstalk.com/gasp-you-can-be-a-lazy-girl-and-still-lose-weight/)
 
 ## Site Information
 

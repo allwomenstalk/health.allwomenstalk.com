@@ -1,12 +1,12 @@
 ---
-title: "Are These the Reasons You Aren't Getting Enough Sleep? ..."
-description: "Your Phone; Furry Friends; Too Much to Drink; Inconsistent Dinner Habits; Medications"
+title: "Are These the Reasons You Aren't Getting Enough Sleep?"
+description: "There are so many reasons why you’re not sleeping enough."
 url: "https://health.allwomenstalk.com/reasons-youre-not-sleeping-enough/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Are These the Reasons You Aren't Getting Enough Sleep? ...
+# Are These the Reasons You Aren't Getting Enough Sleep?
 
 There are so many reasons why you’re not sleeping enough. And once you figure out what’s getting in the way of your shut eye, you can take steps to make sure your slumber is the best it can be. Lack of sleep is associated with all sorts of problems, including, but not limited to, weight gain, lowered productivity, depression and anxiety. Many Americans aren’t getting the recommended number of hours every night. If you’re one of them, check out these reasons why you’re not sleeping enough. Here’s to sweet dreams!
 
@@ -42,18 +42,18 @@ Do you sleep well? I’d like to say I sleep through the night, but I usually do
 
 ## Related Posts
 
-- [7 Tips for Feeling More Refreshed in the Morning ....](https://lifestyle.allwomenstalk.com/tips-for-feeling-more-refreshed-in-the-morning/)
-- [7 Tips for Choosing the Perfect Bed ...](https://health.allwomenstalk.com/tips-for-choosing-the-perfect-bed/)
-- [These Weekend Activities Will Make You Feel More R...](https://lifestyle.allwomenstalk.com/these-weekend-activities-will-make-you-feel-more-rested-than-ever/)
-- [night out for a better morning after](https://health.allwomenstalk.com/things-to-do-after-a-big-night-out/)
-- [7 New Reasons You Just Can't Sleep ...](https://health.allwomenstalk.com/new-reasons-you-just-cant-sleep/)
-- [7 Ways to Fight Stress Induced Insomnia in 3 Days ...](https://sleep.allwomenstalk.com/ways-to-fight-stress-induced-insomnia-in-3-days/)
-- [7 Tips for Feeling More Awake if You're Not a Morn...](https://health.allwomenstalk.com/tips-for-feeling-more-awake-if-youre-not-a-morning-person/)
-- [7 Excellent Yoga Poses to Help You Sleep Better .....](https://fitness.allwomenstalk.com/excellent-yoga-poses-to-help-you-sleep-better/)
+- [7 Excellent Yoga Poses to Help You Sleep Better](https://fitness.allwomenstalk.com/excellent-yoga-poses-to-help-you-sleep-better/)
+- [7 Tips for Feeling More Refreshed in the Morning](https://lifestyle.allwomenstalk.com/tips-for-feeling-more-refreshed-in-the-morning/)
 - [pillows without chemicals](https://health.allwomenstalk.com/types-of-non-toxic-pillows-that-will-make-you-think-you-are-sleeping-on-a-cloud/)
-- [9 Things to Avoid when You Can't Sleep ...](https://health.allwomenstalk.com/things-to-avoid-when-you-cant-sleep/)
-- [How to Have a Better Healthy Sleep ...](https://allwomenstalk.com/how-to-have-a-better-healthy-sleep/)
-- [8 Signs of Sleep Deprivation ...](https://allwomenstalk.com/8-signs-of-sleep-deprivation/)
+- [night out for a better morning after](https://health.allwomenstalk.com/things-to-do-after-a-big-night-out/)
+- [7 Tips for Choosing the Perfect Bed](https://health.allwomenstalk.com/tips-for-choosing-the-perfect-bed/)
+- [9 Things to Avoid when You Can't Sleep](https://health.allwomenstalk.com/things-to-avoid-when-you-cant-sleep/)
+- [7 Tips for Feeling More Awake if You're Not a Morning Person](https://health.allwomenstalk.com/tips-for-feeling-more-awake-if-youre-not-a-morning-person/)
+- [7 New Reasons You Just Can't Sleep](https://health.allwomenstalk.com/new-reasons-you-just-cant-sleep/)
+- [7 Ways to Fight Stress Induced Insomnia in 3 Days](https://sleep.allwomenstalk.com/ways-to-fight-stress-induced-insomnia-in-3-days/)
+- [These Weekend Activities Will Make You Feel More Rested than Ever](https://lifestyle.allwomenstalk.com/these-weekend-activities-will-make-you-feel-more-rested-than-ever/)
+- [How to Have a Better Healthy Sleep](https://allwomenstalk.com/how-to-have-a-better-healthy-sleep/)
+- [8 Signs of Sleep Deprivation](https://allwomenstalk.com/8-signs-of-sleep-deprivation/)
 
 ## Site Information
 

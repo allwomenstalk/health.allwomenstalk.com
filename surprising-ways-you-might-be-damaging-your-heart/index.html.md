@@ -1,12 +1,12 @@
 ---
-title: "8 Surprising Ways You Might Be Damaging Your Heart ..."
-description: "Floss Friction…; Up All Night…; Skipping the Sun…; Window Gazing…; Drive-Thru Dramas…"
+title: "8 Surprising Ways You Might Be Damaging Your Heart"
+description: "How many causes of heart damage could you name?"
 url: "https://health.allwomenstalk.com/surprising-ways-you-might-be-damaging-your-heart/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2020-12-15"
 ---
 
-# 8 Surprising Ways You Might Be Damaging Your Heart ...
+# 8 Surprising Ways You Might Be Damaging Your Heart
 
 How many causes of heart damage could you name? Being overweight, not exercising, having a healthy blood pressure and low cholesterol levels are all common causes of heart damage – but did you know that there is a whole variety of other ways you could be harming your heart? Here’s some of the least known, but most surprising, ways you could be sabotaging your health.
 
@@ -46,18 +46,18 @@ While it can seem that there are too many causes of heart damage to remember, wi
 
 ## Related Posts
 
-- [7 Hazards of Secondhand Smoke ...](https://health.allwomenstalk.com/hazards-of-secondhand-smoke/)
-- [7 Supplements Most Women Should Consider Taking .....](https://health.allwomenstalk.com/supplements-most-women-should-consider-taking/)
-- [7 Lies You Shouldn't Tell Your Doctor ...](https://health.allwomenstalk.com/lies-you-shouldnt-tell-your-doctor/)
-- [7 Common Misconceptions about Female Contraception...](https://health.allwomenstalk.com/common-misconceptions-about-female-contraception/)
+- [7 Bizarre Things That Affect Life Expectancy](https://health.allwomenstalk.com/bizarre-things-that-affect-life-expectancy/)
+- [7 Bizarre Health Fads to Ignore](https://health.allwomenstalk.com/bizarre-health-fads-to-ignore/)
+- [7 Health Facts All Women Should Know](https://health.allwomenstalk.com/health-facts-all-women-should-know/)
+- [7 Things You Should Know about Bipolar Disorder](https://health.allwomenstalk.com/things-you-should-know-about-bipolar-disorder/)
+- [20 Things to Know about Breasts](https://health.allwomenstalk.com/things-to-know-about-breasts/)
 - [doctor who peri bikini](https://health.allwomenstalk.com/important-things-your-urine-can-tell-you/)
-- [20 Things to Know about Breasts ...](https://health.allwomenstalk.com/things-to-know-about-breasts/)
-- [7 Things You Should Know about Bipolar Disorder .....](https://health.allwomenstalk.com/things-you-should-know-about-bipolar-disorder/)
-- [7 Health Facts All Women Should Know ...](https://health.allwomenstalk.com/health-facts-all-women-should-know/)
-- [7 Bizarre Health Fads to Ignore ...](https://health.allwomenstalk.com/bizarre-health-fads-to-ignore/)
-- [7 Bizarre Things That Affect Life Expectancy ...](https://health.allwomenstalk.com/bizarre-things-that-affect-life-expectancy/)
-- [7 Ways to Keep Your Heart Healthy ...](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
-- [8 Harmful Heart Habits ...](https://health.allwomenstalk.com/8-harmful-heart-habits/)
+- [7 Supplements Most Women Should Consider Taking](https://health.allwomenstalk.com/supplements-most-women-should-consider-taking/)
+- [7 Hazards of Secondhand Smoke](https://health.allwomenstalk.com/hazards-of-secondhand-smoke/)
+- [7 Lies You Shouldn't Tell Your Doctor](https://health.allwomenstalk.com/lies-you-shouldnt-tell-your-doctor/)
+- [7 Common Misconceptions about Female Contraception](https://health.allwomenstalk.com/common-misconceptions-about-female-contraception/)
+- [7 Ways to Keep Your Heart Healthy](https://health.allwomenstalk.com/7-ways-to-keep-your-heart-healthy/)
+- [8 Harmful Heart Habits](https://health.allwomenstalk.com/8-harmful-heart-habits/)
 
 ## Site Information
 

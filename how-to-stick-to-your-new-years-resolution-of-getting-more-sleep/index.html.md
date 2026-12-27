@@ -1,12 +1,12 @@
 ---
-title: "How to Stick to Your New Year's Resolution of Getting More Sleep ..."
-description: "Understand the Zzzz Facts; Understand the Importance of Regular Exercise; Keep a Regular Sleep Schedule; Associate Bed with Bedtime Stuff Only"
+title: "How to Stick to Your New Year's Resolution of Getting More Sleep"
+description: "LIf you aren’t getting between 7 and 9 hours every night, then one of your 2019 New Year’s Resolutions should be to get more sleep – no matter what other…"
 url: "https://health.allwomenstalk.com/how-to-stick-to-your-new-years-resolution-of-getting-more-sleep/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-30"
 ---
 
-# How to Stick to Your New Year's Resolution of Getting More Sleep ...
+# How to Stick to Your New Year's Resolution of Getting More Sleep
 
 LIf you aren’t getting between 7 and 9 hours every night, then one of your 2019 New Year’s Resolutions should be to get more sleep – no matter what other resolutions you set. That number of hours is the recommended amount by the National Sleep Foundation but it’s difficult to achieve consistently with so many calls on our time. Here are some practical ways to make strides to sleeping more in 2019.
 
@@ -68,18 +68,18 @@ I put getting more sleep on my Resolutions every year and always fail (insomnia 
 
 ## Related Posts
 
-- [how to preserve a blowout overnight](https://beauty.allwomenstalk.com/ways-to-wake-up-with-better-skin-and-hair/)
-- [This Video Explains the Science of Dreaming ...](https://lifestyle.allwomenstalk.com/this-video-explains-the-science-of-dreaming/)
-- [omorovicza instant plumping mask](https://skincare.allwomenstalk.com/sleep-masks-thatll-give-you-hours-of-beauty-sleep/)
-- [These 7 Culprits Could Be the Reason Why You're so...](https://health.allwomenstalk.com/these-culprits-could-be-the-reason-why-youre-so-tired/)
-- [New Ways for You to Get All of the Beauty Rest You...](https://health.allwomenstalk.com/new-ways-for-you-to-get-all-of-the-beauty-rest-you-need/)
-- [The New Hoodie That Makes Napping Easier than Ever...](https://fashion.allwomenstalk.com/the-new-hoodie-that-makes-napping-easier-than-ever/)
 - [what happen when you exercise](https://fitness.allwomenstalk.com/things-you-shouldnt-forget-when-you-exercise-in-the-am/)
-- [You Need Sleep Aid Apps if You Live in One of the ...](https://apps.allwomenstalk.com/you-need-sleep-aid-apps-if-you-live-in-one-of-the-sleepless-us-states/)
-- [Get a Better Understanding of Your Body Clock ...](https://health.allwomenstalk.com/get-a-better-understanding-of-your-body-clock/)
-- [Great Tips to save Time on Your Routine Every Morn...](https://lifestyle.allwomenstalk.com/this-is-how-busy-girls-can-shave-minutes-off-their-morning-routine/)
-- [Quick Tip: Allot Ample Sleep Time ...](https://allwomenstalk.com/quick-tip-allot-ample-sleep-time/)
-- [How to Have a Better Healthy Sleep ...](https://allwomenstalk.com/how-to-have-a-better-healthy-sleep/)
+- [You Need Sleep Aid Apps if You Live in One of the Sleepless US States](https://apps.allwomenstalk.com/you-need-sleep-aid-apps-if-you-live-in-one-of-the-sleepless-us-states/)
+- [The New Hoodie That Makes Napping Easier than Ever](https://fashion.allwomenstalk.com/the-new-hoodie-that-makes-napping-easier-than-ever/)
+- [These 7 Culprits Could Be the Reason Why You're so Tired](https://health.allwomenstalk.com/these-culprits-could-be-the-reason-why-youre-so-tired/)
+- [Get a Better Understanding of Your Body Clock](https://health.allwomenstalk.com/get-a-better-understanding-of-your-body-clock/)
+- [This Video Explains the Science of Dreaming](https://lifestyle.allwomenstalk.com/this-video-explains-the-science-of-dreaming/)
+- [how to preserve a blowout overnight](https://beauty.allwomenstalk.com/ways-to-wake-up-with-better-skin-and-hair/)
+- [New Ways for You to Get All of the Beauty Rest You Need](https://health.allwomenstalk.com/new-ways-for-you-to-get-all-of-the-beauty-rest-you-need/)
+- [omorovicza instant plumping mask](https://skincare.allwomenstalk.com/sleep-masks-thatll-give-you-hours-of-beauty-sleep/)
+- [Great Tips to save Time on Your Routine Every Morning](https://lifestyle.allwomenstalk.com/this-is-how-busy-girls-can-shave-minutes-off-their-morning-routine/)
+- [Quick Tip: Allot Ample Sleep Time](https://allwomenstalk.com/quick-tip-allot-ample-sleep-time/)
+- [How to Have a Better Healthy Sleep](https://allwomenstalk.com/how-to-have-a-better-healthy-sleep/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "The Best Yoga Moves for Menstrual Cramps ..."
-description: "Child’s Pose; Forward Fold; Knees to Chest; Supine Twist; Cat and Cow"
+title: "The Best Yoga Moves for Menstrual Cramps"
+description: "Looking for some yoga moves to ease menstrual cramps ? Ugh!"
 url: "https://health.allwomenstalk.com/yoga-moves-to-ease-menstrual-cramps/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-21"
 ---
 
-# The Best Yoga Moves for Menstrual Cramps ...
+# The Best Yoga Moves for Menstrual Cramps
 
 Looking for some **yoga moves to ease menstrual cramps**?
 
@@ -53,17 +53,17 @@ On knees, legs hip-width apart, place your hands on your hips with your thumbs o
 ## Related Posts
 
 - [shopping exercise](https://fitness.allwomenstalk.com/how-to-turn-shopping-into-a-workout/)
-- [benefits of reformer](https://fitness.allwomenstalk.com/benefits-of-reformer-pilates/)
 - [loreal petite blinged](https://fitness.allwomenstalk.com/reasons-to-start-yoga-this-year/)
-- [5 Wonderful Reasons to Work out That Don't Involve...](https://fitness.allwomenstalk.com/motivations-for-working-out-other-than-wanting-to-look-good/)
-- [Perfect Ways to Keep Your Fitness Goals a Priority...](https://fitness.allwomenstalk.com/ways-to-keep-your-fitness-goals-a-priority/)
-- [The 4 Best Exercises to do at the Gym for Fitness ...](https://fitness.allwomenstalk.com/the-best-exercises-to-do-at-the-gym/)
-- [15 Minute ⏲ Belly Blasting Dance Workout ...](https://fitness.allwomenstalk.com/15-minute-dance-workout/)
-- [Perfect Ways to Avoid Workout Burnout ...](https://fitness.allwomenstalk.com/ways-to-avoid-workout-burnout/)
-- [gym buddy girl](https://fitness.allwomenstalk.com/how-to-use-the-fitness-buddy-system-most-effectively/)
+- [The 4 Best Exercises to do at the Gym for Fitness Inspired Girls](https://fitness.allwomenstalk.com/the-best-exercises-to-do-at-the-gym/)
+- [5 Wonderful Reasons to Work out That Don't Involve Losing Weight](https://fitness.allwomenstalk.com/motivations-for-working-out-other-than-wanting-to-look-good/)
+- [Perfect Ways to Avoid Workout Burnout](https://fitness.allwomenstalk.com/ways-to-avoid-workout-burnout/)
 - [7 minute morning workout](https://fitness.allwomenstalk.com/7-minute-workout/)
-- [7 Ingenious Exercises That Could Help Those Horrib...](https://health.allwomenstalk.com/ingenious-exercises-that-could-help-those-horribly-painful-period-cramps/)
-- [7 Yoga Poses for Beginners ...](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
+- [benefits of reformer](https://fitness.allwomenstalk.com/benefits-of-reformer-pilates/)
+- [gym buddy girl](https://fitness.allwomenstalk.com/how-to-use-the-fitness-buddy-system-most-effectively/)
+- [Perfect Ways to Keep Your Fitness Goals a Priority](https://fitness.allwomenstalk.com/ways-to-keep-your-fitness-goals-a-priority/)
+- [15 Minute ⏲ Belly Blasting Dance Workout](https://fitness.allwomenstalk.com/15-minute-dance-workout/)
+- [7 Ingenious Exercises That Could Help Those Horribly Painful Period Cramps](https://health.allwomenstalk.com/ingenious-exercises-that-could-help-those-horribly-painful-period-cramps/)
+- [7 Yoga Poses for Beginners](https://health.allwomenstalk.com/yoga-poses-for-beginners/)
 
 ## Site Information
 

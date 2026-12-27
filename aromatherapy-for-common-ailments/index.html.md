@@ -1,12 +1,12 @@
 ---
-title: "Aromatherapy for Common Ailments for a Natural Approach ..."
-description: "Sinus Infection; A Cough; Upset Stomach; Depression; Anxiety"
+title: "Aromatherapy for Common Ailments for a Natural Approach"
+description: "I'm here to share some aromatherapy for common ailments with you."
 url: "https://health.allwomenstalk.com/aromatherapy-for-common-ailments/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-05-31"
 ---
 
-# Aromatherapy for Common Ailments for a Natural Approach ...
+# Aromatherapy for Common Ailments for a Natural Approach
 
 I'm here to share some **aromatherapy for common ailments** with you. If you think about it, nature has everything that we need in order to make us feel better and sustain us. Aromatherapy is a powerful tool that we can use to make ourselves better. However, being a powerful tool, it also has the potential to cause serious damage. This is why before trying any essential oil, goat soap that contains any of the essential oils named, rubs, or any style of aromatherapy that you are using that you speak to a licensed aromatherapist from the National Association for Holistic Aromatherapy and your personal pharmacist to make sure none of your medications and current and past medical history would cause a dangerous reaction.
 
@@ -92,18 +92,18 @@ You will need a combination of many things. How much and when you use it (mornin
 
 ## Related Posts
 
-- [Here's How to Make Your Period Suck Less ...](https://health.allwomenstalk.com/heres-how-to-make-your-period-suck-less/)
-- [what is good for bad breath](https://diy.allwomenstalk.com/video-guide-on-how-to-cure-bad-breath/)
-- [6 Natural Ways to Balance Your Hormones ...](https://health.allwomenstalk.com/natural-ways-to-balance-hormones/)
+- [4 Easy Ways to Mask Bug Bites](https://skincare.allwomenstalk.com/easy-ways-to-mask-bug-bites/)
 - [detox foot soak diy](https://health.allwomenstalk.com/diy-detoxing-foot-soak/)
-- [Natural Ways to Get Rid of Cellulite ...](https://skincare.allwomenstalk.com/natural-ways-to-get-rid-of-cellulite/)
-- [Ways to Avoid a Yeast Infection ...](https://health.allwomenstalk.com/ways-to-avoid-a-yeast-infection/)
-- [6 Natural Ways to Whiten Teeth ...](https://beauty.allwomenstalk.com/natural-ways-to-whiten-teeth/)
-- [4 Easy Ways to Mask Bug Bites ...](https://skincare.allwomenstalk.com/easy-ways-to-mask-bug-bites/)
-- [8 Helpful Hacks for Menstrual Cup Users ...](https://health.allwomenstalk.com/helpful-hacks-for-menstrual-cup-users/)
+- [6 Natural Ways to Balance Your Hormones](https://health.allwomenstalk.com/natural-ways-to-balance-hormones/)
+- [Natural Ways to Get Rid of Cellulite](https://skincare.allwomenstalk.com/natural-ways-to-get-rid-of-cellulite/)
 - [is castor oil good for sunburn](https://skincare.allwomenstalk.com/unusual-but-natural-ways-to-soothe-your-sunburn/)
-- [7 Ways to Use Essential Oils …](https://allwomenstalk.com/ways-to-use-essential-oils/)
-- [7 Great Aromatherapy Infusions for Super Healthy H...](https://hair.allwomenstalk.com/great-aromatherapy-infusions-for-super-healthy-hair/)
+- [Ways to Avoid a Yeast Infection](https://health.allwomenstalk.com/ways-to-avoid-a-yeast-infection/)
+- [Here's How to Make Your Period Suck Less](https://health.allwomenstalk.com/heres-how-to-make-your-period-suck-less/)
+- [what is good for bad breath](https://diy.allwomenstalk.com/video-guide-on-how-to-cure-bad-breath/)
+- [6 Natural Ways to Whiten Teeth](https://beauty.allwomenstalk.com/natural-ways-to-whiten-teeth/)
+- [8 Helpful Hacks for Menstrual Cup Users](https://health.allwomenstalk.com/helpful-hacks-for-menstrual-cup-users/)
+- [7 Ways to Use Essential Oils](https://allwomenstalk.com/ways-to-use-essential-oils/)
+- [7 Great Aromatherapy Infusions for Super Healthy Hair](https://hair.allwomenstalk.com/great-aromatherapy-infusions-for-super-healthy-hair/)
 
 ## Site Information
 

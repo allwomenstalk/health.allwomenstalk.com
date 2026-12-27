@@ -1,9 +1,9 @@
 ---
 title: "7 Period Problems You Should See a Doctor About (and When to Worry)"
-description: "Heavy Periods; Irregular Cycle; You Haven't Started Your Periods; Painful Periods; Bleeding between Periods"
+description: "Period problems such as an irregular cycle or pain are common, and often, they aren't anything to be concerned about."
 url: "https://health.allwomenstalk.com/period-problems-you-should-see-a-doctor-about/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-06-16"
 ---
 
 # 7 Period Problems You Should See a Doctor About \(and When to Worry\)
@@ -12,7 +12,7 @@ Period problems such as an irregular cycle or pain are common, and often, they a
 
 ## 1. Heavy Periods
 
-If you suffer from heavy periods, or they have become unusually heavy, see your doctor. You could have a condition like [endometriosis](https://health.allwomenstalk.com/signs-of-endometriosis), where the lining of the uterus grows outside it, fibroids, or hormonal problems. It's important to get checked out as heavy bleeding could cause you to become anaemic.
+If you suffer from heavy periods, or they have become unusually heavy, see your doctor. You could have a condition like [endometriosis](https://health.allwomenstalk.com/signs-of-endometriosis/), where the lining of the uterus grows outside it, fibroids, or hormonal problems. It's important to get checked out as heavy bleeding could cause you to become anaemic.
 
 ## 2. Irregular Cycle
 
@@ -35,7 +35,7 @@ Don't think that you should "put up with" painful periods as part of being a wom
 Here are a few ways to manage mild discomfort:
 
 - Using a heating pad or hot water bottle on your lower abdomen.
-- Taking over-the-counter [painkillers](https://health.allwomenstalk.com/natural-period-pain-relief) as directed.
+- Taking over-the-counter [painkillers](https://health.allwomenstalk.com/natural-period-pain-relief/) as directed.
 - Gentle exercise or yoga to help relax the muscles.
 - Taking a warm bath.
 
@@ -55,18 +55,18 @@ Some period problems are a question of learning to manage them, such as 'normal'
 
 ## Related Posts
 
-- [Which Type of Multivitamin Should You Be Taking .....](https://health.allwomenstalk.com/which-type-of-multivitamin-is-meant-for-you/)
-- [Menstrual Cups: What You Need to Know ...](https://health.allwomenstalk.com/menstrual-cups-what-you-need-to-know/)
-- [Destructive Habits That Ruin Your Body You Need to...](https://health.allwomenstalk.com/ways-youre-ruining-you-body-without-realizing-it/)
-- [7 Things You do on the Daily That Are Hurting Your...](https://health.allwomenstalk.com/things-you-do-on-the-daily-that-are-hurting-your-breasts/)
-- [Common Body Issues You Have No Reason to Be Embarr...](https://beauty.allwomenstalk.com/common-body-issues-you-shouldnt-be-embarrassed-about/)
+- [Menstrual Cups: What You Need to Know](https://health.allwomenstalk.com/menstrual-cups-what-you-need-to-know/)
+- [Destructive Habits That Ruin Your Body You Need to Change Now](https://health.allwomenstalk.com/ways-youre-ruining-you-body-without-realizing-it/)
 - [age amazingly](https://skincare.allwomenstalk.com/amazingly-accurate-factors-that-affect-how-quickly-you-age/)
-- [Everything You Ever Needed to Know about Protein ....](https://diet.allwomenstalk.com/everything-you-ever-needed-to-know-about-protein/)
-- [Myths about Breast Cancer...Debunked ...](https://health.allwomenstalk.com/myths-about-breast-cancer-debunked/)
-- [This Will Change Your Mind about Using Tampons ...](https://health.allwomenstalk.com/this-will-change-your-mind-about-using-tampons/)
-- [7️⃣ Essential Things Everyone Starting a Detox Sho...](https://health.allwomenstalk.com/things-you-should-know-about-doing-a-detox/)
-- [10 Reasons to Get Regular Checkups ...](https://health.allwomenstalk.com/10-reasons-to-get-regular-checkups/)
-- [9 Things to Ask Your Doctor ...](https://health.allwomenstalk.com/9-things-to-ask-your-doctor/)
+- [7️⃣ Essential Things Everyone Starting a Detox Should Know 🤓](https://health.allwomenstalk.com/things-you-should-know-about-doing-a-detox/)
+- [Which Type of Multivitamin Should You Be Taking](https://health.allwomenstalk.com/which-type-of-multivitamin-is-meant-for-you/)
+- [Common Body Issues You Have No Reason to Be Embarrassed about](https://beauty.allwomenstalk.com/common-body-issues-you-shouldnt-be-embarrassed-about/)
+- [Everything You Ever Needed to Know about Protein](https://diet.allwomenstalk.com/everything-you-ever-needed-to-know-about-protein/)
+- [Myths about Breast Cancer...Debunked](https://health.allwomenstalk.com/myths-about-breast-cancer-debunked/)
+- [7 Things You do on the Daily That Are Hurting Your Breasts](https://health.allwomenstalk.com/things-you-do-on-the-daily-that-are-hurting-your-breasts/)
+- [This Will Change Your Mind about Using Tampons](https://health.allwomenstalk.com/this-will-change-your-mind-about-using-tampons/)
+- [10 Reasons to Get Regular Checkups](https://health.allwomenstalk.com/10-reasons-to-get-regular-checkups/)
+- [9 Things to Ask Your Doctor](https://health.allwomenstalk.com/9-things-to-ask-your-doctor/)
 
 ## Site Information
 

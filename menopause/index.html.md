@@ -1,12 +1,12 @@
 ---
-title: "Menopause Treatment: Hormone Therapy and Other Options ..."
-description: "What to discuss about hormone therapy; If hormones are not right for you; Can non-drug approaches help?; What about black cohosh and other supplements?"
+title: "Menopause Treatment: Hormone Therapy and Other Options"
+description: "Hot flashes, night sweats and disrupted sleep can start during perimenopause, years before periods stop."
 url: "https://health.allwomenstalk.com/menopause/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-10-31"
 ---
 
-# Menopause Treatment: Hormone Therapy and Other Options ...
+# Menopause Treatment: Hormone Therapy and Other Options
 
 Hot flashes, night sweats and disrupted sleep can start during perimenopause, years before periods stop. Treatment choices include hormone therapy, nonhormonal prescription medicines and some behavioral approaches. The right choice depends on your symptoms, medical history and preferences. You can ask for help without waiting until symptoms become unbearable.
 

@@ -1,12 +1,12 @@
 ---
-title: "This is How over-working Kills Your Beauty and Health ..."
-description: "Lack of Sleep; Immune System; Poor Diet; Exercise; Your Skin"
+title: "This is How over-working Kills Your Beauty and Health"
+description: "Are you prone to working too hard?"
 url: "https://health.allwomenstalk.com/this-is-how-over-working-kills-your-beauty-and-health/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# This is How over\-working Kills Your Beauty and Health ...
+# This is How over\-working Kills Your Beauty and Health
 
 Are you prone to working too hard? If you're taking work home or doing long hours in the office, something's got to give - and that will be your health and looks. It's absolutely vital to take time off work and relax. If you don't, your health will suffer. These are the consequences of constantly overworking
 
@@ -42,17 +42,17 @@ Many jobs have busy periods when you'll have to put in extra hours, and that won
 
 ## Related Posts
 
-- [Wait Til You See These Tricks to Get Beautiful Not...](https://beauty.allwomenstalk.com/wait-til-you-see-these-tricks-to-get-beautiful-not-leaving-your-kitchen/)
-- [Girl's Guide to Using Apple Cider Vinegar for All ...](https://beauty.allwomenstalk.com/apple-cider-vinegar-can-fix-all-your-beauty-problems/)
-- [summertime beauty](https://beauty.allwomenstalk.com/summertime-beauty-hacks-for-the-streets-or-the-beach/)
+- [Wait Til You See These Tricks to Get Beautiful Not Leaving Your Kitchen](https://beauty.allwomenstalk.com/wait-til-you-see-these-tricks-to-get-beautiful-not-leaving-your-kitchen/)
+- [Girl's Guide to Using Apple Cider Vinegar for All Your Beauty Needs](https://beauty.allwomenstalk.com/apple-cider-vinegar-can-fix-all-your-beauty-problems/)
 - [riche le stylo smoky eye hollywood icon](https://beauty.allwomenstalk.com/the-science-of-beauty-what-influences-your-look/)
-- [loreal paris riche le stylo smoky eye shadow conqu...](https://beauty.allwomenstalk.com/guess-which-beauty-products-work-best-when-applied-with-your-fingers/)
+- [loreal paris riche le stylo smoky eye shadow conquest](https://beauty.allwomenstalk.com/guess-which-beauty-products-work-best-when-applied-with-your-fingers/)
+- [Don't Sabotage Your Own Skin: Little Known Beauty Facts You Must Read Now](https://skincare.allwomenstalk.com/dont-sabotage-your-own-skin-little-known-beauty-facts-you-must-read-now/)
+- [There Are 7 Beauty Products Hiding Right in Your Kitchen!](https://beauty.allwomenstalk.com/there-are-beauty-products-hiding-right-in-your-kitchen/)
+- [Hot Weather Beauty Hacks Every Woman Must Know](https://beauty.allwomenstalk.com/hot-weather-beauty-hacks-every-woman-must-know/)
 - [beauty-trend whisking](https://skincare.allwomenstalk.com/beauty-trend-amazing-beauty-tricks-you-should-be-copying-from-other-countries/)
-- [Don't Sabotage Your Own Skin: Little Known Beauty ...](https://skincare.allwomenstalk.com/dont-sabotage-your-own-skin-little-known-beauty-facts-you-must-read-now/)
-- [The Best Beauty Tips for Dark Skin ...](https://beauty.allwomenstalk.com/the-best-beauty-tips-for-dark-skin/)
-- [There Are 7 Beauty Products Hiding Right in Your K...](https://beauty.allwomenstalk.com/there-are-beauty-products-hiding-right-in-your-kitchen/)
-- [Hot Weather Beauty Hacks Every Woman Must Know ...](https://beauty.allwomenstalk.com/hot-weather-beauty-hacks-every-woman-must-know/)
-- [Beauty Tips: Being Thinner, Healthier, and Fit ...](https://allwomenstalk.com/beauty-tips-being-thinner-healthier-and-fit/)
+- [summertime beauty](https://beauty.allwomenstalk.com/summertime-beauty-hacks-for-the-streets-or-the-beach/)
+- [The Best Beauty Tips for Dark Skin](https://beauty.allwomenstalk.com/the-best-beauty-tips-for-dark-skin/)
+- [Beauty Tips: Being Thinner, Healthier, and Fit](https://allwomenstalk.com/beauty-tips-being-thinner-healthier-and-fit/)
 - [Beauty, Migraines, Allergies and Work](https://allwomenstalk.com/beauty-migraines-allergies-and-work/)
 
 ## Site Information

@@ -1,12 +1,12 @@
 ---
-title: "7 Surefire Ways to Overcome Anxiety when You Cannot Leave Your Space ..."
-description: "Remember to Breathe; Check in with Your Muscles; Keep a Smooth Stone in Your Pocket; Find a Picture or Object in the Room and Hone in on It"
+title: "7 Surefire Ways to Overcome Anxiety when You Cannot Leave Your Space"
+description: "Knowing how to overcome anxiety is easier said than done. Maybe you're in the middle of a meeting and you can not walk away."
 url: "https://health.allwomenstalk.com/ways-to-overcome-anxiety/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Surefire Ways to Overcome Anxiety when You Cannot Leave Your Space ...
+# 7 Surefire Ways to Overcome Anxiety when You Cannot Leave Your Space
 
 Knowing **how to overcome anxiety** is easier said than done. Maybe you're in the middle of a meeting and you can not walk away. Or maybe you are in the middle of a lecture hall with 300 peers. There is no way out.
 
@@ -48,18 +48,18 @@ And if these seven tips don't help, we'll leave you with a bonus skill. Blast an
 
 ## Related Posts
 
-- [4 Steps to Stop Being a Slave to Your Emotions 🤐 ...](https://inspiration.allwomenstalk.com/steps-to-stop-being-a-slave-to-your-emotions/)
-- [5 Steps to Detox Your Home and Manage Your Stress ...](https://health.allwomenstalk.com/steps-to-detox-your-home-to-manage-stress/)
-- [The Benefits of Mindfulness and Meditation to Have...](https://inspiration.allwomenstalk.com/the-benefits-of-mindfulness/)
-- [Mind-Blowing Ways to De-Stress to Look and Feel Yo...](https://beauty.allwomenstalk.com/ways-to-destress-to-look-and-feel-younger/)
+- [The Benefits of Mindfulness and Meditation to Have a More Peaceful Life](https://inspiration.allwomenstalk.com/the-benefits-of-mindfulness/)
+- [6 Yoga Poses to Relieve Stress and Tension](https://health.allwomenstalk.com/yoga-poses-to-relieve-stress-and-tension/)
+- [5 Quick ⏱ and Easy Ways to De-Stress](https://health.allwomenstalk.com/quick-ways-to-de-stress/)
+- [5 Steps to Detox Your Home and Manage Your Stress in the Process](https://health.allwomenstalk.com/steps-to-detox-your-home-to-manage-stress/)
 - [site:health.allwomenstalk.com](https://health.allwomenstalk.com/calming-youtube-videos/)
-- [6 Yoga Poses to Relieve Stress and Tension ...](https://health.allwomenstalk.com/yoga-poses-to-relieve-stress-and-tension/)
-- [7 Genius Ways to Improve Your Mental Focus 🤓 ...](https://inspiration.allwomenstalk.com/ways-to-improve-your-mental-focus/)
 - [great way to de-stress](https://health.allwomenstalk.com/best-ways-to-de-stress/)
-- [5 Quick ⏱ and Easy Ways to De-Stress ...](https://health.allwomenstalk.com/quick-ways-to-de-stress/)
-- [Helpful Meditation Tips for Beginners ...](https://health.allwomenstalk.com/meditation-tips-for-beginners/)
-- [5 Secrets to Overcome Fear ...](https://twilight.allwomenstalk.com/5-secrets-to-overcome-fear/)
-- [7 Ways to Deal with Insecurity ...](https://allwomenstalk.com/7-ways-to-deal-with-insecurity/)
+- [Mind-Blowing Ways to De-Stress to Look and Feel Younger](https://beauty.allwomenstalk.com/ways-to-destress-to-look-and-feel-younger/)
+- [4 Steps to Stop Being a Slave to Your Emotions 🤐](https://inspiration.allwomenstalk.com/steps-to-stop-being-a-slave-to-your-emotions/)
+- [7 Genius Ways to Improve Your Mental Focus 🤓](https://inspiration.allwomenstalk.com/ways-to-improve-your-mental-focus/)
+- [Helpful Meditation Tips for Beginners](https://health.allwomenstalk.com/meditation-tips-for-beginners/)
+- [5 Secrets to Overcome Fear](https://twilight.allwomenstalk.com/5-secrets-to-overcome-fear/)
+- [7 Ways to Deal with Insecurity](https://allwomenstalk.com/7-ways-to-deal-with-insecurity/)
 
 ## Site Information
 

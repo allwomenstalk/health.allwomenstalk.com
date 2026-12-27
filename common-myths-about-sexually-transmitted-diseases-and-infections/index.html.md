@@ -1,12 +1,12 @@
 ---
-title: "7 Common Myths about Sexually Transmitted Diseases and Infections ..."
-description: "\"Birth Control Pills Prevent STDs\"; \"a Person Can't Get an STD by Having Sex Only Once\"; \"Anyone Who Has an STD Will Show Signs of It\""
+title: "7 Common Myths about Sexually Transmitted Diseases and Infections"
+description: "Believing myths about STDs can be a dangerous and maybe even fatal mistake."
 url: "https://health.allwomenstalk.com/common-myths-about-sexually-transmitted-diseases-and-infections/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2013-07-20"
 ---
 
-# 7 Common Myths about Sexually Transmitted Diseases and Infections ...
+# 7 Common Myths about Sexually Transmitted Diseases and Infections
 
 Believing myths about STDs can be a dangerous and maybe even fatal mistake. It's extremely important to know truth, especially when it comes to your health. The occurrence of sexually transmitted diseases and infections is unusually high in the United States. They're so widespread, yet there are so many thing people still don't know about them. I'm sure you know the basic facts, such as STD or STI stands for sexually transmitted disease or sexually transmitted infection, but what about the facts that aren't so basic? If you want to be sure that you've gotten your facts down, keep reading to find out the common myths about STDs.
 
@@ -44,18 +44,18 @@ Most sexually transmitted diseases and infections are preventable through method
 
 ## Related Posts
 
-- [does hot yoga tone your body](https://lifestyle.allwomenstalk.com/pros-and-cons-of-hot-yoga-that-you-should-know/)
-- [what to look for in a juicer](https://health.allwomenstalk.com/essential-things-to-consider-when-buying-a-juicer/)
-- [men and anorexia](https://health.allwomenstalk.com/facts-about-male-anorexia-that-you-probably-dont-know-but-should/)
-- [the skin book tattoo](https://lifestyle.allwomenstalk.com/things-you-didnt-know-about-getting-a-tattoo/)
-- [how to educate yourself on politics](https://lifestyle.allwomenstalk.com/important-political-issues-you-need-to-educate-yourself-on/)
-- [bad things for your heart](https://health.allwomenstalk.com/bad-habits-that-could-damage-your-heart/)
-- [life saving items](https://lifestyle.allwomenstalk.com/life-saving-items-you-must-keep-in-your-emergency-kit/)
-- [tired all the time blood test](https://health.allwomenstalk.com/blood-tests-for-fatigue-to-have-your-doctor-do-if-youre-always-tired/)
 - [multivitamin without titanium dioxide](https://health.allwomenstalk.com/toxic-ingredients-to-avoid-when-buying-supplements/)
+- [bad things for your heart](https://health.allwomenstalk.com/bad-habits-that-could-damage-your-heart/)
+- [men and anorexia](https://health.allwomenstalk.com/facts-about-male-anorexia-that-you-probably-dont-know-but-should/)
+- [what to look for in a juicer](https://health.allwomenstalk.com/essential-things-to-consider-when-buying-a-juicer/)
+- [does hot yoga tone your body](https://lifestyle.allwomenstalk.com/pros-and-cons-of-hot-yoga-that-you-should-know/)
+- [how to educate yourself on politics](https://lifestyle.allwomenstalk.com/important-political-issues-you-need-to-educate-yourself-on/)
+- [tired all the time blood test](https://health.allwomenstalk.com/blood-tests-for-fatigue-to-have-your-doctor-do-if-youre-always-tired/)
+- [the skin book tattoo](https://lifestyle.allwomenstalk.com/things-you-didnt-know-about-getting-a-tattoo/)
+- [life saving items](https://lifestyle.allwomenstalk.com/life-saving-items-you-must-keep-in-your-emergency-kit/)
 - [things every woman needs to know about her heart](https://health.allwomenstalk.com/things-every-woman-needs-to-know-about-heart-disease/)
-- [7 Myths about Sex Revealed ...](https://health.allwomenstalk.com/7-myths-about-sex-revealed/)
-- [8 Myths about Sexual Health Busted ...](https://health.allwomenstalk.com/8-myths-about-sexual-health-busted/)
+- [7 Myths about Sex Revealed](https://health.allwomenstalk.com/7-myths-about-sex-revealed/)
+- [8 Myths about Sexual Health Busted](https://health.allwomenstalk.com/8-myths-about-sexual-health-busted/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "Health Tests You Need to Schedule for Sometime in 2017 ..."
-description: "Get Your Cholesterol Checked; Have Your Blood Pressure Measured; Schedule a Pap Smear This Year; It Might Be Time for a Mammogram"
+title: "Health Tests You Need to Schedule for Sometime in 2017"
+description: "You might feel like you don’t need to see your doctor on a regular basis unless you are sick or you have a chronic health condition."
 url: "https://health.allwomenstalk.com/schedule-these-health-tests-for-some-time-in/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Health Tests You Need to Schedule for Sometime in 2017 ...
+# Health Tests You Need to Schedule for Sometime in 2017
 
 You might feel like you don’t need to see your doctor on a regular basis unless you are sick or you have a chronic health condition. That couldn’t be further from the truth. Part of the reason why regular doctor visits are recommended is because health experts are trained to detect problems and prevent them based on your family history and health status. Some routine tests are a prime first step in getting on top of your health and making sure you live a long life. This year is the perfect time to schedule the following tests.
 
@@ -54,18 +54,18 @@ Which of these tests do you need to schedule in 2017?
 
 ## Related Posts
 
-- [7 Things You Should Know before Picking up an Egg ...](https://food.allwomenstalk.com/things-you-should-know-before-picking-up-an-egg-carton/)
-- [All the Facts You Need about Flotation Therapy ...](https://health.allwomenstalk.com/all-the-facts-you-need-about-flotation-therapy/)
-- [10 Things Most Women Don't Know about Their Bodies...](https://health.allwomenstalk.com/things-most-women-dont-know-about-their-bodies/)
-- [Do These Things to Reduce Risk of Breast Cancer .....](https://health.allwomenstalk.com/do-these-things-to-reduce-risk-of-breast-cancer/)
-- [Your M.D. Must Know These 7 Things about You ...](https://health.allwomenstalk.com/your-m-d-must-know-these-things-about-you/)
+- [Do These Things to Reduce Risk of Breast Cancer](https://health.allwomenstalk.com/do-these-things-to-reduce-risk-of-breast-cancer/)
+- [10 Facts That Could End up Saving Your Life](https://lifestyle.allwomenstalk.com/facts-that-could-end-up-saving-your-life/)
+- [Your M.D. Must Know These 7 Things about You](https://health.allwomenstalk.com/your-m-d-must-know-these-things-about-you/)
+- [10 Things Most Women Don't Know about Their Bodies 🤔](https://health.allwomenstalk.com/things-most-women-dont-know-about-their-bodies/)
 - [what are ten misconceptions about drinking](https://lifestyle.allwomenstalk.com/dangerous-misconceptions-about-alcohol/)
-- [10 Facts That Could End up Saving Your Life ...](https://lifestyle.allwomenstalk.com/facts-that-could-end-up-saving-your-life/)
-- [What is Your Stomach Pain Saying about Your Health...](https://health.allwomenstalk.com/what-is-your-stomach-pain-saying-about-your-health/)
-- [Facts about Zika Virus All Health Obsessed People ...](https://health.allwomenstalk.com/facts-about-zika-virus-all-health-obsessed-people-should-read/)
-- [Watch out Ladies! Diseases You Can Get Just by Kis...](https://health.allwomenstalk.com/watch-out-ladies-diseases-you-can-get-just-by-kissing/)
-- [7 Signs You're in Good Health ...](https://health.allwomenstalk.com/7-signs-youre-in-good-health/)
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
+- [7 Things You Should Know before Picking up an Egg Carton](https://food.allwomenstalk.com/things-you-should-know-before-picking-up-an-egg-carton/)
+- [What is Your Stomach Pain Saying about Your Health?](https://health.allwomenstalk.com/what-is-your-stomach-pain-saying-about-your-health/)
+- [All the Facts You Need about Flotation Therapy](https://health.allwomenstalk.com/all-the-facts-you-need-about-flotation-therapy/)
+- [Facts about Zika Virus All Health Obsessed People Should Read](https://health.allwomenstalk.com/facts-about-zika-virus-all-health-obsessed-people-should-read/)
+- [Watch out Ladies! Diseases You Can Get Just by Kissing](https://health.allwomenstalk.com/watch-out-ladies-diseases-you-can-get-just-by-kissing/)
+- [7 Signs You're in Good Health](https://health.allwomenstalk.com/7-signs-youre-in-good-health/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
 
 ## Site Information
 

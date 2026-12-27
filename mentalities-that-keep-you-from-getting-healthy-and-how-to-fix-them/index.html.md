@@ -1,12 +1,12 @@
 ---
-title: "7 Mentalities That Keep You from Getting Healthy and How to Fix Them ..."
-description: "“I’ll Never Look like Her.”; “I Have a Slow Metabolism.”; “Diets and Exercise Never Work for Me.”; “I’m Just Naturally Big Boned.”"
+title: "7 Mentalities That Keep You from Getting Healthy and How to Fix Them"
+description: "When you’re getting healthy, it’s normal to feel defeated from time to time. If getting healthy was so easy, everyone would be doing it!"
 url: "https://health.allwomenstalk.com/mentalities-that-keep-you-from-getting-healthy-and-how-to-fix-them/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Mentalities That Keep You from Getting Healthy and How to Fix Them ...
+# 7 Mentalities That Keep You from Getting Healthy and How to Fix Them
 
 When you’re getting healthy, it’s normal to feel defeated from time to time. If getting healthy was so easy, everyone would be doing it! But instead of getting bogged down in why you can’t achieve your dream body, it’s much better to focus on the positive changes you’ve made that have initiated weight loss and helped you live a healthy lifestyle. Next time negative thinking comes your way, use any of these tips and tricks to banish the mentalities that are keeping you from getting healthy.
 
@@ -43,17 +43,17 @@ You’ve banished the chips and soda. But have you banished the unhealthy mental
 ## Related Posts
 
 - [how can i help make the world a better place](https://inspiration.allwomenstalk.com/ways-you-can-help-make-the-world-a-better-place/)
-- [Seeking Excitement Every Day Will Improve Your Lif...](https://inspiration.allwomenstalk.com/ways-seeking-everyday-excitement-can-improve-your-life/)
-- [Uplifting Ways to Feel Accomplished Every Single D...](https://inspiration.allwomenstalk.com/ways-to-feel-accomplished-every-single-day/)
-- [Discover How to Hold Yourself Accountable for Your...](https://inspiration.allwomenstalk.com/ways-to-hold-yourself-accountable-for-your-life/)
-- [7 Habits of Productive People to Incorporate into ...](https://inspiration.allwomenstalk.com/habits-of-productive-people-to-incorporate-into-your-life/)
-- [7 Vital Pieces of Advice for Teens Struggling to L...](https://teen.allwomenstalk.com/vital-pieces-of-advice-for-teens-struggling-to-love-themselves/)
-- [7 TED Talks about Happiness to Make You Smile ...](https://inspiration.allwomenstalk.com/ted-talks-about-happiness-to-make-you-smile/)
-- [Want to Fly High with Health and Happiness for the...](https://health.allwomenstalk.com/want-to-fly-high-with-health-and-happiness-for-the-new-year-heres-how/)
-- [7 Really Important Resolutions You Should Make (an...](https://inspiration.allwomenstalk.com/really-important-resolutions-you-should-make-and-keep-this-year/)
+- [7 Vital Pieces of Advice for Teens Struggling to Love Themselves](https://teen.allwomenstalk.com/vital-pieces-of-advice-for-teens-struggling-to-love-themselves/)
+- [Seeking Excitement Every Day Will Improve Your Life](https://inspiration.allwomenstalk.com/ways-seeking-everyday-excitement-can-improve-your-life/)
 - [little changes](https://inspiration.allwomenstalk.com/little-changes-in-your-life-that-can-make-a-big-difference/)
-- [9 Mindsets That Make Losing Weight Harder ...](https://weightloss.allwomenstalk.com/9-mindsets-that-make-losing-weight-harder/)
-- [7 Unhealthy Habits and How to Stop Them ...](https://health.allwomenstalk.com/unhealthy-habits-and-how-to-stop-them/)
+- [7 Really Important Resolutions You Should Make (and Keep) This Year](https://inspiration.allwomenstalk.com/really-important-resolutions-you-should-make-and-keep-this-year/)
+- [Discover How to Hold Yourself Accountable for Your Life](https://inspiration.allwomenstalk.com/ways-to-hold-yourself-accountable-for-your-life/)
+- [7 TED Talks about Happiness to Make You Smile](https://inspiration.allwomenstalk.com/ted-talks-about-happiness-to-make-you-smile/)
+- [Uplifting Ways to Feel Accomplished Every Single Day](https://inspiration.allwomenstalk.com/ways-to-feel-accomplished-every-single-day/)
+- [7 Habits of Productive People to Incorporate into Your Life](https://inspiration.allwomenstalk.com/habits-of-productive-people-to-incorporate-into-your-life/)
+- [Want to Fly High with Health and Happiness for the New Year? Here's How](https://health.allwomenstalk.com/want-to-fly-high-with-health-and-happiness-for-the-new-year-heres-how/)
+- [9 Mindsets That Make Losing Weight Harder](https://weightloss.allwomenstalk.com/9-mindsets-that-make-losing-weight-harder/)
+- [7 Unhealthy Habits and How to Stop Them](https://health.allwomenstalk.com/unhealthy-habits-and-how-to-stop-them/)
 
 ## Site Information
 

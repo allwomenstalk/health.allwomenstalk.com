@@ -1,12 +1,12 @@
 ---
-title: "11 Effective Ways to Talk to Your Friend about Her Eating Disorder ..."
-description: "Don’t Judge; Do It at the Right Time; Don’t Parent; Do Your Research; Be Prepared"
+title: "11 Effective Ways to Talk to Your Friend about Her Eating Disorder"
+description: "Learning to talk to your friend about her eating disorder is surely no easy task. I understand it might be something you put off and avoid altogether."
 url: "https://health.allwomenstalk.com/effective-ways-to-talk-to-your-friend-about-her-eating-disorder/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2023-12-27"
 ---
 
-# 11 Effective Ways to Talk to Your Friend about Her Eating Disorder ...
+# 11 Effective Ways to Talk to Your Friend about Her Eating Disorder
 
 Learning to talk to your friend about her eating disorder is surely no easy task. I understand it might be something you put off and avoid altogether. Yet, you probably have a great bit of concern and want to help, but have no idea what to say. As someone who’s had an eating disorder, let me help you out with what works, and what doesn’t. I promise, though your friend might throw up defenses at first, she will appreciate you caring enough to talk to your friend about her eating disorder. Just remember these tips and try some simple, yet effective ways to talk to your friend without losing her friendship.
 
@@ -58,18 +58,18 @@ If your friend has an eating disorder, I advise you to visit the NEDA website im
 
 ## Related Posts
 
-- [11 Interesting Ways to Identify a Negative Friends...](https://inspiration.allwomenstalk.com/interesting-ways-to-identify-a-negative-friendship/)
 - [bad conversationalist](https://inspiration.allwomenstalk.com/tips-for-handling-a-bad-conversationalist-2/)
-- [7 Steps to Identifying a Negative Person ...](https://inspiration.allwomenstalk.com/steps-to-identifying-a-negative-person/)
-- [7 Ways to Get Your Voice Heard ...](https://inspiration.allwomenstalk.com/ways-to-get-your-voice-heard/)
-- [7 Helpful Ways to Cope with Bullying ...](https://teen.allwomenstalk.com/helpful-ways-to-cope-with-bullying/)
-- [7 Useful Tips for Learning the Gentle Art of Sayin...](https://inspiration.allwomenstalk.com/useful-tips-for-learning-the-gentle-art-of-saying-no/)
+- [7 Helpful Ways to Cope with Bullying](https://teen.allwomenstalk.com/helpful-ways-to-cope-with-bullying/)
+- [7 Useful Tips for Learning the Gentle Art of Saying No](https://inspiration.allwomenstalk.com/useful-tips-for-learning-the-gentle-art-of-saying-no/)
 - [little t road rage](https://travel.allwomenstalk.com/ways-to-control-your-road-rage/)
-- [11 US Organizations to Turn to if You're Suffering...](https://health.allwomenstalk.com/us-organizations-to-turn-to-if-youre-suffering-domestic-violence/)
+- [11 US Organizations to Turn to if You're Suffering Domestic Violence](https://health.allwomenstalk.com/us-organizations-to-turn-to-if-youre-suffering-domestic-violence/)
+- [7 Steps to Identifying a Negative Person](https://inspiration.allwomenstalk.com/steps-to-identifying-a-negative-person/)
+- [11 Interesting Ways to Identify a Negative Friendship](https://inspiration.allwomenstalk.com/interesting-ways-to-identify-a-negative-friendship/)
 - [how to deal with narcissists](https://inspiration.allwomenstalk.com/ways-to-deal-with-narcissists-in-your-life/)
+- [7 Ways to Get Your Voice Heard](https://inspiration.allwomenstalk.com/ways-to-get-your-voice-heard/)
 - [manage others](https://inspiration.allwomenstalk.com/ways-to-manage-others-and-get-the-very-best-from-them/)
-- [7 Ways to Repair Your Relationship with Food ...](https://diet.allwomenstalk.com/ways-to-repair-your-relationship-with-food/)
-- [10 Ways to Beat Dysfunctional Eating Habits ...](https://diet.allwomenstalk.com/ways-to-beat-dysfunctional-eating-habits/)
+- [7 Ways to Repair Your Relationship with Food](https://diet.allwomenstalk.com/ways-to-repair-your-relationship-with-food/)
+- [10 Ways to Beat Dysfunctional Eating Habits](https://diet.allwomenstalk.com/ways-to-beat-dysfunctional-eating-habits/)
 
 ## Site Information
 

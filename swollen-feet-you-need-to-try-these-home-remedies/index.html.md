@@ -1,12 +1,12 @@
 ---
-title: "Swollen Feet? You Need to Try These Home Remedies ..."
-description: "Stay Active; Elevate Your Legs; Wear Compression Socks; Limit Your Salt Intake; Quit Smoking"
+title: "Swollen Feet? You Need to Try These Home Remedies"
+description: "Swollen feet and ankles are a real bind. Not only do they not look particularly attractive but they can affect the way your shoes fit too."
 url: "https://health.allwomenstalk.com/swollen-feet-you-need-to-try-these-home-remedies/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# Swollen Feet? You Need to Try These Home Remedies ...
+# Swollen Feet? You Need to Try These Home Remedies
 
 Swollen feet and ankles are a real bind. Not only do they not look particularly attractive but they can affect the way your shoes fit too. You know those lovely strappy sandals you bought for summer? Will they stay at the back of the closet because they won’t fasten around your cankles? Try these home remedies for swollen feet and your tootsies will be sandal ready in no time.
 
@@ -46,18 +46,18 @@ Is this a problem you suffer with?
 
 ## Related Posts
 
-- [Bet You Didn't Know These Cool Uses for Mouthwash ...](https://diy.allwomenstalk.com/bet-you-didnt-know-these-cool-uses-for-mouthwash/)
-- [The Girls' Foolproof Guide on How to Cure Hangover...](https://health.allwomenstalk.com/heres-a-foolproof-guide-on-how-to-cure-hangovers/)
-- [Stop Sneezing: 7 Awesome Ways to Outsmart Your All...](https://health.allwomenstalk.com/stop-sneezing-awesome-ways-to-outsmart-your-allergies-that-youve-never-tried-before/)
+- [Avoid Allergies with These Tips for Keeping Your Home Pollen Free](https://health.allwomenstalk.com/avoid-allergies-with-these-tips-for-keeping-your-home-pollen-free/)
 - [coping with pain of endometriosis](https://health.allwomenstalk.com/tips-for-coping-with-endometriosis/)
+- [The Girls' Foolproof Guide on How to Cure Hangovers](https://health.allwomenstalk.com/heres-a-foolproof-guide-on-how-to-cure-hangovers/)
+- [Bet You Didn't Know These Cool Uses for Mouthwash](https://diy.allwomenstalk.com/bet-you-didnt-know-these-cool-uses-for-mouthwash/)
+- [Stop Sneezing: 7 Awesome Ways to Outsmart Your Allergies That You've Never Tried before](https://health.allwomenstalk.com/stop-sneezing-awesome-ways-to-outsmart-your-allergies-that-youve-never-tried-before/)
+- [Health Tips: the Easiest Ways to Always Have Kiss-Ready Breath](https://health.allwomenstalk.com/health-tips-the-easiest-ways-to-always-have-kiss-ready-breath/)
+- [Here's How to Get Your Teeth Whiter in 2 Mins](https://beauty.allwomenstalk.com/heres-how-to-get-your-teeth-whiter-in-mins/)
+- [7 Techniques to Get Rid of Mosquito Bites You've Never Tried](https://skincare.allwomenstalk.com/techniques-to-get-rid-of-mosquito-bites-youve-never-tried/)
+- [Do You Have Migraines? This Will Help](https://health.allwomenstalk.com/do-you-have-migraines-this-will-help/)
 - [eclipse candy cane gum](https://beauty.allwomenstalk.com/want-kissable-breath-always-keep-these-handy-items-in-your-purse/)
-- [Avoid Allergies with These Tips for Keeping Your H...](https://health.allwomenstalk.com/avoid-allergies-with-these-tips-for-keeping-your-home-pollen-free/)
-- [Here's How to Get Your Teeth Whiter in 2 Mins ...](https://beauty.allwomenstalk.com/heres-how-to-get-your-teeth-whiter-in-mins/)
-- [7 Techniques to Get Rid of Mosquito Bites You've N...](https://skincare.allwomenstalk.com/techniques-to-get-rid-of-mosquito-bites-youve-never-tried/)
-- [Do You Have Migraines? This Will Help ...](https://health.allwomenstalk.com/do-you-have-migraines-this-will-help/)
-- [Health Tips: the Easiest Ways to Always Have Kiss-...](https://health.allwomenstalk.com/health-tips-the-easiest-ways-to-always-have-kiss-ready-breath/)
 - [Foot Care:  Relieving Tired and Swollen Feet](https://allwomenstalk.com/foot-care-relieving-tired-and-swollen-feet/)
-- [7 Home Remedies for High Blood Pressure ...](https://allwomenstalk.com/7-home-remedies-for-high-blood-pressure/)
+- [7 Home Remedies for High Blood Pressure](https://allwomenstalk.com/7-home-remedies-for-high-blood-pressure/)
 
 ## Site Information
 

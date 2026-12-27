@@ -1,12 +1,12 @@
 ---
-title: "8 Pros and Cons about Laser Eye Surgery ..."
-description: "Pro: Versatile Effectiveness; Pro: It's Not Painful; Pro: Great Technology; Pro: High Success Rate; Con: Healing Time"
+title: "8 Pros and Cons about Laser Eye Surgery"
+description: "So I wear glasses and I try to wear contacts."
 url: "https://health.allwomenstalk.com/8-pros-and-cons-about-laser-eye-surgery/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-22"
 ---
 
-# 8 Pros and Cons about Laser Eye Surgery ...
+# 8 Pros and Cons about Laser Eye Surgery
 
 So I wear glasses and I try to wear contacts. I say try because although I used to be able to wear them quite comfortably (to the point that I sometimes slept in them – I know, I know), I now get headaches and itchy eyes after they're in for a while. But I hate wearing my glasses all the time. So I think about getting laser eye surgery a lot. However common it's becoming, though, it is still surgery, so I decided to check out its major pros and cons.
 
@@ -48,18 +48,18 @@ Top Photo Credit: [aswim in knits](https://www.flickr.com/photos/aswiminknits/53
 
 ## Related Posts
 
-- [7 Things That May Cause Infertility in Women. ...](https://health.allwomenstalk.com/7-things-that-may-cause-infertility-in-women/)
+- [7 Things That May Cause Infertility in Women.](https://health.allwomenstalk.com/7-things-that-may-cause-infertility-in-women/)
+- [8 Highly Essential Health Checks You Shouldn't Neglect](https://health.allwomenstalk.com/8-highly-essential-health-checks-you-shouldnt-neglect/)
+- [8 Horrid Health Dangers in the Home](https://health.allwomenstalk.com/horrid-health-dangers-in-the-home/)
+- [8 Rare Diseases You've Probably Not Heard of](https://health.allwomenstalk.com/8-rare-diseases-youve-probably-not-heard-of/)
+- [5 Mysterious Medical Issues Men Face](https://lifestyle.allwomenstalk.com/mysterious-medical-issues-men-face/)
+- [11 Things You Should Know about Farmer's Markets](https://lifestyle.allwomenstalk.com/things-you-should-know-about-farmers-markets/)
+- [Common Foot Problems](https://allwomenstalk.com/common-foot-problems/)
+- [Eye Care, What You Should Know](https://allwomenstalk.com/eye-care-what-you-should-know-2/)
 - [detox facts](https://allwomenstalk.com/15-important-facts-about-detox-you-must-know/)
-- [8 Highly Essential Health Checks You Shouldn't Neg...](https://health.allwomenstalk.com/8-highly-essential-health-checks-you-shouldnt-neglect/)
 - [sunburn bags under eyes](https://allwomenstalk.com/4-things-that-cause-your-under-eye-dark-circles-and-puffiness/)
-- [Eye Care, What You Should Know ...](https://allwomenstalk.com/eye-care-what-you-should-know-2/)
-- [Common Foot Problems ...](https://allwomenstalk.com/common-foot-problems/)
-- [5 Mysterious Medical Issues Men Face ...](https://lifestyle.allwomenstalk.com/mysterious-medical-issues-men-face/)
-- [8 Horrid Health Dangers in the Home ...](https://health.allwomenstalk.com/horrid-health-dangers-in-the-home/)
-- [11 Things You Should Know about Farmer's Markets ....](https://lifestyle.allwomenstalk.com/things-you-should-know-about-farmers-markets/)
-- [8 Rare Diseases You've Probably Not Heard of ...](https://health.allwomenstalk.com/8-rare-diseases-youve-probably-not-heard-of/)
-- [20 Pros and Cons of Having Sex ...](https://allwomenstalk.com/20-pros-and-cons-of-teen-sex/)
-- [10 Pros and Cons of Using Pads for Your Period ...](https://allwomenstalk.com/10-pros-and-cons-of-using-pads-for-your-period/)
+- [20 Pros and Cons of Having Sex](https://allwomenstalk.com/20-pros-and-cons-of-teen-sex/)
+- [10 Pros and Cons of Using Pads for Your Period](https://allwomenstalk.com/10-pros-and-cons-of-using-pads-for-your-period/)
 
 ## Site Information
 

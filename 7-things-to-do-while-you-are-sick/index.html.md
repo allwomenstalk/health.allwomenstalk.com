@@ -1,12 +1,12 @@
 ---
-title: "7 Things to do While You Are Sick ..."
-description: "Reorganize Your Clothes/shelves/cupboards; Experience the Wonders of Online Shopping; Reorganize Your Makeup; Get Some Work Done; Read a Book"
+title: "7 Things to do While You Are Sick"
+description: "Getting down with a virus or a bug of any kind is one of the most boring experiences on my list!"
 url: "https://health.allwomenstalk.com/7-things-to-do-while-you-are-sick/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-26"
 ---
 
-# 7 Things to do While You Are Sick ...
+# 7 Things to do While You Are Sick
 
 Getting down with a virus or a bug of any kind is one of the most boring experiences on my list! The first day is bearable, probably because the high fever makes sure you don’t remember much of it, however, every single following day of that “quarantine” is as boring as Disney Channel’s “Hannah Montana” weekend marathon. The bad thing is that you can’t go out and socialize; the good thing is that you probably wouldn’t even dare to go out looking like a 90 year old version of Flubber with respiratory issues. But, let’s look at the bright side – at least you’ll get a couple of days off, some peace and quiet and a monthly supply of Kleenex. So, here’s how to combine those and do something useful in those times of the day when you actually feel good enough to experience boredom:
 
@@ -44,18 +44,18 @@ Top Photo Credit: [mikefats](https://www.flickr.com/photos/mikefats/10920525/)
 
 ## Related Posts
 
-- [oh, what a lovely tea party](https://lifestyle.allwomenstalk.com/tea-party-ideas/)
-- [9 Ways to Throw an Awesome Holiday Party ...](https://lifestyle.allwomenstalk.com/ways-to-throw-an-awesome-holiday-party/)
-- [sweet 16 cards](https://lifestyle.allwomenstalk.com/ideas-for-a-sweet-16-birthday-party/)
-- [what to wear to a backyard party](https://lifestyle.allwomenstalk.com/easy-ways-to-jazz-up-your-next-outdoor-party/)
-- [10 fun things to do at home](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home/)
-- [picnic friendly food](https://lifestyle.allwomenstalk.com/great-picnic-basket-ideas-for-a-great-day-out/)
 - [sportsyou](https://lifestyle.allwomenstalk.com/water-sports-you-should-try/)
+- [10 fun things to do at home](https://lifestyle.allwomenstalk.com/fun-things-to-do-at-home/)
 - [things to do on break at work](https://lifestyle.allwomenstalk.com/fun-things-to-do-on-your-lunch-break/)
-- [fun things to do in an elevator](https://lifestyle.allwomenstalk.com/fun-things-to-do-in-an-elevator/)
+- [oh, what a lovely tea party](https://lifestyle.allwomenstalk.com/tea-party-ideas/)
 - [party guests](https://lifestyle.allwomenstalk.com/sure-ways-to-keep-your-party-guests-happy/)
-- [7 Ways to Help a Sick Child Feel Better ...](https://parenting.allwomenstalk.com/7-ways-to-help-a-sick-child-feel-better/)
-- [7 Tips for Kicking Fall Colds ...](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
+- [picnic friendly food](https://lifestyle.allwomenstalk.com/great-picnic-basket-ideas-for-a-great-day-out/)
+- [9 Ways to Throw an Awesome Holiday Party](https://lifestyle.allwomenstalk.com/ways-to-throw-an-awesome-holiday-party/)
+- [sweet 16 cards](https://lifestyle.allwomenstalk.com/ideas-for-a-sweet-16-birthday-party/)
+- [fun things to do in an elevator](https://lifestyle.allwomenstalk.com/fun-things-to-do-in-an-elevator/)
+- [what to wear to a backyard party](https://lifestyle.allwomenstalk.com/easy-ways-to-jazz-up-your-next-outdoor-party/)
+- [7 Ways to Help a Sick Child Feel Better](https://parenting.allwomenstalk.com/7-ways-to-help-a-sick-child-feel-better/)
+- [7 Tips for Kicking Fall Colds](https://health.allwomenstalk.com/tips-for-kicking-fall-colds/)
 
 ## Site Information
 

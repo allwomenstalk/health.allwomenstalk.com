@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons You May Need to Increase Your Vitamin and Mineral Intake ..."
-description: "Take Medication; Follow a Vegetarian Diet; Food Allergies; Stress; Celiac Disease"
+title: "7 Reasons You May Need to Increase Your Vitamin and Mineral Intake"
+description: "Did you know that that RDA (recommended daily allowance) for vitamin and mineral intake was established during WWII and is based upon what the young men…"
 url: "https://health.allwomenstalk.com/reasons-you-may-need-to-increase-your-vitamin-and-mineral-intake/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2022-07-28"
 ---
 
-# 7 Reasons You May Need to Increase Your Vitamin and Mineral Intake ...
+# 7 Reasons You May Need to Increase Your Vitamin and Mineral Intake
 
 Did you know that that RDA (recommended daily allowance) for vitamin and mineral intake was established during WWII and is based upon what the young men of the military needed? Did you also know that what the U.S. government sets as an RDA is sometimes different to what the World Health Organization (WHO) sets as an RDA? For example, the U.S. recommends 1200 milligrams of calcium daily for adult women, while the WHO recommends 750 milligrams. Clearly, vitamin and mineral needs are not one size fits all, which is why your vitamin and mineral intake may need to increase at times.
 
@@ -44,18 +44,18 @@ For various reasons, there may be times when you need more vitamins and minerals
 
 ## Related Posts
 
-- [health benefits of grapefruits](https://health.allwomenstalk.com/health-benefits-of-grapefruit-you-didnt-know-about/)
-- [7 Health Benefits of Wild Rice over Brown Rice ...](https://health.allwomenstalk.com/health-benefits-of-wild-rice-over-brown-rice/)
-- [Juice Cleanses: How It Can Get Your Health Back on...](https://health.allwomenstalk.com/juice-cleanses-how-it-can-get-your-health-back-on-track/)
-- [plant for skin](https://skincare.allwomenstalk.com/plants-that-have-skin-benefits/)
-- [7 Amazing Benefits of Pineapples You Didn't Know a...](https://health.allwomenstalk.com/amazing-benefits-of-pineapples-you-didnt-know-about/)
-- [7 Ways Magnesium Oil Can Improve Your Mental and P...](https://health.allwomenstalk.com/ways-magnesium-oil-can-improve-your-mental-and-physical-health/)
-- [7 Surprising Benefits of Earl Grey Tea You Should ...](https://health.allwomenstalk.com/surprising-benefits-of-earl-grey-tea-you-should-know-about/)
-- [9 Weight Loss Benefits of Coffee to Take Advantage...](https://weightloss.allwomenstalk.com/weight-loss-benefits-of-coffee-to-take-advantage-of/)
 - [is brewer's yeast good for you](https://health.allwomenstalk.com/reasons-brewers-yeast-is-a-fantastic-health-supplement/)
-- [7 Reasons to Start Cooking with Teff ...](https://food.allwomenstalk.com/reasons-to-start-cooking-with-teff/)
-- [7 Vitamins You Might Be Lacking ...](https://health.allwomenstalk.com/vitamins-you-might-be-lacking/)
-- [6 Vitamins You Should Take ...](https://allwomenstalk.com/7-vitamins-you-should-take/)
+- [Juice Cleanses: How It Can Get Your Health Back on Track](https://health.allwomenstalk.com/juice-cleanses-how-it-can-get-your-health-back-on-track/)
+- [7 Reasons to Start Cooking with Teff](https://food.allwomenstalk.com/reasons-to-start-cooking-with-teff/)
+- [7 Health Benefits of Wild Rice over Brown Rice](https://health.allwomenstalk.com/health-benefits-of-wild-rice-over-brown-rice/)
+- [9 Weight Loss Benefits of Coffee to Take Advantage of](https://weightloss.allwomenstalk.com/weight-loss-benefits-of-coffee-to-take-advantage-of/)
+- [7 Ways Magnesium Oil Can Improve Your Mental and Physical Health](https://health.allwomenstalk.com/ways-magnesium-oil-can-improve-your-mental-and-physical-health/)
+- [7 Amazing Benefits of Pineapples You Didn't Know about](https://health.allwomenstalk.com/amazing-benefits-of-pineapples-you-didnt-know-about/)
+- [health benefits of grapefruits](https://health.allwomenstalk.com/health-benefits-of-grapefruit-you-didnt-know-about/)
+- [7 Surprising Benefits of Earl Grey Tea You Should Know about](https://health.allwomenstalk.com/surprising-benefits-of-earl-grey-tea-you-should-know-about/)
+- [plant for skin](https://skincare.allwomenstalk.com/plants-that-have-skin-benefits/)
+- [7 Vitamins You Might Be Lacking](https://health.allwomenstalk.com/vitamins-you-might-be-lacking/)
+- [6 Vitamins You Should Take](https://allwomenstalk.com/7-vitamins-you-should-take/)
 
 ## Site Information
 

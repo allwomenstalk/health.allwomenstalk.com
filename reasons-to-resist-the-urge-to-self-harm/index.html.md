@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons to Resist the Urge to Self-Harm ..."
-description: "It’s Never Once; Loved Ones; Your Pulse is Worth More; Scars; It Makes Things Worse"
+title: "7 Reasons to Resist the Urge to Self-Harm"
+description: "When the urge to self-harm comes, take a minute to put things into perspective."
 url: "https://health.allwomenstalk.com/reasons-to-resist-the-urge-to-self-harm/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Reasons to Resist the Urge to Self\-Harm ...
+# 7 Reasons to Resist the Urge to Self\-Harm
 
 When the urge to self-harm comes, take a minute to put things into perspective. My battle with self-harm was an endless cycle that I never thought would end. But it did, when I worked hard to use healthy coping skills instead of the maladaptive ones I had been using. Here are some reasons to resist that urge to self-harm because I know you can do it.
 
@@ -42,18 +42,18 @@ I hope these reasons to stay strong inspired you to fight the urge. You are neve
 
 ## Related Posts
 
-- [7 Reasons to Break up with Your Significant Other ...](https://love.allwomenstalk.com/reasons-to-break-up-with-your-significant-other/)
-- [7 Amazing Reasons Not to Have Regrets ...](https://lifestyle.allwomenstalk.com/amazing-reasons-not-to-have-regrets/)
 - [why do i constantly apologize](https://lifestyle.allwomenstalk.com/reasons-to-stop-apologizing-all-the-time/)
-- [7 Reasons It's Okay to Fight in Relationships Ever...](https://love.allwomenstalk.com/reasons-its-okay-to-fight-in-relationships-every-now-and-then/)
-- [7 Reasons to Stay Strong when You Want to Commit S...](https://health.allwomenstalk.com/reasons-to-stay-strong-when-you-want-to-commit-suicide/)
+- [7 Reasons to Put Yourself First No Matter What](https://inspiration.allwomenstalk.com/reasons-to-put-yourself-first-no-matter-what/)
+- [7 Amazing Reasons Not to Have Regrets](https://lifestyle.allwomenstalk.com/amazing-reasons-not-to-have-regrets/)
+- [7 Reasons to Turn down a Job That You Must Consider](https://lifestyle.allwomenstalk.com/reasons-to-turn-down-a-job-that-you-must-consider/)
+- [7 Reasons to Tune out of TV for a Week](https://lifestyle.allwomenstalk.com/reasons-to-tune-out-of-tv-for-a-week/)
 - [revolved around my life after i found another guy](https://love.allwomenstalk.com/reasons-why-your-life-shouldnt-revolve-around-him/)
-- [7 Reasons to Put Yourself First No Matter What ...](https://inspiration.allwomenstalk.com/reasons-to-put-yourself-first-no-matter-what/)
-- [7 Reasons Why Your Cat is Better than Your Boyfrie...](https://lifestyle.allwomenstalk.com/reasons-why-your-cat-is-better-than-your-boyfriend/)
-- [7 Reasons to Tune out of TV for a Week ...](https://lifestyle.allwomenstalk.com/reasons-to-tune-out-of-tv-for-a-week/)
-- [7 Reasons to Turn down a Job That You Must Conside...](https://lifestyle.allwomenstalk.com/reasons-to-turn-down-a-job-that-you-must-consider/)
-- [7 Good Reasons Not to Be Ashamed of Mental Health ...](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
-- [8 Reasons to See Your Doctor ...](https://allwomenstalk.com/8-reasons-to-see-your-doctor/)
+- [7 Reasons to Break up with Your Significant Other](https://love.allwomenstalk.com/reasons-to-break-up-with-your-significant-other/)
+- [7 Reasons It's Okay to Fight in Relationships Every Now and then](https://love.allwomenstalk.com/reasons-its-okay-to-fight-in-relationships-every-now-and-then/)
+- [7 Reasons to Stay Strong when You Want to Commit Suicide](https://health.allwomenstalk.com/reasons-to-stay-strong-when-you-want-to-commit-suicide/)
+- [7 Reasons Why Your Cat is Better than Your Boyfriend](https://lifestyle.allwomenstalk.com/reasons-why-your-cat-is-better-than-your-boyfriend/)
+- [7 Good Reasons Not to Be Ashamed of Mental Health Problems](https://health.allwomenstalk.com/good-reasons-not-to-be-ashamed-of-mental-health-problems/)
+- [8 Reasons to See Your Doctor](https://allwomenstalk.com/8-reasons-to-see-your-doctor/)
 
 ## Site Information
 

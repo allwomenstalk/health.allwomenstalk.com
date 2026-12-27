@@ -1,12 +1,12 @@
 ---
-title: "7 Activities to Avoid to Live a Healthier Life ..."
-description: "Partying; Web Surfing; Eating in Front of the TV; Pulling All Nighters; Procrastinating"
+title: "7 Activities to Avoid to Live a Healthier Life"
+description: "We have no problem doing unhealthy things when they make our lives more comfortable. However, you don't want to ruin your mind and body out of convenience."
 url: "https://health.allwomenstalk.com/activities-to-avoid-to-live-a-healthier-life/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2015-02-22"
 ---
 
-# 7 Activities to Avoid to Live a Healthier Life ...
+# 7 Activities to Avoid to Live a Healthier Life
 
 We have no problem doing unhealthy things when they make our lives more comfortable. However, you don't want to ruin your mind and body out of convenience. You need to do whatever it takes to keep yourself healthy. Here are a few activities to avoid to live a healthier life:
 
@@ -42,18 +42,18 @@ There's nothing wrong with doing these activities every once in a while, as long
 
 ## Related Posts
 
-- [7 Worst Date Ideas You Should Avoid at All Costs ....](https://funny.allwomenstalk.com/worst-date-ideas-you-should-avoid-at-all-costs/)
-- [7 Bad Habits That Drive Your Co-workers Crazy ...](https://money.allwomenstalk.com/bad-habits-that-drive-your-co-workers-crazy/)
-- [7 Types of People You Need to Avoid at the Airport...](https://travel.allwomenstalk.com/types-of-people-you-need-to-avoid-at-the-airport/)
-- [7 Habits That Make You Seem Unprofessional ...](https://money.allwomenstalk.com/habits-that-make-you-seem-unprofessional/)
-- [What You Should Always do (and Never do) on a Firs...](https://love.allwomenstalk.com/what-you-should-always-do-and-never-do-on-a-first-date/)
-- [You Must Stop Wearing These Things when You Turn 3...](https://fashion.allwomenstalk.com/you-must-stop-wearing-these-things-when-you-turn/)
-- [9 Safety Rules Not to Ditch during Spring Break .....](https://travel.allwomenstalk.com/safety-rules-not-to-ditch-during-spring-break/)
+- [7 Bad Habits That Drive Your Co-workers Crazy](https://money.allwomenstalk.com/bad-habits-that-drive-your-co-workers-crazy/)
+- [7 Habits That Make You Seem Unprofessional](https://money.allwomenstalk.com/habits-that-make-you-seem-unprofessional/)
+- [9 Safety Rules Not to Ditch during Spring Break](https://travel.allwomenstalk.com/safety-rules-not-to-ditch-during-spring-break/)
+- [7 Worst Date Ideas You Should Avoid at All Costs](https://funny.allwomenstalk.com/worst-date-ideas-you-should-avoid-at-all-costs/)
+- [7 Types of People You Need to Avoid at the Airport](https://travel.allwomenstalk.com/types-of-people-you-need-to-avoid-at-the-airport/)
 - [never ever emma twitter](https://apps.allwomenstalk.com/here-are-the-things-you-should-never-ever-do-on-twitter/)
-- [You'll Lose Friends if You Keep Doing These 7 Thin...](https://inspiration.allwomenstalk.com/youll-lose-friends-if-you-keep-doing-these-things/)
-- [Confidence Checklist - What Confident People Never...](https://inspiration.allwomenstalk.com/confidence-checklist-what-confident-people-never-do/)
-- [7 Negative Influences to Remove from Your Life ...](https://lifestyle.allwomenstalk.com/negative-influences-to-remove-from-your-life/)
-- [10 Tips on Living a Healthier Life ...](https://allwomenstalk.com/10-tips-on-living-a-healthier-life/)
+- [You Must Stop Wearing These Things when You Turn 30](https://fashion.allwomenstalk.com/you-must-stop-wearing-these-things-when-you-turn/)
+- [Confidence Checklist - What Confident People Never do](https://inspiration.allwomenstalk.com/confidence-checklist-what-confident-people-never-do/)
+- [You'll Lose Friends if You Keep Doing These 7 Things](https://inspiration.allwomenstalk.com/youll-lose-friends-if-you-keep-doing-these-things/)
+- [What You Should Always do (and Never do) on a First Date](https://love.allwomenstalk.com/what-you-should-always-do-and-never-do-on-a-first-date/)
+- [7 Negative Influences to Remove from Your Life](https://lifestyle.allwomenstalk.com/negative-influences-to-remove-from-your-life/)
+- [10 Tips on Living a Healthier Life](https://allwomenstalk.com/10-tips-on-living-a-healthier-life/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Great Health Documentaries to Watch ..."
-description: "Forks over Knives; Food, Inc; Super Size Me; 10 Thing You Need to Know about Losing Weight; Killing Us Softly 3: Advertising's Image of Women"
+title: "7 Great Health Documentaries to Watch"
+description: "If you've been feeling like you could use some pointers when it comes to better eating and taking care of yourself, there are tons of health…"
 url: "https://health.allwomenstalk.com/great-health-documentaries-to-watch/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 7 Great Health Documentaries to Watch ...
+# 7 Great Health Documentaries to Watch
 
 If you've been feeling like you could use some pointers when it comes to better eating and taking care of yourself, there are tons of health documentaries out there that can help you make a change! In fact, most of them are even available on your Netflix account! Whether it's learning the benefits of eliminating animal products or what too much fast food does to your system, there is always something new you can learn that will help you to feel and look better. So the next time you're looking for something to watch, try one of these great health documentaries! Who knows, one of these films could end up changing your outlook on health and eating, just like they did for me!
 
@@ -42,18 +42,18 @@ Sometimes, it's not enough to hear someone tell you how to improve your health. 
 
 ## Related Posts
 
-- [8 Excellent Movie Remakes ...](https://movies.allwomenstalk.com/excellent-movie-remakes/)
-- [9 Stellar Comedies That Make You Laugh ...](https://movies.allwomenstalk.com/stellar-comedies-that-make-you-laugh/)
-- [10 Movies That Will Inspire You to Travel ...](https://bilbr.com/movies-that-will-inspire-you-to-travel/)
-- [8 Products from the Movies That Became Reality ...](https://movies.allwomenstalk.com/products-from-the-movies-that-became-reality/)
-- [7 Marvelous Movies Based on Top-Notch Plays ...](https://movies.allwomenstalk.com/marvelous-movies-based-on-top-notch-plays/)
-- [10 Monstrous Movie Moms ...](https://bilbr.com/monstrous-movie-moms/)
-- [8 Great Martin Scorsese Movies to Watch ...](https://bilbr.com/great-martin-scorsese-movies-to-watch/)
+- [10 Fashionable Movies That Will Inspire Your Wardrobe](https://fashion.allwomenstalk.com/fashionable-movies-that-will-inspire-your-wardrobe/)
+- [7 Marvelous Movies Based on Top-Notch Plays](https://movies.allwomenstalk.com/marvelous-movies-based-on-top-notch-plays/)
+- [9 Stellar Comedies That Make You Laugh](https://movies.allwomenstalk.com/stellar-comedies-that-make-you-laugh/)
 - [paris le smoky hollywood](https://love.allwomenstalk.com/things-hollywood-teaches-about-love/)
-- [10 Fashionable Movies That Will Inspire Your Wardr...](https://fashion.allwomenstalk.com/fashionable-movies-that-will-inspire-your-wardrobe/)
-- [8 Mouth-Watering Foodie Films ...](https://movies.allwomenstalk.com/mouth-watering-foodie-films/)
-- [7 Shortcuts to Better Health ...](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
+- [8 Great Martin Scorsese Movies to Watch](https://bilbr.com/great-martin-scorsese-movies-to-watch/)
+- [10 Monstrous Movie Moms](https://bilbr.com/monstrous-movie-moms/)
+- [10 Movies That Will Inspire You to Travel](https://bilbr.com/movies-that-will-inspire-you-to-travel/)
+- [8 Excellent Movie Remakes](https://movies.allwomenstalk.com/excellent-movie-remakes/)
+- [8 Mouth-Watering Foodie Films](https://movies.allwomenstalk.com/mouth-watering-foodie-films/)
+- [8 Products from the Movies That Became Reality](https://movies.allwomenstalk.com/products-from-the-movies-that-became-reality/)
+- [7 Shortcuts to Better Health](https://health.allwomenstalk.com/7-shortcuts-to-better-health/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
 
 ## Site Information
 

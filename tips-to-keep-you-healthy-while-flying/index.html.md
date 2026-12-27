@@ -1,12 +1,12 @@
 ---
-title: "8 Tips to Keep You Healthy While Flying ..."
-description: "Hand Sanitizer; What to Eat and Drink; Bring Your Own Travel Pillow; What to Wear; Before You Fly"
+title: "8 Tips to Keep You Healthy While Flying"
+description: "If you plan to fly soon, you may want to learn some tips for healthy flying."
 url: "https://health.allwomenstalk.com/tips-to-keep-you-healthy-while-flying/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2018-12-07"
 ---
 
-# 8 Tips to Keep You Healthy While Flying ...
+# 8 Tips to Keep You Healthy While Flying
 
 If you plan to fly soon, you may want to learn some tips for healthy flying. It never seems to fail, I board the plane healthy and cold free, but by the time I land or shortly after arriving, I become sick with a cold. Does this happen to you too? Fortunately, we don’t have to be bothered with these post-flight yuckies any longer. Check out my 8 tips for healthy flying, they are a must.
 
@@ -46,18 +46,18 @@ I hope you find these tips for healthy flying useful and will remember them the 
 
 ## Related Posts
 
-- [8 Tips to Prepare for Long Haul Flights ...](https://travel.allwomenstalk.com/tips-to-prepare-for-long-haul-flights/)
-- [7 Safety Tips for Travelling Alone ...](https://travel.allwomenstalk.com/safety-tips-for-travelling-alone/)
-- [10 Things We Hate about Traveling ...](https://travel.allwomenstalk.com/things-we-hate-about-traveling/)
-- [7 Ways to Fight Anxiety Abroad ...](https://travel.allwomenstalk.com/ways-to-fight-anxiety-abroad/)
-- [best way to get frequent flyer miles](https://travel.allwomenstalk.com/tips-to-get-the-most-from-frequent-flyer-miles/)
-- [7 Top Airplane Travel Essentials ...](https://travel.allwomenstalk.com/top-airplane-travel-essentials/)
-- [7 Costly Travel Mistakes to Avoid ...](https://travel.allwomenstalk.com/costly-travel-mistakes-to-avoid/)
 - [a road trip to remember](https://travel.allwomenstalk.com/tips-for-planning-a-road-trip-to-remember/)
-- [travelling in a motorhome](https://travel.allwomenstalk.com/tips-for-travelling-in-a-motorhome/)
+- [best way to get frequent flyer miles](https://travel.allwomenstalk.com/tips-to-get-the-most-from-frequent-flyer-miles/)
+- [7 Ways to Fight Anxiety Abroad](https://travel.allwomenstalk.com/ways-to-fight-anxiety-abroad/)
 - [travel style fashion tips](https://travel.allwomenstalk.com/tips-on-how-to-travel-fashionably/)
-- [8 Tips on Staying Healthy While Travelling. ...](https://travel.allwomenstalk.com/8-tips-on-staying-healthy-while-travelling/)
-- [7 Tips to Avoid Flight Sickness ...](https://travel.allwomenstalk.com/tips-to-avoid-flight-sickness/)
+- [travelling in a motorhome](https://travel.allwomenstalk.com/tips-for-travelling-in-a-motorhome/)
+- [7 Safety Tips for Travelling Alone](https://travel.allwomenstalk.com/safety-tips-for-travelling-alone/)
+- [8 Tips to Prepare for Long Haul Flights](https://travel.allwomenstalk.com/tips-to-prepare-for-long-haul-flights/)
+- [10 Things We Hate about Traveling](https://travel.allwomenstalk.com/things-we-hate-about-traveling/)
+- [7 Top Airplane Travel Essentials](https://travel.allwomenstalk.com/top-airplane-travel-essentials/)
+- [7 Costly Travel Mistakes to Avoid](https://travel.allwomenstalk.com/costly-travel-mistakes-to-avoid/)
+- [8 Tips on Staying Healthy While Travelling.](https://travel.allwomenstalk.com/8-tips-on-staying-healthy-while-travelling/)
+- [7 Tips to Avoid Flight Sickness](https://travel.allwomenstalk.com/tips-to-avoid-flight-sickness/)
 
 ## Site Information
 

@@ -1,12 +1,12 @@
 ---
-title: "7 Ways to Be Healthy when in College ..."
-description: "You Are What You Eat; Hygiene; Sleep; Exercise; Emotional Health"
+title: "7 Ways to Be Healthy when in College"
+description: "Being healthy in college can feel like an Olympian effort. ), social life , and maybe, just maybe, a bit of exercise ?"
 url: "https://health.allwomenstalk.com/ways-to-be-healthy-when-in-college/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2026-12-24"
 ---
 
-# 7 Ways to Be Healthy when in College ...
+# 7 Ways to Be Healthy when in College
 
 **Being healthy in college** can feel like an Olympian effort. I mean, trying to juggle late-night study sessions (hello, 24/7 coffee shops!), _social life_, and maybe, just maybe, a bit of _exercise_? Yeah, it’s tough. But don't worry, it’s 2024, and we’ve got tons of resources at our fingertips. Ever heard the phrase “work smarter, not harder”? That’s the magic sauce we’re going to sprinkle on your college life to keep you in tip-top shape.
 
@@ -52,22 +52,20 @@ Probably one of the most un-liberating things college has to offer –stress. He
 
 Staying healthy at college will seem like the last thing you have to worry about when you initially get there. With so much going on, you don’t have time to unpack, let alone enjoy a leisurely jog through the park. Making time to keep a healthy routine at college will stand you in good stead in the long run. Maintain your diet and exercise plan at college and you fill find that you are able to cope with the stresses and strains that come with all the freedom and late night studying. These are only 7 Ways to be healthy When in College, what would your most important points be on this list?
 
-Top Image Source: [pinterest.com](https://www.pinterest.com/pin/273171533618078774/)
-
 ## Related Posts
 
-- [7 Things to Remember over Break ...](https://lifestyle.allwomenstalk.com/things-to-remember-over-break/)
-- [10 Ways Students Waste Money in College ...](https://money.allwomenstalk.com/ways-students-waste-money-in-college/)
-- [8 Tips for Staying Fit at School ...](https://weightloss.allwomenstalk.com/tips-for-staying-fit-at-school/)
+- [10 Ways Students Waste Money in College](https://money.allwomenstalk.com/ways-students-waste-money-in-college/)
+- [8 Tips for Staying Fit at School](https://weightloss.allwomenstalk.com/tips-for-staying-fit-at-school/)
+- [7 Ways to Get a Free Education](https://lifestyle.allwomenstalk.com/ways-to-get-a-free-education/)
+- [9 Ways to Have a Better School Year](https://lifestyle.allwomenstalk.com/ways-to-have-a-better-school-year/)
+- [7 Classes to Take before You Graduate](https://lifestyle.allwomenstalk.com/classes-to-take-before-you-graduate/)
+- [10 Things to Check before Choosing an Online College](https://lifestyle.allwomenstalk.com/things-to-check-before-choosing-an-online-college/)
+- [7 Great College Classes to Try out](https://lifestyle.allwomenstalk.com/great-college-classes-to-try-out/)
+- [7 Retailers That Offer Student Discounts](https://fashion.allwomenstalk.com/retailers-that-offer-student-discounts/)
 - [why am i so bad at university](https://lifestyle.allwomenstalk.com/reasons-why-life-after-university-isnt-so-bad/)
-- [10 Things to Check before Choosing an Online Colle...](https://lifestyle.allwomenstalk.com/things-to-check-before-choosing-an-online-college/)
-- [9 Ways to Have a Better School Year ...](https://lifestyle.allwomenstalk.com/ways-to-have-a-better-school-year/)
-- [7 Ways to Get a Free Education ...](https://lifestyle.allwomenstalk.com/ways-to-get-a-free-education/)
-- [7 Classes to Take before You Graduate ...](https://lifestyle.allwomenstalk.com/classes-to-take-before-you-graduate/)
-- [7 Retailers That Offer Student Discounts ...](https://fashion.allwomenstalk.com/retailers-that-offer-student-discounts/)
-- [7 Great College Classes to Try out ...](https://lifestyle.allwomenstalk.com/great-college-classes-to-try-out/)
-- [10 Tips to Stay Healthy in Your Twenties ...](https://health.allwomenstalk.com/10-tips-to-stay-healthy-in-your-twenties/)
-- [7 Tips to Maintain Good Health ...](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
+- [7 Things to Remember over Break](https://lifestyle.allwomenstalk.com/things-to-remember-over-break/)
+- [10 Tips to Stay Healthy in Your Twenties](https://health.allwomenstalk.com/10-tips-to-stay-healthy-in-your-twenties/)
+- [7 Tips to Maintain Good Health](https://health.allwomenstalk.com/tips-to-maintain-good-health/)
 
 ## Site Information
 

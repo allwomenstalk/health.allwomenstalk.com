@@ -1,12 +1,12 @@
 ---
-title: "7 Reasons Why You Should Never Start Smoking ..."
-description: "Smoking is an Addiction; It’s an Expensive Habit; It’s Inconvenient; L’eau De Ashtray; Hello Yellow Nails"
+title: "7 Reasons Why You Should Never Start Smoking"
+description: "A good ole cigarette pack is pretty clear on why you should never start smoking but honestly, lung cancer is hardly the only thing to worry about with…"
 url: "https://health.allwomenstalk.com/reasons-why-you-should-never-start-smoking/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2014-08-12"
 ---
 
-# 7 Reasons Why You Should Never Start Smoking ...
+# 7 Reasons Why You Should Never Start Smoking
 
 A good ole cigarette pack is pretty clear on why you should never start smoking but honestly, lung cancer is hardly the only thing to worry about with this nasty habit. And while health risks, horrible as they might be, are often dismissed as something that only happens to other people, there are plenty of other bad things you’re signing up for with each smoke. They might not sound so ominous, but if I am to tell you why you should never start smoking, I must definitely point out the following:
 
@@ -42,18 +42,18 @@ Add obvious health risks and you tell me – isn’t smoking a totally stupid id
 
 ## Related Posts
 
-- [redhead hair scrunchies](https://hair.allwomenstalk.com/reasons-to-ignore-teasing-about-being-a-redhead/)
-- [ditch the gym](https://fitness.allwomenstalk.com/reasons-to-ditch-the-gym/)
-- [a good friend should be honest](https://inspiration.allwomenstalk.com/reasons-to-be-an-honest-friend/)
 - [to keep up with the joneses](https://inspiration.allwomenstalk.com/reasons-to-stop-keeping-up-with-the-joneses/)
-- [benefits of being single funny](https://funny.allwomenstalk.com/funny-but-true-reasons-being-single-is-great/)
-- [26 and still single](https://love.allwomenstalk.com/reasons-why-you-are-still-single/)
-- [why is he rude to me for no reason](https://teen.allwomenstalk.com/reasons-why-a-girl-is-mean-to-you/)
 - [what to do when your man is giving you attitude](https://love.allwomenstalk.com/reasons-why-your-boyfriend-is-being-mean/)
-- [what is not airbrushing](https://beauty.allwomenstalk.com/reasons-not-to-be-influenced-by-airbrushed-images/)
+- [26 and still single](https://love.allwomenstalk.com/reasons-why-you-are-still-single/)
 - [why does body want to bring the phone home](https://lifestyle.allwomenstalk.com/reasons-to-leave-your-phone-at-home/)
-- [7 Reasons Why You Should Become Vegetarian ...](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
-- [8 Reasons to Say No to Drugs ...](https://allwomenstalk.com/8-reasons-to-say-no-to-drugs/)
+- [what is not airbrushing](https://beauty.allwomenstalk.com/reasons-not-to-be-influenced-by-airbrushed-images/)
+- [benefits of being single funny](https://funny.allwomenstalk.com/funny-but-true-reasons-being-single-is-great/)
+- [a good friend should be honest](https://inspiration.allwomenstalk.com/reasons-to-be-an-honest-friend/)
+- [why is he rude to me for no reason](https://teen.allwomenstalk.com/reasons-why-a-girl-is-mean-to-you/)
+- [ditch the gym](https://fitness.allwomenstalk.com/reasons-to-ditch-the-gym/)
+- [redhead hair scrunchies](https://hair.allwomenstalk.com/reasons-to-ignore-teasing-about-being-a-redhead/)
+- [7 Reasons Why You Should Become Vegetarian](https://diet.allwomenstalk.com/reasons-why-you-should-become-vegetarian/)
+- [8 Reasons to Say No to Drugs](https://allwomenstalk.com/8-reasons-to-say-no-to-drugs/)
 
 ## Site Information
 

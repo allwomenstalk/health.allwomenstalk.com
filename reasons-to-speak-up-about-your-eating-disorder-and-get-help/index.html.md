@@ -1,12 +1,12 @@
 ---
-title: "Speak up about Your Eating Disorder and Get Help ..."
-description: "Stuck; Lose Everything?; Sick Enough; You Can Recover; Hard"
+title: "Speak up about Your Eating Disorder and Get Help"
+description: "In high school, I was known as the girl who encouraged everyone to speak up about their eating disorder and get help."
 url: "https://health.allwomenstalk.com/reasons-to-speak-up-about-your-eating-disorder-and-get-help/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2021-07-05"
 ---
 
-# Speak up about Your Eating Disorder and Get Help ...
+# Speak up about Your Eating Disorder and Get Help
 
 In high school, I was known as the girl who encouraged everyone to speak up about their eating disorder and get help. From my own eight-year battle with an eating disorder, I know first-hand how challenging it is to take that first step and say something. But I can attest that it is worth it. **Speak up about your eating disorder** because it will save your life.
 
@@ -42,18 +42,18 @@ It’s scary opening up about your eating disorder and getting help, but I know 
 
 ## Related Posts
 
-- [7 Things to do While Recovering from an Eating Dis...](https://health.allwomenstalk.com/things-to-do-while-recovering-from-an-eating-disorder-to-help-you-heal/)
-- [7 Ways Fitness Can Make You Eat Healthier ...](https://fitness.allwomenstalk.com/ways-fitness-can-make-you-eat-healthier/)
-- [7 Tips for Success when Eating out on a Diet ...](https://diet.allwomenstalk.com/tips-for-success-when-eating-out-on-a-diet/)
-- [7 Ways to Avoid Unwanted Calories Daily ...](https://diet.allwomenstalk.com/ways-to-avoid-unwanted-calories-daily/)
-- [7 Smart Ways to Maximize Your Calories Each and Ev...](https://diet.allwomenstalk.com/smart-ways-to-maximize-your-calories-each-and-every-day/)
-- [7 Simple Strategies to Make Changes to Your Diet ....](https://diet.allwomenstalk.com/simple-strategies-to-make-changes-to-your-diet/)
-- [Helpful Ways to Find the Right Diet for You ...](https://diet.allwomenstalk.com/ways-to-find-the-right-diet-for-you/)
-- [7 Ways to Improve Your Bone Health ...](https://health.allwomenstalk.com/ways-to-improve-your-bone-health/)
-- [9 Ways to Embrace Cultural Foods when Dieting ...](https://eatial.com/ways-to-embrace-cultural-foods-when-dieting/)
-- [9 Helpful Tips for Eating out While on a Diet ...](https://diet.allwomenstalk.com/delicious-tips-for-eating-out-while-on-a-diet/)
-- [8 Signs You Have an Overeating Problem ...](https://allwomenstalk.com/8-signs-you-have-an-overeating-problem/)
-- [8 Signs of Anorexia ...](https://mindfulness.allwomenstalk.com/8-signs-of-anorexia/)
+- [9 Ways to Embrace Cultural Foods when Dieting](https://eatial.com/ways-to-embrace-cultural-foods-when-dieting/)
+- [Helpful Ways to Find the Right Diet for You](https://diet.allwomenstalk.com/ways-to-find-the-right-diet-for-you/)
+- [9 Helpful Tips for Eating out While on a Diet](https://diet.allwomenstalk.com/delicious-tips-for-eating-out-while-on-a-diet/)
+- [7 Things to do While Recovering from an Eating Disorder to Help You Heal](https://health.allwomenstalk.com/things-to-do-while-recovering-from-an-eating-disorder-to-help-you-heal/)
+- [7 Ways Fitness Can Make You Eat Healthier](https://fitness.allwomenstalk.com/ways-fitness-can-make-you-eat-healthier/)
+- [7 Tips for Success when Eating out on a Diet](https://diet.allwomenstalk.com/tips-for-success-when-eating-out-on-a-diet/)
+- [7 Simple Strategies to Make Changes to Your Diet](https://diet.allwomenstalk.com/simple-strategies-to-make-changes-to-your-diet/)
+- [7 Smart Ways to Maximize Your Calories Each and Every Day](https://diet.allwomenstalk.com/smart-ways-to-maximize-your-calories-each-and-every-day/)
+- [7 Ways to Improve Your Bone Health](https://health.allwomenstalk.com/ways-to-improve-your-bone-health/)
+- [7 Ways to Avoid Unwanted Calories Daily](https://diet.allwomenstalk.com/ways-to-avoid-unwanted-calories-daily/)
+- [8 Signs You Have an Overeating Problem](https://allwomenstalk.com/8-signs-you-have-an-overeating-problem/)
+- [8 Signs of Anorexia](https://mindfulness.allwomenstalk.com/8-signs-of-anorexia/)
 
 ## Site Information
 

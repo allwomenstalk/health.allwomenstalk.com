@@ -1,12 +1,12 @@
 ---
-title: "9 Symptoms of Malnutrition and What to do about It ..."
-description: "Hair Loss; Fainting; Depression; Headaches; Constant Bleeding"
+title: "9 Symptoms of Malnutrition and What to do about It"
+description: "In 2010, despite that I was eating a very healthy, raw vegan diet, I began showing all kinds of symptoms of malnutrition."
 url: "https://health.allwomenstalk.com/symptoms-of-malnutrition-and-what-to-do-about-it/"
 category: "health"
-last_updated: "2026-12-21"
+last_updated: "2024-03-07"
 ---
 
-# 9 Symptoms of Malnutrition and What to do about It ...
+# 9 Symptoms of Malnutrition and What to do about It
 
 In 2010, despite that I was eating a very healthy, raw vegan diet, I began showing all kinds of symptoms of malnutrition. I had been all over the world with health. I found healthy eating in early college after living unhealthy for a really long time. I learned what health was, and over the years became more and more interested in it. My interest in health ended up becoming an unhealthy obsession that lacked balance and self kindness, which led me to become underweight and suffer malnutrition when I took it too far. I knew something wasn’t right, yet I couldn’t shake the feeling that if I just kept pressing forward and learning more about health, I could “break through” and find the other side, which I assumed was perfect health. What I learned was that no diet is a perfect diet, and what works for one person may not work for another. In the meantime, I also learned that not only was I not healthy, but I was also severely undernourished. I was eating a diet full of raw leafy greens, vegetables, healthy fats from nuts and seeds and avocados, and was even juicing. Yet, still, something wasn’t right and I wasn’t healthy. My skin would bleed at the drop of a hat, my hair was thin and falling out everyday, and I had fainting spells in the night and hardly slept at all. My bones were thinning, weight was extremely low, and I was so moody! If you’re concerned that your diet might be causing you some underlying health issues, check out the symptoms of malnutrition below. I think you’ll see that not only are these symptoms easy to spot, but also easy to avoid with a few tips I’ll give you.
 
@@ -50,18 +50,18 @@ If you’re not sure if you’re getting the right nutrients, see your doctor. M
 
 ## Related Posts
 
-- [7 Absolutely Essential Insurance Policies You Shou...](https://money.allwomenstalk.com/absolutely-essential-insurance-policies-you-should-have/)
-- [7 Things You Need to Know about Celiac Disease ...](https://health.allwomenstalk.com/things-you-need-to-know-about-celiac-disease/)
-- [7 Signs of an Autoimmune Disease That You Shouldn'...](https://health.allwomenstalk.com/signs-of-an-autoimmune-disease-that-you-shouldnt-ignore/)
+- [7 Things You Need to Know about Celiac Disease](https://health.allwomenstalk.com/things-you-need-to-know-about-celiac-disease/)
+- [7 Absolutely Essential Insurance Policies You Should Have](https://money.allwomenstalk.com/absolutely-essential-insurance-policies-you-should-have/)
+- [9 Not Such Good Things about the Pill Every Woman Should Know](https://health.allwomenstalk.com/not-so-good-things-about-the-pill-every-woman-should-know/)
+- [7 Facts about Low Blood Sugar Every Woman Should Know](https://health.allwomenstalk.com/facts-about-low-blood-sugar-every-woman-should-know/)
+- [9 Facts about Juice Cleanses You Should Know about](https://weightloss.allwomenstalk.com/facts-about-juice-cleanses-you-should-know-about/)
+- [9 Important Things to Know about Antioxidants](https://health.allwomenstalk.com/important-things-to-know-about-antioxidants/)
 - [what to look for in a multivitamin](https://health.allwomenstalk.com/things-to-look-for-in-a-multivitamin/)
-- [9 Not Such Good Things about the Pill Every Woman ...](https://health.allwomenstalk.com/not-so-good-things-about-the-pill-every-woman-should-know/)
-- [9 Facts about Juice Cleanses You Should Know about...](https://weightloss.allwomenstalk.com/facts-about-juice-cleanses-you-should-know-about/)
-- [7 Facts about Low Blood Sugar Every Woman Should K...](https://health.allwomenstalk.com/facts-about-low-blood-sugar-every-woman-should-know/)
-- [9 Important Reasons to Think Twice before Taking Y...](https://health.allwomenstalk.com/important-reasons-to-think-twice-before-taking-your-daily-vitamins/)
-- [9 Important Things to Know about Antioxidants ...](https://health.allwomenstalk.com/important-things-to-know-about-antioxidants/)
-- [7 Things to Know about Breast Implant Replacement ...](https://health.allwomenstalk.com/things-to-know-about-breast-implant-replacement/)
-- [7 Tips on Eating Well ...](https://allwomenstalk.com/7-tips-on-eating-well/)
-- [8 Tips on How to Eat Healthier ...](https://diet.allwomenstalk.com/tips-on-how-to-eat-healthier/)
+- [9 Important Reasons to Think Twice before Taking Your Daily Vitamins](https://health.allwomenstalk.com/important-reasons-to-think-twice-before-taking-your-daily-vitamins/)
+- [7 Things to Know about Breast Implant Replacement](https://health.allwomenstalk.com/things-to-know-about-breast-implant-replacement/)
+- [7 Signs of an Autoimmune Disease That You Shouldn't Ignore](https://health.allwomenstalk.com/signs-of-an-autoimmune-disease-that-you-shouldnt-ignore/)
+- [7 Tips on Eating Well](https://allwomenstalk.com/7-tips-on-eating-well/)
+- [8 Tips on How to Eat Healthier](https://diet.allwomenstalk.com/tips-on-how-to-eat-healthier/)
 
 ## Site Information
 
