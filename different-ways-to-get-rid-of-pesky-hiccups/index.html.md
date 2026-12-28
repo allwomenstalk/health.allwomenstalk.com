@@ -3,7 +3,7 @@ title: "7 Different Ways to Get Rid of Pesky Hiccups"
 description: "We always seem to get the hiccups at the worse times. It's never when you're home alone."
 url: "https://health.allwomenstalk.com/different-ways-to-get-rid-of-pesky-hiccups/"
 category: "health"
-last_updated: "2022-11-17"
+last_updated: "2026-12-28"
 ---
 
 # 7 Different Ways to Get Rid of Pesky Hiccups
@@ -12,17 +12,20 @@ We always seem to get the hiccups at the worse times. It's never when you're hom
 
 ## 1. Drink Water Upside down
 
-[https://media.giphy.com/media/TJpp166ImcK1a/giphy.gif](https://media.giphy.com/media/TJpp166ImcK1a/giphy.gif)
+![Drink Water Upside down](https://media.giphy.com/media/TJpp166ImcK1a/giphy.gif)
+
 No, you don't have to do a headstand in order for this to work. All you have to do is get a glass of water, and bend over while you're drinking it. If you sip from the opposite side of the glass as usual, you shouldn't spill it all over yourself. By the time you take a few gulps and stand up straight again, those hiccups should be gone.
 
 ## 2. Have Someone Scare You
 
-[https://media.giphy.com/media/xZwCTfI3EBBF6/giphy.gif](https://media.giphy.com/media/xZwCTfI3EBBF6/giphy.gif)
+![Have Someone Scare You](https://media.giphy.com/media/xZwCTfI3EBBF6/giphy.gif)
+
 You've heard of this one before, and that's because it actually works. Of course, it's hard to scare yourself. If your friends don't take it upon themselves to surprise you, then you could watch a Youtube video that you know contains a few jump scares. That way, you'll end up getting frightened into losing your hiccups.
 
 ## 3. Hold Your Breath
 
-[https://media.giphy.com/media/bq0Ct2rtIbgly/giphy.gif](https://media.giphy.com/media/bq0Ct2rtIbgly/giphy.gif)
+![Hold Your Breath](https://media.giphy.com/media/bq0Ct2rtIbgly/giphy.gif)
+
 You don't want to hold your breath for so long that you pass out. However, it can help to hold your breath for as long as you can. Why? Because hiccups are really just diaphragm spasms. So if you hold your breath a few times, it could eventually stop those spasms. Of course, different things work for different people.
 
 ## 4. Put a Pinch of Sugar under Your Tongue
