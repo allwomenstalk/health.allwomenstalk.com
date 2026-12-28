@@ -3,7 +3,7 @@ title: "These Things Are Actually Making Your Period Worse"
 description: "Your period isn't any fun. However, if you make the wrong moves, that time of the month will feel even worse than usual."
 url: "https://health.allwomenstalk.com/these-things-are-actually-making-your-period-worse/"
 category: "health"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # These Things Are Actually Making Your Period Worse
@@ -36,7 +36,8 @@ You don't want to drink too much coffee. If you do, then it will increase certai
 
 ## 5. You Work out Too Much like a Boss
 
-[https://media.giphy.com/media/edP2IVvPlo7Ty/giphy.gif](https://media.giphy.com/media/edP2IVvPlo7Ty/giphy.gif)
+![You Work out Too Much like a Boss](https://media.giphy.com/media/edP2IVvPlo7Ty/giphy.gif)
+
 It's healthy to work out. However, you want to exercise in moderation. If you go overboard, then it could cause hormone imbalances. That means you'll end up with irregular periods.
 
 What else has made your periods worse in the past?
