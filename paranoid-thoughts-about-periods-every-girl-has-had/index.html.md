@@ -3,7 +3,7 @@ title: "Paranoid Thoughts about Periods Every Girl Has Had"
 description: "Your period can drive you a little bit crazy. That's why you'll have plenty of paranoid thoughts right before your period, and during your period."
 url: "https://health.allwomenstalk.com/paranoid-thoughts-about-periods-every-girl-has-had/"
 category: "health"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # Paranoid Thoughts about Periods Every Girl Has Had
@@ -12,32 +12,38 @@ Your period can drive you a little bit crazy. That's why you'll have plenty of p
 
 ## 1. I'm Pregnant
 
-[https://media.giphy.com/media/rHV6i12L0kRQk/giphy.gif](https://media.giphy.com/media/rHV6i12L0kRQk/giphy.gif)
+![I'm Pregnant](https://media.giphy.com/media/rHV6i12L0kRQk/giphy.gif)
+
 It doesn't matter if you're a virgin, because if your period comes a little bit late, you're going to wonder if there's a baby growing inside of you.
 
 ## 2. You've Caught Me Red-Panted
 
-[https://media.giphy.com/media/12wAe4XgQrjH0Y/giphy.gif](https://media.giphy.com/media/12wAe4XgQrjH0Y/giphy.gif)
+![You've Caught Me Red-Panted](https://media.giphy.com/media/12wAe4XgQrjH0Y/giphy.gif)
+
 Whenever you sit down for a long period of time while you're on your period, the thought of getting up is terrifying. What if there's blood on your pants?
 
 ## 3. Water under the Bridge
 
-[https://media.giphy.com/media/ps9U95h4TxRza/giphy.gif](https://media.giphy.com/media/ps9U95h4TxRza/giphy.gif)
+![Water under the Bridge](https://media.giphy.com/media/ps9U95h4TxRza/giphy.gif)
+
 This takes things a step further. What if the period blood isn't just on your pants, but is leaking all over the furniture you're sitting on? It would be humiliating!
 
 ## 4. Hello Darkness My Old Friend
 
-[https://media.giphy.com/media/YXuCJlaC1rl0Q/giphy.gif](https://media.giphy.com/media/YXuCJlaC1rl0Q/giphy.gif)
+![Hello Darkness My Old Friend](https://media.giphy.com/media/YXuCJlaC1rl0Q/giphy.gif)
+
 Right before your period, you'll get moody. But sometimes, you won't realize that your period is causing the mood swings. You'll just think that you've fallen into a depression, because your life is so horrible.
 
 ## 5. Clear the Calendar
 
-[https://media.giphy.com/media/48c6Ky52T6HcI/giphy.gif](https://media.giphy.com/media/48c6Ky52T6HcI/giphy.gif)
+![Clear the Calendar](https://media.giphy.com/media/48c6Ky52T6HcI/giphy.gif)
+
 You don't want to make a fool of yourself during your period, so you'll cancel all of your plans. They can wait until your period is over.
 
 ## 6. Bring in the Laser Beam
 
-[https://media.giphy.com/media/dNKdHoT6yUsBW/giphy.gif](https://media.giphy.com/media/dNKdHoT6yUsBW/giphy.gif)
+![Bring in the Laser Beam](https://media.giphy.com/media/dNKdHoT6yUsBW/giphy.gif)
+
 Even though it's impossible for anyone else to tell when we're on our period, we'll think that everyone secretly knows. We'll wonder if we're walking weird or if our pants look too baggy.
 
 Do you have any of these paranoid thoughts during your period?
