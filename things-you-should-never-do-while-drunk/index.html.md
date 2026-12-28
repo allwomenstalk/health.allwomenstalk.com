@@ -3,7 +3,7 @@ title: "17 Things You Should Never do While Drunk"
 description: "As long as you drink responsibly, there's nothing wrong with sipping on a few margaritas."
 url: "https://health.allwomenstalk.com/things-you-should-never-do-while-drunk/"
 category: "health"
-last_updated: "2022-07-30"
+last_updated: "2026-12-28"
 ---
 
 # 17 Things You Should Never do While Drunk
@@ -18,7 +18,8 @@ You've heard this a million times, and you'll hear it a million more. Never get 
 
 ## 2. Text Your Ex
 
-[https://media.giphy.com/media/ei82MUjMVRRPG/giphy.gif](https://media.giphy.com/media/ei82MUjMVRRPG/giphy.gif)
+![Text Your Ex](https://media.giphy.com/media/ei82MUjMVRRPG/giphy.gif)
+
 Some of us get a little emotional after drinking. However, you'll regret texting your ex about how much you miss him or how much you hate him.
 
 ## 3. Text Your Parents
@@ -29,12 +30,14 @@ You don't want to text your parents while drunk, either, because you could end u
 
 ## 4. Do Your Homework
 
-[https://media.giphy.com/media/RHzC0XFeU6Pok/giphy.gif](https://media.giphy.com/media/RHzC0XFeU6Pok/giphy.gif)
+![Do Your Homework](https://media.giphy.com/media/RHzC0XFeU6Pok/giphy.gif)
+
 If you have an essay to write, wait until you sober up to work on it. You don't want to hand in sloppy work, do you?
 
 ## 5. Send Important Emails
 
-[https://media.giphy.com/media/kkJ5iKQLZyKyI/giphy.gif](https://media.giphy.com/media/kkJ5iKQLZyKyI/giphy.gif)
+![Send Important Emails](https://media.giphy.com/media/kkJ5iKQLZyKyI/giphy.gif)
+
 Don't send an email to your boss after you've been drinking. You don't want your fun Friday nights to negatively impact your reputation in the workplace.
 
 ## 6. Make Plans with Friends for the Next Day
@@ -45,7 +48,8 @@ When you're drunk, you'll want to see all of your friends and go on crazy advent
 
 ## 7. Shop Online
 
-[https://media.giphy.com/media/QDUZEEinaznqM/giphy.gif](https://media.giphy.com/media/QDUZEEinaznqM/giphy.gif)
+![Shop Online](https://media.giphy.com/media/QDUZEEinaznqM/giphy.gif)
+
 Drinking and shopping don't mix. Since you won't be thinking clearly, you'll end up spending much more money than you should be.
 
 ## 8. Upload Selfies on Instagram
@@ -62,7 +66,8 @@ Don't drink and then head to the library, or even the movie theater. If you caus
 
 ## 10. Make Facebook Statuses
 
-[https://media.giphy.com/media/US8uPUJyOmDwQ/giphy.gif](https://media.giphy.com/media/US8uPUJyOmDwQ/giphy.gif)
+![Make Facebook Statuses](https://media.giphy.com/media/US8uPUJyOmDwQ/giphy.gif)
+
 You don't want to make any embarrassing Facebook statuses after drinking. Stay off of social media until the alcohol wears off.
 
 ## 11. Go Grocery Shopping
@@ -79,7 +84,8 @@ Don't get into a fist fight while drinking. Your body won't be as nimble as you'
 
 ## 13. Insist You’re Sober
 
-[https://media.giphy.com/media/149EV8wlV75ZQc/giphy.gif](https://media.giphy.com/media/149EV8wlV75ZQc/giphy.gif)
+![Insist You’re Sober](https://media.giphy.com/media/149EV8wlV75ZQc/giphy.gif)
+
 When you're drunk, everyone will know it. There's no reason to keep on insisting that you're sober when everyone knows you're not.
 
 ## 14. Sing Karaoke
@@ -90,12 +96,14 @@ Unless you want your friends to post an embarrassing video of you singing on Fac
 
 ## 15. Admit Your Deepest Secrets
 
-[https://media.giphy.com/media/CyW5PTt0tOcAo/giphy.gif](https://media.giphy.com/media/CyW5PTt0tOcAo/giphy.gif)
+![Admit Your Deepest Secrets](https://media.giphy.com/media/CyW5PTt0tOcAo/giphy.gif)
+
 If you wouldn't tell someone your secrets while sober, don't tell them while drunk. They're called "secrets" for a reason.
 
 ## 16. Cook on the Stove
 
-[https://media.giphy.com/media/xrk6M7pROkngA/giphy.gif](https://media.giphy.com/media/xrk6M7pROkngA/giphy.gif)
+![Cook on the Stove](https://media.giphy.com/media/xrk6M7pROkngA/giphy.gif)
+
 If you want a snack while drinking, use the microwave. Don't try to cook anything on the stove or in the oven, because you don't want to end up burning the house down.
 
 ## 17. Get a Tattoo
