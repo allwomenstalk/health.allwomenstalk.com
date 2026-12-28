@@ -3,7 +3,7 @@ title: "Myths about Birth Control Pills That Sexually Active Women Should Know"
 description: "Birth control pills aren't dangerous. If anything, they're actually going to keep you safe."
 url: "https://health.allwomenstalk.com/myths-about-birth-control-pills-that-sexually-active-women-should-know/"
 category: "health"
-last_updated: "2022-08-07"
+last_updated: "2026-12-28"
 ---
 
 # Myths about Birth Control Pills That Sexually Active Women Should Know
@@ -31,7 +31,8 @@ It's okay if you take the pill a few hours late one day. Even if you miss a day 
 
 ## 4. It’s Not Safe to Skip Your Period
 
-[https://media.giphy.com/media/OUryBN7dqHqMg/giphy.gif](https://media.giphy.com/media/OUryBN7dqHqMg/giphy.gif)
+![It’s Not Safe to Skip Your Period](https://media.giphy.com/media/OUryBN7dqHqMg/giphy.gif)
+
 You can take the active pills in your birth control pack to stop your period. There's nothing harmful about it.
 
 ## 5. The Pill Causes Acne
